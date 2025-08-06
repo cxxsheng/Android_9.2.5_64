@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/z27" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/zx0" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/ccn" android:scaleType="centerCrop" android:contentDescription="banner封面" />
+    <View android:id="@id/4li" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</merge>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.immersive.personal.widget.QFSPersonalCallFriendFollowBackView android:gravity="center" android:id="@id/22e" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="36.0dip" android:paddingEnd="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

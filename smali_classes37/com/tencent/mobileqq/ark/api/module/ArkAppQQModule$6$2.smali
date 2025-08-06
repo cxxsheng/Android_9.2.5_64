@@ -1,0 +1,72 @@
+.class Lcom/tencent/mobileqq/ark/api/module/ArkAppQQModule$6$2;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/mobileqq/ark/api/module/ArkAppQQModule$6;->onFail()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic d:Lcom/tencent/mobileqq/ark/api/module/ArkAppQQModule$6;
+
+
+# direct methods
+.method constructor <init>(Lcom/tencent/mobileqq/ark/api/module/ArkAppQQModule$6;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/mobileqq/ark/api/module/ArkAppQQModule$6$2;->d:Lcom/tencent/mobileqq/ark/api/module/ArkAppQQModule$6;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mobileqq/ark/api/module/ArkAppQQModule$6$2;->d:Lcom/tencent/mobileqq/ark/api/module/ArkAppQQModule$6;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Lcom/tencent/mobileqq/ark/api/module/ArkAppQQModule$6;->c:Lcom/tencent/mobileqq/ark/api/module/ArkAppQQModule;
+
+    .line 4
+    .line 5
+    iget-wide v2, v0, Lcom/tencent/mobileqq/ark/api/module/ArkAppQQModule$6;->a:J
+
+    .line 6
+    .line 7
+    iget-object v0, v0, Lcom/tencent/mobileqq/ark/api/module/ArkAppQQModule$6;->b:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    const/4 v4, 0x2
+
+    .line 10
+    invoke-static {v1, v2, v3, v0, v4}, Lcom/tencent/mobileqq/ark/api/module/ArkAppQQModule;->w(Lcom/tencent/mobileqq/ark/api/module/ArkAppQQModule;JLjava/lang/String;I)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method

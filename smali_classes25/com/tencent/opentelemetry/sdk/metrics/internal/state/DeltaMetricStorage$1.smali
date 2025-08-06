@@ -1,0 +1,14 @@
+.class synthetic Lcom/tencent/opentelemetry/sdk/metrics/internal/state/DeltaMetricStorage$1;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/opentelemetry/sdk/metrics/internal/state/DeltaMetricStorage;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1008
+    name = null
+.end annotation

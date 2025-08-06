@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/guild_skin_qr_code_dialog_bg" android:paddingBottom="40.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0dip" android:textColor="@color/guild_skin_color_222222_e3e4e6" android:gravity="center" android:id="@id/5l4" android:layout_width="fill_parent" android:layout_height="56.0dip" android:text="@string/0hi" />
+    <View android:background="@drawable/guild_drawable_f5f6fa_171718" android:layout_width="fill_parent" android:layout_height="12.329987dip" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/guild_skin_color_222222_e3e4e6" android:gravity="center" android:id="@id/cancel" android:layout_width="fill_parent" android:layout_height="56.0dip" android:text="@string/0fy" />
+</LinearLayout>

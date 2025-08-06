@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_width="195.0dip" android:layout_height="170.0dip" app:fk="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/a7v" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/vbr" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic">
+            <ImageView android:id="@id/bb4" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:contentDescription="@null" />
+            <FrameLayout android:id="@id/kq3" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <View android:background="@drawable/guild_mine_item_top_mask_bg_80000000" android:layout_width="fill_parent" android:layout_height="44.0dip" />
+            <View android:layout_gravity="bottom" android:background="@drawable/guild_mine_item_bottom_mask_bg_b3000000" android:layout_width="fill_parent" android:layout_height="100.0dip" />
+        </FrameLayout>
+        <com.tencent.mobileqq.guild.widget.GuildChannelCommonStatusView android:id="@id/dx1" android:layout_width="wrap_content" android:layout_height="18.0dip" android:layout_marginTop="12.0dip" android:layout_marginStart="12.0dip" app:dw="20.0dip" app:ako="@drawable/guild_top_screen_icon" app:ap0="fic" app:ap_="fic" app:b_4="#b3220731" app:bbs="@string/1ql" app:rx="#ffff5bf8" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/ato" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="35.0dip" android:maxLines="2" android:includeFontPadding="false" android:shadowColor="#3f000000" android:shadowDx="0.0" android:shadowDy="0.0" android:shadowRadius="6.0" android:layout_marginHorizontal="12.0dip" app:aod="true" app:aoh="fic" app:aow="0.0" app:ap0="fic" app:ap4="fic" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/tgh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:layout_marginStart="12.0dip" app:aoh="fic" app:ap0="fic">
+            <com.tencent.mobileqq.guild.discovery.widget.SmallUserAvatarList android:id="@id/t8o" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="2.0dip" app:av_="16.0dip" />
+            <ImageView android:id="@id/z74" android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@drawable/guild_group_detail_media_person_icon" android:contentDescription="@null" />
+            <TextView android:textSize="13.0sp" android:textColor="#bfffffff" android:id="@id/eom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="1.0dip" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.tencent.mobileqq.guild.widget.RadiusFrameLayout>

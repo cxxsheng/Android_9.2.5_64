@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/4ai" android:background="@drawable/guild_fill_standard_extra_bg_cornors_8" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/5k3" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginTop="3.0dip" android:layout_alignTop="@id/4b4" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/4b4" android:paddingTop="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" android:layout_marginStart="12.0dip" android:layout_toEndOf="@id/5k3" android:lineHeight="20.0dip" />
+    <View android:id="@id/udl" android:layout_width="2.0dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_below="@id/5k3" android:layout_alignBottom="@id/sl3" android:layout_marginStart="6.0dip" />
+    <TextView android:textSize="18.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/4b7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:includeFontPadding="false" android:layout_below="@id/4b4" android:layout_alignStart="@id/4b4" android:lineHeight="26.0dip" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/sl3" android:paddingTop="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/4b7" android:layout_alignStart="@id/4b7">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/tyn" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginEnd="3.0dip" app:uc="@color/qui_common_text_secondary" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/ato" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:layout_marginEnd="5.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/52g" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:layout_below="@id/sl3" android:layout_alignStart="@id/4b7">
+        <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/4if" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/of4" app:om="14.0dip" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/4ir" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="4.0dip" />
+        <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/52f" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/of4" app:om="14.0dip" />
+        <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/52e" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/of4" app:om="14.0dip" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/52r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="4.0dip" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/amr" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:minWidth="@dimen/d8c" android:layout_below="@id/52g">
+        <com.tencent.biz.qui.quibutton.QUIButton android:layout_gravity="center_vertical" android:id="@id/4ag" android:layout_width="fill_parent" android:layout_height="29.0dip" android:minWidth="@dimen/d8c" style="@style/a6f" />
+    </FrameLayout>
+</RelativeLayout>

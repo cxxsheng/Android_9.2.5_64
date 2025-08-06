@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.BounceScrollView android:scrollbarThumbVertical="@drawable/b2n" android:id="@id/ii_" android:background="@drawable/bg_texture" android:focusable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/f1b" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/meq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/al1" formItem:b2="iwf" formItem:ih="@string/imq" formItem:qi="true" />
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/gsk" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/al1" formItem:b2="jsv" formItem:ih="@string/ajp" formItem:qi="true" />
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/bf1" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="evy" formItem:ih="@string/ajg" formItem:qi="true" />
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/7nu" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="abp" formItem:ih="@string/27o" formItem:qi="true" />
+        <com.tencent.mobileqq.widget.FormItemRelativeLayout android:id="@id/yka" android:layout_width="fill_parent" android:layout_height="@dimen/j2" android:layout_marginTop="@dimen/al1">
+            <TextView android:textSize="@dimen/j1" android:textColor="@color/cnr" android:id="@id/6af" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aes" android:text="@string/ajj" android:layout_centerVertical="true" android:contentDescription="@string/ajj" />
+            <ImageView android:id="@id/y8_" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/jiv" android:layout_toRightOf="@id/6af" android:layout_centerVertical="true" />
+        </com.tencent.mobileqq.widget.FormItemRelativeLayout>
+        <com.tencent.mobileqq.widget.FormItemRelativeLayout android:gravity="center_vertical" android:id="@id/uly" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginTop="@dimen/al1" android:layout_centerVertical="true">
+            <TextView android:textSize="17.0sp" android:textColor="@color/skin_qq_setting_deep_clean" android:id="@id/um0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="@string/zqq" android:includeFontPadding="false" android:contentDescription="@string/zqq" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/cns" android:ellipsize="end" android:id="@id/ulz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginRight="16.0dip" android:maxLines="1" android:includeFontPadding="false" android:layout_below="@id/um0" android:layout_alignLeft="@id/um0" />
+        </com.tencent.mobileqq.widget.FormItemRelativeLayout>
+        <TextView android:textSize="14.0sp" android:textColor="#ff999999" android:paddingLeft="@dimen/aes" android:paddingTop="8.0dip" android:paddingRight="@dimen/aes" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/6v7" android:layout_alignParentLeft="true" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </LinearLayout>
+</com.tencent.mobileqq.widget.BounceScrollView>

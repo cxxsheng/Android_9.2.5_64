@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/6sq" android:layout_width="100.0dip" android:layout_height="100.0dip" android:src="@drawable/oun" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/al3" android:id="@id/6sr" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="暂无未领取红包" app:aon="fic" app:ap6="fic" app:ap9="@id/6sq" />
+    <FrameLayout android:id="@id/6st" android:background="#ffd9d9d9" android:layout_width="107.0dip" android:layout_height="3.0dip" android:layout_marginTop="33.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/6sq">
+        <View android:id="@id/6su" android:background="@color/al3" android:layout_width="15.0dip" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/6ss" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="230.0dip" app:aoh="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

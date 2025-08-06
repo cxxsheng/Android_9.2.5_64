@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/lze" android:paddingTop="@dimen/n2" android:paddingBottom="@dimen/n2" android:layout_width="290.0dip" android:layout_height="wrap_content" android:paddingStart="@dimen/n4" android:paddingEnd="@dimen/n4"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/ayo" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/bkg" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" />
+    <TextView android:textSize="@dimen/aym" android:textColor="#ff141414" android:id="@id/bjz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mv" android:lineHeight="@dimen/c8m" app:aon="fic" app:ap6="fic" app:ap9="@id/bkg" />
+    <TextView android:textSize="@dimen/aym" android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:id="@id/unm" android:background="@drawable/lzg" android:layout_width="0.0dip" android:layout_height="@dimen/nc" android:layout_marginTop="@dimen/n2" app:aon="fic" app:ap6="fic" app:ap9="@id/bjz" />
+    <TextView android:textSize="@dimen/aym" android:textColor="@color/ei" android:gravity="center" android:id="@id/unl" android:background="@drawable/lzf" android:layout_width="0.0dip" android:layout_height="@dimen/nc" android:layout_marginTop="@dimen/ni" app:aon="fic" app:ap6="fic" app:ap9="@id/unm" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,123 @@
+.class public Lcom/tencent/luggage/wxa/o6/a;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/luggage/wxa/o6/b;
+
+
+# instance fields
+.field public final a:Ljava/lang/Class;
+
+.field public final b:Landroid/graphics/Bitmap$Config;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Class;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 1
+    invoke-direct {p0, p1, v0}, Lcom/tencent/luggage/wxa/o6/a;-><init>(Ljava/lang/Class;Landroid/graphics/Bitmap$Config;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/Class;Landroid/graphics/Bitmap$Config;)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 3
+    iput-object p1, p0, Lcom/tencent/luggage/wxa/o6/a;->a:Ljava/lang/Class;
+
+    .line 4
+    iput-object p2, p0, Lcom/tencent/luggage/wxa/o6/a;->b:Landroid/graphics/Bitmap$Config;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public make()Ljava/lang/Object;
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/o6/a;->b:Landroid/graphics/Bitmap$Config;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/o6/a;->a:Ljava/lang/Class;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0}, Ljava/lang/Class;->newInstance()Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    return-object v0
+
+    .line 12
+    :cond_0
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/o6/a;->a:Ljava/lang/Class;
+
+    .line 13
+    .line 14
+    const/4 v1, 0x1
+
+    .line 15
+    new-array v2, v1, [Ljava/lang/Class;
+
+    .line 16
+    .line 17
+    const-class v3, Landroid/graphics/Bitmap$Config;
+
+    .line 18
+    .line 19
+    const/4 v4, 0x0
+
+    .line 20
+    aput-object v3, v2, v4
+
+    .line 21
+    .line 22
+    invoke-virtual {v0, v2}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v0
+
+    .line 26
+    new-array v1, v1, [Ljava/lang/Object;
+
+    .line 27
+    .line 28
+    iget-object v2, p0, Lcom/tencent/luggage/wxa/o6/a;->b:Landroid/graphics/Bitmap$Config;
+
+    .line 29
+    .line 30
+    aput-object v2, v1, v4
+
+    .line 31
+    .line 32
+    invoke-virtual {v0, v1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v0
+
+    .line 36
+    return-object v0
+.end method

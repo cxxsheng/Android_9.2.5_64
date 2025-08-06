@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/bpf" android:layout_width="fill_parent" android:layout_height="fill_parent" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/n0" android:layout_marginRight="@dimen/n0" android:layout_marginBottom="@dimen/c97">
+            <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8v">
+                <TextView android:textSize="@dimen/daz" android:textColor="@color/bpm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ni" android:text="@string/10c" />
+                <ImageView android:layout_width="@dimen/c92" android:layout_height="@dimen/c8f" android:src="@drawable/guild_logo" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8u">
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:src="@drawable/guild_live_pc_assistant_feature_capture" />
+                    <TextView android:textSize="@dimen/aw7" android:textColor="@color/bpm" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ng" android:text="@string/10d" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/aw6" android:textColor="@color/bpl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms" android:text="@string/10g" android:lineSpacingExtra="@dimen/db1" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n8">
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:src="@drawable/guild_live_pc_assistant_feature_push" />
+                    <TextView android:textSize="@dimen/aw7" android:textColor="@color/bpm" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ng" android:text="@string/10e" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/aw6" android:textColor="@color/bpl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms" android:text="@string/10h" android:lineSpacingExtra="@dimen/db1" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n8">
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:src="@drawable/guild_live_pc_assistant_feature_picture" />
+                    <TextView android:textSize="@dimen/aw7" android:textColor="@color/bpm" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ng" android:text="@string/10f" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/aw6" android:textColor="@color/bpl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms" android:text="@string/10i" android:lineSpacingExtra="@dimen/db1" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n8">
+                <View android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="@dimen/mo" android:alpha="0.2" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n8">
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:src="@drawable/guild_live_pc_assistant_guide" />
+                    <TextView android:textSize="@dimen/aw7" android:textColor="@color/bpm" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ng" android:text="@string/10j" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/aw6" android:textColor="@color/bpl" android:id="@id/wu1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n5" android:layout_marginBottom="@dimen/ms" android:text="@string/10k" android:lineSpacingExtra="@dimen/db1" />
+                <ImageView android:id="@id/wtx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" />
+                <ImageView android:id="@id/wty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms" android:adjustViewBounds="true" />
+                <TextView android:textSize="@dimen/aw6" android:textColor="@color/bpl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8y" android:layout_marginBottom="@dimen/ms" android:text="@string/10m" android:lineSpacingExtra="@dimen/db1" />
+                <ImageView android:id="@id/wtz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" />
+                <TextView android:textSize="@dimen/aw6" android:textColor="@color/bpl" android:id="@id/wu2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8y" android:layout_marginBottom="@dimen/ms" android:text="@string/10n" android:lineSpacingExtra="@dimen/db1" />
+                <ImageView android:id="@id/wu0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</FrameLayout>

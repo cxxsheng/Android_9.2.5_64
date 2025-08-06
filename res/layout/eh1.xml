@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/l_a" android:background="@drawable/guild_popup_drag_window_titlebar_bg" android:padding="0.0dip" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_margin="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/w5x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dip" android:src="@drawable/qui_halfscreen_default_header_drag_icon" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/guild_at_panel_multiselect_finish_text_color" android:id="@id/l__" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="18.0dip" android:text="@string/178" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

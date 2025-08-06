@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/4gz" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:layout_width="fill_parent" android:layout_height="@dimen/j4"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/axa" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_marginLeft="15.0dip" android:checked="false" android:layout_alignParentLeft="true" android:layout_centerVertical="true" style="@style/a6t" />
+    <com.tencent.mobileqq.proavatar.QQProAvatarView android:gravity="center_vertical" android:id="@id/a2o" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="6.0dip" android:layout_toRightOf="@id/axa" android:contentDescription="@null" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="35.0dip" android:layout_toRightOf="@id/a2o" android:layout_centerVertical="true">
+        <ImageView android:gravity="center" android:id="@id/43z" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="2.0dip" android:src="@drawable/qq_troop_bot_icon" android:layout_centerVertical="true" android:contentDescription="BOT" />
+        <com.tencent.mobileqq.troop.widget.troopmemberlevel.TroopMemberNewLevelView android:id="@id/5yv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="2.0dip" android:layout_centerVertical="true" />
+        <com.tencent.mobileqq.troop.widget.troopmemberlevel.TroopMemberNewLevelView android:id="@id/5yu" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="2.0dip" android:layout_centerVertical="true" />
+        <com.tencent.mobileqq.troop.honor.widget.TroopHonorView android:id="@id/mbo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="2.0dip" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/skin_black_theme_version2" android:ellipsize="end" android:id="@id/f5e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_centerVertical="true" />
+    </LinearLayout>
+    <View android:id="@id/bll" android:background="#80ffffff" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

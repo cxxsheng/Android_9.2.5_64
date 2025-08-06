@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="56.0dip" android:paddingStart="6.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="middle" android:id="@id/ulu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="10.0dip" android:layout_marginEnd="12.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <CheckBox android:id="@id/4h5" android:layout_width="24.0dip" android:layout_height="24.0dip" android:checked="false" android:layout_marginEnd="16.0dip" app:aoh="fic" app:aon="fic" app:ap_="fic" style="@style/av1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

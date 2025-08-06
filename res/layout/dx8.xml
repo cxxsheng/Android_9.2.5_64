@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/sqk" android:layout_width="fill_parent" android:layout_height="@dimen/ne" />
+    <FrameLayout android:background="@drawable/mn0" android:layout_width="fill_parent" android:layout_height="@dimen/nb">
+        <View android:id="@id/sqs" android:background="@drawable/mmx" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <RelativeLayout android:paddingLeft="@dimen/ms" android:paddingTop="@dimen/mp" android:paddingRight="@dimen/ms" android:paddingBottom="@dimen/mp" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/ms" android:paddingVertical="@dimen/mp">
+            <ImageView android:id="@id/sqn" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:importantForAccessibility="no" />
+            <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/sql" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ni" android:maxLines="1" android:layout_toLeftOf="@id/sqj" android:layout_toRightOf="@id/sqn" android:layout_centerVertical="true" />
+            <TextView android:textSize="@dimen/aw5" android:gravity="center" android:id="@id/sqj" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_toLeftOf="@id/sqh" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/sqh" android:paddingLeft="@dimen/n1" android:paddingRight="@dimen/n1" android:layout_width="@dimen/n2" android:layout_height="fill_parent" android:layout_marginLeft="2.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:paddingHorizontal="@dimen/n1" />
+        </RelativeLayout>
+    </FrameLayout>
+</FrameLayout>

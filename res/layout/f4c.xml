@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/d_b" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="34.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="34.0dip" android:maxWidth="384.0dip" android:includeFontPadding="false" android:layout_marginHorizontal="34.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/xxs" android:background="@drawable/guild_share_guide_entry_bg" android:paddingLeft="18.0dip" android:paddingRight="23.5dip" android:layout_width="fill_parent" android:layout_height="56.0dip" app:ap_="fic">
+        <ImageView android:id="@id/xxt" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/xxv" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="fill_parent" android:layout_height="24.0dip" android:maxLines="1" android:layout_toLeftOf="@id/xxr" android:layout_toRightOf="@id/xxt" android:layout_centerVertical="true" android:paddingHorizontal="5.0dip" />
+        <ImageView android:id="@id/xxr" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:rotation="180.0" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/4y3" android:background="@drawable/guild_share_guide_entry_bg" android:paddingLeft="18.0dip" android:paddingRight="23.5dip" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginTop="14.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/xxs">
+        <ImageView android:id="@id/4y6" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/4z5" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="fill_parent" android:layout_height="24.0dip" android:maxLines="1" android:layout_toLeftOf="@id/4xm" android:layout_toRightOf="@id/4y6" android:layout_centerVertical="true" android:paddingHorizontal="5.0dip" />
+        <ImageView android:id="@id/4xm" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:rotation="180.0" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

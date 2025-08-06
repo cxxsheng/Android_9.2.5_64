@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="105.0dip" android:width="105.0dip" android:state_activated="true">
+        <layer-list android:state_pressed="true" />
+    </item>
+    <item android:height="105.0dip" android:width="105.0dip">
+        <layer-list>
+            <item android:height="105.0dip" android:width="105.0dip">
+                <shape android:shape="oval">
+                    <solid android:color="#330099ff" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

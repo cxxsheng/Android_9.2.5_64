@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/ch4" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.biz.qqcircle.widgets.QFSPressEffectImageView android:id="@id/1rx" android:padding="14.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginLeft="@dimen/cy5" android:src="@drawable/oq8" />
+        <TextView android:textSize="18.0dip" android:textColor="@color/cj0" android:id="@id/2nm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+        <ImageView android:id="@id/y_h" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-33.0dip" android:scaleType="centerCrop" />
+        <TextView android:textSize="18.0dip" android:textColor="@color/cj0" android:id="@id/kbs" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/cj6" android:id="@id/6e4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+    </LinearLayout>
+</LinearLayout>

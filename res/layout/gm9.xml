@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.widgets.RoundImageView android:layout_gravity="center" android:id="@id/287" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="28.0dip" android:scaleType="fitCenter" app:b2d="4.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/igo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/igz" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textSize="16.0sp" android:id="@id/xz" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="100.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+    <RelativeLayout android:id="@id/ack" android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="106.0dip" android:layout_alignParentBottom="true">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/zr0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.5dip" android:layout_marginTop="21.5dip" android:layout_alignParentLeft="true" android:contentDescription="@string/g2w">
+            <ImageView android:background="@drawable/kw4" android:layout_width="47.0dip" android:layout_height="47.0dip" android:src="@drawable/qui_qrcode_for_scan_selector" android:scaleType="center" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/cc3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/g2w" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/tfv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="38.0dip" android:layout_centerHorizontal="true">
+            <TextView android:textSize="16.0sp" android:id="@id/55q" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/6jw" />
+            <TextView android:textSize="16.0sp" android:id="@id/566" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:text="@string/h63" />
+            <TextView android:textSize="16.0sp" android:id="@id/562" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:text="@string/6k3" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/gallery" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="21.5dip" android:contentDescription="@string/ree" android:layout_marginEnd="20.5dip" android:layout_alignParentEnd="true">
+            <ImageView android:background="@drawable/kw4" android:layout_width="47.0dip" android:layout_height="47.0dip" android:src="@drawable/qui_image_for_scan_selector" android:scaleType="center" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/cc3" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/ree" />
+        </LinearLayout>
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/4_w" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="118.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/4_v" android:background="@drawable/kq0" android:paddingLeft="17.5dip" android:paddingTop="9.5dip" android:paddingRight="17.5dip" android:paddingBottom="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="已支持识别微信支付收款码" />
+        <ImageView android:layout_gravity="center_horizontal" android:layout_width="17.0dip" android:layout_height="9.0dip" android:src="@drawable/nzz" />
+    </LinearLayout>
+</RelativeLayout>

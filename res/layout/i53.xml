@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:background="@color/bb5" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:textColor="@color/al3" android:id="@id/0js" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="17.0dip" android:text="@string/7qr" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+    <Button android:textSize="14.0dip" android:textColor="@color/gg" android:id="@id/z56" android:background="@drawable/qvideo_skin_qqwink_editor_next_btn_bg" android:layout_width="96.0dip" android:layout_height="32.0dip" android:layout_marginRight="18.0dip" android:text="下一步(0)" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

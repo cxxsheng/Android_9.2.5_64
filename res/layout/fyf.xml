@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/5ye" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="正确回答问题" android:layout_alignParentLeft="true" />
+        <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/5yf" android:clickable="true" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:a4m="6s7" style="@style/a6t" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/5yk" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_vertical" android:id="@id/5yl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:text="问题" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_vertical" android:id="@id/5yj" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="夏目友人帐男主全名是" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/5yh" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_vertical" android:id="@id/5yi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:text="答案" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_vertical" android:id="@id/5yg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="哈哈哈哈哈" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/vdw" android:background="@color/black" android:paddingLeft="4.0dip" android:paddingTop="4.0dip" android:paddingRight="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/1ue" android:background="@drawable/kk_" android:layout_width="fill_parent" android:layout_height="40.0dip" android:text="@string/468" android:includeFontPadding="false" />
+</FrameLayout>

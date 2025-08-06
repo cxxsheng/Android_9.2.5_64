@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="bottom|center|left" android:orientation="vertical" android:id="@id/vgc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="15.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ysd" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="24.0dip" android:scaleType="fitCenter" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/cja" android:ellipsize="end" android:id="@id/vgz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:singleLine="true" />
+    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:ellipsize="end" android:id="@id/vgk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:singleLine="true" android:maxLength="20" />
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/vgh" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/vgi" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/vgj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="抢福袋" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/vgg" android:layout_width="wrap_content" android:layout_height="12.0dip" android:layout_marginLeft="6.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/vge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="奖品名称奖品名称奖品名称奖品名称奖品名称奖品名称奖品名称奖品名称奖品名称" android:singleLine="true" />
+    </LinearLayout>
+</LinearLayout>

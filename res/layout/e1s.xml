@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/li2" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dip" android:textColor="#ffcccccc" android:layout_gravity="center" android:id="@id/v35" android:padding="10.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="网络异常，请稍后重试" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.biz.subscribe.widget.relativevideo.QCircleServiceDiscoverHeadView android:id="@id/52t" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.5dip" android:layout_marginTop="10.0dip" android:layout_marginRight="8.5dip" android:layout_marginBottom="10.0dip" />
+        <com.tencent.biz.subscribe.part.block.BlockContainer android:id="@id/52s" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="8.5dip" android:layout_marginRight="8.5dip" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/jnp" android:layout_width="132.0dip" android:layout_height="134.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.RoundFrameLayout android:id="@id/xik" android:layout_width="132.0dip" android:layout_height="82.0dip">
+        <com.tencent.widget.RoundRectImageView android:id="@id/xij" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    </com.tencent.mobileqq.widget.RoundFrameLayout>
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="8.0dip">
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/jnn" />
+        <TextView android:textSize="13.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/xio" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:text="8月第一次户外" android:maxLines="1" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="2.0dip">
+        <TextView android:textSize="10.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/xim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="25个搭子" android:maxLines="1" />
+        <View android:layout_gravity="center_vertical" android:background="@drawable/qui_common_border_light_bg" android:layout_width="1.0dip" android:layout_height="8.0dip" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" android:layout_marginHorizontal="6.0dip" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/xin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="200人参与" android:maxLines="1" />
+    </LinearLayout>
+</LinearLayout>

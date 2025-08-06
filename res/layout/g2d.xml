@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:quisecnavbar="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/2kp" android:layout_width="fill_parent" android:layout_height="wrap_content" quisecnavbar:a4a="jfo" quisecnavbar:aqe="xoa" quisecnavbar:pl="@string/3oa" quisecnavbar:b58="jfo" />
+    <EditText android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_secondary" android:gravity="top" android:id="@id/btb" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="28.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="33.0dip" android:layout_marginRight="16.0dip" android:hint="@string/4a3" android:textCursorDrawable="@drawable/qui_input_cursor" />
+    <View android:id="@id/5fc" android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" quisecnavbar:ap0="fic" quisecnavbar:ap4="fic" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:layout_marginRight="16.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/jml" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_weight="1.0" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:id="@id/uij" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginTop="4.0dip" android:text="0" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:id="@id/5t1" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginTop="4.0dip" android:text="/24" />
+    </LinearLayout>
+</LinearLayout>

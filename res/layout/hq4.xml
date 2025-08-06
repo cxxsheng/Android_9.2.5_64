@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="#26ff6767" android:layout_width="fill_parent" android:layout_height="40.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/xg_" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="16.0dip" android:src="@drawable/oth" />
+    <TextView android:textSize="12.0dip" android:textColor="#ffff7191" android:layout_gravity="center_vertical" android:id="@id/xgb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="42.0dip" android:text="需授权并绑定王者账号" />
+    <ImageView android:layout_gravity="end|center" android:id="@id/t30" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/oti" />
+    <LinearLayout android:layout_gravity="end|center" android:orientation="horizontal" android:id="@id/se3" android:layout_width="wrap_content" android:layout_height="18.0dip" android:layout_marginRight="36.0dip">
+        <TextView android:textSize="12.0dip" android:textColor="#ff878b99" android:layout_gravity="center_vertical" android:id="@id/461" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUG黄" android:singleLine="true" android:includeFontPadding="false" />
+        <View android:layout_gravity="center_vertical" android:background="#ff525276" android:layout_width="1.0px" android:layout_height="8.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" />
+        <TextView android:textSize="12.0dip" android:textColor="#ff878b99" android:layout_gravity="center_vertical" android:id="@id/08m" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="苹果微信68区" android:singleLine="true" android:includeFontPadding="false" />
+    </LinearLayout>
+</merge>

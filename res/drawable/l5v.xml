@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="true" android:state_pressed="true">
+        <shape>
+            <corners android:radius="4.0dip" />
+            <solid android:color="@color/ab_" />
+        </shape>
+    </item>
+    <item android:state_enabled="false">
+        <shape>
+            <corners android:radius="4.0dip" />
+            <solid android:color="@color/aaz" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <corners android:radius="4.0dip" />
+            <solid android:color="@color/bbj" />
+        </shape>
+    </item>
+</selector>

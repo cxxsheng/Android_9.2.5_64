@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="16.0dip" android:width="16.0dip" android:left="4.0dip" android:top="4.0dip">
+        <bitmap android:src="@drawable/qui_close" android:tint="@color/qui_common_overlay_surface_fg" />
+    </item>
+    <item android:height="@dimen/da_" android:width="@dimen/da_">
+        <shape android:shape="oval">
+            <solid android:color="@color/qui_common_overlay_surface_bg" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/al3" android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:roundCorner="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4q4" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aw_" android:layout_marginBottom="16.0dip" android:text="@string/4q3" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <com.tencent.mobileqq.qqexpand.widget.RoundCorneredFrameLayout android:id="@id/cc3" android:layout_width="fill_parent" android:layout_height="wrap_content" roundCorner:od="10">
+        <LinearLayout android:orientation="vertical" android:id="@id/6ye" android:background="#fff7f7f7" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.widget.XEditTextEx android:textSize="14.0sp" android:textColor="@color/black" android:textColorHint="#ffa6a6a6" android:gravity="top" android:id="@id/byz" android:background="#fff7f7f7" android:paddingLeft="10.0dip" android:paddingTop="14.5dip" android:paddingRight="10.0dip" android:paddingBottom="14.5dip" android:focusable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="223.5dip" android:hint="@string/zwt" android:maxLines="30" android:focusedByDefault="false" />
+            <com.etrump.mixlayout.ETTextView android:textSize="14.0sp" android:textColor="@color/black" android:textColorHint="#ffa6a6a6" android:gravity="top" android:id="@id/v41" android:background="#fff7f7f7" android:paddingLeft="10.0dip" android:paddingTop="14.5dip" android:paddingRight="10.0dip" android:paddingBottom="14.5dip" android:focusable="false" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/mp" android:minHeight="123.5dip" android:hint="@string/zwt" android:maxLines="30" android:focusedByDefault="false" />
+            <TextView android:textSize="12.0sp" android:textColor="#ffa6a6a6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="7.0dip" android:text="@string/zwx" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/kr8" android:paddingLeft="8.0dip" android:paddingTop="11.5dip" android:paddingRight="7.0dip" android:paddingBottom="11.5dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="12.0dip"
+              xmlns:android="http://schemas.android.com/apk/res/android">
+                <ImageView android:id="@id/xpt" android:layout_width="27.0dip" android:layout_height="27.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/com" />
+                <TextView android:textSize="12.0dip" android:textColor="#ff9a9faa" android:gravity="left" android:id="@id/6ab" android:clickable="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="11.0dip" android:includeFontPadding="false" android:layout_weight="1.0" />
+                <ImageView android:id="@id/tmv" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/ne9" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/0a7" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="28.0dip" android:indeterminate="true" android:indeterminateDrawable="@drawable/kr9" android:indeterminateBehavior="repeat" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.tencent.mobileqq.qqexpand.widget.RoundCorneredFrameLayout>
+</LinearLayout>

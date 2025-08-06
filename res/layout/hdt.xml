@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.activity.home.view.TitleVasContentLayout android:id="@id/6z5" android:layout_width="fill_parent" android:layout_height="100.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.image.URLImageView android:id="@id/di_" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/lla" android:layout_width="200.0dip" android:layout_height="fill_parent" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    <RelativeLayout android:id="@id/ue6" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include layout="@layout/e4x" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/lpk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_below="@id/ue6">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="27.0dip" android:layout_centerVertical="true">
+            <ImageView android:id="@id/xp5" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_centerVertical="true" />
+            <TextView android:textSize="32.0sp" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/6_s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:singleLine="true" android:shadowColor="#73333333" android:shadowDx="0.0" android:shadowDy="2.0" android:shadowRadius="2.0" android:layout_toRightOf="@id/xp5" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/xp6" android:visibility="gone" android:layout_width="100.0dip" android:layout_height="50.0dip" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <ImageView android:id="@id/dij" android:clickable="false" android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@drawable/fyw" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/close" />
+    </RelativeLayout>
+</com.tencent.mobileqq.activity.home.view.TitleVasContentLayout>

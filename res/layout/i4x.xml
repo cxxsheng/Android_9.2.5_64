@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quishimmer.view.QUIShimmerFrameLayout android:id="@id/dor" android:background="@drawable/m63" android:layout_width="fill_parent" android:layout_height="@dimen/c98" android:layout_marginTop="38.0dip" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/c8f">
+        <com.tencent.mobileqq.wink.view.RoundCornerImageView android:background="@drawable/m64" android:layout_width="76.0dip" android:layout_height="76.0dip" android:layout_marginTop="6.0dip" android:scaleType="centerCrop" android:toAlpha="1.0" android:layout_marginStart="6.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+        <View android:background="@drawable/m64" android:visibility="visible" android:layout_width="136.0dip" android:layout_height="20.0dip" android:layout_marginTop="23.0dip" android:layout_marginBottom="@dimen/ng" android:layout_marginStart="94.0dip" />
+        <View android:background="@drawable/m64" android:visibility="visible" android:layout_width="53.0dip" android:layout_height="14.0dip" android:layout_marginTop="51.0dip" android:layout_marginBottom="@dimen/ng" android:layout_marginStart="94.0dip" />
+    </com.tencent.biz.qui.quishimmer.view.QUIShimmerFrameLayout>
+    <com.tencent.biz.qui.quishimmer.view.QUIShimmerFrameLayout android:id="@id/doy" android:background="@drawable/m63" android:layout_width="fill_parent" android:layout_height="@dimen/c98" android:layout_marginTop="@dimen/mp" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/c8f">
+        <com.tencent.mobileqq.wink.view.RoundCornerImageView android:background="@drawable/m64" android:layout_width="76.0dip" android:layout_height="76.0dip" android:layout_marginTop="6.0dip" android:scaleType="centerCrop" android:toAlpha="1.0" android:layout_marginStart="6.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+        <View android:background="@drawable/m64" android:visibility="visible" android:layout_width="136.0dip" android:layout_height="20.0dip" android:layout_marginTop="23.0dip" android:layout_marginBottom="@dimen/ng" android:layout_marginStart="94.0dip" />
+        <View android:background="@drawable/m64" android:visibility="visible" android:layout_width="53.0dip" android:layout_height="14.0dip" android:layout_marginTop="51.0dip" android:layout_marginBottom="@dimen/ng" android:layout_marginStart="94.0dip" />
+    </com.tencent.biz.qui.quishimmer.view.QUIShimmerFrameLayout>
+    <com.tencent.biz.qui.quishimmer.view.QUIShimmerFrameLayout android:id="@id/dp4" android:background="@drawable/m63" android:layout_width="fill_parent" android:layout_height="@dimen/c98" android:layout_marginTop="@dimen/mp" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/c8f">
+        <com.tencent.mobileqq.wink.view.RoundCornerImageView android:background="@drawable/m64" android:layout_width="76.0dip" android:layout_height="76.0dip" android:layout_marginTop="6.0dip" android:scaleType="centerCrop" android:toAlpha="1.0" android:layout_marginStart="6.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+        <View android:background="@drawable/m64" android:visibility="visible" android:layout_width="136.0dip" android:layout_height="20.0dip" android:layout_marginTop="23.0dip" android:layout_marginBottom="@dimen/ng" android:layout_marginStart="94.0dip" />
+        <View android:background="@drawable/m64" android:visibility="visible" android:layout_width="53.0dip" android:layout_height="14.0dip" android:layout_marginTop="51.0dip" android:layout_marginBottom="@dimen/ng" android:layout_marginStart="94.0dip" />
+    </com.tencent.biz.qui.quishimmer.view.QUIShimmerFrameLayout>
+</LinearLayout>

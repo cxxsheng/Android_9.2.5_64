@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_texture" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:dslv="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <com.tencent.mobileqq.emosm.view.DragSortListView android:id="@android:id/list" android:background="@drawable/bg_texture" android:fadingEdgeLength="0.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@null" android:cacheColorHint="@null" android:divider="@null" android:dividerHeight="0.0px" dslv:cv="@id/ayu" dslv:cx="1.0dip" dslv:f2="true" dslv:f3="@id/bq3" dslv:f5="0.33" dslv:f6="fcy" dslv:g_="0.6" dslv:h8="true" dslv:pb="true" dslv:pc="ayq" dslv:qx="0.3" />
+</LinearLayout>

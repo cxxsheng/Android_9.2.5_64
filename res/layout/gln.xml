@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/tty" android:layout_width="fill_parent" android:layout_height="wrap_content" app:bz="8.0dip" app:c0="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/b9t" android:background="@color/qvideo_skin_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/71e" android:layout_width="fill_parent" android:layout_height="205.0dip">
+            <ImageView android:id="@id/ufy" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+            <com.tencent.biz.qqcircle.immersive.views.QFSVideoView android:id="@id/2p8" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+            <ImageView android:id="@id/bb4" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <View android:id="@id/jtt" android:background="@drawable/klj" android:layout_width="fill_parent" android:layout_height="42.0dip" />
+                <ImageView android:id="@id/zpt" android:padding="8.0dip" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@drawable/nr4" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <View android:id="@id/th2" android:background="@drawable/kfn" android:layout_width="fill_parent" android:layout_height="58.0dip" />
+                <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/l_k" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="27.0dip" android:layout_marginStart="11.0dip" app:9g="@color/qvideo_skin_color_avatar_frame" app:9h="0.5dip" />
+                <com.tencent.biz.qqcircle.immersive.layer.biz.outside.publicaccount.staggered.widget.QFSStaggerAuthorView android:ellipsize="end" android:gravity="center_vertical" android:id="@id/t59" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/l_k" android:layout_alignBottom="@id/l_k" android:layout_marginStart="4.0dip" android:layout_marginEnd="32.0dip" android:layout_toStartOf="@id/g27" android:layout_toEndOf="@id/l_k" />
+                <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/cj0" android:gravity="center_vertical" android:id="@id/g27" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0:00" android:layout_alignTop="@id/l_k" android:layout_alignBottom="@id/l_k" android:layout_marginEnd="8.0dip" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="42.0dip">
+            <LinearLayout android:gravity="center_vertical" android:id="@id/xvg" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:paddingStart="8.0dip" android:paddingEnd="8.0dip" android:layout_marginEnd="2.5dip" android:layout_alignParentEnd="true">
+                <ImageView android:id="@id/xvh" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qvideo_skin_icon_general_like_secondary" />
+                <TextView android:textSize="11.0sp" android:textColor="@color/qvideo_skin_color_text_secondary" android:gravity="center_vertical" android:id="@id/xvi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="4.0dip" />
+            </LinearLayout>
+            <com.tencent.biz.qqcircle.widgets.QCircleAsyncTextView android:textSize="13.0sp" android:textColor="@color/qvideo_skin_color_text_primary" android:ellipsize="end" android:id="@id/jq2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_marginEnd="1.0dip" android:layout_toStartOf="@id/xvg" />
+        </RelativeLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

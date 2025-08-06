@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.BounceScrollView android:orientation="vertical" android:background="@drawable/guild_setting_form_list_bg" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/47d" android:paddingBottom="44.0dip" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/tb_" android:background="@drawable/guild_setting_form_list_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:overScrollMode="never" android:nestedScrollingEnabled="false" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/guild_setting_common_bg_selector" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="56.0dip">
+                <TextView android:textSize="17.0dip" android:textColor="@color/guild_skin_content_text" android:layout_gravity="center_vertical" android:paddingLeft="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/1ho" android:layout_weight="1.0" />
+                <com.tencent.mobileqq.guild.component.GuildRoleGroupTagView android:textSize="11.0dip" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/46f" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_marginRight="16.0dip" android:paddingHorizontal="5.0dip" />
+            </LinearLayout>
+            <View android:background="@drawable/guild_setting_form_divider_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/guild_setting_common_bg_selector" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/w0c" android:layout_width="fill_parent" android:layout_height="56.0dip">
+                <TextView android:textSize="17.0dip" android:textColor="@color/guild_skin_content_text" android:paddingLeft="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/1hj" android:layout_weight="1.0" />
+                <ImageView android:id="@id/w0b" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/guild_role_group_color_icon" android:scaleType="centerCrop" android:tintMode="multiply" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/guild_skin_form_text_gray" android:id="@id/w0g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dip" android:layout_marginRight="16.0dip" />
+            </LinearLayout>
+            <View android:background="@drawable/guild_setting_form_divider_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+        </LinearLayout>
+        <com.tencent.mobileqq.guild.widget.TextAndSwitchButtonBar android:id="@id/xgt" android:background="@drawable/guild_setting_common_bg_selector" android:layout_width="fill_parent" android:layout_height="56.0dip" app:a3o="xoe" app:title="@string/0wr" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/guild_skin_form_text_gray" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/ypp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="38.0dip" android:layout_marginLeft="@dimen/cdz" android:layout_marginTop="12.0dip" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/eoq" android:background="@drawable/guild_setting_form_list_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:nestedScrollingEnabled="false" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/0b7" android:background="@drawable/guild_setting_form_list_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:nestedScrollingEnabled="false" />
+    </LinearLayout>
+</com.tencent.mobileqq.widget.BounceScrollView>

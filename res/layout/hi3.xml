@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ytk" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/3zq" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="10.0dip">
+        <com.qzone.cover.ui.QzoneAvatarDecorator android:id="@id/3h1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="20.0dip" android:gravity="center_vertical" android:id="@id/6ix" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="11.0dip" android:layout_toRightOf="@id/3h1" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/ycu" android:visibility="gone" android:layout_width="54.0dip" android:layout_height="20.0dip" android:layout_marginLeft="8.0dip" android:scaleType="fitStart" android:layout_toRightOf="@id/6ix" android:layout_centerVertical="true" />
+        <TextView android:id="@id/6iw" android:background="@drawable/qui_chevron_right_icon_secondary_01" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/y8h" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="11.0dip" android:minHeight="12.0dip">
+        <com.tencent.biz.subscribe.part.block.base.RefreshHeaderView android:layout_gravity="center" android:id="@id/3wf" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <ViewStub android:id="@id/hui" android:layout="@layout/bl8" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

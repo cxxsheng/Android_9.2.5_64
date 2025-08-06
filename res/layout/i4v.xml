@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/n4" android:layout_marginTop="@dimen/mp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/mz" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/d4q" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:textFontWeight="500" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <View android:id="@id/v4t" android:background="@drawable/odl" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" android:alpha="0.1" app:aoh="@id/v4s" app:aon="@id/v4s" app:ap6="@id/v4s" app:ap_="@id/v4s" />
+    <TextView android:textSize="@dimen/mp" android:textColor="@color/qui_common_feedback_error" android:gravity="center" android:id="@id/v4s" android:paddingTop="@dimen/n6" android:paddingBottom="@dimen/n6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="即将过期" android:maxLines="1" android:paddingStart="@dimen/ng" android:paddingEnd="@dimen/ng" android:layout_marginStart="5.0dip" app:aoh="fic" app:ap5="@id/d4q" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

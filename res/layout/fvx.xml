@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/09j" android:background="@color/c8l" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/adk" />
+    <ScrollView android:id="@id/0a0" android:paddingLeft="@dimen/cwb" android:paddingRight="@dimen/cwb" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:fillViewport="true" android:layout_below="@id/if4" android:paddingHorizontal="@dimen/cwb">
+        <FrameLayout android:id="@id/09u" android:background="#ffffffff" android:paddingTop="90.0dip" android:paddingBottom="50.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/cw_">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/09w" android:background="#e5ffffff" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/09x" android:background="@drawable/n9b" android:layout_width="100.0dip" android:layout_height="100.0dip" app:aoi="@id/09z" app:aox="06p" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+                    <TextView android:textSize="17.0sp" android:textColor="@android:color/black" android:id="@id/09z" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="30.0dip" android:text="@string/652" app:aoi="@id/09y" app:ap0="fic" app:ap4="fic" app:ap9="@id/09x" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff999999" android:id="@id/09y" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="30.0dip" android:text="@string/654" app:aoi="@id/09v" app:ap0="fic" app:ap4="fic" app:ap9="@id/09z" />
+                </LinearLayout>
+                <Button android:textSize="17.0sp" android:textColor="@color/al3" android:id="@id/09v" android:background="@drawable/kcd" android:layout_width="168.0dip" android:layout_height="45.0dip" android:layout_marginTop="69.0dip" android:text="@string/651" />
+            </LinearLayout>
+        </FrameLayout>
+    </ScrollView>
+    <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/adi" />
+</RelativeLayout>

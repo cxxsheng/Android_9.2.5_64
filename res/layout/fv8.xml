@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="348.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/38k" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="18.0dip" android:layout_marginRight="18.0dip" android:layout_marginHorizontal="18.0dip">
+        <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/38d" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_centerVertical="true" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_marginEnd="50.0dip" android:layout_toEndOf="@id/38d">
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/38l" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/38r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:singleLine="true" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/6l_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+            <ImageView android:id="@id/38n" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/ofp" android:layout_alignParentEnd="true" />
+            <ImageView android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/ofo" android:scaleType="fitXY" android:layout_toStartOf="@id/38n" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="right" android:id="@id/38p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.5dip" android:text="@string/537" android:layout_below="@id/38n" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</FrameLayout>

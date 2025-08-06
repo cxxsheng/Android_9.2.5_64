@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/kty" android:layout_width="63.0dip" android:layout_height="63.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qui.quishimmer.view.QUIShimmerImageView android:id="@id/zqj" android:background="@drawable/trans" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/zql" android:layout_width="24.0dip" android:layout_height="12.0dip" android:layout_marginTop="4.0dip" android:layout_alignParentTop="true" android:layout_marginEnd="4.0dip" android:layout_alignParentEnd="true" />
+    <ImageView android:id="@id/zqk" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginBottom="4.0dip" android:layout_alignParentBottom="true" android:layout_marginEnd="4.0dip" android:layout_alignParentEnd="true" />
+</RelativeLayout>

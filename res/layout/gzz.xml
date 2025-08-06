@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/4d3" android:background="@drawable/qui_common_bg_bottom_light_bg" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="12.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="48.0dip" android:paddingHorizontal="16.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout android:id="@id/3rh" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="0.0dip" android:minHeight="500.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/4d3">
+        <com.tencent.mobileqq.search.searchdetail.content.refresh.SearchDetailRefreshHeader android:id="@id/3re" android:layout_width="fill_parent" android:layout_height="80.0dip" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/i4m" android:paddingBottom="8.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout>
+    <ViewStub android:id="@id/vi6" android:layout="@layout/fma" android:layout_width="wrap_content" android:layout_height="45.0dip" android:layout_marginBottom="40.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    <ViewStub android:id="@id/v1g" android:layout="@layout/fm7" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/4d2" android:layout="@layout/h00" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/4d3" />
+    <ViewStub android:id="@id/loading_layout" android:layout="@layout/fmi" android:layout_width="100.0dip" android:layout_height="100.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

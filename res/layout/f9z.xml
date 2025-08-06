@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/wqp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_gravity="center" android:id="@id/wpr" android:layout_width="68.0dip" android:layout_height="68.0dip" app:fk="8.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic">
+        <ImageView android:layout_gravity="center" android:id="@id/wpq" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+    <TextView android:textSize="18.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/wz9" android:paddingBottom="6.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" android:layout_marginStart="12.0dip" app:aoi="@id/x89" app:aoo="@id/x1v" app:ap5="@id/wpr" app:ap_="fic" app:apb="06p" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_vertical" android:id="@id/x89" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/wz9" android:layout_marginEnd="4.0dip" app:aoh="fic" app:ap6="@id/wz9" app:ap9="@id/wz9" />
+    <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:layout_gravity="center_vertical" android:id="@id/x1v" android:paddingBottom="@dimen/c8f" android:layout_width="40.0dip" android:layout_height="40.0dip" android:scaleType="centerCrop" android:paddingStart="@dimen/c8f" android:layout_marginStart="2.0dip" app:ahl="@drawable/guild_vector_icon_qrcode" app:ahm="1.5" app:aon="fic" app:ap_="@id/wz9" />
+    <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:layout_gravity="center_vertical" android:id="@id/wqo" android:layout_width="16.0dip" android:layout_height="16.0dip" android:tint="@color/qui_common_icon_secondary" app:ahl="@drawable/guild_vector_icon_next" app:ahm="1.37" app:aoh="@id/x89" app:aon="fic" app:ap_="@id/x89" />
+</androidx.constraintlayout.widget.ConstraintLayout>

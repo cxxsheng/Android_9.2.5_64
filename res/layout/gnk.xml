@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/u8p" android:visibility="gone" android:layout="@layout/g7j" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/u8q" android:visibility="gone" android:layout="@layout/g7k" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/2bn" android:visibility="gone" android:layout="@layout/gnt" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

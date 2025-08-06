@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="12.0dip" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:layout_gravity="center" android:id="@id/0l6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/7em" android:singleLine="true" />
+    </FrameLayout>
+    <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="24.0dip" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="5.0dip" />
+    <solid android:color="@color/weishi_color_skin_454545" />
+    <stroke android:width="0.5dip" android:color="#33979797" />
+</shape>

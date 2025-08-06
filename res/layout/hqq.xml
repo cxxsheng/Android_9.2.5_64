@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="top" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:gravity="bottom|center" android:layout_gravity="center" android:id="@id/55n" android:layout_width="wrap_content" android:layout_height="fill_parent" android:includeFontPadding="false" android:layout_centerInParent="true" />
+    <com.tencent.timi.game.ui.widget.RedView android:layout_gravity="center_horizontal" android:id="@id/3qy" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_marginTop="3.0dip" android:minWidth="14.0dip" android:layout_toRightOf="@id/55n" />
+    <com.tencent.timi.game.ui.widget.RedView android:id="@id/5dq" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="12.0dip" android:layout_marginLeft="-10.0dip" android:minWidth="14.0dip" android:layout_toRightOf="@id/55n" android:layout_above="@id/55n" />
+</RelativeLayout>

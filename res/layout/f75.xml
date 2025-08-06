@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/06l" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="60.0dip" android:layout_height="60.0dip">
+        <com.tencent.mobileqq.guild.media.widget.RoundCornerLayout android:layout_gravity="center_vertical" android:layout_width="60.0dip" android:layout_height="60.0dip" app:aqa="30" app:aqd="30" app:b55="30" app:b57="30">
+            <ImageView android:layout_gravity="center" android:id="@id/43d" android:layout_width="60.0dip" android:layout_height="60.0dip" android:contentDescription="@null" />
+        </com.tencent.mobileqq.guild.media.widget.RoundCornerLayout>
+        <TextView android:textSize="10.0sp" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="bottom|center|right" android:id="@id/43a" android:layout_width="@dimen/n8" android:layout_height="@dimen/n0" />
+    </FrameLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/guild_robot_list_tag_color" android:ellipsize="end" android:gravity="center" android:id="@id/449" android:layout_width="60.0dip" android:layout_height="16.699982dip" android:layout_marginTop="8.0dip" android:singleLine="true" />
+</LinearLayout>

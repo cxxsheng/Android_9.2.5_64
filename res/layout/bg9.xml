@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/h9w" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/h9x" android:background="@drawable/qui_common_border_light_bg" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <com.qzone.homepage.ui.component.newpanel.ShowMoreView android:id="@id/it_" android:layout_width="fill_parent" android:layout_height="55.0dip" />
+    <View android:id="@id/upf" android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="10.0dip" />
+</LinearLayout>

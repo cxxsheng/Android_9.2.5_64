@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/izt" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:e5="60.0dip" formItem:ie="@drawable/ic_launcher" formItem:if="50.0dip" formItem:ig="50.0dip" formItem:qi="true"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:formItem="http://schemas.android.com/apk/res/com.tencent.mobileqq" />

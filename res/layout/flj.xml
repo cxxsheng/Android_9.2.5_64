@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:id="@id/t2h" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/t2e" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ap0="fic" app:ap4="fic" app:ap9="@id/tzm" />
+    <FrameLayout android:id="@id/eb_" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/t2e" app:ap0="@id/t2e" app:ap4="@id/t2e" app:ap_="@id/t2e" />
+    <FrameLayout android:id="@id/sj1" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/t2e" app:ap0="@id/t2e" app:ap4="@id/t2e" app:ap_="@id/t2e" />
+    <FrameLayout android:id="@id/tzm" android:clickable="false" android:layout_width="0.0dip" android:layout_height="wrap_content" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/t2f" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginBottom="-10.0dip" app:aoh="@id/eb_" app:ap0="@id/eb_" app:ap4="@id/eb_" />
+</androidx.constraintlayout.widget.ConstraintLayout>

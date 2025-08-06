@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topLeftRadius="8.0dip" android:bottomRightRadius="8.0dip" />
+    <stroke android:width="2.0dip" android:color="@color/guild_robot_flag_bg_color" />
+    <solid android:color="#ff8566ff" />
+</shape>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_quick_filter_list_bottom_radius_bg" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="26.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="26.0dip" android:minHeight="21.0dip" android:layout_marginHorizontal="26.0dip">
+        <ImageView android:layout_gravity="start|center" android:id="@id/x0w" android:layout_width="16.0dip" android:layout_height="16.0dip" android:stateListAnimator="@animator/n" />
+        <TextView android:textColor="@color/qui_common_text_primary" android:layout_gravity="center" android:id="@id/tro" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:layout_gravity="end|center" android:id="@id/wzq" android:layout_width="16.0dip" android:layout_height="16.0dip" android:rotation="180.0" android:stateListAnimator="@animator/n" />
+    </FrameLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/7do" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="16.0dip">
+        <TextView android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="center" android:layout_width="40.0dip" android:layout_height="wrap_content" android:text="日" />
+        <Space android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <TextView android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="center" android:layout_width="40.0dip" android:layout_height="wrap_content" android:text="一" />
+        <Space android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <TextView android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="center" android:layout_width="40.0dip" android:layout_height="wrap_content" android:text="二" />
+        <Space android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <TextView android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="center" android:layout_width="40.0dip" android:layout_height="wrap_content" android:text="三" />
+        <Space android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <TextView android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="center" android:layout_width="40.0dip" android:layout_height="wrap_content" android:text="四" />
+        <Space android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <TextView android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="center" android:layout_width="40.0dip" android:layout_height="wrap_content" android:text="五" />
+        <Space android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <TextView android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="center" android:layout_width="40.0dip" android:layout_height="wrap_content" android:text="六" />
+    </LinearLayout>
+    <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="4.0dip" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/trq" android:layout_width="fill_parent" android:layout_height="264.0dip" android:layout_marginTop="4.0dip" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="20.5dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="20.0dip" android:layout_marginHorizontal="20.0dip">
+        <com.tencent.biz.qui.quibutton.QUIButton android:enabled="false" android:id="@id/aya" android:layout_width="0.0dip" android:layout_height="48.0dip" android:text="清除" android:layout_weight="1.0" style="@style/a5y" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:enabled="false" android:id="@id/b7m" android:layout_width="0.0dip" android:layout_height="48.0dip" android:text="确定" android:layout_weight="1.0" android:layout_marginStart="12.0dip" style="@style/a5z" />
+    </LinearLayout>
+</LinearLayout>

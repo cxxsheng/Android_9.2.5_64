@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/bja" android:background="@drawable/qui_common_bg_top_light_bg" android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/umw" android:layout_width="72.0dip" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/umv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_toRightOf="@id/umw" android:layout_centerVertical="true" />
+</RelativeLayout>

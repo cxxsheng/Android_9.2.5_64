@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/d9x"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/4ks" android:layout_width="@dimen/d9i" android:layout_height="@dimen/d9i" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:scaleType="centerInside" android:layout_centerVertical="true" />
+    <TextView android:ellipsize="end" android:gravity="center_vertical" android:id="@id/gus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:singleLine="true" android:drawablePadding="10.0dip" android:layout_toRightOf="@id/4ks" android:layout_centerVertical="true" style="@style/w2" />
+    <include android:id="@id/guw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" layout="@layout/h1u" />
+    <ImageView android:id="@id/z4" android:layout_width="@dimen/d9o" android:layout_height="@dimen/d9n" android:layout_marginRight="8.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:scaleType="centerCrop" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@null" />
+    <ImageView android:id="@id/khb" android:background="@drawable/skin_tips_dot" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:layout_toLeftOf="@id/z4" android:layout_centerVertical="true" android:contentDescription="@null" />
+</RelativeLayout>

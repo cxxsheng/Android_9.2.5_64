@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/fie" android:background="@drawable/kx3" android:layout_width="296.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.qqvideoedit.view.RoundProgressBar android:layout_gravity="center" android:id="@id/dx0" android:layout_width="92.0dip" android:layout_height="92.0dip" android:layout_marginTop="22.0dip" app:a1l="#73ffffff" app:a5q="6.0dip" app:ad6="#ff1299ff" app:arl="10" app:bba="#ff0983ff" app:bep="#ff878b99" app:bf3="17.0sp" />
+    <TextView android:textSize="17.0sp" android:textColor="#ff878b99" android:id="@id/0nc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/7k0" />
+    <View android:background="#ff3d3d41" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="16.0dip" />
+    <TextView android:textSize="17.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/k60" android:layout_width="fill_parent" android:layout_height="54.0dip" android:text="@string/7k9" />
+</LinearLayout>

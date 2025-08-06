@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/2ct" android:fitsSystemWindows="true" android:layout_width="0.0dip" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/2cs" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginTop="12.0dip" app:b6b="3ch" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/2cv" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="12.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/2ct" />
+    <ViewStub android:id="@id/u8p" android:layout="@layout/g7j" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ViewStub android:id="@id/u8q" android:layout="@layout/g7k" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ViewStub android:id="@id/2bn" android:visibility="gone" android:layout="@layout/gnt" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/2fe" android:layout="@layout/gom" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

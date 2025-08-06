@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/7ji" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/z8g" layout="@layout/i47" />
+    <FrameLayout android:id="@id/z8_" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap9="@id/z8g">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/z85" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/na" app:aq2="ii8">
+            <androidx.recyclerview.widget.RecyclerView android:scrollbarSize="3.0dip" android:scrollbarThumbVertical="@drawable/b2n" android:id="@id/z8a" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/z82" android:background="@drawable/qui_common_bg_bottom_light_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.tencent.mobileqq.wink.view.RoundCornerImageView android:id="@id/03f" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginBottom="@dimen/c8s" android:scaleType="centerCrop" android:layout_marginStart="@dimen/n2" android:layout_marginEnd="@dimen/n2" app:aoi="@id/03g" app:aom="3:4" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+            <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_allwhite_primary" android:layout_gravity="bottom|center" android:id="@id/03g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/na" android:text="@string/2tr" android:fontFamily="PingFangSC-Medium" app:aoi="@id/03e" app:aon="fic" app:ap6="fic" />
+            <TextView android:textSize="@dimen/ayk" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/03e" android:layout_width="0.0dip" android:layout_height="@dimen/c8s" android:layout_marginBottom="@dimen/nb" android:text="@string/7qy" android:fontFamily="PingFangSC-Regular" android:layout_marginStart="@dimen/mz" android:layout_marginEnd="@dimen/mz" app:aoi="@id/03d" app:aon="fic" app:ap6="fic" />
+            <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/ayo" android:gravity="center" android:id="@id/03d" android:layout_width="0.0dip" android:layout_height="45.0dip" android:layout_marginBottom="39.0dip" android:text="@string/7qt" android:layout_marginStart="@dimen/mz" android:layout_marginEnd="@dimen/mz" app:aoh="fic" app:aon="fic" app:ap6="fic" style="@style/a5z" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView android:textColor="@color/ab3" android:id="@id/z86" android:padding="20.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="wrap_content" app:by="@color/ajr" app:bz="8.0dip" app:c0="0.0dip" app:c1="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/l5b" android:layout_width="wrap_content" android:layout_height="32.0dip" android:paddingStart="8.0dip" android:paddingEnd="8.0dip">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/bdh" android:id="@id/5eb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="挑战" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+        <ImageView android:id="@id/xos" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/nqz" android:layout_marginStart="4.0dip" app:aoh="fic" app:ap5="@id/5eb" app:ap_="fic" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_allwhite_primary" android:ellipsize="end" android:id="@id/txr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="100.0dip" android:text="今日份小开心" android:maxLines="1" app:aoh="fic" app:ap5="@id/xos" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

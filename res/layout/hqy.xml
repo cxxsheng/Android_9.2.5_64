@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_vertical" android:background="@drawable/lr7" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="15.0dip" android:layout_height="15.0dip" android:layout_marginLeft="6.0dip" android:src="@drawable/o5f" />
+    <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="10.0dip" android:textColor="@color/al3" android:id="@id/ud_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="返回上个直播间" android:maxLines="1" android:singleLine="true" />
+    <com.tencent.mobileqq.widget.RoundImageView android:id="@id/6v6" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="5.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="5.0dip" app:oi="9.0dip" />
+</merge>

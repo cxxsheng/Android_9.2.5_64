@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/jnz" android:layout_width="fill_parent" android:layout_height="@dimen/nb">
+        <ImageView android:id="@id/t9r" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_chevron_left" android:layout_marginStart="4.0dip" />
+        <View android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:id="@id/4m9" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_share" android:layout_marginEnd="4.0dip" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/b9w" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/n2">
+        <TextView android:textSize="@dimen/n4" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/b_5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="AI一键消除" />
+        <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/m_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:text="拯救废片不是梦，一键消除路人和文字" android:layout_below="@id/b_5" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/0ia" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="38.0dip" android:layout_marginTop="@dimen/ne" android:layout_marginRight="38.0dip" android:layout_above="@id/vxz" android:layout_below="@id/m_2" android:layout_marginHorizontal="38.0dip">
+            <com.airbnb.lottie.LottieAnimationView android:gravity="center_vertical" android:id="@id/0i9" android:layout_width="fill_parent" android:layout_height="100.0dip" android:scaleType="centerInside" android:adjustViewBounds="true" />
+            <TextView android:textSize="@dimen/mp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/5lv" android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_marginTop="6.0dip" android:text="您可以在QQ空间-相册-右上角工具箱找到AI消除~" android:drawableLeft="@drawable/ouy" android:drawablePadding="2.0dip" android:layout_below="@id/0i9" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/vxz" android:background="@drawable/m5x" android:layout_width="220.0dip" android:layout_height="45.0dip" android:layout_marginTop="@dimen/ne" android:layout_marginBottom="20.0dip" android:layout_above="@id/yxa" android:layout_centerInParent="true" app:aon="fic" app:ap6="fic">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/0dz" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/osd" />
+            <TextView android:textSize="@dimen/ayo" android:textColor="@color/qui_button_text_primary" android:gravity="center" android:id="@id/0eo" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="6.0dip" android:text="选择本地图片" android:layout_centerInParent="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/yxa" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="78.0dip" android:layout_alignParentBottom="true">
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_vertical" android:id="@id/uye" android:paddingTop="@dimen/na" android:paddingBottom="@dimen/na" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="今日限免1次" android:paddingVertical="@dimen/na" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/7nn" android:paddingTop="@dimen/na" android:paddingBottom="@dimen/na" android:layout_width="16.0dip" android:layout_height="24.0dip" android:layout_marginLeft="5.0dip" android:src="@drawable/osd" android:scaleType="fitCenter" android:paddingVertical="@dimen/na" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_feedback_warning" android:layout_gravity="center_vertical" android:id="@id/09_" android:paddingLeft="2.0dip" android:paddingTop="@dimen/na" android:paddingRight="2.0dip" android:paddingBottom="@dimen/na" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="开通黄钻" android:paddingVertical="@dimen/na" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_vertical" android:id="@id/099" android:paddingTop="@dimen/na" android:paddingBottom="@dimen/na" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="无限使用专属AI功能" android:paddingVertical="@dimen/na" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

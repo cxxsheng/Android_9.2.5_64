@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="@dimen/cz0" android:layout_height="@dimen/cyy"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/qvideo_skin_comment_at_avatar_loading_bg" android:layout_width="@dimen/cyv" android:layout_height="@dimen/cyv" />
+    <View android:background="@drawable/qvideo_skin_comment_at_name_loading_bg" android:layout_width="32.0dip" android:layout_height="13.0dip" android:layout_marginTop="6.0dip" />
+</LinearLayout>

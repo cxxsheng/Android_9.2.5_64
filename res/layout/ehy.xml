@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ylw" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="56.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/49n" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" app:ape="280.0dip" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <ImageView android:id="@id/ydy" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="4.0dip" android:src="@drawable/qui_search" />
+        <EditText android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_secondary" android:id="@id/v3x" android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="搜索" android:maxLines="1" android:singleLine="true" android:layout_weight="1.0" android:textCursorDrawable="@drawable/qui_input_cursor" />
+        <ImageView android:id="@id/y7y" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/qq_search_clear_normal" />
+    </LinearLayout>
+    <View android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="0.0dip" android:layout_height="1.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/ylw" />
+    <View android:id="@id/uq6" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="0.0dip" android:layout_height="1.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/ylw" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/49v" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="0.0dip" android:layout_height="0.0dip" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/uq6" />
+</androidx.constraintlayout.widget.ConstraintLayout>

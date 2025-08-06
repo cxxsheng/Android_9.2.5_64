@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="100.0dip" android:width="100.0dip">
+        <layer-list>
+            <item android:height="100.0dip" android:width="100.0dip">
+                <shape android:shape="oval">
+                    <gradient android:startColor="#ff9c9eff" android:endColor="#ff4e50d2" android:angle="0.0" android:type="radial" android:gradientRadius="50.0dip" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

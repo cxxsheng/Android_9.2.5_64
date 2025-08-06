@@ -1,0 +1,34 @@
+.class public final synthetic Lcooperation/vip/ad/r;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Landroidx/core/util/Consumer;
+
+
+# direct methods
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcooperation/vip/ad/processors/a;
+
+    .line 2
+    .line 3
+    invoke-interface {p1}, Lcooperation/vip/ad/processors/a;->onAccountChange()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="38.0dip">
+        <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="@string/6h8" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="end" android:orientation="horizontal" android:id="@id/yvz" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingHorizontal="16.0dip">
+            <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:id="@id/6j5" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="4.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" />
+        </LinearLayout>
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/3nx" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

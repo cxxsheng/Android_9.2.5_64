@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/xl1" android:layout_width="@dimen/c91" android:layout_height="@dimen/c91">
+        <FrameLayout android:id="@id/tbs" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <FrameLayout android:layout_gravity="center" android:id="@id/tbv" android:background="@drawable/l4g" android:layout_width="48.0dip" android:layout_height="48.0dip" />
+            <ImageView android:id="@id/tbr" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+            <ImageView android:id="@id/a6w" android:padding="5.0dip" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@mipmap/s" android:scaleType="fitXY" />
+        </FrameLayout>
+        <ProgressBar android:layout_gravity="bottom|center|right" android:id="@id/urb" android:visibility="invisible" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="5.0dip" style="?android:progressBarStyleLarge" />
+        <View android:id="@id/enp" android:background="@drawable/l44" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</FrameLayout>

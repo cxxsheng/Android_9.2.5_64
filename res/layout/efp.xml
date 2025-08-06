@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/w4r" android:background="@drawable/guild_aio_nav_unread_bg_selector" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="40.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/w4s" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="12.0dip" android:src="@drawable/guild_aio_nav_arrow_blue" />
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="6.0dip" android:layout_marginRight="12.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="#ff0099ff" android:layout_gravity="center_vertical" android:id="@id/w4u" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="128.0dip" android:minWidth="55.0dip" android:text="未读消息" android:singleLine="true" />
+    </FrameLayout>
+</LinearLayout>

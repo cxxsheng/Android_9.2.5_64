@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="30.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.ad.views.AdProgressButton android:id="@id/sid" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/sie" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="13.0dip" android:textColor="@color/al3" android:gravity="center_vertical" android:id="@id/sic" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:clickable="true" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="继续下载" android:layout_weight="1.0" android:paddingHorizontal="8.0dip" />
+        <View android:background="@color/al3" android:layout_width="1.0dip" android:layout_height="8.0dip" />
+        <TextView android:textSize="13.0dip" android:textColor="@color/al3" android:gravity="center_vertical" android:id="@id/sib" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:clickable="true" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="取消下载" android:layout_weight="1.0" android:paddingHorizontal="8.0dip" />
+    </LinearLayout>
+</RelativeLayout>

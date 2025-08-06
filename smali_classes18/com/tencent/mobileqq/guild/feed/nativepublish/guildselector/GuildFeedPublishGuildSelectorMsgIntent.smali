@@ -1,0 +1,64 @@
+.class public Lcom/tencent/mobileqq/guild/feed/nativepublish/guildselector/GuildFeedPublishGuildSelectorMsgIntent;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/mvi/base/route/MsgIntent;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/tencent/mobileqq/guild/feed/nativepublish/guildselector/GuildFeedPublishGuildSelectorMsgIntent$OnGuildSelect;
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u000c\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u0008\u0016\u0018\u00002\u00020\u0001:\u0001\u0002\u00a8\u0006\u0003"
+    }
+    d2 = {
+        "Lcom/tencent/mobileqq/guild/feed/nativepublish/guildselector/GuildFeedPublishGuildSelectorMsgIntent;",
+        "Lcom/tencent/mvi/base/route/MsgIntent;",
+        "OnGuildSelect",
+        "qqguild_feed_impl_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+.end annotation
+
+
+# virtual methods
+.method public synthetic eventName()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    invoke-static {p0}, Lcom/tencent/mvi/base/route/h;->a(Lcom/tencent/mvi/base/route/i;)Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method
+
+.method public isSticky()Z
+    .locals 1
+
+    .line 1
+    invoke-static {p0}, Lcom/tencent/mvi/base/route/MsgIntent$a;->a(Lcom/tencent/mvi/base/route/MsgIntent;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    return v0
+.end method

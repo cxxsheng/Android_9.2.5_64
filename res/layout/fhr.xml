@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center" android:layout_width="500.0dip" android:layout_height="fill_parent">
+        <ImageView android:id="@id/zfl" android:layout_width="@dimen/cod" android:layout_height="@dimen/cod" android:layout_marginLeft="@dimen/cp1" android:layout_marginTop="@dimen/cp2" android:src="@drawable/lhr" android:layout_toRightOf="@id/zfo" android:layout_alignParentTop="true" android:contentDescription="@string/22f" android:layout_marginStart="@dimen/cp1" android:layout_toEndOf="@id/zfo" />
+        <ImageView android:id="@id/zfo" android:layout_width="@dimen/cp7" android:layout_height="@dimen/cp5" android:layout_marginTop="@dimen/cox" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:contentDescription="@string/22f" />
+        <RelativeLayout android:id="@id/zfk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/coz" android:layout_below="@id/zfo" android:layout_centerHorizontal="true">
+            <ImageView android:id="@id/zfm" android:visibility="gone" android:layout_width="@dimen/cos" android:layout_height="@dimen/cor" android:contentDescription="@string/22f" />
+            <ImageView android:id="@id/zfn" android:layout_width="@dimen/cos" android:layout_height="@dimen/cor" android:layout_marginRight="@dimen/cp0" android:contentDescription="@string/22f" android:layout_marginEnd="@dimen/cp0" />
+            <ImageView android:id="@id/zfp" android:layout_width="@dimen/cos" android:layout_height="@dimen/cor" android:layout_marginLeft="@dimen/cp0" android:contentDescription="@string/22f" android:layout_marginStart="@dimen/cp0" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/cov" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/zfj" android:layout_width="@dimen/cow" android:layout_height="@dimen/cot" android:layout_marginTop="@dimen/cou" android:text="@string/2by" android:layout_below="@id/zfk" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</FrameLayout>

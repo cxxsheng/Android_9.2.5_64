@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ud2" android:layout_width="239.0dip" android:layout_height="102.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/tc8" android:layout_width="239.0dip" android:layout_height="102.0dip" android:scaleType="fitXY" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/zr6" android:layout_width="151.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="8.0dip" android:maxLines="1" android:includeFontPadding="false" app:ap6="@id/tc8" app:ap_="@id/tc8" />
+    <TextView android:textSize="10.0dip" android:textColor="@color/ald" android:gravity="center" android:id="@id/zi3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="30.0dip" android:includeFontPadding="false" app:ap6="@id/tc8" app:ap_="@id/tc8" />
+    <View android:id="@id/lft" android:background="@color/ald" android:layout_width="0.5dip" android:layout_height="8.0dip" app:aoh="@id/zi3" app:aoo="@id/vyt" app:ap5="@id/zi3" app:ap_="@id/zi3" />
+    <TextView android:textSize="10.0dip" android:textColor="@color/ald" android:gravity="center_vertical" android:id="@id/vyt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.5dip" android:includeFontPadding="false" app:aoh="@id/zi3" app:aox="06p" app:ap5="@id/zi3" app:ap_="@id/zi3" />
+    <com.tencent.timi.game.teamlist.view.TeamListGiftImageView android:id="@id/vwa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" app:aon="@id/tc8" app:ap_="@id/tc8" />
+</androidx.constraintlayout.widget.ConstraintLayout>

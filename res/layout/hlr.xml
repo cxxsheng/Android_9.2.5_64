@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="72.0dip" android:layout_height="72.0dip" android:layout_marginStart="8.0dip" app:bz="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/44j" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <ImageButton android:layout_gravity="center|right|top" android:id="@id/42o" android:background="@drawable/nzr" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="4.0dip" android:layout_marginEnd="4.0dip" />
+</androidx.cardview.widget.CardView>

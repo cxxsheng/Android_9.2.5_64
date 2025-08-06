@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:id="@id/t7z" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginLeft="18.0dip" android:layout_marginStart="18.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.timi.game.userinfo.api.view.AvatarTextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/black" android:ellipsize="end" android:id="@id/6vf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:maxLines="1" android:maxEms="12" app:ap5="@id/t7z" app:ap_="@id/t7z" />
+    <TextView android:textSize="10.0dip" android:textColor="#ff999999" android:id="@id/t26" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" app:ap6="@id/6vf" app:ap9="@id/6vf" />
+    <TextView android:textSize="12.0dip" android:textColor="#fff5a300" android:gravity="center" android:id="@id/xo5" android:background="@drawable/luv" android:layout_width="50.0dip" android:layout_height="26.0dip" android:layout_marginRight="83.0dip" android:text="忽略" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:id="@id/smf" android:background="@drawable/lus" android:layout_width="50.0dip" android:layout_height="26.0dip" android:layout_marginRight="18.0dip" android:text="同意" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

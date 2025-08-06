@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/wnh" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.guild.feed.gallery.widget.GuildGallerySafeTouchImageView android:id="@id/wjw" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.tencent.image.URLImageView android:layout_gravity="center" android:id="@id/v84" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/wec" android:background="@drawable/guild_feed_gallery_desc_bg" android:layout_width="fill_parent" android:layout_height="270.0dip" />
+        <TextView android:textSize="@dimen/ayp" android:textColor="@color/al3" android:layout_gravity="bottom|center" android:id="@id/v8f" android:background="@drawable/guild_feed_gallery_show_long_image_btn_bg" android:paddingLeft="18.0dip" android:paddingTop="8.0dip" android:paddingRight="18.0dip" android:paddingBottom="8.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="127.0dip" android:text="@string/0pv" android:paddingHorizontal="18.0dip" android:paddingVertical="8.0dip" />
+        <FrameLayout android:layout_gravity="center" android:id="@id/v86" android:background="@drawable/guild_feed_loading_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.mobileqq.widget.LoadingCircleProgress android:layout_gravity="center" android:id="@id/v87" android:layout_width="60.0dip" android:layout_height="60.0dip" app:a9h="@color/bv" app:a9i="100.0" app:a9j="100.0" app:a9k="-90" app:a9l="m7a" app:a9m="4.0dip" app:aq7="@color/al3" app:aq9="@color/al3" />
+            <TextView android:textSize="@dimen/ayo" android:textColor="@color/al3" android:layout_gravity="center" android:id="@id/v88" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        </FrameLayout>
+    </FrameLayout>
+</merge>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/guild_media_grid_item_view_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:id="@id/6p8" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <FrameLayout android:background="@drawable/guild_member_more_user_icon_bg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:layout_gravity="center" android:id="@id/w73" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_margin="2.0dip" android:contentDescription="@null" />
+        </FrameLayout>
+        <FrameLayout android:background="@drawable/guild_member_more_user_icon_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="-8.0dip">
+            <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:layout_gravity="center" android:id="@id/w74" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_margin="2.0dip" android:contentDescription="@null" />
+        </FrameLayout>
+        <FrameLayout android:background="@drawable/guild_member_more_user_icon_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="-8.0dip">
+            <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:layout_gravity="center" android:id="@id/w75" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_margin="2.0dip" android:contentDescription="@null" />
+        </FrameLayout>
+    </LinearLayout>
+    <TextView android:textSize="12.0sp" android:textColor="#ffe8e9ea" android:id="@id/wy6" android:paddingTop="@dimen/c8m" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1ke" />
+</LinearLayout>

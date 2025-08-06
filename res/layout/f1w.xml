@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.widget.listitem.QUISettingsRecyclerView android:id="@id/i4m" android:paddingBottom="10.0dip" android:scrollbars="none" android:clipToPadding="false" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@null" android:dividerHeight="0.0dip" />
+    <com.tencent.mobileqq.guild.setting.msgnotify.SettingCategoryNavBar android:id="@id/zre" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <View android:id="@id/4up" android:background="@drawable/guild_divider_list" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@id/dpq" android:layout_width="fill_parent" android:layout_height="@dimen/b2l" />
+    </com.tencent.mobileqq.guild.setting.msgnotify.SettingCategoryNavBar>
+</RelativeLayout>

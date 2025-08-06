@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="54.0dip" android:layout_height="54.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.richframework.widget.SquareImageView android:id="@id/0yh" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="54.0dip" android:layout_height="54.0dip" android:scaleType="centerCrop" app:pw="4.0dip" />
+    <FrameLayout android:layout_gravity="end" android:id="@id/0ub" android:layout_width="25.0dip" android:layout_height="25.0dip">
+        <ImageView android:layout_gravity="end" android:id="@id/0ua" android:background="@drawable/kj4" android:padding="1.0dip" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_close_icon_white" />
+    </FrameLayout>
+    <TextView android:textSize="11.0dip" android:textColor="@color/qui_common_text_white" android:gravity="bottom|center" android:layout_gravity="bottom" android:id="@id/4i7" android:background="@drawable/knf" android:paddingBottom="3.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="24.0dip" android:text="预览" />
+</FrameLayout>

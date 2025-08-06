@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="48.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:textColor="@color/cj0" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="拍摄（1/3）" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/cj0" android:id="@id/me2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="百款拍摄道具，展现多元的你" app:aon="fic" app:ap6="fic" app:ap9="@id/kbs" />
+    <ImageView android:id="@id/y6c" android:layout_width="0.0dip" android:layout_height="280.0dip" android:layout_marginTop="12.0dip" app:aom="280:280" app:aon="fic" app:ap6="fic" app:ap9="@id/me2" />
+    <LinearLayout android:id="@id/ytd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/y6c">
+        <TextView android:textSize="14.0sp" android:textColor="@color/cj0" android:id="@id/6ep" android:background="@drawable/km3" android:paddingLeft="30.0dip" android:paddingTop="4.5dip" android:paddingRight="30.0dip" android:paddingBottom="4.5dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="跳过" android:paddingHorizontal="30.0dip" android:paddingVertical="4.5dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/cj0" android:id="@id/6e_" android:background="@drawable/km2" android:paddingLeft="16.0dip" android:paddingTop="4.5dip" android:paddingRight="16.0dip" android:paddingBottom="4.5dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我知道了" android:layout_marginStart="24.0dip" android:paddingHorizontal="16.0dip" android:paddingVertical="4.5dip" />
+    </LinearLayout>
+    <ImageView android:id="@id/y_5" android:layout_width="29.0dip" android:layout_height="0.0dip" android:src="@drawable/omu" android:layout_marginStart="46.0dip" app:aom="29:206" app:ap6="fic" app:ap9="@id/y6c" />
+    <ImageView android:id="@id/y_7" android:layout_width="29.0dip" android:layout_height="0.0dip" android:src="@drawable/omv" android:layout_marginEnd="46.0dip" app:aom="29:206" app:aon="fic" app:ap9="@id/y6c" />
+    <ImageView android:id="@id/y_6" android:layout_width="6.0dip" android:layout_height="170.0dip" android:src="@drawable/omw" app:aon="fic" app:ap6="fic" app:ap9="@id/ytd" />
+</androidx.constraintlayout.widget.ConstraintLayout>

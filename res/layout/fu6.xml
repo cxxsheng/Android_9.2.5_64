@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.pubaccount.weishi.view.WSRoundedImageView android:layout_gravity="center_horizontal" android:id="@id/6zx" android:layout_width="43.0dip" android:layout_height="43.0dip" android:layout_marginLeft="10.5dip" android:layout_marginRight="10.5dip" android:layout_marginBottom="21.0dip" android:scaleType="centerCrop" />
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center_horizontal" android:id="@id/6zy" android:visibility="gone" android:layout_width="54.0dip" android:layout_height="54.0dip" />
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center_horizontal" android:id="@id/y7a" android:layout_width="27.0dip" android:layout_height="18.0dip" android:layout_marginLeft="8.0dip" android:layout_marginTop="34.0dip" android:scaleType="fitXY" android:layout_alignLeft="@id/6zx" android:layout_marginStart="8.0dip" android:layout_alignStart="@id/6zx" />
+</RelativeLayout>

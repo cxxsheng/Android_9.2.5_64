@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="97.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginHorizontal="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.main.topchannel.widget.GuildTopLinearGradientView android:id="@id/vyv" android:layout_width="fill_parent" android:layout_height="fill_parent" app:a1w="4" />
+    <com.tencent.mobileqq.guild.media.listen.widget.GuildListenRadialGradientView android:id="@id/swz" android:layout_width="220.0dip" android:layout_height="220.0dip" app:a1w="110" app:aoo="@id/vyv" app:ap6="fic" app:ap9="fic" />
+    <com.tencent.mobileqq.guild.media.listen.widget.GuildListenRadialGradientView android:id="@id/sx0" android:layout_width="220.0dip" android:layout_height="220.0dip" app:a1w="110" app:aoi="fic" app:aon="fic" app:ap5="@id/vyv" />
+    <View android:background="@drawable/guild_listen_mask" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ap5="fic" />
+    <com.tencent.mobileqq.guild.component.marquee.MarqueeTextView android:id="@id/zpl" android:layout_width="256.0dip" android:layout_height="24.0dip" android:layout_marginTop="6.0dip" android:layout_marginStart="@dimen/ms" app:ap6="fic" app:ap_="fic" app:b53="17.0dip" app:sw="@color/al3" app:t2="17.0dip" />
+    <ImageView android:id="@id/ypx" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="8.0dip" android:src="@drawable/guild_media_listen_quiet" app:aoh="@id/zpl" app:ap5="@id/zpl" app:ap_="@id/zpl" />
+    <view android:layout_gravity="center_vertical" android:id="@id/zpi" android:layout_width="11.0dip" android:layout_height="11.0dip" app:aoh="@id/zpn" app:ap6="@id/zpl" app:ap_="@id/zpn" app:ec="true" app:ei="true" class="com.tencent.mobileqq.guild.main.adapterdelegates.LottieAnimationViewEx" />
+    <TextView android:textSize="13.0sp" android:textColor="#80ffffff" android:id="@id/zpn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:includeFontPadding="false" android:layout_marginStart="19.0dip" app:ap6="@id/zpl" app:ap9="@id/zpl" />
+    <com.tencent.mobileqq.guild.component.marquee.MarqueeTextView android:gravity="center_vertical" android:id="@id/zpj" android:layout_width="167.0dip" android:layout_height="wrap_content" android:layout_marginStart="6.0dip" app:ap5="@id/zpn" app:ap_="@id/zpn" app:b53="17.0dip" app:sw="#80ffffff" app:t2="13.0sp" />
+    <LinearLayout android:gravity="center" android:id="@id/05h" android:background="@drawable/guild_media_order_bg_press" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginBottom="8.0dip" android:layout_marginStart="9.0dip" android:paddingHorizontal="@dimen/c8f" app:aoh="fic" app:ap6="fic">
+        <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/guild_media_listen_icon" />
+        <TextView android:textSize="@dimen/ayk" android:textColor="@color/al3" android:gravity="center" android:id="@id/05k" android:layout_width="wrap_content" android:layout_height="30.0dip" android:text="点歌 " />
+    </LinearLayout>
+    <LinearLayout android:id="@id/ysr" android:background="@drawable/guild_media_action_press" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginStart="10.0dip" app:aoh="@id/05h" app:ap5="@id/05h" app:ap_="@id/05h">
+        <ImageView android:id="@id/ypw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/guild_listen_pause" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/yss" android:background="@drawable/guild_media_action_press" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginStart="10.0dip" app:aoh="@id/ysr" app:ap5="@id/ysr" app:ap_="@id/ysr">
+        <ImageView android:id="@id/zvn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/guild_listen_next" />
+    </LinearLayout>
+    <ImageView android:id="@id/zpc" android:layout_width="69.0dip" android:layout_height="69.0dip" android:layout_marginEnd="16.0dip" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    <ImageView android:id="@id/08j" android:layout_width="100.0dip" android:layout_height="100.0dip" app:aon="@id/vyv" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

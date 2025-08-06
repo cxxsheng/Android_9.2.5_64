@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/gm7" android:background="@drawable/mmj" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.mobileqq.aio.notification.list.AIONotificationScrollLayout android:id="@id/sqr" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.aio.notification.background.AIONotificationBlurView android:id="@id/tey" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+        <RelativeLayout android:orientation="vertical" android:id="@id/sqm" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="0.0dip">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/sqq" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+            <androidx.core.widget.NestedScrollView android:id="@id/sqp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <ImageView android:id="@id/sqo" android:paddingTop="8.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:src="@drawable/mmo" android:scaleType="center" />
+            </androidx.core.widget.NestedScrollView>
+        </RelativeLayout>
+    </com.tencent.mobileqq.aio.notification.list.AIONotificationScrollLayout>
+</FrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:formItem="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <ImageView android:layout_gravity="center_horizontal" android:background="@drawable/msq" android:layout_width="120.0dip" android:layout_height="120.0dip" android:layout_marginTop="48.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="@string/2hk" />
+    <Button android:textSize="17.0dip" android:textColor="@color/qui_button_text_primary_default" android:id="@id/u3z" android:background="@drawable/jky" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="60.0dip" android:layout_marginRight="16.0dip" android:text="@string/2hh" />
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/vu1" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/fp" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <View android:id="@id/cs9" android:background="@color/jo" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:id="@id/krm" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:id="@id/sji" android:background="@drawable/jst" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentBottom="true" />
+    <View android:id="@id/549" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/sjj" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="11.5dip" android:layout_above="@id/sim" android:layout_centerHorizontal="true">
+        <com.tencent.image.URLImageView android:layout_gravity="center" android:id="@id/sjk" android:layout_width="16.0dip" android:layout_height="15.0dip" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/sjl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="向上滑动了解更多" android:singleLine="true" android:includeFontPadding="false" android:fontFamily="PingFangSC-Medium" android:layout_marginStart="15.0dip" />
+    </LinearLayout>
+    <com.tencent.gdtad.views.adcard.GdtMvEndAdCardView android:id="@id/siv" android:visibility="gone" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="252.0dip" android:layout_centerVertical="true" android:layout_marginStart="24.0dip" android:layout_marginEnd="24.0dip" />
+    <com.tencent.gdtad.views.adcard.GdtMvBottomAdCardView android:id="@id/sim" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="6.0dip" android:layout_alignParentBottom="true" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip" />
+    <FrameLayout android:id="@id/sjn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="5.0dip" android:layout_alignParentBottom="true" />
+    <FrameLayout android:id="@id/vu0" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="5.0dip" android:layout_alignParentBottom="true" />
+    <include layout="@layout/edj" />
+    <include layout="@layout/edo" />
+    <View android:id="@id/f_1" android:background="#77000000" android:visibility="gone" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <size android:height="40.0dip" />
+    <solid android:color="@color/qui_common_bg_top_light" />
+    <corners android:topLeftRadius="@dimen/n2" android:bottomLeftRadius="@dimen/n2" />
+    <stroke android:width="@dimen/mo" android:color="@color/qui_common_border_standard" />
+</shape>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/bja" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/aza" android:background="@drawable/qui_common_bg_top_light_bg" android:layout_width="296.0dip" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <ImageView android:id="@id/bj8" android:layout_width="wrap_content" android:layout_height="140.0dip" android:layout_marginTop="24.0dip" android:src="@drawable/n2y" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip" />
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/dialogTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:maxLines="1" android:layout_below="@id/bj8" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/bin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_below="@id/dialogTitle" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:enabled="true" android:textSize="17.0sp" android:layout_gravity="center_horizontal" android:id="@id/bik" android:layout_width="fill_parent" android:layout_height="41.0dip" android:layout_marginLeft="30.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="30.0dip" android:layout_marginBottom="22.0dip" android:layout_below="@id/bin" style="@style/a5z" />
+    </RelativeLayout>
+    <ImageView android:id="@id/az7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dip" android:src="@drawable/f9p" android:layout_below="@id/aza" android:layout_centerHorizontal="true" android:contentDescription="@string/l68" />
+</RelativeLayout>

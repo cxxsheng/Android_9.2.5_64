@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/g6f" android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/a2f" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/zo" />
+    <FrameLayout android:id="@id/t7j" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <com.tencent.av.widget.RotateLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/g7p" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.av.widget.RotateLayout>
+    <include android:id="@id/m1m" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" layout="@layout/c9z" />
+    <ViewStub android:id="@id/0sh" android:layout="@layout/frw" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/pv" android:id="@id/gcj" android:background="#99cccccc" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:visibility="gone" android:scrollbars="vertical" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="400.0dip" android:layout_centerInParent="true" android:onClick="BtnOnClick" />
+    <ViewStub android:id="@id/0rl" android:layout="@layout/x8" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/0rk" android:layout="@layout/frh" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/0s1" android:layout="@layout/fri" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <Button android:id="@id/akr" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="120.0dip" android:text="@string/dkt" android:onClick="TestMenuBtnOnClick" />
+    <ViewStub android:id="@id/cp4" android:layout="@layout/a69" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" layout="@layout/z_" />
+    <ViewStub android:id="@id/m0y" android:visibility="gone" android:layout="@layout/c9y" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/0s0" android:layout="@layout/frr" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

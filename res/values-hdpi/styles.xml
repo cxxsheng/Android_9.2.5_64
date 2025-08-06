@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="6t" parent="@style/6u">
+        <item name="a16">18.659973dip</item>
+        <item name="ac2">24.0dip</item>
+        <item name="ah1">3.3299866dip</item>
+    </style>
+</resources>

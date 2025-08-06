@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="13.0dip" android:textColor="@color/qvideo_skin_color_text_secondary" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/1me" android:layout_width="295.0dip" android:layout_height="18.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="28.0dip" android:text="@string/45f" android:maxLines="1" android:singleLine="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

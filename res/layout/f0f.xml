@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_media_raise_hand_dialog_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_horizontal" android:background="@drawable/guild_dialog_center_gray_bar" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="26.0dip" android:backgroundTint="#ff3b3b3f" />
+    <ImageView android:layout_gravity="center" android:id="@id/03h" android:layout_width="120.0dip" android:layout_height="90.0dip" />
+    <TextView android:textSize="18.0sp" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/xxz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/14b" android:includeFontPadding="false" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="24.0dip" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dip">
+        <FrameLayout android:id="@id/i6k" android:background="@drawable/guild_raise_hand_reject_bg" android:layout_width="0.0dip" android:layout_height="45.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="17.0sp" android:textColor="#ffe8e9ea" android:layout_gravity="center" android:id="@id/3s3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="晚点再说" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/w" android:background="@drawable/guild_raise_hand_accept_bg" android:layout_width="0.0dip" android:layout_height="45.0dip" android:layout_marginLeft="10.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="17.0sp" android:textColor="#ffe8e9ea" android:layout_gravity="center" android:id="@id/sd5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="开麦发言" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

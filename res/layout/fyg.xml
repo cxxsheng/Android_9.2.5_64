@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/n4" android:paddingRight="@dimen/n4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/n4"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/so0" android:layout_width="@dimen/c95" android:layout_height="@dimen/c95" android:layout_marginTop="@dimen/n8" />
+    <TextView android:textSize="@dimen/ayt" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/so1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8f" />
+    <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/snz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ni" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:enabled="true" android:layout_gravity="center" android:id="@id/tlh" android:clickable="true" android:layout_width="wrap_content" android:layout_marginTop="@dimen/n8" android:layout_marginBottom="@dimen/n7" android:minWidth="152.0dip" android:text="去使用" app:a3n="z66" style="@style/a66" />
+</LinearLayout>

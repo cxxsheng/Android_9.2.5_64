@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/guild_avatar_white_border_bg" android:layout_width="fill_parent" android:layout_height="@dimen/c95" android:layout_marginTop="@dimen/ms"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/bb0" android:clipChildren="true" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginLeft="@dimen/c8f" android:layout_marginRight="@dimen/ms" android:layout_centerVertical="true" app:fk="8.0dip">
+        <ImageView android:id="@id/w6u" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+    <RelativeLayout android:id="@id/title_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/4g3" android:layout_toRightOf="@id/bb0" android:layout_centerVertical="true">
+        <TextView android:textSize="@dimen/c8j" android:textColor="@color/guild_skin_content_text2" android:id="@id/wz9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:drawableRight="@drawable/guild_subscribe_recommend_type_icon" />
+        <TextView android:textSize="@dimen/mv" android:textColor="@color/guild_color_999999_5d6064" android:ellipsize="end" android:id="@id/x8d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:singleLine="true" android:layout_below="@id/wz9" />
+    </RelativeLayout>
+    <CheckBox android:id="@id/4g3" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:layout_marginLeft="@dimen/c8f" android:layout_marginRight="@dimen/c8f" android:checked="true" android:button="@drawable/guild_share_panel_check_selector" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:layout_marginHorizontal="@dimen/c8f" />
+</RelativeLayout>

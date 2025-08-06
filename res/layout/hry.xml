@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="#ff05001f" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto"
+  xmlns:tencent="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/73a" android:layout_weight="1.0" />
+    <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/z_e" android:background="#ff05001f" android:layout_width="100.0dip" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" formItem:e5="26.0dip" />
+</LinearLayout>

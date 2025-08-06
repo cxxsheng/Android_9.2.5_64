@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/b_7" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_alignParentTop="true" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quicheckbox.QUICheckBox android:enabled="false" android:gravity="center_vertical" android:id="@id/4g3" android:checked="false" style="@style/a6t" />
+    <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/6vy" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginStart="12.0dip" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/eos" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:singleLine="true" />
+</LinearLayout>

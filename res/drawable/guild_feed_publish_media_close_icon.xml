@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/qui_common_text_secondary_light" />
+            <stroke android:width="@dimen/n6" android:color="@color/qui_common_icon_allwhite_primary" />
+            <size android:height="@dimen/n0" android:width="@dimen/n0" />
+            <padding android:left="@dimen/n6" android:top="@dimen/n6" android:right="@dimen/n6" android:bottom="@dimen/n6" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/guild_aio_post_media_preview_btn_close" />
+</layer-list>

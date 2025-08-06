@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/guild_token_setting_round_rect_8_selector" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="58.0dip" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:layout_width="24.0dip" android:layout_height="24.0dip" app:ahl="@drawable/guild_vector_icon_add_circle_filled" app:ahm="1.37" />
+    <TextView android:textSize="18.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/489" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="添加规则" android:layout_marginStart="12.0dip" />
+</LinearLayout>

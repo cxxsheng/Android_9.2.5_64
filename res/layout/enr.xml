@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/dq8" android:paddingTop="12.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="48.0dip" android:paddingVertical="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/awt" android:visibility="gone" android:layout_width="22.0dip" android:layout_height="22.0dip" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/4f7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:maxLines="1" />
+    <ImageView android:id="@id/yf5" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/qui_tick_brand_standard" android:layout_alignParentRight="true" />
+</RelativeLayout>

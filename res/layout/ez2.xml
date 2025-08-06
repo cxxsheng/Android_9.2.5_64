@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/title" android:layout_centerVertical="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/7_a" android:layout_width="150.0dip" android:layout_height="150.0dip" android:src="@drawable/guild_dissolved" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="20.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/w7a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="频道被封禁" android:layout_below="@id/7_a" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/t_7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="64.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="64.0dip" android:layout_below="@id/w7a" android:lineSpacingExtra="2.0dip" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_below="@id/t_7" android:layout_centerHorizontal="true">
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0dip" android:textColor="@color/qui_button_text_secondary_default" android:id="@id/w7_" android:layout_width="144.0dip" android:layout_height="45.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginHorizontal="8.0dip" app:a3n="z66" app:a3u="vv9" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0dip" android:textColor="@color/qui_button_text_primary_default" android:id="@id/w79" android:layout_width="144.0dip" android:layout_height="45.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginHorizontal="8.0dip" app:a3n="z66" app:a3u="0kp" />
+    </LinearLayout>
+</RelativeLayout>

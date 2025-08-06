@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/guild_detail_subscribe_icon_dark" />
+    <item android:gravity="right" android:height="9.0dip" android:width="9.0dip" android:drawable="@drawable/guild_new_setting_red_dot" />
+</layer-list>

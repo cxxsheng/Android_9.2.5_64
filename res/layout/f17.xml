@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/dq8" android:background="@drawable/guild_token_setting_common_bg_selector_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/a32" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dip" app:aoh="fic" app:aow="0.0" app:aox="06p" app:ap0="fic" app:ap3="@id/y2f" app:ap_="fic">
+        <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/xyu" android:layout_width="40.0dip" android:layout_height="40.0dip" android:scaleType="centerCrop" />
+        <ImageView android:id="@id/t8h" android:layout_width="40.0dip" android:layout_height="40.0dip" />
+        <ImageView android:layout_gravity="end|bottom|center" android:id="@id/y2o" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/guild_green_dot_with_ring" />
+    </FrameLayout>
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/y2f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="24.0dip" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="10.0dip" app:aod="true" app:aoh="fic" app:ap1="@id/a32" app:ap3="@id/jbb" app:ap_="fic" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/jbb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" app:aoh="@id/y2f" app:ap1="@id/y2f" app:ap4="fic" app:ap_="@id/y2f">
+        <ImageView android:gravity="center" android:id="@id/wy0" android:layout_width="wrap_content" android:layout_height="14.0dip" android:adjustViewBounds="true" android:layout_marginStart="@dimen/na" />
+        <ImageView android:id="@id/y2h" android:padding="4.0dip" android:visibility="gone" android:layout_width="61.299988dip" android:layout_height="24.0dip" android:scaleType="fitXY" android:layout_marginStart="5.0dip" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/y2g" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginStart="4.0dip" />
+        <com.tencent.mobileqq.guild.component.GuildRoleGroupTagView android:textSize="9.0sp" android:textColor="@color/qui_common_text_allwhite_primary" android:gravity="center" android:id="@id/y1n" android:paddingLeft="@dimen/na" android:paddingTop="@dimen/n1" android:paddingRight="@dimen/na" android:paddingBottom="@dimen/n1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="4.0dip" android:paddingHorizontal="@dimen/na" android:paddingVertical="@dimen/n1" />
+        <com.tencent.mobileqq.guild.widget.GuildLevelRoleView android:id="@id/y1q" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5.0dip" />
+        <ImageView android:id="@id/43d" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qq_troop_bot_icon" android:layout_marginStart="5.0dip" />
+        <com.tencent.mobileqq.guild.client.widget.GuildClientIdentityView android:gravity="center_vertical" android:id="@id/y2d" android:padding="2.0dip" android:layout_width="wrap_content" android:layout_height="19.0dip" android:layout_marginStart="3.0dip" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

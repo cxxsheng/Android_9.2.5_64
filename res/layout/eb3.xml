@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.tabs.TabLayout android:theme="@style/ack" android:id="@id/j_o" android:layout_width="fill_parent" android:layout_height="48.0dip" android:paddingStart="10.0dip" app:bco="caa" app:bcu="false" app:sh="2.0dip" app:bcy="0.0dip" app:bcz="m7o" app:bd1="10.0dip" app:bd2="10.0dip" app:bd4="@null" app:bd9="@color/black" />
+    <com.tencent.mobileqq.gamecenter.home.widget.TabsEditButton android:orientation="horizontal" android:id="@id/uw7" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="0.0dip" android:layout_alignTop="@id/j_o" android:layout_alignBottom="@id/j_o" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" />
+    <View android:id="@id/bn3" android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_alignBottom="@id/j_o" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/kwk" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/j_o" />
+</RelativeLayout>

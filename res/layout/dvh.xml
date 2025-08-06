@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.image.URLImageView android:id="@id/5sm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="16.0dip" android:layout_marginStart="@dimen/c9e" android:layout_marginEnd="2.0dip" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="start|center" android:id="@id/5sn" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="5.0dip" android:layout_marginEnd="15.0dip" app:aoh="@id/5sm" app:aoo="@id/5sl" app:ap5="@id/5sm" app:ap_="@id/5sm" />
+    <ImageView android:id="@id/5sl" android:layout_width="@dimen/c8o" android:layout_height="@dimen/mv" android:src="@drawable/guild_qui_close_icon_primary" android:paddingEnd="12.0dip" app:aoh="@id/5sm" app:aon="fic" app:ap_="@id/5sm" />
+    <com.tencent.mobileqq.widget.AppShortcutBarScrollView android:id="@id/5sr" android:paddingTop="3.0dip" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap6="fic" app:ap9="@id/5sn">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ju7" android:layout_width="wrap_content" android:layout_height="@dimen/c9s" android:paddingStart="@dimen/c9e" />
+    </com.tencent.mobileqq.widget.AppShortcutBarScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

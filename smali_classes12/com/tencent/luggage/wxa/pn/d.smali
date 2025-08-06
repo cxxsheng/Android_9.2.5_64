@@ -1,0 +1,51 @@
+.class public abstract Lcom/tencent/luggage/wxa/pn/d;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/luggage/wxa/ca/h;
+
+
+# instance fields
+.field public final a:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 1
+    invoke-direct {p0, v0}, Lcom/tencent/luggage/wxa/pn/d;-><init>(I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(I)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 3
+    iput p1, p0, Lcom/tencent/luggage/wxa/pn/d;->a:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lcom/tencent/luggage/wxa/pn/d;->a:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public abstract a(Lcom/tencent/luggage/wxa/pn/c;)Z
+.end method

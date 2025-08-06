@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/idg" android:fitsSystemWindows="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/g2z" />
+    <com.tencent.biz.richframework.widget.MultiTabViewPager android:id="@id/79m" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="52.0dip" />
+    <ViewStub android:id="@id/23k" android:visibility="gone" android:layout="@layout/gk9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

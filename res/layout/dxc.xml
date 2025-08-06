@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/0gy" android:layout_width="wrap_content" android:layout_height="90.0dip" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+    <com.tencent.mobileqq.aio.msglist.holder.component.poke.AIOPokeGreatMoveView android:id="@id/0h4" android:layout_width="wrap_content" android:layout_height="90.0dip" app:ap0="fic" app:ap_="fic" />
+    <RelativeLayout android:id="@id/0gz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginHorizontal="10.0dip" app:ap0="fic" app:ap_="fic">
+        <ImageView android:id="@id/0h3" android:layout_width="80.0dip" android:layout_height="70.0dip" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+        <ProgressBar android:id="@id/0h1" android:visibility="gone" android:layout_width="23.0dip" android:layout_height="23.0dip" android:layout_marginLeft="10.0dip" android:indeterminate="true" android:indeterminateDrawable="@drawable/common_loading6" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/0gx" android:visibility="gone" android:layout_width="23.0dip" android:layout_height="23.0dip" android:layout_marginBottom="10.0dip" android:src="@drawable/fso" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <androidx.constraintlayout.widget.Barrier android:id="@id/tar" android:layout_width="wrap_content" android:layout_height="wrap_content" app:a19="i_b" app:a87="poke_lottie_animation_view,poke_msg_view" />
+    <ImageView android:id="@id/0h2" android:padding="6.0dip" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" app:aoh="fic" app:ap1="@id/tar" />
+    <View android:id="@id/0h0" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginHorizontal="10.0dip" app:ap0="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

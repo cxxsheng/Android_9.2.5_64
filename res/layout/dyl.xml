@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.plugin.appbrand.widget.AppBrandActionBarCustomImageView android:id="@id/uix" android:layout_width="@dimen/c1q" android:layout_height="@dimen/c1q"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

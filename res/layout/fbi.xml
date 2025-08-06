@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/4lx" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/cx" android:layout_alignParentTop="true">
+        <View android:id="@id/4mm" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aov="0.12" app:ap_="fic" />
+        <FrameLayout android:id="@id/4mk" android:clipChildren="false" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoi="@id/4ml" app:aom="428:753" app:aov="0.83" app:ap0="fic" app:ap4="fic" app:ap9="@id/4mm" />
+        <View android:id="@id/4ml" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aov="0.05" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <include android:orientation="vertical" android:id="@id/cx" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/aou" />
+</RelativeLayout>

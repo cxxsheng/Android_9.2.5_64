@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/vtp" android:background="@drawable/jsd" android:layout_width="128.5dip" android:layout_height="fill_parent" android:paddingStart="5.0dip" android:paddingEnd="5.0dip">
+        <TextView android:textSize="13.0dip" android:id="@id/vts" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="剩余" />
+        <TextView android:textSize="13.0dip" android:id="@id/vtl" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="2.0dip" android:text="00" />
+        <TextView android:textSize="13.0dip" android:id="@id/vtm" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="1.0dip" android:text="天" />
+        <TextView android:textSize="13.0dip" android:id="@id/vtn" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="2.0dip" android:text="00" />
+        <TextView android:textSize="13.0dip" android:id="@id/vto" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="0.5dip" android:text=":" />
+        <TextView android:textSize="13.0dip" android:id="@id/vtq" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="1.5dip" android:text="00" />
+        <TextView android:textSize="13.0dip" android:id="@id/vtr" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="0.5dip" android:text=":" />
+        <TextView android:textSize="13.0dip" android:id="@id/vtt" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="1.5dip" android:text="00" />
+    </LinearLayout>
+    <ImageView android:layout_width="15.0dip" android:layout_height="fill_parent" android:src="@drawable/jsc" android:layout_toRightOf="@id/vtp" /> /> </RelativeLayout>

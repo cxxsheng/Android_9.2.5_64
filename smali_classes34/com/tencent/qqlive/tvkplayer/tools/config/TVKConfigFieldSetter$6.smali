@@ -1,0 +1,62 @@
+.class Lcom/tencent/qqlive/tvkplayer/tools/config/TVKConfigFieldSetter$6;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/qqlive/tvkplayer/tools/config/TVKConfigFieldSetter$FieldHandler;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/qqlive/tvkplayer/tools/config/TVKConfigFieldSetter;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public setValue(Ljava/lang/reflect/Field;Ljava/lang/String;)V
+    .locals 1
+    .param p1    # Ljava/lang/reflect/Field;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/IllegalArgumentException;,
+            Ljava/lang/IllegalAccessException;
+        }
+    .end annotation
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p1, v0, p2}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method

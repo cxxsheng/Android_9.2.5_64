@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.guildmedia.widget.GuildMediaMsgItemRelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/b9t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/cel">
+        <View android:id="@id/wyw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/zlv" android:layout_alignBottom="@id/zm3" android:layout_alignStart="@id/zlv" android:layout_alignEnd="@id/zl9" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/zlv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@id/3ti" android:background="@color/bpr" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_below="@id/zlv" android:alpha="0.3" android:layout_alignEnd="@id/zlv" android:layout_marginHorizontal="8.0dip" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/zlh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/cef" android:layout_alignStart="@id/zl5" />
+        <FrameLayout android:id="@id/zl5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ceg" android:layout_marginTop="@dimen/cei" android:layout_marginRight="@dimen/ceg" android:layout_marginBottom="@dimen/cei" android:layout_below="@id/3ti" android:layout_alignParentStart="true" android:layout_marginHorizontal="@dimen/ceg" android:layout_marginVertical="@dimen/cei" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/zli" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/3ti" android:layout_toEndOf="@id/zl5" />
+        <com.tencent.guild.aio.msglist.holder.template.BubbleLayoutCompatPress android:orientation="vertical" android:id="@id/zl9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ceq" android:layout_marginBottom="@dimen/ceq" android:layout_below="@id/zli" android:paddingEnd="@dimen/cep" android:layout_toEndOf="@id/zl5" android:layout_marginVertical="@dimen/ceq" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/zm3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/zl9" android:layout_alignStart="@id/zl9" />
+    </RelativeLayout>
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/zlx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="13.0dip" android:layout_toRightOf="@id/b9t" android:layout_alignBottom="@id/b9t" android:layout_marginStart="@dimen/cer" />
+</com.tencent.guildmedia.widget.GuildMediaMsgItemRelativeLayout>

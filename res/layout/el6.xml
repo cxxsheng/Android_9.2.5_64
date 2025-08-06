@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.ShadowFrameLayout android:layout_gravity="bottom|center|right" android:clipToPadding="false" android:layout_width="62.0dip" android:layout_height="62.0dip" android:layout_marginRight="13.0dip" android:layout_marginBottom="37.0dip" app:dw="16.0dip" app:qd="#4d000000" app:qf="0.0dip" app:qg="1.0dip" app:qh="2.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center" android:id="@id/v5f" android:layout_width="56.0dip" android:layout_height="56.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/v5e" android:layout_width="24.0dip" android:layout_height="24.0dip" android:scaleType="centerInside" />
+    </FrameLayout>
+</com.tencent.mobileqq.guild.widget.ShadowFrameLayout>

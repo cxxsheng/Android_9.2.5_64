@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/1qt" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/cyn"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/1qu" android:background="@drawable/kjk" android:layout_width="72.0dip" android:layout_height="@dimen/cyn">
+        <TextView android:textSize="12.0dip" android:textColor="@color/bdk" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/6e6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="内容丢失啦" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/1qv" android:background="@drawable/kjk" android:layout_width="72.0dip" android:layout_height="@dimen/cyn" android:layout_marginLeft="6.0dip">
+        <TextView android:textSize="12.0dip" android:textColor="@color/bdk" android:gravity="center" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="内容丢失啦" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/1qw" android:background="@drawable/kjk" android:layout_width="72.0dip" android:layout_height="@dimen/cyn" android:layout_marginLeft="6.0dip">
+        <TextView android:textSize="12.0dip" android:textColor="@color/bdk" android:gravity="center" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="内容丢失啦" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/1qx" android:background="@drawable/kjk" android:layout_width="72.0dip" android:layout_height="@dimen/cyn" android:layout_marginLeft="6.0dip">
+        <TextView android:textSize="12.0dip" android:textColor="@color/bdk" android:gravity="center" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="内容丢失啦" />
+    </LinearLayout>
+</LinearLayout>

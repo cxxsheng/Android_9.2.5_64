@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/x32" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/0az" android:layout_width="fill_parent" android:layout_height="@dimen/nb">
+        <TextView android:textSize="17.0sp" android:layout_gravity="center_vertical" android:id="@id/0b2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/0b1" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:src="@drawable/guild_robot_permisson_group_icon" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/0b0" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

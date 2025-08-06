@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:height="16.0dip" android:width="16.0dip">
+        <shape android:shape="oval">
+            <corners android:radius="3.0dip" />
+            <solid android:color="@color/qui_common_fill_light_primary" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="12.0dip" android:width="12.0dip">
+        <bitmap android:src="@drawable/qui_remind_mute" android:tint="@color/qui_common_feedback_warning" />
+    </item>
+</layer-list>

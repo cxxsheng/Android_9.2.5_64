@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/77a" android:layout="@layout/h23" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/76q" android:layout="@layout/h1i" android:layout_width="fill_parent" android:layout_height="244.0dip" />
+    <RelativeLayout android:id="@id/ymj" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/ymk" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <FrameLayout android:id="@id/ymi" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </RelativeLayout>
+    <View android:id="@id/ypu" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="220.0dip" android:layout_alignBottom="@id/yke" />
+    <com.tencent.mobileqq.widget.QQSettingMeFloatingViewV3 android:id="@id/yke" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/77b" android:layout="@layout/qq_setting_me_zplan_menu_floating" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentBottom="true" />
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/h1m" />
+</RelativeLayout>

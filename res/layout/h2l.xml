@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.onlinestatus.view.OnlineStatusController android:gravity="bottom" android:orientation="vertical" android:id="@id/content" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:gravity="bottom" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/ebu" android:background="@drawable/j9c" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/lyp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center" android:id="@id/mb7" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+                    <ImageView android:id="@id/jv2" android:background="@drawable/hzl" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </RelativeLayout>
+            <LinearLayout android:orientation="vertical" android:clipChildren="true" android:clipToPadding="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/lyp">
+                <LinearLayout android:gravity="center|left" android:orientation="horizontal" android:id="@id/dlf" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:layout_marginStart="16.0dip">
+                    <ImageView android:id="@id/xtm" android:layout_width="38.0dip" android:layout_height="36.0dip" />
+                    <TextView android:textSize="17.0sp" android:textColor="#ff878b99" android:gravity="center" android:id="@id/xu5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="用户名" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/023" android:background="@drawable/jjj" android:layout_width="fill_parent" android:layout_height="150.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+                    <TextView android:textSize="17.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/xtx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="在线状态" />
+                    <com.tencent.mobileqq.onlinestatus.music.OnlineStatusLyricView android:textSize="14.0sp" android:textColor="#ff878b99" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:scrollbars="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" android:singleLine="true" android:includeFontPadding="false" android:alpha="0.8" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff878b99" android:id="@id/xty" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="状态副标题" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/xtz" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip">
+                    <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/kz7" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="28.0dip" android:layout_weight="1.0" android:layout_marginStart="16.0dip" android:layout_marginEnd="7.0dip">
+                        <ImageView android:id="@id/xu3" android:layout_width="25.0dip" android:layout_height="25.0dip" android:src="@drawable/ni6" android:contentDescription="@string/6o5" />
+                        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/6o5" android:layout_marginStart="2.0dip" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/kz7" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="28.0dip" android:layout_weight="1.0" android:layout_marginStart="7.0dip" android:layout_marginEnd="16.0dip">
+                        <ImageView android:id="@id/xu1" android:layout_width="25.0dip" android:layout_height="25.0dip" android:src="@drawable/kzc" android:contentDescription="拍拍TA" android:layout_marginEnd="4.0dip" />
+                        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/xu0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="拍拍TA" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </FrameLayout>
+</com.tencent.mobileqq.onlinestatus.view.OnlineStatusController>

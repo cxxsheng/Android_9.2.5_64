@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/group_item_layout" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:layout_width="fill_parent" android:layout_height="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <CheckBox android:id="@id/axa" android:background="@drawable/guild_add_checkbox_selector" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="24.0dip" android:layout_height="24.0dip" android:checked="false" android:button="@null" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" />
+    <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/icon" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_toEndOf="@id/axa" app:oi="40.0dip" />
+    <ImageView android:id="@id/wpt" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginTop="33.0dip" android:src="@drawable/joq" android:layout_marginStart="33.0dip" android:layout_toEndOf="@id/axa" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_marginBottom="6.0dip" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_toEndOf="@id/icon">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/jfk" android:layout_width="wrap_content" android:layout_height="24.0dip" android:text="@string/tbj" android:singleLine="true" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/40d" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginTop="4.0dip">
+                <CheckBox android:gravity="center_vertical" android:id="@id/dv_" android:background="@drawable/jk7" android:visibility="visible" android:clickable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:button="@null" android:scaleType="center" android:layout_marginEnd="8.0dip" />
+                <TextView android:textSize="@dimen/b5y" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:id="@id/5ds" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="110M" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:id="@id/t36" android:layout_width="44.0dip" android:layout_height="44.0dip" android:src="@drawable/ms2" android:scaleType="center" android:contentDescription="@string/pvh" />
+    </LinearLayout>
+</RelativeLayout>

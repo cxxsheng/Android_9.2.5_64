@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.ShadowFrameLayout android:id="@id/tuy" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="288.0dip" app:dw="4.0dip" app:g0="#ffffffff" app:qd="#14000000" app:qf="0.0dip" app:qg="0.0dip" app:qh="15.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/3oz" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:om="@dimen/na" />
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/3p1" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:om="@dimen/na" />
+        <com.tencent.mobileqq.guild.component.RoundImageView android:layout_gravity="end|bottom|center" android:id="@id/3p0" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" app:om="@dimen/na" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/3pi" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.tencent.mobileqq.guild.component.animator.CircleWaveView android:id="@id/wcq" android:visibility="invisible" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_centerInParent="true" />
+                <View android:id="@id/wcn" android:background="@drawable/guild_member_loop_bg" android:visibility="invisible" android:layout_width="61.0dip" android:layout_height="61.0dip" android:layout_centerInParent="true" />
+                <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/wcm" android:layout_width="58.0dip" android:layout_height="58.0dip" android:layout_centerInParent="true" app:om="29.0dip" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.tencent.mobileqq.guild.component.animator.CircleWaveView android:id="@id/wcr" android:visibility="invisible" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_centerInParent="true" />
+                <View android:id="@id/wcp" android:background="@drawable/guild_member_loop_bg" android:visibility="invisible" android:layout_width="61.0dip" android:layout_height="61.0dip" android:layout_centerInParent="true" />
+                <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/wco" android:layout_width="58.0dip" android:layout_height="58.0dip" android:layout_centerInParent="true" app:om="29.0dip" />
+            </RelativeLayout>
+        </LinearLayout>
+        <RelativeLayout android:layout_gravity="right" android:id="@id/wts" android:background="@drawable/guild_recommend_status_icon_bg" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginTop="9.0dip" android:layout_marginRight="9.0dip">
+            <ImageView android:id="@id/x6a" android:visibility="invisible" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_centerInParent="true" />
+            <view android:id="@id/x2m" android:visibility="invisible" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_centerInParent="true" app:ec="true" app:ei="true" class="com.tencent.mobileqq.guild.main.adapterdelegates.LottieAnimationViewEx" />
+        </RelativeLayout>
+        <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/wtk" android:background="@drawable/guild_recommend_card_title_bg" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_allwhite_primary" android:ellipsize="end" android:gravity="center|left" android:id="@id/wtj" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginBottom="10.0dip" android:text="元梦之星元梦之星元梦之星" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="10.0dip" />
+        </LinearLayout>
+    </FrameLayout>
+</com.tencent.mobileqq.guild.widget.ShadowFrameLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="225.0dip" android:layout_height="260.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/6r4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="90.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/00a" android:layout_width="wrap_content" android:layout_height="90.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+        <ImageView android:id="@id/xlb" android:layout_width="30.0dip" android:layout_height="30.0dip" />
+        <ImageView android:id="@id/00b" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginLeft="-10.0dip" />
+        <ImageView android:id="@id/00e" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginLeft="-18.0dip" />
+        <ImageView android:id="@id/00d" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginLeft="-18.0dip" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/ina" android:layout_width="fill_parent" android:layout_height="225.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <ImageView android:id="@id/send_btn" android:layout_width="fill_parent" android:layout_height="225.0dip" />
+        <View android:id="@id/4j0" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_marginBottom="70.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

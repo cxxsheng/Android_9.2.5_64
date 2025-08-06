@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/hh0" />
+    <RelativeLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/bd0" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="付款方式" android:singleLine="true" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/4hx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+            <TextView android:textSize="14.0dip" android:textColor="@color/bd0" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:visibility="visible" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="180.0dip" android:text="@string/65w" android:singleLine="true" android:drawableRight="@drawable/osb" android:drawablePadding="2.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+    <include android:id="@id/094" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="14.5dip" android:layout_marginRight="16.0dip" layout="@layout/fwe" />
+    <LinearLayout android:orientation="vertical" android:id="@id/090" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip">
+        <include android:id="@id/091" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" layout="@layout/fwe" />
+        <include android:id="@id/092" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" layout="@layout/fwe" />
+    </LinearLayout>
+    <Button android:textSize="@dimen/ayp" android:textColor="@color/al3" android:id="@id/097" android:background="@drawable/ld2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="30.0dip" android:text="@string/65q" style="@style/ak3" />
+</merge>

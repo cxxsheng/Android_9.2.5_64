@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/js9" android:layout_width="wrap_content" android:layout_height="52.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="12.0dip" android:maxWidth="475.0dip">
+        <ImageView android:id="@id/toast_icon" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/qui_info_filled_feedback_normal" android:scaleType="fitXY" android:layout_centerVertical="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_link_selector" android:ellipsize="end" android:id="@id/6_5" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:letterSpacing="0.0" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/6hs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:layout_toLeftOf="@id/6_5" android:layout_toRightOf="@id/toast_icon" android:layout_centerVertical="true" android:letterSpacing="0.0" />
+    </RelativeLayout>
+</LinearLayout>

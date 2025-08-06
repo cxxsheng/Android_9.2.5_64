@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_diy_dialog_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/y_m" android:background="@drawable/kz9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="19.0dip" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/7nv" android:layout_width="fill_parent" android:layout_height="396.0dip" />
+    <LinearLayout android:orientation="horizontal" android:clipToPadding="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <LinearLayout android:gravity="center" android:id="@id/7o5" android:background="@drawable/qui_online_status_like_circle_shadow" android:layout_width="0.0dip" android:layout_height="@dimen/ne" android:layout_marginBottom="@dimen/c8x" android:layout_weight="56.0">
+            <ImageView android:id="@id/7o1" android:background="@drawable/n5v" android:layout_width="32.0dip" android:layout_height="32.0dip" android:contentDescription="@string/71j" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/7nw" android:background="@drawable/qui_online_status_like_circle_shadow" android:layout_width="0.0dip" android:layout_height="@dimen/ne" android:layout_weight="56.0" android:layout_marginStart="10.0dip">
+            <ImageView android:id="@id/7o2" android:background="@drawable/n5m" android:layout_width="32.0dip" android:layout_height="32.0dip" android:contentDescription="@string/71k" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/7o3" android:background="@drawable/qui_online_status_like_circle_shadow" android:layout_width="0.0dip" android:layout_height="@dimen/ne" android:layout_weight="56.0" android:layout_marginStart="10.0dip">
+            <ImageView android:id="@id/7nz" android:background="@drawable/n5r" android:layout_width="32.0dip" android:layout_height="32.0dip" android:contentDescription="@string/71_" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/7o4" android:background="@drawable/qui_online_status_like_circle_shadow" android:layout_width="0.0dip" android:layout_height="@dimen/ne" android:layout_weight="56.0" android:layout_marginStart="10.0dip">
+            <ImageView android:id="@id/7o0" android:background="@drawable/n5u" android:layout_width="32.0dip" android:layout_height="32.0dip" android:contentDescription="@string/71i" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/7nx" android:background="@drawable/qui_online_status_like_circle_shadow" android:layout_width="0.0dip" android:layout_height="@dimen/ne" android:layout_weight="56.0" android:layout_marginStart="10.0dip">
+            <ImageView android:id="@id/7ny" android:background="@drawable/n5o" android:layout_width="32.0dip" android:layout_height="32.0dip" android:contentDescription="@string/719" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

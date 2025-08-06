@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="@dimen/c8v" android:layout_marginStart="@dimen/ms"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/vwp" android:layout_width="154.0dip" android:layout_height="@dimen/c8v">
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/xds" android:layout_width="@dimen/c8s" android:layout_height="@dimen/c8s" android:layout_centerVertical="true" android:layout_marginStart="4.0dip" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/nd" android:layout_marginRight="@dimen/nd" android:layout_centerVertical="true" android:layout_toStartOf="@id/cv8" android:layout_toEndOf="@id/xds">
+            <TextView android:textSize="@dimen/aw4" android:textStyle="bold" android:textColor="@color/al3" android:ellipsize="end" android:layout_gravity="start|center|top" android:id="@id/zw6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/c93" android:maxLines="1" android:includeFontPadding="false" />
+            <TextView android:textSize="@dimen/aw2" android:textColor="#a3ffffff" android:ellipsize="end" android:layout_gravity="start|bottom|center" android:id="@id/vws" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/c93" android:maxLines="1" android:includeFontPadding="false" />
+        </LinearLayout>
+        <ImageView android:id="@id/cv8" android:layout_width="@dimen/n9" android:layout_height="@dimen/n9" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/ni" android:layout_alignParentEnd="true" />
+        <com.tencent.mobileqq.vasgift.mvvm.business.banner.QQLiveGiftIconPagView android:id="@id/vwo" android:visibility="gone" android:layout_width="@dimen/ne" android:layout_height="@dimen/c8v" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/tbe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="136.0dip" android:layout_alignParentTop="true" />
+    <com.tencent.mobileqq.vasgift.mvvm.business.banner.NoBoomHitNumberView android:id="@id/fca" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/na" android:layout_marginRight="@dimen/na" android:layout_toRightOf="@id/vwp" android:layout_centerVertical="true" />
+</RelativeLayout>

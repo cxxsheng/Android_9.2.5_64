@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/xdo" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.vas.avatar.AvatarLayout android:id="@id/a39" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_centerInParent="true">
+        <com.tencent.mobileqq.avatar.dynamicavatar.DynamicAvatarView android:id="@id/a6e" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/com" android:scaleType="fitCenter" />
+    </com.tencent.mobileqq.vas.avatar.AvatarLayout>
+    <ImageView android:id="@id/dfv" android:layout_width="50.0dip" android:layout_height="59.0dip" android:layout_marginTop="-9.0dip" android:scaleType="fitXY" />
+</RelativeLayout>

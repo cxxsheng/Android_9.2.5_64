@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/qui_common_bg_top_light_bg_cornor_16" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/dum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/mv3" android:layout_alignParentRight="true" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/6mx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/1ym" android:layout_centerHorizontal="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ywx" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="28.0dip" android:layout_marginTop="22.0dip" android:layout_marginRight="33.0dip" android:layout_below="@id/6mx">
+        <ImageView android:layout_width="13.0dip" android:layout_height="13.0dip" android:layout_marginTop="2.0dip" android:src="@drawable/mv5" />
+        <TextView android:textSize="12.0sp" android:textColor="#fff74c30" android:gravity="center_vertical" android:id="@id/6ee" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_toRightOf="@id/vs" android:layout_centerVertical="true" android:lineSpacingExtra="4.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/vpz" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="22.0dip" android:layout_marginTop="19.0dip" android:layout_below="@id/ywx">
+        <ImageView android:id="@id/ya1" android:layout_width="37.0dip" android:layout_height="40.0dip" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="14.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="#ff070707" android:id="@id/6ct" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:id="@id/6d8" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/vq0" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="22.0dip" android:layout_marginTop="17.0dip" android:layout_below="@id/vpz">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/ya3" android:layout_width="37.0dip" android:layout_height="40.0dip" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="14.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="#ff070707" android:id="@id/67e" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:id="@id/6ju" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="15.0dip" android:layout_below="@id/vq0" android:layout_centerHorizontal="true">
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0sp" android:id="@id/tlc" android:layout_width="168.0dip" android:layout_height="45.0dip" android:layout_marginLeft="7.0dip" android:text="@string/7io" style="@style/a66" />
+    </LinearLayout>
+</RelativeLayout>

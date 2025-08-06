@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/dqy" android:background="@drawable/j8i" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_bubble_guest_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/7lg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="12.0dip" android:maxLines="3" />
+        <FrameLayout android:id="@id/7dt" android:background="@drawable/j8j" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff0099ff" android:gravity="center" android:layout_gravity="center" android:id="@id/tof" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="6.0dip" android:minHeight="24.0dip" android:text="👏 欢迎" />
+        </FrameLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/ka" android:layout_width="36.0dip" android:layout_height="28.0dip" android:src="@drawable/n_6" android:contentDescription="@string/ysn" android:translationX="2.0dip" android:translationY="-2.0dip" app:ap4="@id/dqy" app:ap_="@id/dqy" />
+    <FrameLayout android:id="@id/78i" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

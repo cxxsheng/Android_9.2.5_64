@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_texture" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto">
+    <com.tencent.widget.immersive.ImmersiveTitleBar2 android:id="@id/xrt" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    <RelativeLayout android:id="@id/4l9" android:background="@drawable/b4w" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/nc">
+        <ImageView android:id="@id/t9s" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:src="@drawable/qui_chevron_left" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/aw6" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/jpe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/2n1" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/4n4" android:focusable="true" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="@dimen/j2" android:layout_marginTop="@dimen/n2" formItem:b2="iwf" formItem:s7="false" formItem:sb="@string/2m4" />
+    <TextView android:textSize="18.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/h9" android:background="@drawable/k36" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginLeft="15.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="15.0dip" android:text="@string/2m0" />
+    <TextView android:textSize="@dimen/rj" android:textColor="@color/qui_common_text_link_selector" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/i7x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="65.0dip" android:text="@string/2m2" />
+</LinearLayout>

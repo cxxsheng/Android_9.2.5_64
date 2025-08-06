@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/li4" android:paddingLeft="0.5dip" android:paddingRight="0.5dip" android:paddingBottom="16.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="0.5dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/3o9" android:clipChildren="false" android:clipToPadding="false" android:layout_width="302.0dip" android:layout_height="170.0dip">
+        <FrameLayout android:id="@id/3o8" android:layout_width="302.0dip" android:layout_height="170.0dip">
+            <com.tencent.mobileqq.vas.adv.recommendad.RecommendAdVideoView android:id="@id/3oa" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ImageView android:id="@id/3o7" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </FrameLayout>
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/3o5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="9.0dip" android:layout_marginRight="10.0dip" android:text="设计始终保持高贵优雅的风格品味，让人享受着依依依依" android:singleLine="true" android:layout_marginHorizontal="10.0dip" />
+    <RelativeLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip">
+        <ImageView android:id="@id/3o6" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_icon_secondary" android:id="@id/3o_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="迪奥中国" android:layout_toRightOf="@id/3o6" android:layout_alignTop="@id/3o6" android:layout_alignBottom="@id/3o6" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_icon_secondary" android:id="@id/3o4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:text="广告" android:layout_toLeftOf="@id/3o3" android:importantForAccessibility="yes" />
+        <ImageView android:id="@id/3o3" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/qui_more_icon_secondary_01" android:layout_alignTop="@id/3o4" android:layout_alignBottom="@id/3o4" android:importantForAccessibility="yes" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</LinearLayout>

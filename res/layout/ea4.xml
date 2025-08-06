@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/title_container" android:background="@drawable/qui_common_bg_nav_secondary_bg" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="@dimen/nb">
+        <com.tencent.biz.qui.profileskin.widget.QUIImageButton android:id="@id/xjb" android:background="@null" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_chevron_left_icon_nav_secondary" android:layout_centerVertical="true" android:contentDescription="@string/u3" />
+        <TextView android:textSize="@dimen/day" android:textColor="@color/qui_common_text_nav_secondary" android:ellipsize="middle" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="60.0dip" android:layout_marginRight="60.0dip" android:maxLines="1" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.biz.qqcircle.richframework.widget.RoundCornerImageView android:id="@id/y9f" android:layout_width="@dimen/c95" android:layout_height="@dimen/c95" android:layout_marginTop="112.0dip" android:scaleType="centerCrop" />
+        <com.tencent.biz.qui.profileskin.widget.QUITextView android:textSize="@dimen/ayp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/tv_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="52.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="52.0dip" android:maxLines="2" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/ayp" android:textColor="@color/qui_button_text_primary_default" android:id="@id/agu" android:background="@drawable/qui_button_bg_primary_default_r4_selector" android:layout_width="@dimen/c8h" android:layout_height="@dimen/c8w" android:layout_marginTop="@dimen/c92" android:text="下载" style="@style/a66" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/g1v" android:paddingLeft="32.0dip" android:paddingRight="32.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c92">
+            <TextView android:textSize="@dimen/aw3" android:textColor="@color/qui_common_text_secondary" android:id="@id/6i2" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-4.0dip">
+                <ProgressBar android:id="@id/0a6" android:layout_width="0.0dip" android:layout_height="4.0dip" android:max="100" android:progress="0" android:progressDrawable="@drawable/jlz" android:layout_weight="1.0" style="@style/ala" />
+                <ImageButton android:id="@id/xjc" android:background="@null" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="8.0dip" android:src="@drawable/jly" android:scaleType="centerInside" android:contentDescription="取消下载" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

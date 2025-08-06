@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xhx" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/xhw" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:ap_="fic">
+        <ImageView android:id="@id/xi4" android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:src="@drawable/guild_feed_hot_event_icon" android:scaleType="fitCenter" android:layout_marginStart="@dimen/na" />
+        <TextView android:textSize="@dimen/aw5" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/xi5" android:layout_width="0.0dip" android:layout_height="@dimen/c8o" android:layout_marginLeft="@dimen/ng" android:maxLines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="@dimen/na" />
+        <TextView android:textSize="@dimen/aw4" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:id="@id/xig" android:layout_width="wrap_content" android:layout_height="@dimen/n0" android:includeFontPadding="false" android:layout_marginStart="@dimen/ng" />
+        <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:id="@id/ydh" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:scaleType="fitCenter" android:tint="@color/qui_common_text_secondary" android:layout_marginStart="@dimen/n1" app:ahl="@drawable/guild_vector_icon_next" app:ahm="1.2" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

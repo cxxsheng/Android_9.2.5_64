@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/0vp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/0vq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4l7" android:maxEms="15" android:singleLine="true" android:layout_marginStart="16.0dip" android:layout_alignParentStart="true" />
+    <include android:id="@id/0yg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dip" android:layout_toEndOf="@id/0vq" layout="@layout/gs6" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/0vr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginStart="8.0dip" android:layout_toEndOf="@id/0vq" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/0yc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentEnd="true">
+        <com.tencent.mobileqq.wink.view.WinkPressEffectImageView android:id="@id/7j7" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right_icon_secondary" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/0y6" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/0vq">
+        <View android:layout_gravity="left" android:background="@drawable/qvideo_skin_qqwink_lbs_recommend_mask" android:layout_width="24.0dip" android:layout_height="16.0dip" android:scaleType="fitXY" />
+        <com.tencent.widget.HorizontalListView android:id="@id/0y7" android:layout_width="fill_parent" android:layout_height="28.0dip" />
+        <View android:layout_gravity="right" android:background="@drawable/qvideo_skin_qqwink_lbs_recommend_mask" android:layout_width="24.0dip" android:layout_height="16.0dip" android:scaleType="fitXY" />
+    </FrameLayout>
+</RelativeLayout>

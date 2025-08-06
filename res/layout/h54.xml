@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/7cd" android:background="@color/bz" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/7ca" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/7cb" android:layout_width="295.0dip" android:layout_height="368.0dip" android:layout_marginTop="192.0dip">
+            <ImageView android:id="@id/7cc" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+        <View android:layout_gravity="center_horizontal" android:id="@id/7c9" android:background="@color/al9" android:visibility="gone" android:layout_width="58.0dip" android:layout_height="58.0dip" android:layout_marginTop="575.0dip" />
+        <View android:layout_gravity="center_horizontal" android:id="@id/7c_" android:background="@color/ale" android:visibility="gone" android:layout_width="58.0dip" android:layout_height="58.0dip" android:layout_marginTop="575.0dip" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/7c8" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginTop="584.0dip" android:src="@drawable/i0p" />
+    </FrameLayout>
+</FrameLayout>

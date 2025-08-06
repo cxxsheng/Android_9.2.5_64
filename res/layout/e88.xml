@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/c_i" android:paddingRight="@dimen/c_i" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/c_i"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:id="@id/772" android:layout="@layout/e8d" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+        <ViewStub android:id="@id/76w" android:layout="@layout/e8a" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aod="true" app:aoh="fic" app:aoo="@id/ykk" app:aow="0.0" app:aox="06p" app:ap6="fic" app:ap_="fic" />
+        <ViewStub android:id="@id/779" android:layout="@layout/e85" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginHorizontal="8.0dip" app:aoh="fic" app:aoo="@id/yl8" app:aow="0.0" app:aox="06p" app:ap5="@id/ylm" app:ap_="fic" />
+        <ViewStub android:id="@id/76s" android:layout="@layout/e89" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:aow="0.0" app:ap5="@id/ykk" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ViewStub android:id="@id/76t" android:layout="@layout/e8_" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_weight="1.0" android:layout_marginEnd="6.0dip" />
+        <ViewStub android:id="@id/770" android:layout="@layout/e8c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" />
+    </LinearLayout>
+    <ViewStub android:id="@id/76y" android:layout="@layout/e8b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" />
+    <ViewStub android:id="@id/777" android:layout="@layout/e8e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" />
+    <ViewStub android:id="@id/76e" android:layout="@layout/e87" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="4.0dip" />
+</LinearLayout>

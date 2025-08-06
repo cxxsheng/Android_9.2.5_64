@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/6rx" android:layout_width="25.0dip" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:layout_marginStart="@dimen/dfz" app:ap6="fic" app:ap_="fic" app:b_d="@drawable/lzv" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/cug" android:id="@id/6ry" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:text="@string/txy_protocol_details" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="@dimen/dg5" android:layout_marginTop="@dimen/dfz" android:layout_marginRight="@dimen/dg5" android:layout_marginBottom="@dimen/dfz" android:layout_marginHorizontal="@dimen/dg5" android:layout_marginVertical="@dimen/dfz" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/6ry">
+        <TextView android:textColor="@color/cug" android:id="@id/6ru" android:layout_width="fill_parent" android:layout_height="fill_parent" android:lineSpacingMultiplier="1.7" />
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

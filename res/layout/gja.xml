@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/1xf" android:background="@drawable/qui_common_brand_light_bg_corner_14" android:padding="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/1t6" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginEnd="4.0dip" app:8u="false" app:9h="0.5dip" />
+    <ImageView android:id="@id/1t5" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_add_brand_standard" android:layout_marginEnd="2.0dip" />
+    <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_brand_standard" android:id="@id/2nn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="2.0dip" android:layout_marginEnd="10.0dip" />
+</LinearLayout>

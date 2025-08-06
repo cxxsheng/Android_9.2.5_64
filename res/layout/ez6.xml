@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/ypz" android:clipChildren="false" android:clipToPadding="false" android:layout_width="65.0dip" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.LeftBarAvatarFrameLayout android:layout_gravity="center" android:id="@id/t8b" android:layout_width="55.69998dip" android:layout_height="55.69998dip" android:layout_margin="0.30000007dip" android:layout_alignParentEnd="true">
+        <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:layout_gravity="center" android:id="@id/t8j" android:layout_width="46.0dip" android:layout_height="46.0dip" android:src="@drawable/com" android:scaleType="centerCrop" />
+    </com.tencent.mobileqq.guild.widget.LeftBarAvatarFrameLayout>
+    <com.tencent.mobileqq.guild.mainframe.view.GuildDragTextView android:textColor="@color/skin_qq_conversation_unread_red_text_color" android:gravity="center" android:id="@id/x0p" android:background="@drawable/guild_page_strong_unread_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_alignTop="@id/t8b" android:layout_alignEnd="@id/t8b" style="@style/cg" />
+</RelativeLayout>

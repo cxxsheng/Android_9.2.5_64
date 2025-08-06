@@ -1,0 +1,177 @@
+.class public Lcom/android/volley/ExecutorDelivery;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/android/volley/i;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/android/volley/ExecutorDelivery$ResponseDeliveryRunnable;
+    }
+.end annotation
+
+
+# instance fields
+.field private final a:Ljava/util/concurrent/Executor;
+
+
+# direct methods
+.method public constructor <init>(Landroid/os/Handler;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Lcom/android/volley/ExecutorDelivery$a;
+
+    .line 5
+    .line 6
+    invoke-direct {v0, p0, p1}, Lcom/android/volley/ExecutorDelivery$a;-><init>(Lcom/android/volley/ExecutorDelivery;Landroid/os/Handler;)V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lcom/android/volley/ExecutorDelivery;->a:Ljava/util/concurrent/Executor;
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/android/volley/Request;Lcom/android/volley/h;Ljava/lang/Runnable;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/android/volley/Request<",
+            "*>;",
+            "Lcom/android/volley/h<",
+            "*>;",
+            "Ljava/lang/Runnable;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p1}, Lcom/android/volley/Request;->markDelivered()V
+
+    .line 2
+    .line 3
+    .line 4
+    const-string/jumbo v0, "post-response"
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-virtual {p1, v0}, Lcom/android/volley/Request;->addMarker(Ljava/lang/String;)V
+
+    .line 8
+    .line 9
+    .line 10
+    iget-object v0, p0, Lcom/android/volley/ExecutorDelivery;->a:Ljava/util/concurrent/Executor;
+
+    .line 11
+    .line 12
+    new-instance v1, Lcom/android/volley/ExecutorDelivery$ResponseDeliveryRunnable;
+
+    .line 13
+    .line 14
+    invoke-direct {v1, p1, p2, p3}, Lcom/android/volley/ExecutorDelivery$ResponseDeliveryRunnable;-><init>(Lcom/android/volley/Request;Lcom/android/volley/h;Ljava/lang/Runnable;)V
+
+    .line 15
+    .line 16
+    .line 17
+    invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-void
+.end method
+
+.method public b(Lcom/android/volley/Request;Lcom/android/volley/h;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/android/volley/Request<",
+            "*>;",
+            "Lcom/android/volley/h<",
+            "*>;)V"
+        }
+    .end annotation
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, p1, p2, v0}, Lcom/android/volley/ExecutorDelivery;->a(Lcom/android/volley/Request;Lcom/android/volley/h;Ljava/lang/Runnable;)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public c(Lcom/android/volley/Request;Lcom/android/volley/VolleyError;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/android/volley/Request<",
+            "*>;",
+            "Lcom/android/volley/VolleyError;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    const-string/jumbo v0, "post-error"
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p1, v0}, Lcom/android/volley/Request;->addMarker(Ljava/lang/String;)V
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-static {p2}, Lcom/android/volley/h;->a(Lcom/android/volley/VolleyError;)Lcom/android/volley/h;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p2
+
+    .line 11
+    iget-object v0, p0, Lcom/android/volley/ExecutorDelivery;->a:Ljava/util/concurrent/Executor;
+
+    .line 12
+    .line 13
+    new-instance v1, Lcom/android/volley/ExecutorDelivery$ResponseDeliveryRunnable;
+
+    .line 14
+    .line 15
+    const/4 v2, 0x0
+
+    .line 16
+    invoke-direct {v1, p1, p2, v2}, Lcom/android/volley/ExecutorDelivery$ResponseDeliveryRunnable;-><init>(Lcom/android/volley/Request;Lcom/android/volley/h;Ljava/lang/Runnable;)V
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+.end method

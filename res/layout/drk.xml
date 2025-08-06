@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/qui_common_bg_top_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.profilecard.widget.ProfileEditVerticalGallery android:id="@id/7e0" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="15.0dip" android:layout_alignRight="@id/twz" android:layout_marginEnd="15.0dip" android:layout_alignEnd="@id/twz" />
+    <View android:id="@id/twz" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_centerHorizontal="true" />
+    <com.tencent.mobileqq.profilecard.widget.ProfileEditVerticalGallery android:id="@id/7e1" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="15.0dip" android:layout_alignLeft="@id/twz" android:layout_marginStart="15.0dip" android:layout_alignStart="@id/twz" />
+</RelativeLayout>

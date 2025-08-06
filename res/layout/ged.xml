@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/y5x" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginTop="14.0dip" android:adjustViewBounds="true" app:8u="false" app:9g="@color/cgo" app:9h="1.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <TextView android:textSize="12.0dip" android:textColor="#ff999999" android:ellipsize="end" android:gravity="center" android:id="@id/67f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:maxLines="2" app:aon="fic" app:ap6="fic" app:ap9="@id/y5x" />
+</androidx.constraintlayout.widget.ConstraintLayout>

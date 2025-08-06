@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/5pu" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aom="604:358" app:aon="fic" app:ap6="fic" app:ap_="fic" app:apg="0.7">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/5ps" android:background="@drawable/n5s" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aom="135:54" app:aon="fic" app:ap6="fic" app:ap_="fic" app:apg="0.894">
+            <com.tencent.widget.RoundRectImageView android:id="@id/5pr" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+            <ImageView android:id="@id/a35" android:layout_width="19.0dip" android:layout_height="19.0dip" app:aoh="fic" app:aow="0.059" app:ap0="fic" app:ap4="fic" app:ap_="fic" app:apa="0.111" />
+            <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:gravity="center" android:id="@id/4wr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/2t7" android:includeFontPadding="false" android:layout_marginStart="5.0dip" app:aoh="@id/a35" app:ap5="@id/a35" app:ap_="@id/a35" />
+            <TextView android:textSize="17.0sp" android:textColor="#ff000000" android:id="@id/j1x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" app:aoi="@id/bjn" app:ap6="@id/a35" app:ap9="@id/a35" app:apa="0.087" />
+            <ImageView android:id="@id/bjn" android:background="@drawable/k6i" android:padding="5.5999756dip" android:visibility="visible" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/qui_heart_selector" android:contentDescription="点赞" app:aoh="fic" app:ap0="fic" app:ap6="@id/a35" app:ap9="@id/j1x" app:apa="0.087" />
+            <ImageView android:id="@id/t8y" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aom="1:1" app:aon="fic" app:aow="0.92" app:ap6="fic" app:ap_="fic" app:apg="0.259" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

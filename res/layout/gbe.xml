@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/10b" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/1c5" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/n_h" android:scaleType="centerInside" android:layout_marginEnd="7.0dip" />
+        <com.tencent.gdtad.views.shake.GdtShakeIconView android:id="@id/1dg" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/jsy" android:scaleType="centerCrop" android:layout_marginEnd="7.0dip" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/al3" android:id="@id/1br" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <com.tencent.mobileqq.ad.views.AdProgressButton android:id="@id/sid" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/sjf" android:background="@drawable/kei" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:gravity="end|center" android:id="@id/sic" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:clickable="true" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="继续下载" android:layout_weight="1.0" android:paddingHorizontal="16.0dip" />
+        <View android:background="@color/al3" android:layout_width="1.0px" android:layout_height="12.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:gravity="start|center" android:id="@id/sib" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:clickable="true" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="取消下载" android:layout_weight="1.0" android:paddingHorizontal="16.0dip" />
+    </LinearLayout>
+</RelativeLayout>

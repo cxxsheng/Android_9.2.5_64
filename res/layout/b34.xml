@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.BounceScrollView android:scrollbarThumbVertical="@drawable/b2n" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:formItem="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/j0b" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/avd" formItem:b2="iwf" formItem:s7="true" formItem:sb="@string/g92" />
+        <TextView android:textColor="@color/qui_common_text_secondary" android:id="@id/j0c" android:paddingLeft="@dimen/al3" android:paddingRight="@dimen/al3" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/al0" android:layout_marginBottom="@dimen/akz" android:text="@string/fui" android:contentDescription="@string/fui" style="@style/w4" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/co7" android:focusable="true" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="true" formItem:sb="@string/fuc" />
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/flz" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/g97" formItem:qi="true" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/cof" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="28.0dip" formItem:b2="iwf" formItem:s7="true" formItem:sb="@string/fud" />
+    </LinearLayout>
+</com.tencent.mobileqq.widget.BounceScrollView>

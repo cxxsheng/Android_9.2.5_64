@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/7nd" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?63" android:layout_centerVertical="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/7nh" android:background="@drawable/j3s" android:paddingLeft="@dimen/bj_" android:paddingRight="@dimen/bj_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+        <ImageButton android:id="@id/7ni" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/j3r" android:contentDescription="@string/yl_" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/7ng" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/7nc" android:layout_toRightOf="@id/7nh" android:layout_centerVertical="true">
+        <TextView android:textSize="@dimen/bdr" android:textColor="@color/b3p" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/7ne" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        <TextView android:ellipsize="end" android:gravity="center_vertical" android:id="@id/7nf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" style="@style/a16" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/7nc" android:background="@drawable/j3s" android:paddingLeft="@dimen/bhv" android:paddingRight="@dimen/bhv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <ImageButton android:id="@id/7nb" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/oee" android:contentDescription="@string/ylb" />
+    </LinearLayout>
+</RelativeLayout>

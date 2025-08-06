@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.LinearLayoutCompat android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/3f6" android:paddingBottom="15.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include layout="@layout/hh6" />
+        <androidx.core.widget.NestedScrollView android:id="@id/3qc" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoc="true" app:aoi="@id/08z" app:ap9="@id/fz0">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/095" android:layout_width="fill_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+        </androidx.core.widget.NestedScrollView>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</merge>

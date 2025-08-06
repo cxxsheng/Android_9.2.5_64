@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/22x" android:background="@drawable/qui_bg_common_gray" android:paddingTop="50.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="注意：增加的用户是假数据，不能操作" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:textSize="12.0sp" android:id="@id/22u" android:layout_width="88.0dip" android:layout_height="68.0dip" android:text="加60个用户" />
+        <Button android:textSize="12.0sp" android:id="@id/22r" android:layout_width="128.0dip" android:layout_height="68.0dip" android:text="首位增加一个用户" />
+        <Button android:textSize="12.0sp" android:id="@id/22s" android:layout_width="128.0dip" android:layout_height="68.0dip" android:text="末位增加一个用户" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:textSize="12.0sp" android:id="@id/22v" android:layout_width="118.0dip" android:layout_height="68.0dip" android:text="移除第一个用户" />
+        <Button android:textSize="12.0sp" android:id="@id/22w" android:layout_width="128.0dip" android:layout_height="68.0dip" android:text="移除最后一个用户" />
+        <Button android:textSize="12.0sp" android:id="@id/22t" android:layout_width="78.0dip" android:layout_height="68.0dip" android:text="关闭面板" />
+    </LinearLayout>
+</LinearLayout>

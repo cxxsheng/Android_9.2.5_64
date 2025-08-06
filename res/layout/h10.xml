@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/79_" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:id="@id/5rc" android:layout_width="fill_parent" android:layout_height="42.5dip" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.mobileqq.search.voicesearch.AudioVolumeWaveView android:id="@id/79g" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="44.0dip" />
+            <com.tencent.mobileqq.search.voicesearch.VoiceSearchAdaptiveSizeTextView android:id="@id/t3k" android:layout_width="fill_parent" android:layout_height="100.0dip" android:layout_marginBottom="8.0dip" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/xux" android:layout_width="fill_parent" android:layout_height="36.0dip" android:text="松手搜索 上移取消" android:textFontWeight="400" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/799" android:background="@drawable/qui_common_bg_bottom_light_bg" android:paddingLeft="16.0dip" android:paddingTop="12.0dip" android:paddingRight="16.0dip" android:paddingBottom="12.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/xuw" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/qui_keyboard_circle_aio_oversized" />
+        <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/3bt" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="48.0dip" android:layout_weight="1.0" app:b6b="3ck" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/l00" android:background="@drawable/kxs" android:paddingLeft="12.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="48.0dip" android:minWidth="172.0dip">
+            <ImageView android:id="@id/792" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/kxo" />
+            <com.airbnb.lottie.LottieAnimationView android:id="@id/793" android:visibility="visible" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="8.0dip" app:ec="true" app:as_="@color/qui_common_brand_standard" app:ei="false" app:asf="@raw/ex" app:ash="2" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/794" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="按住说话" android:textFontWeight="500" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

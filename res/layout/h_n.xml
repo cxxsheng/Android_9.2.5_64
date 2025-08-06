@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/4vr" android:background="@drawable/l5j" android:layout_width="fill_parent" android:layout_height="42.0dip" android:layout_marginLeft="@dimen/n4" android:layout_marginRight="@dimen/n4" android:layout_marginHorizontal="@dimen/n4" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/4vs" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/qui_ai_cleanup_white" />
+        <TextView android:textSize="@dimen/ayp" android:textColor="@color/qui_button_text_primary" android:gravity="center" android:id="@id/4vt" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginLeft="6.0dip" android:text="去除水印" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

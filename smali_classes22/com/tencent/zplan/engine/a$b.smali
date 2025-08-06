@@ -1,0 +1,99 @@
+.class final Lcom/tencent/zplan/engine/a$b;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Landroid/os/IBinder$DeathRecipient;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/zplan/engine/a;->j(Landroid/os/IBinder;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    bv = {
+        0x1,
+        0x0,
+        0x3
+    }
+    d1 = {
+        "\u0000\u0008\n\u0000\n\u0002\u0010\u0002\n\u0000\u0010\u0000\u001a\u00020\u0001H\n\u00a2\u0006\u0002\u0008\u0002"
+    }
+    d2 = {
+        "<anonymous>",
+        "",
+        "binderDied"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x4,
+        0x2
+    }
+.end annotation
+
+
+# static fields
+.field public static final d:Lcom/tencent/zplan/engine/a$b;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/tencent/zplan/engine/a$b;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/tencent/zplan/engine/a$b;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcom/tencent/zplan/engine/a$b;->d:Lcom/tencent/zplan/engine/a$b;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final binderDied()V
+    .locals 2
+
+    .line 1
+    sget-object v0, Lcom/tencent/zplan/engine/a;->g:Lcom/tencent/zplan/engine/a;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lcom/tencent/zplan/engine/a;->d(Lcom/tencent/zplan/engine/a;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const/4 v1, 0x0
+
+    .line 7
+    invoke-static {v0, v1}, Lcom/tencent/zplan/engine/a;->e(Lcom/tencent/zplan/engine/a;Z)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method

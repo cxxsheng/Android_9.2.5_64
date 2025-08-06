@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/tnq" android:visibility="gone" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0dip" android:id="@id/tnp" android:layout_width="154.0dip" android:layout_height="45.0dip" android:text="@string/09o" android:layout_centerInParent="true" android:contentDescription="@string/09o" style="@style/a5z" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/tka" android:visibility="gone" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0dip" android:id="@id/tkb" android:layout_width="128.0dip" android:layout_height="45.0dip" android:text="@string/zlx" android:layout_alignParentLeft="true" android:contentDescription="@string/zlx" style="@style/a61" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0dip" android:id="@id/tkc" android:layout_width="128.0dip" android:layout_height="45.0dip" android:text="@string/09o" android:layout_alignParentRight="true" android:contentDescription="@string/09o" style="@style/a5z" />
+    </RelativeLayout>
+    <ImageView android:id="@id/zwk" android:layout_width="192.0dip" android:layout_height="55.0dip" android:layout_centerInParent="true" />
+</RelativeLayout>

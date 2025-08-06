@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ViewSwitcher android:id="@id/77c" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.home.checkin.view.GuildCheckinTipsCardView android:layout_gravity="center_vertical" android:id="@id/vd1" android:layout_width="fill_parent" android:layout_height="283.0dip" />
+    <com.tencent.mobileqq.guild.home.checkin.view.GuildCheckinDetailView android:layout_gravity="center_vertical" android:id="@id/4f1" android:layout_width="fill_parent" android:layout_height="283.0dip" />
+</ViewSwitcher>

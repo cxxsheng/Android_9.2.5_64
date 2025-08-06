@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.RoundRelativeLayout android:id="@id/416" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.widget.RoundRelativeLayout android:id="@id/3zk" android:background="#ff1b1c26" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.qui.quiblurview.QQBlurView android:id="@id/07i" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.mobileqq.widget.RoundRelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/yuq" android:paddingTop="28.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:id="@id/yup" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/yuq">
+        <include android:layout_width="fill_parent" android:layout_height="194.0dip" layout="@layout/h6k" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/49a" android:paddingLeft="10.5dip" android:paddingRight="10.5dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="194.0dip" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="78.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/6d6" android:visibility="visible" android:layout_width="68.0dip" android:layout_height="30.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" android:text="@string/5jy" android:layout_alignParentRight="true" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/cf6" android:gravity="center" android:id="@id/6d7" android:paddingLeft="10.5dip" android:paddingRight="10.5dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" android:text="@string/5jy" android:layout_alignParentRight="true" />
+            <LinearLayout android:gravity="center_vertical" android:id="@id/yw0" android:background="@drawable/nkw" android:paddingLeft="3.0dip" android:paddingRight="7.9499817dip" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip">
+                <ImageView android:background="@drawable/nkq" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:id="@id/6j6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="@string/5ju" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/yus" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip">
+                    <com.tencent.image.URLImageView android:id="@id/yau" android:layout_width="17.0dip" android:layout_height="17.0dip" android:scaleType="fitXY" />
+                    <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:id="@id/6fi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" />
+                </LinearLayout>
+                <ImageView android:background="@drawable/nku" android:layout_width="10.599976dip" android:layout_height="10.599976dip" android:layout_marginLeft="1.4499817dip" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/yuf" android:visibility="invisible" android:layout_width="100.0dip" android:layout_height="2.0dip" android:layout_marginTop="4.0dip" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <com.tencent.mobileqq.vasgift.view.QQGiftComboSendView android:id="@id/u7o" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="110.0dip" android:layout_below="@id/yuq" android:layout_alignParentRight="true" />
+</com.tencent.mobileqq.widget.RoundRelativeLayout>

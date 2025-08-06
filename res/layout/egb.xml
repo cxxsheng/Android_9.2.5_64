@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:background="@drawable/guild_popup_drag_window_card_bg2" android:layout_width="fill_parent" android:layout_height="50.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/uzl" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/guild_emoji_normal" app:aoh="fic" app:aoo="@id/uz_" app:aow="0.5" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/uz_" android:layout_width="30.0dip" android:layout_height="30.0dip" app:aoh="fic" app:aoo="@id/uza" app:aow="0.5" app:ap5="@id/uzl" app:ap_="fic" />
+    <ImageView android:id="@id/uza" android:layout_width="30.0dip" android:layout_height="30.0dip" app:aoh="fic" app:aoo="@id/uzb" app:aow="0.5" app:ap5="@id/uz_" app:ap_="fic" />
+    <ImageView android:id="@id/uzb" android:layout_width="30.0dip" android:layout_height="30.0dip" app:aoh="fic" app:aoo="@id/uzc" app:aow="0.5" app:ap5="@id/uza" app:ap_="fic" />
+    <ImageView android:id="@id/uzc" android:layout_width="30.0dip" android:layout_height="30.0dip" app:aoh="fic" app:aoo="@id/uzd" app:aow="0.5" app:ap5="@id/uzb" app:ap_="fic" />
+    <ImageView android:id="@id/uzd" android:layout_width="30.0dip" android:layout_height="30.0dip" app:aoh="fic" app:aoo="@id/uze" app:aow="0.5" app:ap5="@id/uzc" app:ap_="fic" />
+    <ImageView android:id="@id/uze" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/bqo" app:aoh="fic" app:aon="fic" app:aow="0.5" app:ap5="@id/uzd" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

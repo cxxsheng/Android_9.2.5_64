@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.flexbox.FlexboxLayout android:id="@id/z76" android:layout_width="fill_parent" android:layout_height="16.0dip" app:7v="as_"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/t8j" android:layout_width="12.0dip" android:layout_height="12.0dip" android:scaleType="centerInside" app:apm="0.0" app:om="6.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary_light" android:ellipsize="end" android:gravity="center|left" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginLeft="4.0dip" android:text="“" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" app:apm="0.0" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary_light" android:ellipsize="end" android:gravity="center|left" android:id="@id/v_0" android:layout_width="wrap_content" android:layout_height="16.0dip" android:text="黑神话悟空火爆全球水电sdfsdsdfdf史蒂夫 史蒂夫史蒂夫史蒂夫手大fdsf s sdf sdf sd  sdf费水电费水电费" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" app:apm="1.0" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary_light" android:ellipsize="end" android:gravity="center|left" android:layout_width="wrap_content" android:layout_height="16.0dip" android:text="”" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" app:apm="0.0" />
+</com.google.android.flexbox.FlexboxLayout>

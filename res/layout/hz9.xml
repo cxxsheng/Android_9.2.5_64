@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qui.profileskin.widget.QUIConstraintLayout android:id="@id/63x" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.profileskin.widget.QUITextView android:textSize="13.0sp" android:textStyle="bold" android:gravity="center" android:id="@id/64k" android:paddingTop="11.0dip" android:paddingBottom="11.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:adjustViewBounds="false" android:layout_centerInParent="true" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.biz.qui.profileskin.widget.QUITextView android:id="@id/64j" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ap0="fic" app:ap9="fic" />
+</com.tencent.biz.qui.profileskin.widget.QUIConstraintLayout>

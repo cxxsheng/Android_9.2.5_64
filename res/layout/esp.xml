@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center_horizontal" android:id="@id/b8q" android:visibility="gone" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/b9n" android:background="@drawable/guild_feed_square_notice_bubble_bg" android:paddingLeft="@dimen/ms" android:paddingRight="@dimen/ms" android:layout_width="wrap_content" android:layout_height="38.0dip" android:paddingHorizontal="@dimen/ms">
+        <com.tencent.biz.richframework.widget.RFWRoundImageView android:id="@id/6v0" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/qui_avatar" />
+        <com.tencent.biz.richframework.widget.RFWRoundImageView android:id="@id/w2w" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginStart="8.0dip" app:a5u="11.0dip" app:a5v="11.0dip" app:a5w="11.0dip" app:a5x="11.0dip" app:a5y="false" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/5l5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="有人评论了我" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="6.0dip" />
+        <com.tencent.mobileqq.quibadge.QUIBadge android:id="@id/3qn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" />
+        <ImageView android:id="@id/ygy" android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@drawable/qui_arrow_right" android:contentDescription="" android:layout_marginStart="4.0dip" />
+    </LinearLayout>
+</FrameLayout>

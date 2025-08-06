@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/iir" android:layout_width="fill_parent" android:layout_height="60.0dip" xmlns:app="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/4ci" android:background="@drawable/mq9" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="12.0dip" />
+    <ImageView android:id="@id/u0o" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/mqc" app:aoh="fic" app:aoo="@id/jfo" app:aox="06p" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/cn8" android:id="@id/jfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/yfs" android:layout_marginStart="6.0dip" app:aoh="fic" app:aon="fic" app:ap5="@id/u0o" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

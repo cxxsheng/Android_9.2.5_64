@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/xi9" android:paddingTop="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:id="@id/2kr" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_width="wrap_content" android:layout_height="18.0dip" android:layout_marginLeft="14.0dip" android:src="@drawable/nrw" android:adjustViewBounds="true" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="18.0dip" android:src="@drawable/nrx" android:adjustViewBounds="true" />
+            <ImageView android:id="@id/xi8" android:layout_width="wrap_content" android:layout_height="18.0dip" android:adjustViewBounds="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:id="@id/18c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/2kr">
+            <TextView android:textSize="14.0dip" android:textColor="@color/cip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4h2" android:paddingEnd="3.0dip" />
+            <ImageView android:id="@id/1rc" android:layout_width="wrap_content" android:layout_height="14.0dip" android:src="@drawable/qui_chevron_right" android:adjustViewBounds="true" android:layout_marginEnd="13.0dip" />
+        </LinearLayout>
+        <ViewStub android:gravity="center_vertical" android:id="@id/zk7" android:layout="@layout/goo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <TextView android:textSize="15.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="9.0dip" android:singleLine="true" />
+    <com.tencent.biz.qqcircle.immersive.views.search.component.cardcontainer.widget.RightTextRecyclerLayout android:id="@id/3q7" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.biz.qqcircle.immersive.views.search.component.cardcontainer.widget.HandleTouchRecyclerView android:id="@id/1r0" android:paddingLeft="8.0dip" android:paddingRight="16.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+    </com.tencent.biz.qqcircle.immersive.views.search.component.cardcontainer.widget.RightTextRecyclerLayout>
+    <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="8.0dip" android:layout_marginTop="16.0dip" />
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ktc" android:visibility="gone" style="@style/ays"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/73b" style="@style/ayu" />
+    <ImageView android:src="@drawable/fxr" style="@style/ayv" />
+    <TextView android:id="@id/kte" android:text="@string/gov" style="@style/ayt" />
+    <com.tencent.widget.Switch android:id="@id/ktd" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ayw" />
+</FrameLayout>

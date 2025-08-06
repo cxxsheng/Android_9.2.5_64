@@ -1,0 +1,88 @@
+.class public final Lcooperation/vip/pb/vac_adv_get;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcooperation/vip/pb/vac_adv_get$VacFeedsAdvMetaReq;,
+        Lcooperation/vip/pb/vac_adv_get$VacFeedsAdvMetaInfo;,
+        Lcooperation/vip/pb/vac_adv_get$DropList;,
+        Lcooperation/vip/pb/vac_adv_get$DefaultConf;,
+        Lcooperation/vip/pb/vac_adv_get$VacFeedsAdvReq;,
+        Lcooperation/vip/pb/vac_adv_get$VacFeedsAdvRsp;,
+        Lcooperation/vip/pb/vac_adv_get$VacFeedsAdvMetaMsg;,
+        Lcooperation/vip/pb/vac_adv_get$VacAdvRsp;,
+        Lcooperation/vip/pb/vac_adv_get$RewardRspInfo;,
+        Lcooperation/vip/pb/vac_adv_get$VacAdvReq;,
+        Lcooperation/vip/pb/vac_adv_get$RewardReqInfo;,
+        Lcooperation/vip/pb/vac_adv_get$VacAdvMetaMsg;,
+        Lcooperation/vip/pb/vac_adv_get$QzoneBusiMsg;,
+        Lcooperation/vip/pb/vac_adv_get$FeedsContextInfo;
+    }
+.end annotation
+
+
+# static fields
+.field public static final DoHideAdv:I = 0x2
+
+.field public static final ENUM_CERTIFIED_ACCOUNT_DETAIL:I = 0x5
+
+.field public static final ENUM_CERTIFIED_ACCOUNT_DISCOVERY:I = 0x4
+
+.field public static final ENUM_FEEDS_NOTIFY:I = 0x8
+
+.field public static final ENUM_KUOLIE_FEEDS_ADV:I = 0x3
+
+.field public static final ENUM_PC_QQTAB_ADV:I = 0x1
+
+.field public static final ENUM_QQ_GROUP_CPS_ADV:I = 0x6
+
+.field public static final ENUM_QQ_VIP_PERSONAL:I = 0x1
+
+.field public static final ENUM_QQ_WALLET_CPS_ADV:I = 0x9
+
+.field public static final ENUM_QZONE_GIFT:I = 0x2
+
+.field public static final ENUM_QZONE_PIC_LAYER_ADV:I = 0x2
+
+.field public static final ENUM_REWARD_ADV:I = 0x7
+
+.field public static final ENUM_XSJ_ADV_BANNER:I = 0xa
+
+.field public static final ENUM_XSJ_BANNER_GIFT:I = 0x4
+
+.field public static final ENUM_XSJ_BANNER_ROCKET:I = 0x5
+
+.field public static final ENUM_XSJ_BANNER_WALLET:I = 0x3
+
+.field public static final ENUM_XSJ_FUEL_TIPS:I = 0x9
+
+.field public static final ENUM_XSJ_MISSION:I = 0x8
+
+.field public static final ENUM_XSJ_POPUP_GIFT:I = 0x6
+
+.field public static final ENUM_XSJ_POPUP_ROCKET:I = 0x7
+
+.field public static final GET_COMM_FEEDS_ADV:I = 0x3
+
+.field public static final GET_COMM_GDT_ADV:I = 0x1
+
+.field public static final GET_QZONE_WEBAPP_ADV:I = 0x2
+
+.field public static final OpenWebPage:I = 0x1
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method

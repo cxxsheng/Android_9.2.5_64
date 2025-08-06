@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/ki2" android:paddingBottom="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/xk5" android:clickable="true" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/khs" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/title_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_below="@id/xk5">
+        <ImageView android:id="@id/eh4" android:clickable="true" android:layout_width="63.0dip" android:layout_height="63.0dip" android:src="@drawable/ki9" android:scaleType="centerCrop" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="63.0dip" android:layout_marginLeft="10.0dip">
+            <TextView android:textSize="20.0dip" android:textStyle="bold" android:textColor="@color/black" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="28.0dip" android:layout_marginTop="5.0dip" android:text="Word转PDF" android:singleLine="true" />
+            <TextView android:textSize="14.0dip" android:textColor="#a3000000" android:id="@id/bg6" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="本服务由腾讯文档提供" android:singleLine="true" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/bgg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="20.0dip" android:layout_below="@id/title_container">
+        <TextView android:textSize="14.0dip" android:textColor="#e1000000" android:gravity="center_vertical" android:id="@id/ume" android:layout_width="wrap_content" android:layout_height="28.0dip" android:text="聊天文件上云永不过期" android:drawablePadding="10.0dip" android:drawableStart="@drawable/kht" />
+        <TextView android:textSize="14.0dip" android:textColor="#e1000000" android:gravity="center_vertical" android:id="@id/umf" android:layout_width="wrap_content" android:layout_height="28.0dip" android:text="云端集中管理永不丢失" android:drawablePadding="10.0dip" android:drawableStart="@drawable/kht" />
+        <TextView android:textSize="14.0dip" android:textColor="#e1000000" android:gravity="center_vertical" android:id="@id/umg" android:layout_width="wrap_content" android:layout_height="28.0dip" android:text="多端同步漫游随时查看" android:drawablePadding="10.0dip" android:drawableStart="@drawable/kht" />
+    </LinearLayout>
+    <Button android:textSize="18.0dip" android:textColor="@color/al3" android:id="@id/aek" android:background="@drawable/khk" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginLeft="15.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="15.0dip" android:text="开始上传" android:layout_below="@id/bgg" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="12.0dip" android:textColor="#3d000000" android:gravity="center_horizontal" android:id="@id/adg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="将生成一份新文档，保存位置: 腾讯文档/来自QQ文件" android:layout_below="@id/aek" android:layout_alignLeft="@id/aek" android:layout_alignRight="@id/aek" />
+</RelativeLayout>

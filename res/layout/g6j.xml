@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:background="@drawable/kkz" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginTop="4.5dip" android:layout_marginBottom="8.0dip" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:id="@id/24k" android:paddingTop="4.0dip" android:paddingBottom="12.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="0.0dip" android:minWidth="117.0dip">
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/24m" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="140.0dip" android:text="@string/360" android:singleLine="true" android:includeFontPadding="false" />
+        <ImageView android:id="@id/24l" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="4.0dip" android:src="@drawable/qui_arrow_down" android:layout_marginStart="4.0dip" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/15c" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/15e" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/15d" android:background="@drawable/qui_common_bg_middle_light_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <RelativeLayout android:layout_gravity="end" android:id="@id/249" android:background="@drawable/oj5" android:visibility="invisible" android:layout_width="160.0dip" android:layout_height="fill_parent" />
+        <com.tencent.biz.qqcircle.comment.album.QFSTimelineView android:id="@id/248" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip">
+            <RelativeLayout android:id="@id/24_" android:visibility="invisible" android:layout_width="160.0dip" android:layout_height="fill_parent" android:layout_alignParentEnd="true" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/245" android:background="@drawable/n6m" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_alignParentEnd="true">
+                <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/246" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.0dip" />
+                <ImageView android:id="@id/247" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/n6o" android:layout_marginStart="8.0dip" android:layout_marginEnd="4.0dip" android:layout_toEndOf="@id/246" />
+            </RelativeLayout>
+        </com.tencent.biz.qqcircle.comment.album.QFSTimelineView>
+    </FrameLayout>
+</LinearLayout>

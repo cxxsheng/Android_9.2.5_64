@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="17.0dip" android:layout_marginEnd="17.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/7_v" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginBottom="5.0dip" android:layout_weight="1.0" android:layout_marginStart="3.0dip" android:layout_marginEnd="3.0dip" android:outlineSpotShadowColor="#40001e4a" android:outlineAmbientShadowColor="#40001e4a" app:by="@color/al3" app:bz="4.0dip" app:c0="4.0dip">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/7_x" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginStart="12.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/7a0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" android:layout_marginStart="48.0dip" android:layout_marginEnd="12.0dip" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="48.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/7_z" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+            <TextView android:textSize="10.0sp" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/7_w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="2小时降雨预报" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center|right" android:id="@id/7_y" android:layout_width="6.0dip" android:layout_height="10.0dip" android:src="@drawable/njg" android:scaleType="centerCrop" android:layout_marginEnd="12.0dip" />
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView android:id="@id/7d6" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginBottom="5.0dip" android:layout_weight="1.0" android:layout_marginStart="3.0dip" android:layout_marginEnd="3.0dip" android:outlineSpotShadowColor="#40001e4a" android:outlineAmbientShadowColor="#40001e4a" app:by="@color/al3" app:bz="4.0dip" app:c0="4.0dip">
+        <androidx.viewpager.widget.ViewPager android:id="@id/7d5" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <LinearLayout android:layout_gravity="bottom|center" android:orientation="horizontal" android:id="@id/7_c" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6.0dip" />
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

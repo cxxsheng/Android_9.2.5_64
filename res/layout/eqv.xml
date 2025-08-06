@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/why" android:layout="@layout/eq_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+    <ViewStub android:id="@id/x7n" android:layout="@layout/f_i" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+    <ViewStub android:id="@id/x7q" android:layout="@layout/f_k" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+    <ViewStub android:id="@id/wic" android:layout="@layout/eqg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ni" />
+    <ViewStub android:id="@id/wig" android:layout="@layout/eqh" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ni" />
+    <ViewStub android:id="@id/wim" android:layout="@layout/eqj" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+    <ViewStub android:id="@id/whu" android:layout="@layout/eq9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+    <ViewStub android:id="@id/wi1" android:layout="@layout/eqa" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+    <ViewStub android:id="@id/wii" android:layout="@layout/esu" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+    <ViewStub android:id="@id/wij" android:layout="@layout/esv" android:layout_width="fill_parent" android:layout_height="66.0dip" android:layout_marginTop="8.0dip" />
+    <ViewStub android:id="@id/wld" android:layout="@layout/esb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+    <ViewStub android:id="@id/wi9" android:layout="@layout/eqe" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+    <ViewStub android:id="@id/wfo" android:layout="@layout/ept" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/wl9" android:layout="@layout/eqf" android:layout_width="fill_parent" android:layout_height="46.0dip" android:layout_marginTop="12.0dip" />
+    <ViewStub android:id="@id/wfx" android:layout="@layout/epx" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="16.0dip" />
+    <ViewStub android:id="@id/wfu" android:layout="@layout/epv" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="8.0dip" />
+    <ViewStub android:id="@id/wg_" android:layout="@layout/epw" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/wfz" android:layout="@layout/epy" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</merge>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/guild_setting_common_bg_selector" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="51.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/wsk" android:layout_width="fill_parent" android:layout_height="51.0dip">
+        <CheckBox android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/wso" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="8.0dip" style="@style/av2" />
+        <ImageView android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/wsu" android:layout_width="16.0dip" android:layout_height="16.0dip" android:scaleType="centerCrop" android:layout_marginStart="16.0dip" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/guild_skin_content_text" android:layout_gravity="center_vertical" android:id="@id/wsx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LV.1" android:includeFontPadding="false" android:layout_marginStart="5.0dip" />
+        <View android:layout_gravity="center_vertical" android:id="@id/wt0" android:background="@drawable/guild_role_label_divider_bg" android:layout_width="0.30000007dip" android:layout_height="9.0dip" android:layout_marginStart="5.299988dip" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/guild_skin_content_text" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/wsz" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="超神超神超神超神超神神超神超神超神神超神超神超神神超神超神超神超神" android:singleLine="true" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="5.299988dip" android:layout_marginEnd="12.0dip" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="end" android:id="@id/wst" android:layout_width="wrap_content" android:layout_height="fill_parent">
+            <TextView android:textSize="14.0dip" android:textColor="@color/guild_skin_form_text_gray" android:id="@id/wss" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2000活跃值" android:maxLines="1" android:includeFontPadding="false" android:layout_marginEnd="12.0dip" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/guild_skin_form_text_gray" android:id="@id/wsy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1000000人" android:maxLines="1" android:includeFontPadding="false" android:layout_marginEnd="10.299988dip" />
+            <ImageView android:id="@id/wsn" android:background="@drawable/guild_icon_rightarrow_grey" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginEnd="14.0dip" />
+        </LinearLayout>
+        <ImageView android:id="@id/wsr" android:padding="15.0dip" android:visibility="gone" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/guild_member_delete" android:layout_marginEnd="1.0dip" />
+    </LinearLayout>
+</LinearLayout>

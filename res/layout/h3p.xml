@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_secondary" android:id="@id/z72" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoo="@id/z6w" app:aox="06p" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/z6w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="2.0dip" app:aof="@id/z72" app:aon="fic" app:ap5="@id/z72" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/z6x" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginTop="12.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/z72">
+        <ImageView android:id="@id/z6v" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginBottom="1.0dip" app:aoh="@id/z71" app:aoo="@id/z71" app:aox="06p" app:ap6="fic" app:ap_="@id/z71" />
+        <TextView android:textSize="20.0dip" android:textColor="#ffff5539" android:id="@id/z71" android:layout_width="wrap_content" android:layout_height="fill_parent" android:includeFontPadding="false" app:aoo="@id/z70" app:aow="0.0" app:ap5="@id/z6v" />
+        <TextView android:textSize="14.0dip" android:textColor="#ffff5539" android:gravity="bottom" android:id="@id/z70" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="%" android:includeFontPadding="false" app:aof="@id/z71" app:aon="fic" app:ap5="@id/z71" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View android:id="@id/z6z" android:background="@drawable/l0c" android:layout_width="fill_parent" android:layout_height="4.0dip" android:layout_marginTop="12.0dip" app:ap9="@id/z6x" />
+    <View android:id="@id/z6y" android:background="@drawable/l0b" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/z6z" app:ap6="@id/z6z" app:ap_="@id/z6z" />
+</androidx.constraintlayout.widget.ConstraintLayout>

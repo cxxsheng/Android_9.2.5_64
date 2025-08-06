@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.activity.aio.voicetextpanel.ui.VoiceTextPanel android:background="#00ffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/enc" android:background="#4c000000" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.mobileqq.activity.aio.voicetextpanel.ui.VoiceTextEditScrollerView android:id="@id/content" android:background="@drawable/qui_common_bg_nav_bottom_aio_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:id="@id/ad4" android:background="@drawable/qui_common_bg_nav_bottom_aio_bg" android:layout_width="fill_parent" android:layout_height="75.0dip" android:layout_alignParentBottom="true">
+            <com.tencent.biz.qui.quibutton.QUIButton android:textSize="18.0sp" android:id="@id/cancel" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="3.0dip" android:text="@string/j6l" android:layout_weight="1.0" app:a3u="4f5" />
+            <com.tencent.biz.qui.quibutton.QUIButton android:textSize="18.0sp" android:id="@id/imy" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="3.0dip" android:layout_marginRight="16.0dip" android:text="@string/vy4" android:layout_weight="1.0" android:layout_alignTop="@id/ad4" android:layout_alignParentRight="true" />
+        </LinearLayout>
+        <View android:id="@id/e_1" android:background="@drawable/qui_common_bg_nav_bottom_aio_bg" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="1.0dip" android:layout_marginBottom="75.0dip" android:layout_alignParentBottom="true" />
+        <RelativeLayout android:background="@drawable/qui_common_bg_nav_bottom_aio_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/e_1">
+            <RelativeLayout android:id="@id/d3z" android:background="@drawable/qui_common_bg_nav_bottom_aio_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_alignParentTop="true">
+                <ImageView android:id="@id/at7" android:layout_width="30.0dip" android:layout_height="20.0dip" android:src="@drawable/hzl" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/m7x" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="16.0dip" android:layout_below="@id/d3z">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/elq" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_16" android:clickable="true" android:layout_width="wrap_content" android:layout_height="29.0dip" android:layout_centerInParent="true">
+                    <CheckBox android:id="@id/axa" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="5.0dip" android:checked="true" android:button="@drawable/skin_aio_voice_text_checkbox" /> /> <com.tencent.mobileqq.activity.aio.voicetextpanel.ui.VoiceTextPttPlayView android:id="@id/m93" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+                </LinearLayout>
+                <TextView android:textSize="14.0sp" android:textColor="@color/skin_hint_input_theme_version2" android:gravity="center" android:id="@id/dtq" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/i1u" />
+            </RelativeLayout>
+            <EditText android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="top" android:id="@id/bri" android:background="@null" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="10.0dip" android:text="" android:layout_below="@id/m7x" android:inputType="text" android:imeOptions="actionSend" />
+        </RelativeLayout>
+    </com.tencent.mobileqq.activity.aio.voicetextpanel.ui.VoiceTextEditScrollerView>
+</com.tencent.mobileqq.activity.aio.voicetextpanel.ui.VoiceTextPanel>

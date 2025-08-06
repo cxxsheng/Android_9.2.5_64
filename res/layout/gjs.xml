@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/2kp" android:layout_width="fill_parent" android:layout_height="44.0dip" app:a4_="@string/4br" app:a4a="jfo" app:aqe="xoa" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/23g" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.tencent.biz.qqcircle.widgets.QCirclePanelLoadingView android:layout_gravity="center" android:id="@id/243" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <FrameLayout android:layout_gravity="center" android:id="@id/242" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+</LinearLayout>

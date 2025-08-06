@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="74.0dip" android:layout_height="50.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:ap0="fic" app:ap1="fic" app:ap_="fic">
+        <ImageView android:layout_gravity="center" android:id="@id/286" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="5.0dip" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center" android:id="@id/28a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="创作灵感" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

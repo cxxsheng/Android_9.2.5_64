@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:background="@drawable/jpt" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="7.5dip" android:layout_centerVertical="true" android:elevation="15.0dip" android:outlineSpotShadowColor="#06000000">
+        <ListView android:id="@id/4tl" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:listSelector="@null" android:divider="@null" android:dividerHeight="0.0dip" />
+    </RelativeLayout>
+</RelativeLayout>

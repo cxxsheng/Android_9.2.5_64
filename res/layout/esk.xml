@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.feed.feedsquare.widget.GuildFeedSquareFeedItemView android:orientation="vertical" android:id="@id/v9o" android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:paddingRight="16.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ViewStub android:id="@id/wfp" android:layout="@layout/epu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8.0dip" />
+        <ViewStub android:id="@id/wh6" android:layout="@layout/epn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8.0dip" />
+        <LinearLayout android:orientation="vertical" android:id="@id/whk" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip">
+            <LinearLayout android:orientation="vertical" android:id="@id/we_" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ViewStub android:id="@id/whp" android:layout="@layout/eq7" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <ViewStub android:id="@id/wh_" android:layout="@layout/epo" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <ViewStub android:id="@id/wh9" android:layout="@layout/eq6" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <ViewStub android:id="@id/wh5" android:layout="@layout/eq5" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <com.tencent.mobileqq.guild.feed.gallery.widget.GuildFeedSquareFolderScrollView android:id="@id/wh4" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@id/wh3" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/eqv" />
+                    </LinearLayout>
+                </com.tencent.mobileqq.guild.feed.gallery.widget.GuildFeedSquareFolderScrollView>
+            </LinearLayout>
+            <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/env" />
+        </LinearLayout>
+    </LinearLayout>
+    <ViewStub android:id="@id/wih" android:layout="@layout/eqi" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/wh1" android:layout="@layout/eq3" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</com.tencent.mobileqq.guild.feed.feedsquare.widget.GuildFeedSquareFeedItemView>

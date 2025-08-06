@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="66.0dip" android:layout_height="28.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/yn1" android:layout_width="36.0dip" android:layout_height="28.0dip">
+        <ImageView android:id="@id/35u" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/nns" />
+        <ImageView android:id="@id/35x" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/nnt" />
+        <ImageView android:layout_gravity="center" android:id="@id/35v" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="19.0dip" android:src="@drawable/nnu" />
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center" android:id="@id/35t" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:layout_gravity="center" android:id="@id/35w" android:visibility="gone" android:layout_width="10.0dip" android:layout_height="10.0dip" android:src="@drawable/l4c" android:scaleType="centerCrop" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/3x3" android:layout_width="36.0dip" android:layout_height="28.0dip" android:layout_marginStart="-6.0dip">
+        <ImageView android:id="@id/360" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/nnw" android:scaleType="centerCrop" />
+        <ImageView android:id="@id/363" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/nnx" />
+        <ImageView android:layout_gravity="center" android:id="@id/361" android:visibility="gone" android:layout_width="10.0dip" android:layout_height="10.0dip" android:src="@drawable/nnu" android:scaleType="centerCrop" />
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center" android:id="@id/35z" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/362" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/nnv" android:scaleType="centerCrop" />
+    </FrameLayout>
+</LinearLayout>

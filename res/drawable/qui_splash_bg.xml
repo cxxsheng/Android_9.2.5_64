@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bitmap android:src="@drawable/skin_splash_function_qq_logo" android:tint="@color/qui_common_icon_tertiary" android:alpha="0.1"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/wy" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:paddingLeft="@dimen/b7r" android:paddingTop="18.0dip" android:paddingRight="@dimen/b7r" android:paddingBottom="150.0dip" android:scrollbars="none" android:fadingEdge="none" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/ccg" />
+            <com.tencent.mobileqq.filemanager.widget.SearchFileFlowLayout android:id="@id/yid" android:paddingLeft="@dimen/b7r" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/cxq" />
+            <RelativeLayout android:background="@drawable/kcg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="17.0sp" android:textColor="@color/tr" android:textColorHint="@color/wb" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/z7y" android:background="@null" android:paddingLeft="@dimen/b7q" android:paddingRight="@dimen/b7q" android:layout_width="fill_parent" android:layout_height="@dimen/cxp" android:hint="@string/5sm" android:singleLine="true" />
+                <View android:id="@id/j0s" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_below="@id/z7y" />
+                <androidx.core.widget.NestedScrollView android:paddingLeft="@dimen/b7q" android:paddingTop="18.0dip" android:paddingRight="@dimen/b7q" android:paddingBottom="18.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="163.0dip" android:layout_below="@id/j0s">
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/xco" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                </androidx.core.widget.NestedScrollView>
+            </RelativeLayout>
+            <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="60.0dip" layout="@layout/fw1" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

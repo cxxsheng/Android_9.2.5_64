@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Button android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="start|center" android:id="@id/u73" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_4" android:layout_width="wrap_content" android:layout_height="35.0dip" android:maxWidth="200.0dip" android:lines="1" android:includeFontPadding="false" android:paddingStart="28.0dip" android:paddingEnd="44.0dip" />
+    <ImageView android:id="@id/u74" android:background="@drawable/qui_video_collection" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginStart="8.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/u75" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_arrow_right" android:layout_marginEnd="4.0dip" android:layout_alignEnd="@id/u73" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

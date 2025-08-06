@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/root_layout" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/0gc" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.tencent.biz.qqcircle.widgets.QCirclePanelLoadingView android:layout_gravity="center" android:id="@id/vn9" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.tencent.mobileqq.tvideo.view.QFSTVideoPageTurnContainer android:id="@id/vn_" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+        <com.tencent.mobileqq.tvideo.view.TVideoErrorStatusView android:id="@id/vn4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ViewStub android:layout_gravity="bottom|center" android:id="@id/1uo" android:layout="@layout/geg" android:layout_width="fill_parent" android:layout_height="200.0dip" android:layout_marginBottom="56.0dip" android:layout_alignParentBottom="true" />
+        <ViewStub android:id="@id/1vn" android:layout="@layout/gea" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ViewStub android:id="@id/1vo" android:layout="@layout/geb" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ViewStub android:id="@id/1tf" android:layout="@layout/gds" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ViewStub android:id="@id/1vm" android:layout="@layout/ge_" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ViewStub android:id="@id/1vl" android:layout="@layout/ge9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="54.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.widget.ThemeImageView android:id="@id/dvo" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/kj" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/tcl" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.5" />
+    <FrameLayout android:id="@id/ykz" android:background="@drawable/k68" android:layout_width="40.0dip" android:layout_height="40.0dip" android:contentDescription="@string/2sv" app:aoh="fic" app:aon="fic" app:ap_="fic">
+        <ImageView android:layout_gravity="center" android:id="@id/xqt" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_heart_selector" android:importantForAccessibility="no" />
+    </FrameLayout>
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxEms="8" android:singleLine="true" android:layout_marginStart="12.0dip" app:aod="true" app:aoi="@id/tcl" app:aoo="@id/yl5" app:aow="0.0" app:aox="06p" app:ap5="@id/dvo" app:ap_="fic" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/yl5" android:background="@drawable/qui_common_bg_bottom_standard_bg_corner_4" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="6.0dip" android:paddingEnd="6.0dip" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" app:aoi="@id/tcl" app:aoo="@id/ykz" app:ap5="@id/tv_name" app:ap_="fic">
+        <ImageView android:id="@id/ybu" android:visibility="gone" android:layout_width="10.0dip" android:layout_height="10.0dip" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/6h2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:maxLength="8" android:layout_marginStart="2.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/yij" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginStart="12.0dip" app:aoo="@id/ykz" app:ap5="@id/dvo" app:ap_="@id/tcl">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/kbp" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center" android:id="@id/k6s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/dvu" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginStart="4.0dip" android:layout_marginEnd="4.0dip" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

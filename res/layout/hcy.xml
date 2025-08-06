@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/3ah" android:layout_width="@dimen/d8v" android:layout_height="@dimen/d8t" android:paddingEnd="@dimen/d8u"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/3ag" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:id="@id/3ad" android:background="@drawable/qui_cardlist_item_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:id="@id/3af" android:layout_width="@dimen/d8o" android:layout_height="@dimen/d8m" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</RelativeLayout>

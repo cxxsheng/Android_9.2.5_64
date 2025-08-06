@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/guild_me_modify_nickname_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/unq" android:layout_width="fill_parent" android:layout_height="530.0dip">
+        <ImageView android:background="@drawable/guild_drag_popup_top_gray_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/guild_guide_dialog_pager_item_title_color" android:id="@id/bkg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="37.0dip" android:text="@string/0w4" android:layout_centerHorizontal="true" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/tys" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="65.0dip" android:layout_marginBottom="15.0dip" android:layout_above="@id/zii" />
+        <FrameLayout android:id="@id/zii" android:background="@drawable/guild_button_border_bg" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="15.0dip" android:layout_above="@id/w83" android:layout_marginHorizontal="16.0dip">
+            <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/guild_skin_content_text" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1ih" />
+        </FrameLayout>
+        <View android:id="@id/w83" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</FrameLayout>

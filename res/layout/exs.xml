@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <TextView android:textColor="@color/guild_skin_999999_5d6064" android:id="@id/wsj" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/1i0" android:layout_marginStart="18.0dip" android:layout_marginEnd="9.299988dip" />
+    </LinearLayout>
+</LinearLayout>

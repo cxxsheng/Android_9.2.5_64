@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/7br" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center" android:id="@id/7bt" android:layout_width="295.0dip" android:layout_height="193.0dip">
+        <FrameLayout android:layout_gravity="bottom" android:orientation="vertical" android:background="@drawable/l1i" android:layout_width="fill_parent" android:layout_height="110.0dip" android:layout_marginBottom="56.0dip">
+            <ImageView android:id="@id/7bs" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/black" android:layout_gravity="center_horizontal" android:id="@id/7bz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="34.0dip" android:text="QQ天气" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/black" android:layout_gravity="center_horizontal" android:id="@id/7by" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="65.0dip" android:text="点我关注，每日天气早知道" />
+        </FrameLayout>
+        <LinearLayout android:layout_gravity="bottom" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="56.0dip">
+            <TextView android:textSize="17.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/7bw" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="下次再说" android:layout_weight="1.0" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/7bx" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="关注并退出" android:layout_weight="1.0" />
+        </LinearLayout>
+        <View android:layout_gravity="bottom" android:background="@color/bs" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginBottom="56.0dip" />
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/7bv" android:background="#ff00b7ff" android:layout_width="54.0dip" android:layout_height="54.0dip">
+            <ImageView android:id="@id/7bu" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </FrameLayout>
+</FrameLayout>

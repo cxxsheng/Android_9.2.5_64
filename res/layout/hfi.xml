@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/04i" android:paddingBottom="16.0dip" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" app:aod="true" app:aon="fic" app:ap6="fic" app:ap_="fic" app:apf="290.0dip" app:apg="0.78">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/lcp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.google.android.material.imageview.ShapeableImageView android:id="@id/04h" android:background="@android:color/white" android:layout_width="27.0dip" android:layout_height="27.0dip" android:layout_marginLeft="5.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="5.0dip" android:scaleType="fitCenter" android:layout_marginHorizontal="5.0dip" android:layout_marginVertical="5.0dip" app:b7k="@style/9q" />
+            <com.tencent.mobileqq.qwallet.home.tips.MarqueeTextView android:textSize="14.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/04j" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" />
+            <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:id="@id/04g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLength="4" android:layout_marginStart="5.0dip" android:layout_marginEnd="5.0dip" />
+            <ImageView android:layout_width="4.0dip" android:layout_height="7.0dip" android:src="@drawable/nv2" android:layout_marginEnd="12.0dip" />
+        </LinearLayout>
+    </FrameLayout>
+</merge>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.image.URLImageView android:id="@id/dq1" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ap0="fic" app:ap_="fic" />
+    <View android:id="@id/y3n" android:background="@drawable/lrf" android:visibility="gone" android:layout_width="8.0dip" android:layout_height="8.0dip" app:ap4="@id/dq1" app:ap_="@id/dq1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

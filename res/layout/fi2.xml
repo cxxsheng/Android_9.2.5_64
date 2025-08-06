@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="bottom" android:orientation="vertical" android:id="@id/th9" android:background="@drawable/m14" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <com.tencent.mm.ui.base.CustomScrollView android:id="@id/udu" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/thc" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <ImageView android:id="@id/un9" android:visibility="gone" style="@style/a0e" />
+                <ViewStub android:id="@id/thf" android:layout="@layout/fi7" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <androidx.recyclerview.widget.RecyclerView android:gravity="center" android:id="@id/th_" android:paddingLeft="@dimen/bgg" android:paddingRight="@dimen/bgg" android:paddingBottom="@dimen/bj_" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="always" />
+                <ImageView android:id="@id/z9b" android:visibility="gone" android:layout_marginLeft="@dimen/bha" style="@style/a0e" />
+                <androidx.recyclerview.widget.RecyclerView android:gravity="center" android:id="@id/thb" android:paddingLeft="@dimen/bgg" android:paddingTop="2.0dip" android:paddingRight="@dimen/bgg" android:paddingBottom="@dimen/bi_" android:visibility="gone" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="always" />
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/th7" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/th6" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </com.tencent.mm.ui.base.CustomScrollView>
+        <View android:layout_gravity="bottom" android:id="@id/vyx" android:background="@drawable/jt4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/bj_" />
+    </FrameLayout>
+    <ImageView android:id="@id/z9d" android:visibility="gone" style="@style/a0e" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/th3" android:background="@drawable/jt4" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:id="@id/ts6" android:background="@color/agp" android:layout_width="fill_parent" android:layout_height="@dimen/bj_" />
+        <TextView android:textSize="@dimen/c4h" android:textColor="@color/ar6" android:gravity="center" android:id="@id/ts7" android:background="@drawable/m2d" android:layout_width="fill_parent" android:layout_height="@dimen/biy" android:text="@string/xd" />
+        <TextView android:textSize="@dimen/c4b" android:textColor="@color/aua" android:gravity="center" android:id="@id/ts8" android:background="@drawable/k12" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/biy" android:text="@string/xd" />
+    </LinearLayout>
+</LinearLayout>

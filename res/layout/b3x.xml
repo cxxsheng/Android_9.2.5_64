@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/icon" android:visibility="gone" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginTop="6.0dip" android:layout_marginBottom="6.0dip" android:src="@drawable/e5c" android:layout_marginStart="12.0dip" android:layout_marginEnd="-3.0dip" />
+    <TextView android:textSize="18.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/title" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="24.0dip" android:maxLines="1" android:layout_centerVertical="true" android:layout_marginStart="@dimen/b10" />
+    <ImageView android:id="@id/yw" android:layout_marginTop="0.0dip" style="@style/jp" />
+    <LinearLayout android:id="@id/b03" android:layout_toStartOf="@id/yw" android:layout_toEndOf="@id/title" style="@style/jv" />
+    <LinearLayout android:id="@id/u6_" android:visibility="gone" android:layout_toStartOf="@id/yw" android:layout_toEndOf="@id/title" style="@style/ain" />
+    <LinearLayout android:id="@id/jfi" android:paddingBottom="0.0dip" android:visibility="gone" android:layout_marginTop="0.0dip" android:layout_marginRight="10.0dip" android:layout_toLeftOf="@id/yw" style="@style/ain">
+        <View style="@style/k4" />
+        <TextView android:gravity="center" android:id="@id/info" style="@style/jx" />
+    </LinearLayout>
+    <ImageView android:id="@id/i4q" android:background="@drawable/skin_tips_dot" android:visibility="gone" android:layout_width="8.0dip" android:layout_height="8.0dip" android:layout_centerVertical="true" android:layout_marginEnd="5.0dip" android:layout_toStartOf="@id/yw" />
+</RelativeLayout>

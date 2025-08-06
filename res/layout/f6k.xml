@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/453" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:background="@drawable/guild_audio_dialog_title_bg" android:layout_width="fill_parent" android:layout_height="@dimen/c8f" />
+            <LinearLayout android:orientation="vertical" android:background="@drawable/guild_skin_robot_white_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8f">
+                <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/ydl" android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/bqo" android:contentDescription="@string/1eh" android:layout_marginStart="@dimen/c8f" app:ap0="fic" app:ap_="fic" />
+                    <TextView android:textSize="@dimen/aym" android:textColor="@color/guild_skin_preview_nickname_text" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/6jz" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:paddingStart="16.0dip" app:aoh="@id/ydl" app:ap1="@id/ydl" app:ap4="fic" app:ap_="@id/ydl" />
+                    <TextView android:textSize="@dimen/ays" android:textColor="@color/guild_skin_color_222222_e8e9ea" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/6jy" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:maxLines="2" android:layout_marginStart="@dimen/c8f" app:ap9="@id/ydl" />
+                    <TextView android:textSize="@dimen/aym" android:textColor="@color/guild_skin_preview_nickname_text" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/6k0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/1ej" android:singleLine="true" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/c8f" app:ap9="@id/6jy" />
+                    <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n4" app:ap9="@id/6k0" layout="@layout/f7i" />
+                    <View android:id="@id/6yl" android:background="@drawable/guild_robot_list_gray_tip_bg" android:layout_width="fill_parent" android:layout_height="@dimen/ms" app:ap9="@id/x3g" />
+                    <View android:id="@id/6yk" android:background="@drawable/guild_robot_list_bottom_line_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="@dimen/n4" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/c8f" app:ap9="@id/6yl" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/49k" android:layout_width="fill_parent" android:layout_height="264.0dip" android:overScrollMode="never" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/c8f" app:ap9="@id/6yk" />
+                    <View android:id="@id/6yj" android:background="@drawable/guild_robot_list_bottom_line_bg" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/c8f" app:ap9="@id/49k" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <LinearLayout android:orientation="horizontal" android:paddingBottom="@dimen/mw" android:layout_width="fill_parent" android:layout_height="75.0dip" android:layout_marginTop="@dimen/c8f" android:layout_marginBottom="34.0dip" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/c8f">
+                    <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/ayp" android:textColor="@color/guild_feed_text_black" android:id="@id/tn5" android:background="@drawable/guild_robot_authorize_allow_btn_bg" android:layout_width="0.0dip" android:layout_height="45.0dip" android:layout_marginTop="@dimen/mw" android:layout_marginRight="3.5dip" android:text="@string/1ct" android:layout_weight="1.0" android:layout_marginEnd="3.5dip" android:stateListAnimator="@null" app:ap0="fic" app:ap3="@id/tn4" style="@style/a68" />
+                    <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/ayp" android:textColor="@android:color/white" android:id="@id/tn4" android:background="@drawable/guild_dialog_submit_button_background" android:layout_width="0.0dip" android:layout_height="45.0dip" android:layout_marginLeft="3.5dip" android:layout_marginTop="@dimen/mw" android:text="@string/1ei" android:layout_weight="1.0" android:layout_marginStart="3.5dip" android:stateListAnimator="@null" app:ap1="@id/tn5" app:ap4="fic" style="@style/a66" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+    </ScrollView>
+</FrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.ShadowFrameLayout android:paddingLeft="@dimen/nd" android:paddingRight="@dimen/nd" android:paddingBottom="@dimen/nd" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/mw" android:layout_marginRight="@dimen/mw" android:layout_marginHorizontal="@dimen/mw" android:paddingHorizontal="@dimen/nd" app:dw="@dimen/nh" app:qd="@color/bl6" app:qf="@dimen/n1" app:qg="@dimen/n1" app:qh="@dimen/ni"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.RadiusConstraintLayout android:background="@drawable/guild_discovery_loading_corner_bg" android:paddingBottom="@dimen/mu" android:layout_width="fill_parent" android:layout_height="170.0dip" app:fk="@dimen/nh">
+        <View android:id="@id/xag" android:background="@drawable/guild_discovery_loading_rectangle_bg_corner_4" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginTop="12.0dip" android:layout_marginStart="12.0dip" app:ap0="fic" app:ap_="fic" />
+        <View android:background="@drawable/guild_discovery_loading_rectangle_bg_corner_2" android:layout_width="112.0dip" android:layout_height="14.0dip" android:layout_marginTop="16.0dip" android:layout_marginStart="40.0dip" app:ap0="fic" app:ap_="fic" />
+    </com.tencent.mobileqq.guild.widget.RadiusConstraintLayout>
+</com.tencent.mobileqq.guild.widget.ShadowFrameLayout>

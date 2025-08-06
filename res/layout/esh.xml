@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/5r_" android:layout="@layout/et1" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:layout_gravity="center_horizontal" android:id="@id/wlr" android:layout="@layout/esp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8f" />
+    <FrameLayout android:id="@id/wlk" android:background="@drawable/guild_feed_square_game_distribute_ads_bg" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="57.0dip" android:layout_marginTop="@dimen/c8f" android:paddingHorizontal="@dimen/c8f" />
+</LinearLayout>

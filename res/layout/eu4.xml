@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root" android:background="@drawable/guild_media_channel_user_small_item_bg1" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="202.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/47c" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <View android:id="@id/vqh" android:background="#ff40404c" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:id="@id/y4a" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginRight="12.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <ImageView android:id="@id/y48" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:scaleType="fitXY" />
+        <com.tencent.mobileqq.guild.media.widget.GuildMediaNetStatusView android:id="@id/zuc" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:scaleType="fitXY" android:layout_marginStart="10.0dip" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/wo8" android:clipChildren="false" android:clipToPadding="false" android:layout_width="70.0dip" android:layout_height="70.0dip" android:layout_marginTop="26.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic" app:apb="06p">
+        <com.tencent.mobileqq.guild.media.widget.GuildWavAvatarImageView android:layout_gravity="center" android:id="@id/w64" android:layout_width="fill_parent" android:layout_height="fill_parent" app:9n="70.0dip" app:9u="70.0dip" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/y2j" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ms" android:layout_marginTop="9.0dip" android:layout_marginRight="@dimen/ms" android:layout_marginHorizontal="@dimen/ms" app:aon="fic" app:ap6="fic" app:ap9="@id/wo8">
+        <TextView android:textSize="16.0dip" android:textColor="@color/bme" android:id="@id/y2k" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="150.0dip" android:singleLine="true" android:includeFontPadding="false" />
+        <ImageView android:id="@id/xa8" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="2.0dip" />
+        <TextView android:textSize="@dimen/nj" android:textColor="@color/al3" android:gravity="center" android:id="@id/w3u" android:background="@drawable/guild_admin_role_icon_bg" android:paddingLeft="4.0dip" android:paddingTop="2.0dip" android:paddingRight="4.0dip" android:paddingBottom="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="@string/1gw" android:maxLines="1" android:includeFontPadding="false" android:paddingHorizontal="4.0dip" android:paddingVertical="2.0dip" />
+        <com.tencent.mobileqq.guild.media.widget.GuildMediaVoiceMicView android:id="@id/w65" android:visibility="visible" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/w66" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/guild_item_icon_mute_new_dark" android:contentDescription="@null" android:layout_marginEnd="4.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:id="@id/6xg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n1" app:aon="fic" app:ap6="fic" app:ap9="@id/y2j">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/y2_" android:layout_width="wrap_content" android:layout_height="18.0dip" android:layout_marginLeft="@dimen/n1">
+            <ImageView android:id="@id/y29" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:scaleType="fitXY" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/bmd" android:ellipsize="end" android:id="@id/y2a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:maxEms="10" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/xyx" android:background="@drawable/guild_game_member_rv_item_bottom_bar_shape" android:layout_width="fill_parent" android:layout_height="38.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/y1t" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/y49" android:visibility="gone" android:layout_width="21.0dip" android:layout_height="21.0dip" android:scaleType="fitXY" android:layout_marginEnd="1.2999878dip" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/y4_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:maxEms="5" android:includeFontPadding="false" android:layout_marginStart="1.2999878dip" />
+        </LinearLayout>
+        <View android:id="@id/xyw" android:background="@color/al3" android:layout_width="0.5dip" android:layout_height="8.0dip" />
+        <RelativeLayout android:id="@id/y1h" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/y1g" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <ImageView android:id="@id/y1e" android:layout_width="20.0dip" android:layout_height="20.0dip" android:scaleType="fitXY" android:layout_marginEnd="2.0dip" />
+                <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/y1f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:maxEms="9" android:includeFontPadding="false" android:layout_marginStart="2.0dip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/y1i" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </RelativeLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/47b" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" android:translationZ="2.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <FrameLayout android:id="@id/wx9" android:clipChildren="false" android:clipToPadding="false" android:layout_width="70.0dip" android:layout_height="70.0dip" app:aoh="@id/wo8" app:aon="@id/wo8" app:ap6="@id/wo8" app:ap_="@id/wo8" />
+    <ImageView android:id="@id/wx8" android:layout_width="@dimen/c94" android:layout_height="@dimen/c94" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

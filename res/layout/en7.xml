@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/agk" android:layout_width="fill_parent" android:layout_height="42.0dip" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip">
+        <FrameLayout android:id="@id/52m" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/52d" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="预约版本更新" />
+        </FrameLayout>
+        <View android:id="@id/tpl" android:visibility="gone" android:layout_width="4.0dip" android:layout_height="fill_parent" />
+        <FrameLayout android:id="@id/upa" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/vqq" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="12.0dip" android:layout_marginLeft="32.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="32.0dip">
+        <TextView android:textSize="9.0sp" android:textColor="#59ffffff" android:ellipsize="end" android:id="@id/05l" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="深圳市腾讯计算机系统有限公司" android:singleLine="true" android:lineHeight="12.0dip" />
+        <ImageView android:id="@id/wsd" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/guild_distribute_jump_icon" android:scaleType="centerCrop" />
+        <TextView android:textSize="9.0sp" android:textColor="#59ffffff" android:id="@id/6zq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="01.01.222" android:lineHeight="12.0dip" />
+        <View android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="9.0sp" android:textColor="#59ffffff" android:id="@id/xu4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="产品介绍" android:lineHeight="12.0dip" />
+        <TextView android:textSize="9.0sp" android:textColor="#59ffffff" android:id="@id/0l5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="隐私" android:lineHeight="12.0dip" />
+        <TextView android:textSize="9.0sp" android:textColor="#59ffffff" android:id="@id/t5c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="权限" android:lineHeight="12.0dip" />
+    </LinearLayout>
+</LinearLayout>

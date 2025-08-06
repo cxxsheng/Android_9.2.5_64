@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/2ux" android:layout_width="375.0dip" android:layout_height="812.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/2um" android:layout_width="86.0dip" android:layout_height="86.0dip" android:layout_marginTop="143.0dip" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/2uy" android:background="@drawable/o2m" android:padding="2.5dip" android:layout_width="55.0dip" android:layout_height="55.0dip" android:layout_marginTop="159.0dip" android:layout_centerHorizontal="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/2uq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="222.0dip" android:layout_centerHorizontal="true">
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="56.0dip" android:layout_height="35.0dip" android:layout_marginEnd="4.0dip" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#fffff3c9" android:layout_gravity="center_vertical" android:id="@id/2up" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="恭喜你，在福袋雨活动中" android:includeFontPadding="false" />
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="56.0dip" android:layout_height="35.0dip" android:layout_marginStart="4.0dip" />
+    </LinearLayout>
+    <TextView android:textSize="24.0sp" android:textColor="#fffff3c9" android:id="@id/6q_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:includeFontPadding="false" android:layout_below="@id/2uq" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/xq0" android:layout_width="290.0dip" android:layout_height="290.0dip" android:layout_marginTop="260.0dip" android:layout_centerHorizontal="true" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="525.0dip" android:layout_centerHorizontal="true">
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="14.0dip" android:layout_height="10.0dip" android:layout_marginEnd="4.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="#fffff3c9" android:id="@id/6ps" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="14.0dip" android:layout_height="10.0dip" android:layout_marginStart="4.0dip" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/2uh" android:layout_width="210.0dip" android:layout_height="58.0dip" android:layout_marginTop="72.0dip" android:layout_below="@id/xq0" android:layout_centerHorizontal="true">
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/2ui" android:visibility="visible" android:layout_width="58.0dip" android:layout_height="58.0dip" android:scaleType="fitXY" android:layout_centerVertical="true" />
+        <TextView android:textSize="16.0sp" android:textColor="#ffffebbd" android:ellipsize="end" android:id="@id/2uj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/56z" android:maxLines="2" android:layout_centerVertical="true" android:lineSpacingExtra="5.0dip" android:layout_marginStart="8.0dip" android:layout_toEndOf="@id/2ui" />
+    </RelativeLayout>
+    <ImageView android:id="@id/2ul" android:layout_width="170.0dip" android:layout_height="67.0dip" android:layout_marginTop="32.0dip" android:layout_below="@id/2uh" android:layout_centerHorizontal="true" />
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="e9">15.0dip</dimen>
+    <dimen name="ea">75.0dip</dimen>
+    <dimen name="eb">5.0dip</dimen>
+    <dimen name="ei">5.0dip</dimen>
+    <dimen name="ep">20.0dip</dimen>
+</resources>

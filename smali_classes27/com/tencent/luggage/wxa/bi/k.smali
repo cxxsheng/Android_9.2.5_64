@@ -1,0 +1,436 @@
+.class public final Lcom/tencent/luggage/wxa/bi/k;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/luggage/wxa/bg/h;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/tencent/luggage/wxa/bi/k$d;
+    }
+.end annotation
+
+
+# instance fields
+.field public final a:Lcom/tencent/luggage/wxa/i8/e;
+
+.field public b:Lcom/tencent/luggage/wxa/bi/k$d;
+
+
+# direct methods
+.method public constructor <init>(Lcom/tencent/luggage/wxa/i8/e;)V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    .line 5
+    .line 6
+    new-instance v0, Lcom/tencent/luggage/wxa/bi/k$d;
+
+    .line 7
+    .line 8
+    const/4 v1, 0x0
+
+    .line 9
+    invoke-direct {v0, p0, v1}, Lcom/tencent/luggage/wxa/bi/k$d;-><init>(Lcom/tencent/luggage/wxa/bi/k;Lcom/tencent/luggage/wxa/bi/k$a;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iput-object v0, p0, Lcom/tencent/luggage/wxa/bi/k;->b:Lcom/tencent/luggage/wxa/bi/k$d;
+
+    .line 13
+    .line 14
+    new-instance v0, Lcom/tencent/luggage/wxa/bi/k$a;
+
+    .line 15
+    .line 16
+    invoke-direct {v0, p0}, Lcom/tencent/luggage/wxa/bi/k$a;-><init>(Lcom/tencent/luggage/wxa/bi/k;)V
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-virtual {p1, v0}, Lcom/tencent/luggage/wxa/i8/e;->a(Lcom/tencent/luggage/wxa/i8/b;)V
+
+    .line 20
+    .line 21
+    .line 22
+    new-instance v0, Lcom/tencent/luggage/wxa/bi/k$b;
+
+    .line 23
+    .line 24
+    invoke-direct {v0, p0}, Lcom/tencent/luggage/wxa/bi/k$b;-><init>(Lcom/tencent/luggage/wxa/bi/k;)V
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {p1, v0}, Lcom/tencent/luggage/wxa/i8/e;->setOnPlayListener(Lcom/tencent/luggage/wxa/a8/x;)V
+
+    .line 28
+    .line 29
+    .line 30
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/tencent/luggage/wxa/bi/k;)Lcom/tencent/luggage/wxa/bi/k$d;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/tencent/luggage/wxa/bi/k;->b:Lcom/tencent/luggage/wxa/bi/k$d;
+
+    return-object p0
+.end method
+
+.method public static synthetic b(Lcom/tencent/luggage/wxa/bi/k;)Lcom/tencent/luggage/wxa/i8/e;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public a()F
+    .locals 1
+
+    .line 9
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    invoke-virtual {v0}, Lcom/tencent/luggage/wxa/i8/e;->q()F
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public a(Lcom/tencent/luggage/wxa/i8/e$m0;)V
+    .locals 1
+
+    .line 10
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    invoke-virtual {v0, p1}, Lcom/tencent/luggage/wxa/i8/e;->a(Lcom/tencent/luggage/wxa/i8/e$m0;)V
+
+    return-void
+.end method
+
+.method public a(Lcom/tencent/luggage/wxa/lj/v;Lcom/tencent/luggage/wxa/bg/h$a;)V
+    .locals 4
+
+    .line 2
+    invoke-virtual {p1}, Lcom/tencent/luggage/wxa/yd/e;->getJsRuntime()Lcom/tencent/luggage/wxa/fi/j;
+
+    move-result-object p1
+
+    const-string/jumbo v0, "MicroMsg.AppBrand.XWebVideoOriginVideoContainer"
+
+    if-nez p1, :cond_0
+
+    const-string/jumbo p1, "getVideoPositionAsync, null == jsRuntime"
+
+    .line 3
+    invoke-static {v0, p1}, Lcom/tencent/luggage/wxa/un/w;->f(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 4
+    iget-object p1, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    invoke-virtual {p1}, Lcom/tencent/luggage/wxa/i8/e;->getVideoPositionX()I
+
+    move-result p1
+
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    invoke-virtual {v0}, Lcom/tencent/luggage/wxa/i8/e;->getVideoPositionY()I
+
+    move-result v0
+
+    invoke-interface {p2, p1, v0}, Lcom/tencent/luggage/wxa/bg/h$a;->a(II)V
+
+    return-void
+
+    .line 5
+    :cond_0
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string/jumbo v2, "document.querySelector(\'embed[embed-id=\""
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v2, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    invoke-virtual {v2}, Lcom/tencent/luggage/wxa/k8/a;->getId()I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string/jumbo v2, "\"]\').getBoundingClientRect().toJSON()"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 6
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string/jumbo v3, "getVideoPositionAsync, jsScript: "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v0, v2}, Lcom/tencent/luggage/wxa/un/w;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 7
+    new-instance v0, Lcom/tencent/luggage/wxa/bi/k$c;
+
+    invoke-direct {v0, p0, p2}, Lcom/tencent/luggage/wxa/bi/k$c;-><init>(Lcom/tencent/luggage/wxa/bi/k;Lcom/tencent/luggage/wxa/bg/h$a;)V
+
+    invoke-interface {p1, v1, v0}, Lcom/tencent/luggage/wxa/fi/p;->evaluateJavascript(Ljava/lang/String;Landroid/webkit/ValueCallback;)V
+
+    return-void
+.end method
+
+.method public a(Landroid/view/Surface;)Z
+    .locals 1
+
+    .line 8
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    invoke-virtual {v0, p1}, Lcom/tencent/luggage/wxa/i8/e;->setSurface(Landroid/view/Surface;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public b()Lcom/tencent/luggage/wxa/yg/h;
+    .locals 2
+
+    .line 2
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    invoke-virtual {v0}, Lcom/tencent/luggage/wxa/i8/e;->l()Lcom/tencent/luggage/wxa/yg/g;
+
+    move-result-object v0
+
+    .line 3
+    instance-of v1, v0, Lcom/tencent/luggage/wxa/yg/h;
+
+    if-nez v1, :cond_0
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    .line 4
+    :cond_0
+    check-cast v0, Lcom/tencent/luggage/wxa/yg/h;
+
+    return-object v0
+.end method
+
+.method public c()Landroid/view/Surface;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/luggage/wxa/i8/e;->getSurface()Landroid/view/Surface;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public d()Landroid/graphics/SurfaceTexture;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/luggage/wxa/i8/e;->getSurfaceTexture()Landroid/graphics/SurfaceTexture;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public e()Landroid/graphics/Point;
+    .locals 3
+
+    .line 1
+    new-instance v0, Landroid/graphics/Point;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    .line 4
+    .line 5
+    invoke-virtual {v1}, Lcom/tencent/luggage/wxa/i8/e;->getVideoPositionX()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v1
+
+    .line 9
+    iget-object v2, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    .line 10
+    .line 11
+    invoke-virtual {v2}, Lcom/tencent/luggage/wxa/i8/e;->getVideoPositionY()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v2
+
+    .line 15
+    invoke-direct {v0, v1, v2}, Landroid/graphics/Point;-><init>(II)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-object v0
+.end method
+
+.method public f()F
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/luggage/wxa/i8/e;->t()F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public g()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/luggage/wxa/i8/e;->isJustPlayAudio()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public h()Lcom/tencent/luggage/wxa/bg/j;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/bi/k;->b:Lcom/tencent/luggage/wxa/bi/k$d;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public i()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/luggage/wxa/i8/e;->n()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public isPlaying()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/luggage/wxa/i8/e;->isPlaying()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public k()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/bi/k;->a:Lcom/tencent/luggage/wxa/i8/e;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/luggage/wxa/i8/e;->m()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method

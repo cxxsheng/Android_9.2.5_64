@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/a4y" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="50.0dip">
+        <Button android:id="@id/a58" android:layout_width="100.0dip" android:layout_height="fill_parent" android:text="拉取banner广告" />
+        <Button android:id="@id/adu" android:layout_width="100.0dip" android:layout_height="fill_parent" android:text="拉取盒子广告" />
+    </LinearLayout>
+</FrameLayout>

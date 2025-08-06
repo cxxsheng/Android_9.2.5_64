@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.fragment.app.FragmentContainerView android:id="@id/vli" android:layout_width="0.0dip" android:layout_height="fill_parent" app:aoh="fic" app:aoo="@id/vlf" app:aoy="0.3" app:ap6="fic" app:ap_="fic" />
+    <FrameLayout android:id="@id/vlg" android:background="@drawable/qui_common_bg_splash" android:layout_width="0.0dip" android:layout_height="fill_parent" app:aon="fic" app:aow="1.0" app:aoy="0.7" app:ap5="@id/vli" app:ap_="fic">
+        <ImageView android:layout_gravity="center" android:id="@id/dwa" android:layout_width="200.0dip" android:layout_height="96.0dip" android:src="@drawable/qui_splash_bg" />
+    </FrameLayout>
+    <androidx.fragment.app.FragmentContainerView android:id="@id/vlh" android:layout_width="0.0dip" android:layout_height="fill_parent" app:aon="fic" app:aow="1.0" app:aoy="0.7" app:ap5="@id/vli" app:ap_="fic" />
+    <androidx.fragment.app.FragmentContainerView android:id="@id/vlf" android:layout_width="0.0dip" android:layout_height="fill_parent" app:aon="fic" app:aow="1.0" app:aoy="0.7" app:ap5="@id/vli" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

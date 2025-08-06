@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/root_layout" android:background="@color/by" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/j1w" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_alignParentTop="true" />
+    <RelativeLayout android:id="@id/d13" android:layout_width="332.0dip" android:layout_height="495.0dip" android:layout_centerInParent="true">
+        <ImageView android:id="@id/3eb" android:layout_width="332.0dip" android:layout_height="140.0dip" android:src="@drawable/nua" android:scaleType="fitStart" android:layout_alignParentBottom="true" />
+        <ImageView android:id="@id/3er" android:layout_width="332.0dip" android:layout_height="388.0dip" android:src="@drawable/nup" android:scaleType="fitEnd" />
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="388.0dip">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/3en" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginRight="24.0dip">
+                    <ImageView android:id="@id/3em" android:layout_width="22.0dip" android:layout_height="22.0dip" />
+                    <TextView android:textSize="16.0sp" android:textColor="@color/ckf" android:ellipsize="end" android:id="@id/3eo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:maxLines="1" />
+                </LinearLayout>
+                <TextView android:textSize="26.0sp" android:textColor="@color/uo" android:gravity="center" android:id="@id/3eq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/e8u" android:layout_centerHorizontal="true" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/inu" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginTop="25.0dip" />
+                <ImageView android:id="@id/de5" android:background="@drawable/dwt" android:paddingTop="9.0dip" android:visibility="visible" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginTop="27.0dip" android:src="@drawable/dwv" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/ckf" android:id="@id/3ep" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="专属于你的红包" android:drawableLeft="@drawable/nug" android:drawableRight="@drawable/nuh" android:drawablePadding="8.0dip" android:layout_centerHorizontal="true" />
+            </LinearLayout>
+        </RelativeLayout>
+        <include layout="@layout/fvo" />
+        <ImageView android:id="@id/3ee" android:visibility="gone" android:layout_width="95.0dip" android:layout_height="95.0dip" android:layout_marginBottom="63.0dip" android:src="@drawable/nui" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:contentDescription="@string/e7r" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/ckf" android:id="@id/d1f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="28.0dip" android:text="@string/rhq" android:drawableRight="@drawable/dww" android:drawablePadding="8.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:drawableEnd="@drawable/dww" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="34.0dip" android:layout_height="100.0dip" android:layout_below="@id/d13" android:layout_centerHorizontal="true">
+        <ImageView android:id="@id/az7" android:visibility="gone" android:layout_width="34.0dip" android:layout_height="34.0dip" android:src="@drawable/nub" android:scaleType="fitXY" android:layout_centerInParent="true" android:contentDescription="@string/e2p" />
+    </RelativeLayout>
+</RelativeLayout>

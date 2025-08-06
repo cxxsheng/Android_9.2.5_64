@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/3kk" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:id="@id/l57" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/bhr" />
+            <EditText android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_secondary" android:gravity="top" android:id="@id/3km" android:background="@drawable/qui_common_fill_light_primary_bg" android:paddingLeft="15.0dip" android:paddingTop="15.0dip" android:paddingRight="10.0dip" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="80.0dip" android:minHeight="133.0dip" android:hint="@string/gle" android:maxLines="8" android:imeOptions="actionDone" />
+            <FrameLayout android:id="@id/3kq" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="94.0dip">
+                <include layout="@layout/hje" />
+            </FrameLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

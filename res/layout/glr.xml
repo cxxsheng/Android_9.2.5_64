@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/tty" android:layout_width="fill_parent" android:layout_height="wrap_content" app:by="@color/qui_common_bg_bottom_standard" app:bz="8.0dip" app:c0="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/b9t" android:background="@color/qvideo_skin_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/ug2" android:layout_width="fill_parent" android:layout_height="200.0dip">
+            <ImageView android:id="@id/bb4" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+            <View android:id="@id/ug5" android:background="@drawable/kfn" android:layout_width="fill_parent" android:layout_height="28.0dip" android:layout_alignParentBottom="true" />
+            <View android:id="@id/xl2" android:background="@drawable/qvideo_skin_icon_general_photo_quanzimany" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="6.0dip" android:layout_marginEnd="6.0dip" android:layout_alignParentEnd="true" />
+            <TextView android:textSize="11.0dip" android:textColor="@color/cj0" android:id="@id/uv6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6.0dip" android:layout_alignParentBottom="true" android:layout_marginEnd="6.0dip" android:layout_alignParentEnd="true" />
+            <com.tencent.biz.qqcircle.immersive.views.mixfeed.QFSMixFeedTagView android:id="@id/207" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="6.0dip" />
+            <include layout="@layout/glv" />
+        </RelativeLayout>
+        <include layout="@layout/glt" />
+        <include layout="@layout/gls" />
+        <include layout="@layout/glu" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

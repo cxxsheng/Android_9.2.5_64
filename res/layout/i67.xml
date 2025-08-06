@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:textColor="@android:color/black" android:id="@id/kwu" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textColor="@android:color/black" android:id="@id/jfq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="  " />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <CheckBox android:id="@id/u2k" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textColor="@android:color/black" android:id="@id/ax_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" show version on top" android:layout_weight="1.0" />
+            <Button android:id="@id/tpt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="X" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/u_d" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <Button android:id="@id/tpn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="一键Pinus" android:layout_weight="1.0" />
+            <Button android:id="@id/tpo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="一键系统" />
+            <Button android:id="@id/tpm" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="一键还原自动" />
+            <Button android:id="@id/tph" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="显示高级设置" />
+        </LinearLayout>> <LinearLayout android:orientation="vertical" android:id="@id/u_c" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="horizontal" android:background="@drawable/m7o" android:padding="3.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="3.0dip">
+                <TextView android:textColor="@android:color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="set grayvalue:" />
+                <EditText android:textColor="@android:color/black" android:id="@id/6r8" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <Button android:id="@id/tq8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="kill all process" android:layout_weight="1.0" />
+            <Button android:id="@id/tq9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="kill all gpu process" android:layout_weight="1.0" />
+            <Button android:id="@id/tq_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="kill all render process" android:layout_weight="1.0" />
+            <Button android:id="@id/tq3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="gpu native crash" android:layout_weight="1.0" />
+            <Button android:id="@id/tq2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="gpu java crash" android:layout_weight="1.0" />
+            <Button android:id="@id/tqn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="render native crash" android:layout_weight="1.0" />
+            <Button android:id="@id/tpk" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="browser crash" android:layout_weight="1.0" />
+            <Button android:id="@id/tpy" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="当前Dark Mode（点击切换）" />
+            <Button android:id="@id/tkf" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="打开远程调试模式" />
+            <Button android:id="@id/tpp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="清理旧版xwalk" />
+            <Button android:id="@id/tpu" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="使用测试config" />
+            <Button android:id="@id/tqx" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="检测更新" />
+            <Button android:id="@id/tqa" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="加载本地内核(cache)" />
+            <Button android:id="@id/tqb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="加载本地内核(sdcard)" />
+            <LinearLayout android:orientation="horizontal" android:background="@drawable/m7o" android:padding="4.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="4.0dip">
+                <TextView android:textColor="@android:color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="origin:" />
+                <EditText android:textColor="@android:color/black" android:id="@id/5fk" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                <Button android:id="@id/tpz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="清理" />
+            </LinearLayout>
+            <Button android:id="@id/tql" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="插件设置" />
+            <LinearLayout android:orientation="vertical" android:id="@id/0gg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginStart="30.0dip">
+                <Button android:id="@id/tqk" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="切换插件config" />
+                <Button android:id="@id/tpq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="清理所有插件" />
+                <Button android:id="@id/tqy" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="检测所有插件更新" />
+                <Button android:id="@id/tq6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="安装内置插件" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip">
+                    <Spinner android:textColor="@android:color/black" android:entries="@array/cp" android:id="@id/4ua" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="4.0" />
+                    <Button android:id="@id/tqz" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="显式更新" android:layout_weight="1.0" />
+                    <Button android:id="@id/tpr" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="清理版本" android:layout_weight="1.0" />
+                    <Button android:id="@id/tqd" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="本地32位" android:layout_weight="1.0" />
+                    <Button android:id="@id/tqe" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="本地64位" android:layout_weight="1.0" />
+                </LinearLayout>
+                <TextView android:textColor="@android:color/black" android:id="@id/5ew" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="5.0dip" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <CheckBox android:id="@id/u2h" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textColor="@android:color/black" android:id="@id/u23" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="禁用缓存" android:layout_weight="1.0" />
+                    <CheckBox android:id="@id/u2i" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textColor="@android:color/black" android:id="@id/u24" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="禁用Crash检测" android:layout_weight="1.0" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <EditText android:textSize="12.0dip" android:id="@id/uxc" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="填入OfficeReader的格式，不填则全部设置" android:layout_weight="3.0" />
+                    <Button android:id="@id/tr3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="强制启用OfficeReader" android:layout_weight="2.0" />
+                    <Button android:id="@id/tr1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="强制禁用OfficeReader" android:layout_weight="2.0" />
+                    <Button android:id="@id/tr2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="自动" android:layout_weight="2.0" />
+                </LinearLayout>
+            </LinearLayout>
+            <Button android:id="@id/tqm" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="刷新日志" />
+            <Button android:id="@id/tqo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="保存页面" />
+            <Button android:id="@id/tqc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="载入保存页面/长按清空" />
+            <Button android:id="@id/tqp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="显示/隐藏fps" />
+        </LinearLayout>
+        <TextView android:textColor="@android:color/black" android:id="@id/6pd" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="show current version" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.widget.OverScrollRecyclerViewWithHeaderFooter android:layout_gravity="center_horizontal" android:id="@id/yy5" android:background="@null" android:paddingBottom="60.0dip" android:scrollbars="none" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="#00000000" android:scrollingCache="false" android:cacheColorHint="#00000000" android:childDivider="@null" android:divider="@color/ajr" android:headerDividersEnabled="false" />
+    <RelativeLayout android:id="@id/yyk" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:paddingBottom="60.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="-50.0dip" android:layout_marginBottom="-150.0dip" android:paddingHorizontal="8.0dip">
+        <FrameLayout android:id="@id/yn6" android:background="@color/bqr" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:layout_gravity="center" android:id="@id/yn5" android:background="@drawable/guild_member_place_holder_light_view" android:layout_width="170.0dip" android:layout_height="fill_parent" android:rotation="10.0" />
+        </FrameLayout>
+    </RelativeLayout>
+</merge>

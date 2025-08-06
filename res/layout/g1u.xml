@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap_="fic" layout="@layout/i3v" />
+    <include android:layout_width="fill_parent" android:layout_height="48.0dip" app:ap_="fic" layout="@layout/i40" />
+    <include android:id="@id/z59" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" layout="@layout/g1v" />
+</androidx.constraintlayout.widget.ConstraintLayout>

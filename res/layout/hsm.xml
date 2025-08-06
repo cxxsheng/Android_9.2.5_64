@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/v64" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/v6f" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ap_="fic" />
+    <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/4pb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:lines="1" app:ap9="@id/v6f" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/v63" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" app:ap0="fic" app:ap9="@id/4pb">
+        <FrameLayout android:id="@id/v65" android:background="@drawable/lsy" android:layout_width="40.0dip" android:layout_height="40.0dip" app:ap0="fic" app:ap_="fic">
+            <ImageView android:layout_gravity="center" android:id="@id/35r" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/nnu" />
+        </FrameLayout>
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/v67" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="粉丝团" android:singleLine="true" app:ap1="@id/v65" app:ap_="fic" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:id="@id/v68" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:ap0="@id/v67" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/uob" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginTop="16.0dip" app:ap1="@id/v63" app:ap9="@id/4pb">
+        <FrameLayout android:id="@id/uoc" android:background="@drawable/lsy" android:layout_width="40.0dip" android:layout_height="40.0dip" app:ap0="fic" app:ap_="fic">
+            <ImageView android:layout_gravity="center" android:id="@id/35c" android:layout_width="25.709991dip" android:layout_height="20.0dip" android:src="@drawable/nmd" />
+        </FrameLayout>
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/uod" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="钻企鹅" android:singleLine="true" app:ap1="@id/uoc" app:ap_="@id/uoc" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:id="@id/uoe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" app:aoh="@id/uoc" app:ap1="@id/uoc" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

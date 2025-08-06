@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false">
+        <bitmap android:src="@drawable/d_k" android:alpha="0.5" />
+    </item>
+    <item android:state_pressed="true">
+        <bitmap android:src="@drawable/d_k" android:alpha="0.5" />
+    </item>
+    <item android:state_enabled="true" android:drawable="@drawable/d_k" />
+    <item android:drawable="@drawable/d_k" />
+</selector>

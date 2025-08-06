@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.plugin.appbrand.debugger.RemoteDebugMoveView android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/jb5" android:padding="@dimen/blb" android:layout_width="200.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bpa" android:layout_marginTop="20.0dip" android:layout_marginRight="@dimen/bpa" android:layout_marginBottom="@dimen/bpa">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/szm" android:layout_width="8.0dip" android:layout_height="8.0dip" android:src="@drawable/jb3" />
+            <TextView android:textSize="@dimen/bpb" android:textColor="@color/cx8" android:id="@id/szn" android:paddingLeft="@dimen/bpa" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/z2h" android:layout_weight="1.0" />
+            <TextView android:textSize="@dimen/bpb" android:textColor="@color/cx8" android:gravity="right" android:id="@id/szq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/z2l" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/szo" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/szv" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/szu" android:layout_width="8.0dip" android:layout_height="8.0dip" android:src="@drawable/jb3" />
+                <TextView android:textSize="@dimen/bpb" android:textColor="@color/cx8" android:id="@id/szw" android:paddingLeft="@dimen/bpa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/z2p" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/bpb" android:textColor="@color/cx8" android:id="@id/szr" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/bpf" android:textColor="@color/cx8" android:id="@id/szp" android:paddingTop="@dimen/bpa" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="10" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/szs" android:paddingTop="@dimen/bpa" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/bpb" android:textColor="@color/cx8" android:id="@id/szt" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/z2n" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/bpb" android:textColor="@color/cx8" android:gravity="right" android:id="@id/szl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/z2g" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.tencent.mm.plugin.appbrand.debugger.RemoteDebugMoveView>

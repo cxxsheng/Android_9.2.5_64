@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.wink.view.WinkRoundedCornerImageView android:id="@id/yf4" android:layout_width="81.399994dip" android:layout_height="122.0dip" android:scaleType="centerCrop" app:a23="8.0dip" app:a26="8.0dip" app:ap6="fic" app:ap_="fic" app:bi5="8.0dip" app:bi7="8.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/4h1" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/yf4" app:aon="@id/yf4" app:ap6="@id/yf4" app:ap_="@id/yf4">
+        <View android:background="@drawable/l5d" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:id="@id/dxu" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginTop="38.5dip" android:src="@drawable/l7j" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="13.199982dip" android:textColor="@color/qui_common_text_allwhite_primary" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.399994dip" android:text="@string/7n_" android:maxLines="1" app:aon="fic" app:ap6="fic" app:ap9="@id/dxu" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView android:textSize="12.099976dip" android:textColor="@color/qui_common_text_allwhite_primary" android:ellipsize="end" android:gravity="center" android:id="@id/tv_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:maxLines="1" android:layout_marginStart="2.0dip" android:layout_marginEnd="2.0dip" app:aon="@id/yf4" app:ap6="@id/yf4" app:ap9="@id/yf4" />
+</androidx.constraintlayout.widget.ConstraintLayout>

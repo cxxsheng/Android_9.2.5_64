@@ -1,0 +1,56 @@
+.class public final synthetic Lkr3/b;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/open/appcommon/d;
+
+
+# instance fields
+.field public final synthetic d:Ljava/lang/String;
+
+.field public final synthetic e:Z
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/String;Z)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lkr3/b;->d:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    iput-boolean p2, p0, Lkr3/b;->e:Z
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onReceive(IZLandroid/os/Bundle;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lkr3/b;->d:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    iget-boolean v1, p0, Lkr3/b;->e:Z
+
+    .line 4
+    .line 5
+    invoke-static {v0, v1, p1, p2, p3}, Lkr3/f;->c(Ljava/lang/String;ZIZLandroid/os/Bundle;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method

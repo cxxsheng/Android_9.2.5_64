@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/guild_skin_white_with_press" />
+    <stroke android:width="0.5dip" android:color="@color/guild_white_btn_border_cl" />
+    <corners android:radius="3.0dip" />
+</shape>

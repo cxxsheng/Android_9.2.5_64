@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/6w6" android:background="@drawable/j56" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/klf" android:background="@drawable/qui_common_fill_light_secondary_bg" android:layout_width="54.0dip" android:layout_height="54.0dip" android:scaleType="centerCrop" android:layout_centerInParent="true" app:om="27.0dip" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/6w6" android:layout_centerVertical="true">
+        <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="#fff74c30" android:id="@id/4t5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1" android:includeFontPadding="false" android:fontFamily="DIN-Next-LT-Pro-Bold" android:lineHeight="22.0dip" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/f5e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginRight="28.0dip" android:text="国粹机器人" android:lines="1" android:includeFontPadding="false" android:lineHeight="22.0dip" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/bg6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="28.0dip" android:text="描述机器人使用说明" android:lines="1" android:includeFontPadding="false" android:lineHeight="20.0dip" />
+            <RelativeLayout android:id="@id/xhr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="40.0dip">
+                <ImageView android:id="@id/xi4" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_operation" android:scaleType="centerCrop" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:contentDescription="TODO" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/xi6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="16.7万" android:layout_toRightOf="@id/xi4" android:layout_centerVertical="true" android:lineHeight="20.0dip" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/xib" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="趣味工具" android:lines="1" android:layout_toRightOf="@id/xi6" android:layout_centerVertical="true" android:lineHeight="20.0dip" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

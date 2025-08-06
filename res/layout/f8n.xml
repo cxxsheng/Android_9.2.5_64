@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/guild_setting_top_round_rect_8_normal_white" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/guild_setting_top_round_rect_8_normal_white" android:paddingLeft="0.0dip" android:paddingRight="0.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="0.0dip">
+        <com.tencent.mobileqq.guild.schedule.create.timepicker.GuildScheduleIphonePickerView android:orientation="vertical" android:id="@id/x5l" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="56.0dip">
+                    <TextView android:textSize="@dimen/mz" android:textColor="@color/guild_skin_content_text" android:id="@id/maf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:text="取消" android:layout_marginStart="@dimen/c8f" />
+                    <TextView android:textSize="@dimen/mz" android:textColor="@color/guild_skin_schedule_highlight" android:id="@id/jlr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/c8f" android:text="确定" android:layout_alignParentRight="true" android:layout_marginEnd="@dimen/c8f" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <View android:id="@id/x4o" android:background="@drawable/guild_schedule_dedfe0_bg" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="0.0dip" android:layout_marginTop="@dimen/mo" android:layout_marginRight="0.0dip" />
+            </LinearLayout>
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="280.0dip" android:layout_marginTop="10.0dip" android:layout_marginBottom="32.0dip">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="280.0dip" android:layout_marginLeft="0.0dip">
+                    <com.tencent.mobileqq.remind.widget.WheelView android:id="@id/bdy" android:focusable="false" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginTop="@dimen/azr" android:layout_marginBottom="@dimen/azp" android:layout_weight="4.0" />
+                    <com.tencent.mobileqq.remind.widget.WheelView android:id="@id/d9j" android:focusable="false" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginTop="@dimen/azr" android:layout_marginBottom="@dimen/azp" android:layout_weight="3.0" />
+                    <com.tencent.mobileqq.remind.widget.WheelView android:id="@id/ey2" android:focusable="false" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginTop="@dimen/azr" android:layout_marginBottom="@dimen/azp" android:layout_weight="3.0" />
+                </LinearLayout>
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="280.0dip">
+                    <View android:id="@id/e_x" android:background="@drawable/guild_schedule_dedfe0_bg" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="16.0dip" android:layout_marginTop="112.0dip" android:layout_marginRight="16.0dip" />
+                    <View android:id="@id/e_b" android:background="@drawable/guild_schedule_dedfe0_bg" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="16.0dip" android:layout_marginTop="56.0dip" android:layout_marginRight="16.0dip" android:layout_below="@id/e_x" />
+                </RelativeLayout>
+            </FrameLayout>
+        </com.tencent.mobileqq.guild.schedule.create.timepicker.GuildScheduleIphonePickerView>
+    </RelativeLayout>
+</RelativeLayout>

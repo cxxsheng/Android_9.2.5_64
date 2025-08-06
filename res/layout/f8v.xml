@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/x4s" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/f8o" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_vertical" android:id="@id/x4t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我已预约" />
+    <View android:background="@drawable/qui_common_fill_standard_primary_bg" android:visibility="gone" android:layout_width="0.5dip" android:layout_height="28.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginHorizontal="10.0dip" />
+</LinearLayout>

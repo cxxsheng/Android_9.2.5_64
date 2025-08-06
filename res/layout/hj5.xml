@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/36s" android:background="@drawable/qui_common_fill_light_primary_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip">
+        <ImageView android:id="@id/lnx" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_info_filled" android:scaleType="centerInside" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/kbq" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="12.0dip" android:layout_marginEnd="8.0dip" />
+        <ImageView android:id="@id/dum" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_close" android:scaleType="centerInside" />
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:layout_marginLeft="0.0dip" android:layout_marginRight="0.0dip" android:layout_marginHorizontal="0.0dip" style="@style/ayu" />
+</FrameLayout>

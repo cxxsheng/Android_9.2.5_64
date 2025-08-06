@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarListView android:id="@id/1yv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="2.0dip" app:9i="18.0dip" app:9l="90" app:9m="18.0dip" app:aoh="fic" app:aow="0.0" app:aox="06p" app:ap0="fic" app:ap3="@id/6fs" app:ap_="fic" app:b_5="0.6" />
+</merge>

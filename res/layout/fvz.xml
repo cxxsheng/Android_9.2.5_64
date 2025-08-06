@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/w28" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="60.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/w1v" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" app:ap9="@id/w28" />
+    <LinearLayout android:orientation="vertical" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="100.0dip" app:ap9="@id/w28">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/w23" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/cxt">
+            <TextView android:id="@id/w24" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/68b" style="@style/ay5" />
+            <com.tenpay.sdk.view.ClearableEditText android:gravity="end|center" android:id="@id/w22" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="@string/67z" android:singleLine="true" style="@style/to" />
+        </LinearLayout>
+        <View style="@style/ta" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/w20" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/cxt">
+            <TextView android:id="@id/w21" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/689" style="@style/ay5" />
+            <com.tenpay.sdk.view.ClearableEditText android:gravity="end|center" android:id="@id/w1z" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="@string/68a" android:singleLine="true" style="@style/to" />
+        </LinearLayout>
+        <View style="@style/ta" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/w1x" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/cxt">
+            <TextView android:id="@id/w1y" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/687" style="@style/ay5" />
+            <com.tenpay.sdk.view.ClearableEditText android:gravity="end|center" android:id="@id/w1w" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="@string/688" android:singleLine="true" android:maxLength="18" style="@style/to" />
+        </LinearLayout>
+        <View style="@style/ta" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/w26" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/cxt">
+            <TextView android:id="@id/w27" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/682" style="@style/ay5" />
+            <TextView android:textColor="@android:color/black" android:gravity="end|center" android:id="@id/w25" android:layout_width="0.0dip" android:layout_height="fill_parent" android:hint="@string/683" android:singleLine="true" android:layout_weight="1.0" style="@style/to" />
+            <ImageView android:layout_width="7.0dip" android:layout_height="22.0dip" android:layout_marginLeft="12.0dip" android:src="@drawable/of2" />
+        </LinearLayout>
+        <View style="@style/ta" />
+    </LinearLayout>
+    <Button android:textSize="17.0sp" android:textColor="@color/al3" android:id="@id/w1u" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="43.0dip" android:layout_marginLeft="16.0dip" android:layout_marginBottom="45.0dip" android:layout_marginEnd="16.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:apn="0.0dip" style="@style/ay3" />
+    <com.tenpay.api.MyKeyboardWindow android:id="@id/w1t" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:ap0="fic" app:ap4="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

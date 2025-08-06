@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/bi_" android:paddingEnd="@dimen/bi_"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/5r8" style="@style/a0e" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingTop="@dimen/bhv" android:paddingBottom="@dimen/bhv" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/bdk" android:textColor="@color/ar6" android:id="@id/4ba" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/bk1" android:textColor="@color/ar_" android:id="@id/0gi" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bge" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/bk1" android:textColor="@color/arb" android:id="@id/5kf" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <View android:id="@id/tg8" android:visibility="invisible" style="@style/a0e" />
+</LinearLayout>

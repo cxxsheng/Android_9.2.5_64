@@ -1,0 +1,8 @@
+.class public interface abstract Lzp2/cv;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# virtual methods
+.method public abstract a(ILjava/lang/String;Ljava/lang/String;II)V
+.end method

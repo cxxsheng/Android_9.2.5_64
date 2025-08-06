@@ -1,0 +1,87 @@
+.class public Lcom/tencent/mobileqq/qqguildsdk/data/genc/GGProExitAVChannelRsp;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/mobileqq/qqguildsdk/data/genc/IGProExitAVChannelRsp;
+
+
+# instance fields
+.field public final mInfo:Lcom/tencent/qqnt/kernelgpro/nativeinterface/GProExitAVChannelRsp;
+
+
+# direct methods
+.method public constructor <init>(Lcom/tencent/qqnt/kernelgpro/nativeinterface/GProExitAVChannelRsp;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/tencent/mobileqq/qqguildsdk/data/genc/GGProExitAVChannelRsp;->mInfo:Lcom/tencent/qqnt/kernelgpro/nativeinterface/GProExitAVChannelRsp;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public getChannelId()J
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mobileqq/qqguildsdk/data/genc/GGProExitAVChannelRsp;->mInfo:Lcom/tencent/qqnt/kernelgpro/nativeinterface/GProExitAVChannelRsp;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/qqnt/kernelgpro/nativeinterface/GProExitAVChannelRsp;->getChannelId()J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide v0
+
+    .line 7
+    return-wide v0
+.end method
+
+.method public getGuildId()J
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mobileqq/qqguildsdk/data/genc/GGProExitAVChannelRsp;->mInfo:Lcom/tencent/qqnt/kernelgpro/nativeinterface/GProExitAVChannelRsp;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/qqnt/kernelgpro/nativeinterface/GProExitAVChannelRsp;->getGuildId()J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide v0
+
+    .line 7
+    return-wide v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mobileqq/qqguildsdk/data/genc/GGProExitAVChannelRsp;->mInfo:Lcom/tencent/qqnt/kernelgpro/nativeinterface/GProExitAVChannelRsp;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/qqnt/kernelgpro/nativeinterface/GProExitAVChannelRsp;->toString()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method

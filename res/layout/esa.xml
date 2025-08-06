@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/voi" android:layout_width="fill_parent" android:layout_height="@dimen/c8y"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/upf" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <ImageView android:id="@id/uz9" android:padding="@dimen/ni" android:layout_width="@dimen/c8u" android:layout_height="@dimen/c8u" android:layout_centerVertical="true" android:layout_marginStart="@dimen/ni" />
+    <ImageView android:id="@id/z53" android:padding="@dimen/ni" android:layout_width="@dimen/c8u" android:layout_height="@dimen/c8u" android:layout_toRightOf="@id/uz9" android:layout_centerVertical="true" android:layout_marginStart="@dimen/n1" />
+    <ImageView android:id="@id/eg_" android:padding="@dimen/ni" android:layout_width="@dimen/c8u" android:layout_height="@dimen/c8u" android:layout_toRightOf="@id/z53" android:layout_centerVertical="true" android:layout_marginStart="@dimen/n1" />
+    <ImageView android:id="@id/0gj" android:padding="@dimen/ni" android:layout_width="@dimen/c8u" android:layout_height="@dimen/c8u" android:layout_toRightOf="@id/eg_" android:layout_centerVertical="true" android:layout_marginStart="@dimen/n1" />
+    <ImageView android:id="@id/t3d" android:padding="@dimen/ni" android:layout_width="@dimen/c8u" android:layout_height="@dimen/c8u" android:layout_toRightOf="@id/0gj" android:layout_centerVertical="true" android:layout_marginStart="@dimen/n1" />
+    <TextView android:textSize="@dimen/ms" android:textColor="@color/qui_common_feedback_error" android:id="@id/06h" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-100" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/c8f" android:layout_toStartOf="@id/0op" android:textFontWeight="400" />
+    <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_button_text_primary_default" android:gravity="center" android:id="@id/0op" android:background="@drawable/guild_feed_publish_btn_bg" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="wrap_content" android:layout_height="@dimen/b95" android:text="发表" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/c8f" android:layout_alignParentEnd="true" android:paddingHorizontal="@dimen/c8f" android:textFontWeight="400" />
+</RelativeLayout>

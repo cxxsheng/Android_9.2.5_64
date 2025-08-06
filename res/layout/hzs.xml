@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/lok" android:background="@drawable/lyx" android:layout_width="11.0dip" android:layout_height="11.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center_horizontal" android:background="@drawable/lyy" android:layout_width="wrap_content" android:layout_height="34.0dip" android:text="点击可以切换频道" android:fontFamily="PingFangSC-Regular" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" />
+</LinearLayout>

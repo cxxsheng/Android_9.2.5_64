@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.TextAndSwitchButtonBar android:id="@id/xgt" android:layout_width="fill_parent" android:layout_height="56.0dip" app:a3o="xoe" app:title="@string/0wr"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

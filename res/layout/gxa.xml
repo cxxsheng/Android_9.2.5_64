@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.troop.widget.RoundRectUrlImageView android:id="@id/l_u" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="150.0dip" android:scaleType="fitXY" />
+    <ImageView android:id="@id/tdx" android:visibility="gone" android:layout_width="82.0dip" android:layout_height="30.0dip" android:layout_marginTop="16.0dip" android:layout_marginStart="12.0dip" app:ap6="@id/l_u" app:ap_="@id/l_u" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/uf4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="21.0dip" android:layout_marginTop="2.0dip" android:text="999" android:layout_marginStart="12.0dip" app:ap6="@id/l_u" app:ap9="@id/tdx" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:id="@id/zlo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="21.0dip" android:layout_marginTop="2.0dip" android:text="位群友即将生日 去挑个礼物吧~" android:layout_marginStart="2.0dip" app:ap5="@id/uf4" app:ap9="@id/tdx" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/4pi" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="44.0dip" android:layout_marginTop="2.0dip" app:ap0="@id/tdx" app:ap9="@id/zlo">
+        <ImageView android:id="@id/te4" android:background="@drawable/cac" android:layout_width="44.0dip" android:layout_height="44.0dip" app:ap6="@id/4pi" app:ap_="@id/4pi" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:id="@id/te6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" android:layout_marginTop="6.0dip" android:text="nickname" android:fontFamily="PingFangSC-Semibold" app:ap1="@id/te4" app:ap_="@id/te4" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/al3" android:id="@id/te5" android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_marginTop="2.0dip" android:text="7月20日" app:ap0="@id/te6" app:ap9="@id/te6" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/zng" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="44.0dip" android:layout_marginTop="2.0dip" app:ap0="@id/tdx" app:ap9="@id/zlo" />
+</androidx.constraintlayout.widget.ConstraintLayout>

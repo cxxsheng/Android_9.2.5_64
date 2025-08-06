@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="3q" parent="@style/3o" />
+    <style name="3x" parent="@style/3v" />
+    <style name="4b" parent="@style/4_" />
+    <style name="4l" parent="@style/4j" />
+    <style name="ado" parent="@style/40">
+        <item name="bn0">@dimen/buz</item>
+        <item name="bn1">@dimen/bv0</item>
+        <item name="bn2">@dimen/bv1</item>
+        <item name="bn3">@dimen/bv2</item>
+    </style>
+    <style name="ae5" parent="@style/43">
+        <item name="bn0">@dimen/buz</item>
+        <item name="bn1">@dimen/bv0</item>
+        <item name="bn2">@dimen/bv1</item>
+        <item name="bn3">@dimen/bv2</item>
+    </style>
+</resources>

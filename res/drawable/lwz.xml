@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/qui_common_fill_standard_secondary" />
+    <corners android:radius="4.0dip" />
+    <solid android:color="#ff5c5c5c" />
+    <size android:height="4.0dip" android:width="4.0dip" />
+</shape>

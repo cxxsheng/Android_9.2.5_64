@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="36.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/rj" android:textColor="@color/qui_common_text_link_selector" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/3ua" android:paddingLeft="@dimen/n2" android:paddingRight="@dimen/n2" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/6i9" />
+</LinearLayout>

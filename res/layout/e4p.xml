@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/4dy" android:background="@drawable/qui_common_bg_bottom_standard" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="57.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/aw6" android:textColor="@color/qui_common_text_nav_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ms" android:text="搜索结果" android:layout_marginStart="@dimen/c8f" android:textFontWeight="500" app:aoh="fic" app:ap6="fic" />
+    <TextView android:textSize="@dimen/aw6" android:textColor="@color/qui_common_brand_standard" android:id="@id/znu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ms" android:text="多选" android:layout_marginEnd="@dimen/c8f" android:textFontWeight="400" app:aoh="fic" app:aon="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

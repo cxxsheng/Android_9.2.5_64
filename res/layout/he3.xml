@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="135.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/xyv" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/mgq" android:scaleType="fitXY" />
+    <ImageView android:id="@id/xzb" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/mgp" android:scaleType="fitXY" />
+    <RelativeLayout android:id="@id/yl_" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginTop="15.0dip" android:layout_marginBottom="45.0dip" android:layout_centerHorizontal="true">
+        <LinearLayout android:orientation="horizontal" android:id="@id/yoi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="17.0dip" android:layout_height="17.0dip" android:layout_marginRight="3.0dip" android:src="@drawable/o1r" android:scaleType="fitCenter" android:contentDescription="金币" />
+            <TextView android:textSize="30.0sp" android:textColor="#ff000000" android:layout_gravity="bottom" android:id="@id/5f3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="2.0dip" android:text="180" android:includeFontPadding="false" android:layout_centerVertical="true" />
+        </LinearLayout>
+        <TextView android:textSize="10.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/5fy" android:background="@drawable/law" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:layout_width="75.0dip" android:layout_height="wrap_content" android:layout_marginLeft="17.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="17.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_below="@id/yoi" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <TextView android:textSize="17.0dip" android:textColor="#ffcccccc" android:gravity="center" android:id="@id/5en" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginBottom="25.0dip" android:text="自定义数量" android:layout_above="@id/yoh" android:layout_centerHorizontal="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/yoh" android:background="#0a000000" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="17.0dip" android:layout_marginRight="17.0dip" android:layout_above="@id/5fs" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="16.0sp" android:textColor="#ff92959e" android:id="@id/5fs" android:layout_width="wrap_content" android:layout_height="19.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="2.0dip" android:layout_marginBottom="24.0dip" android:text="18元" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

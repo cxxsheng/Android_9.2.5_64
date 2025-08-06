@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/gs_" android:background="@drawable/kuw" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/aik">
+        <com.tencent.mobileqq.profilecard.bussiness.accountinfo.view.ElegantProfileQQLevelView android:id="@id/gre" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/mw" style="@style/by" />
+        <ImageView android:id="@id/yw" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:src="@drawable/qui_chevron_right_icon_secondary_01" style="@style/bv" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/tum" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-6.0dip" android:minHeight="@dimen/aik">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/mw" style="@style/by">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/zuh" android:layout_width="wrap_content" android:layout_height="20.0dip" />
+            <com.tencent.mobileqq.widget.AnimationTextView android:textSize="@dimen/aij" android:textColor="@color/skin_gray2" android:ellipsize="end" android:gravity="bottom" android:layout_gravity="center_vertical" android:id="@id/zug" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dip" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+        <ImageView android:id="@id/zuf" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:src="@drawable/qui_chevron_right_icon_secondary_01" style="@style/bv" />
+    </LinearLayout>
+    <com.tencent.mobileqq.vas.profilecard.view.VasProfileTipsView android:gravity="center" android:id="@id/78o" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ni" android:layout_marginRight="@dimen/ni" android:layout_marginBottom="5.0dip" android:layout_marginHorizontal="@dimen/ni" />
+</LinearLayout>

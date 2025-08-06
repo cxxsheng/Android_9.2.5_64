@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.qqnt.base.widget.RoundRectImageView android:id="@id/zzo" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/com" />
+    <com.tencent.mobileqq.aio.widget.CommonTextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_nav_secondary_selector" android:ellipsize="end" android:id="@id/zzp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:singleLine="true" android:layout_toRightOf="@id/zzo" android:layout_alignTop="@id/zzo" />
+    <com.tencent.mobileqq.aio.widget.CommonTextView android:textSize="10.0sp" android:textColor="@color/qui_common_text_nav_secondary_selector" android:ellipsize="end" android:id="@id/zzn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:src="@drawable/j99" android:singleLine="true" android:layout_toRightOf="@id/zzo" android:layout_alignBottom="@id/zzo" />
+</RelativeLayout>

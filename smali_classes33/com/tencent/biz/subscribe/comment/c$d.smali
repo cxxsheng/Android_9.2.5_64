@@ -1,0 +1,220 @@
+.class Lcom/tencent/biz/subscribe/comment/c$d;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/biz/richframework/network/observer/VSDispatchObserver$OnVSRspCallBack;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/biz/subscribe/comment/c;->i(LNS_CERTIFIED_ACCOUNT/CertifiedAccountMeta$StFeed;LNS_CERTIFIED_ACCOUNT/CertifiedAccountMeta$StComment;)Ljava/lang/String;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/tencent/biz/richframework/network/observer/VSDispatchObserver$OnVSRspCallBack<",
+        "LNS_CERTIFIED_ACCOUNT_WRITE/CertifiedAccountWrite$StDoCommentRsp;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic a:LNS_CERTIFIED_ACCOUNT/CertifiedAccountMeta$StComment;
+
+.field final synthetic b:Lcom/tencent/biz/subscribe/comment/c;
+
+
+# direct methods
+.method constructor <init>(Lcom/tencent/biz/subscribe/comment/c;LNS_CERTIFIED_ACCOUNT/CertifiedAccountMeta$StComment;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/biz/subscribe/comment/c$d;->b:Lcom/tencent/biz/subscribe/comment/c;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/tencent/biz/subscribe/comment/c$d;->a:LNS_CERTIFIED_ACCOUNT/CertifiedAccountMeta$StComment;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/tencent/biz/richframework/network/request/BaseRequest;ZJLjava/lang/String;LNS_CERTIFIED_ACCOUNT_WRITE/CertifiedAccountWrite$StDoCommentRsp;)V
+    .locals 3
+
+    .line 1
+    if-eqz p6, :cond_0
+
+    .line 2
+    .line 3
+    iget-object p1, p0, Lcom/tencent/biz/subscribe/comment/c$d;->a:LNS_CERTIFIED_ACCOUNT/CertifiedAccountMeta$StComment;
+
+    .line 4
+    .line 5
+    if-eqz p1, :cond_0
+
+    .line 6
+    .line 7
+    iget-object p2, p6, LNS_CERTIFIED_ACCOUNT_WRITE/CertifiedAccountWrite$StDoCommentRsp;->comment:LNS_CERTIFIED_ACCOUNT/CertifiedAccountMeta$StComment;
+
+    .line 8
+    .line 9
+    iget-object p2, p2, LNS_CERTIFIED_ACCOUNT/CertifiedAccountMeta$StComment;->id:Lcom/tencent/mobileqq/pb/PBStringField;
+
+    .line 10
+    .line 11
+    iget-object p1, p1, LNS_CERTIFIED_ACCOUNT/CertifiedAccountMeta$StComment;->id:Lcom/tencent/mobileqq/pb/PBStringField;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1}, Lcom/tencent/mobileqq/pb/PBStringField;->get()Ljava/lang/String;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    invoke-virtual {p2, p1}, Lcom/tencent/mobileqq/pb/PBStringField;->set(Ljava/lang/String;)V
+
+    .line 18
+    .line 19
+    .line 20
+    :cond_0
+    invoke-static {}, Lcom/tencent/biz/qqstory/base/c;->a()Lcom/tribe/async/dispatch/Dispatcher;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p1
+
+    .line 24
+    iget-object p2, p0, Lcom/tencent/biz/subscribe/comment/c$d;->b:Lcom/tencent/biz/subscribe/comment/c;
+
+    .line 25
+    .line 26
+    const/4 v0, 0x5
+
+    .line 27
+    new-array v1, v0, [Ljava/lang/Object;
+
+    .line 28
+    .line 29
+    const/4 v2, 0x0
+
+    .line 30
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v0
+
+    .line 34
+    aput-object v0, v1, v2
+
+    .line 35
+    .line 36
+    const/4 v0, 0x1
+
+    .line 37
+    invoke-static {p3, p4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p3
+
+    .line 41
+    aput-object p3, v1, v0
+
+    .line 42
+    .line 43
+    const/4 p3, 0x2
+
+    .line 44
+    aput-object p5, v1, p3
+
+    .line 45
+    .line 46
+    const/4 p3, 0x3
+
+    .line 47
+    aput-object p6, v1, p3
+
+    .line 48
+    .line 49
+    iget-object p3, p0, Lcom/tencent/biz/subscribe/comment/c$d;->b:Lcom/tencent/biz/subscribe/comment/c;
+
+    .line 50
+    .line 51
+    invoke-virtual {p3}, Ljava/lang/Object;->hashCode()I
+
+    .line 52
+    .line 53
+    .line 54
+    move-result p3
+
+    .line 55
+    invoke-static {p3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object p3
+
+    .line 59
+    const/4 p4, 0x4
+
+    .line 60
+    aput-object p3, v1, p4
+
+    .line 61
+    .line 62
+    invoke-virtual {p2, v1}, Lcom/tencent/biz/subscribe/comment/c;->u([Ljava/lang/Object;)Lcom/tencent/biz/subscribe/comment/d;
+
+    .line 63
+    .line 64
+    .line 65
+    move-result-object p2
+
+    .line 66
+    invoke-interface {p1, p2}, Lcom/tribe/async/dispatch/Dispatcher;->dispatch(Lcom/tribe/async/dispatch/Dispatcher$Dispatchable;)V
+
+    .line 67
+    .line 68
+    .line 69
+    return-void
+.end method
+
+.method public bridge synthetic onReceive(Lcom/tencent/biz/richframework/network/request/BaseRequest;ZJLjava/lang/String;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p6, LNS_CERTIFIED_ACCOUNT_WRITE/CertifiedAccountWrite$StDoCommentRsp;
+
+    .line 2
+    .line 3
+    invoke-virtual/range {p0 .. p6}, Lcom/tencent/biz/subscribe/comment/c$d;->a(Lcom/tencent/biz/richframework/network/request/BaseRequest;ZJLjava/lang/String;LNS_CERTIFIED_ACCOUNT_WRITE/CertifiedAccountWrite$StDoCommentRsp;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

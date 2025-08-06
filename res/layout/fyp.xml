@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="start|center" android:orientation="horizontal" android:id="@id/si2" android:paddingLeft="@dimen/c8f" android:paddingTop="@dimen/n4" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/c8f"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.utils.widget.ImageFilterView android:id="@id/l_k" android:layout_width="32.0dip" android:layout_height="32.0dip" android:scaleType="centerInside" app:om="16.0dip" app:b5k="@dimen/c8f" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip">
+        <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_primary" android:gravity="start|center" android:id="@id/dqd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+        <LinearLayout android:gravity="start|center" android:orientation="horizontal" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/aw3" android:textColor="@color/qui_common_text_secondary" android:gravity="start|center" android:id="@id/y30" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+            <TextView android:textSize="@dimen/aw3" android:textColor="@color/qui_common_feedback_error" android:gravity="start|center" android:id="@id/y21" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="补卡" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <ImageView android:id="@id/y2l" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/qui_more_icon_secondary_01" />
+</LinearLayout>

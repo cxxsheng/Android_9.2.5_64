@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@id/tvc" android:layout_width="wrap_content" android:layout_height="164.0dip" app:by="#fff5fdfe" app:bz="12.0dip" app:c0="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/e55" android:layout_width="98.0dip" android:layout_height="126.0dip">
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center" android:id="@id/6m1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxLines="2" />
+        <FrameLayout android:gravity="center" android:id="@id/ykw" android:background="@drawable/qui_common_fill_standard_primary_circle" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="16.0dip">
+            <ImageView android:layout_gravity="center" android:id="@id/ya9" android:layout_width="22.5dip" android:layout_height="22.5dip" />
+            <com.tencent.mobileqq.proavatar.QQProAvatarView android:layout_gravity="center" android:id="@id/xvz" android:visibility="invisible" android:layout_width="38.0dip" android:layout_height="38.0dip" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

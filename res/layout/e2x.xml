@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/bg_texture" android:layout_width="fill_parent" android:layout_height="fill_parent" formItem:qw="contact_list_bg"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:tencent="http://schemas.android.com/apk/res/com.tencent.mobileqq"
+  xmlns:formItem="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <TextView android:id="@id/5f4" android:paddingLeft="@dimen/aes" android:paddingRight="@dimen/aes" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/d7d" android:layout_marginBottom="@dimen/al0" android:text="@string/zk5" style="@style/azf" />
+    <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/vno" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:ih="@string/zjp" formItem:qi="true" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/vnl" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="abp" formItem:ih="@string/zjl" formItem:qi="false" />
+        <EditText android:textSize="@dimen/j9" android:textColor="@color/skin_black" android:textColorHint="@color/skin_gray2" android:gravity="center|right" android:layout_gravity="center|right" android:id="@id/v3w" android:background="@null" android:paddingRight="@dimen/aes" android:longClickable="false" android:layout_width="150.0dip" android:layout_height="fill_parent" android:layout_marginRight="@dimen/aes" android:singleLine="true" />
+    </FrameLayout>
+</LinearLayout>

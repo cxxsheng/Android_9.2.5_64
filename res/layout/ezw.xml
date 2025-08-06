@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="4.0dip" android:layout_marginHorizontal="3.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/02z" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:ap6="fic" app:ap_="fic">
+        <TextView android:textSize="13.0sp" android:textColor="@color/bq_" android:id="@id/02y" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/bq_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/14v" android:includeFontPadding="false" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/w6j" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap_="fic">
+        <TextView android:textSize="@dimen/aw3" android:textColor="#ff838387" android:id="@id/w6l" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/w6k" android:layout_width="@dimen/nj" android:layout_height="@dimen/mw" android:src="@drawable/guild_audio_queue_progress_tip" android:layout_marginStart="@dimen/ni" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

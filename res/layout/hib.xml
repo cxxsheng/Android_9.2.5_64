@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/3hz" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.richframework.widget.RFWSquareImageView android:layout_gravity="center_vertical" android:id="@id/z12" android:layout_width="28.0dip" android:layout_height="28.0dip" android:scaleType="fitXY" app:pw="4.0dip" />
+    <com.tencent.biz.richframework.widget.RFWSquareImageView android:layout_gravity="center_vertical" android:id="@id/z13" android:layout_width="28.0dip" android:layout_height="28.0dip" android:scaleType="fitXY" android:layout_marginStart="16.0dip" app:pw="4.0dip" />
+    <com.tencent.biz.richframework.widget.RFWSquareImageView android:layout_gravity="center" android:id="@id/z11" android:layout_width="34.0dip" android:layout_height="34.0dip" android:scaleType="fitXY" android:layout_marginStart="5.0dip" android:layout_marginEnd="5.0dip" app:pw="4.0dip" />
+</FrameLayout>

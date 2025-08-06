@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/lqm" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/2zm" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/2zl" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <TextView android:textSize="@dimen/ayo" android:textColor="@color/al3" android:layout_gravity="center|top" android:id="@id/2zk" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="42.0dip" android:text="@string/5lc" />
+        <TextView android:textSize="@dimen/ayo" android:textColor="@color/al3" android:layout_gravity="center" android:id="@id/2zj" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <include android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/h7h" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/2yl" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.timi.game.ui.StatusBarPlaceHolder android:id="@id/4wl" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap0="fic" app:ap_="fic" />
+        <ViewStub android:id="@id/304" android:layout="@layout/h9s" android:inflatedId="@id/304" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ap0="fic" app:ap9="@id/4wl" />
+        <ViewStub android:id="@id/2zz" android:layout="@layout/h9q" android:inflatedId="@id/2zz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" app:aoh="@id/304" app:ap4="fic" app:ap9="@id/4wl" />
+        <ViewStub android:id="@id/2yv" android:layout="@layout/h7g" android:inflatedId="@id/2yv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" app:aoh="@id/304" app:ap3="@id/2zz" app:ap9="@id/4wl" />
+        <ViewStub android:id="@id/307" android:layout="@layout/h9t" android:inflatedId="@id/307" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginTop="8.0dip" app:ap4="fic" app:ap9="@id/2zz" />
+        <ViewStub android:id="@id/2yq" android:layout="@layout/h8i" android:inflatedId="@id/2yq" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoi="@id/2xd" app:ap9="@id/2z0" app:apc="1.0" />
+        <ViewStub android:id="@id/2xd" android:layout="@layout/h7k" android:inflatedId="@id/2xd" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" app:aoi="@id/2x1" app:ap0="fic" app:ap3="@id/2yz" />
+        <ViewStub android:id="@id/2yc" android:layout="@layout/h83" android:inflatedId="@id/2yc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="272.0dip" app:aoi="@id/2x1" app:ap0="fic" />
+        <ViewStub android:id="@id/2yy" android:layout="@layout/h8t" android:inflatedId="@id/2yy" android:layout_width="fill_parent" android:layout_height="24.0dip" android:layout_marginBottom="@dimen/cv_" android:layout_marginStart="12.0dip" app:aoi="@id/2xd" app:ap0="fic" />
+        <ViewStub android:id="@id/2yt" android:layout="@layout/h8l" android:inflatedId="@id/2yt" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/cv_" android:layout_marginStart="12.0dip" app:aoi="@id/2xd" app:ap0="fic" />
+        <ViewStub android:id="@id/2yj" android:layout="@layout/h88" android:inflatedId="@id/2yj" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+        <ViewStub android:id="@id/2wy" android:inflatedId="@id/2wy" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:ap_="fic" />
+        <View android:id="@id/2yf" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <FrameLayout android:id="@id/2x1" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:ap6="fic">
+            <ViewStub android:id="@id/2x2" android:layout="@layout/h7d" android:inflatedId="@id/2x2" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/2ye" android:inflatedId="@id/2ye" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </FrameLayout>
+        <ViewStub android:id="@id/2z0" android:layout="@layout/h8w" android:inflatedId="@id/2z0" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ap4="fic" app:ap9="@id/307" />
+        <ViewStub android:id="@id/2yz" android:layout="@layout/h8u" android:inflatedId="@id/2yz" android:layout_width="wrap_content" android:layout_height="0.0dip" app:aoi="@id/2x1" app:ap4="fic" app:apc="1.0" />
+        <ViewStub android:id="@id/2yn" android:layout="@layout/h89" android:inflatedId="@id/2yn" android:layout_width="0.0dip" android:layout_height="300.0dip" android:layout_marginLeft="8.0dip" app:ap0="fic" app:ap9="@id/304" app:ap_="@id/2z0" />
+        <ViewStub android:id="@id/2v0" android:layout="@layout/h6v" android:inflatedId="@id/2v0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="100.0dip" app:ap4="fic" app:ap_="@id/307" />
+        <ViewStub android:id="@id/2yd" android:layout="@layout/h84" android:inflatedId="@id/2yd" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:ap0="fic" />
+        <ViewStub android:id="@id/2xc" android:layout="@layout/h7i" android:inflatedId="@id/2xc" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:ap0="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

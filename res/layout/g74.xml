@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="@dimen/cz_" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/yte" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.biz.qqcircle.widgets.QCircleRoundImageView android:id="@id/y7i" android:layout_width="@dimen/cz9" android:layout_height="@dimen/cz9" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:scaleType="centerCrop" android:layout_marginEnd="12.0dip" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginEnd="40.0dip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/tu7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4_t" />
+                <View android:id="@id/tu_" android:layout_width="1.0dip" android:layout_height="12.0dip" android:layout_marginStart="6.0dip" android:layout_marginEnd="6.0dip" />
+                <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/69b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" />
+                <TextView android:textSize="10.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/tu8" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_4" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:layout_width="53.0dip" android:layout_height="wrap_content" android:lines="1" android:paddingStart="6.0dip" android:paddingEnd="6.0dip" android:layout_marginStart="2.0dip" />
+            </LinearLayout>
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                <com.tencent.biz.qqcircle.richframework.widget.EllipsizeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/tv4" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/qui_green_dot_feedback_success" />
+                    <com.tencent.biz.qqcircle.widgets.QCircleAvatarListView android:id="@id/tu6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="2.0dip" app:9i="18.0dip" app:9l="90" app:9m="18.0dip" app:9v="@color/qui_common_bg_middle_light" app:9w="1.0dip" app:b_5="0.7" />
+                    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/69a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="2.0dip" />
+                    <View android:id="@id/tu9" android:layout_width="1.0dip" android:layout_height="12.0dip" android:layout_marginStart="6.0dip" android:layout_marginEnd="6.0dip" />
+                    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="加入讨论" android:includeFontPadding="false" />
+                    <ImageView android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_chevron_right_text_secondary" />
+                </com.tencent.biz.qqcircle.richframework.widget.EllipsizeLayout>
+                <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_secondary" android:id="@id/69c" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/41e" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <View android:id="@id/bnd" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_below="@id/yte" />
+</RelativeLayout>

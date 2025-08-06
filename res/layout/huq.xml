@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="20.0dip" android:id="@id/jfq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="48.0dip" android:text="ArkView测试页面" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <Button android:id="@id/yxb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="128.0dip" android:text="ArkView加载" android:layout_marginStart="16.0dip" app:ap6="fic" app:ap_="fic" />
+    <Button android:id="@id/4q0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="尺寸动画" android:layout_marginStart="10.0dip" app:ap5="@id/yxb" app:ap_="@id/yxb" />
+    <Button android:id="@id/4is" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="通知数据" android:layout_marginStart="10.0dip" app:ap5="@id/4q0" app:ap_="@id/yxb" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/yxb">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/i4l" android:background="@color/bw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="10.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/yxb" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

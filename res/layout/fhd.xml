@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/zg8" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/zg4" android:background="#66141a20" android:layout_width="fill_parent" android:layout_height="64.0dip">
+        <LinearLayout android:orientation="horizontal" android:id="@id/yt2" android:layout_width="wrap_content" android:layout_height="35.0dip" android:layout_alignParentBottom="true">
+            <com.tencent.qqmini.sdk.launcher.widget.SquareImageView android:id="@id/zg3" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="16.0dip" android:src="@drawable/bz5" android:layout_alignParentBottom="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="15.0dip" android:textColor="#ffffffff" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/zf7" android:layout_width="wrap_content" android:layout_height="24.0dip" android:text="小程序" android:maxLines="1" android:maxEms="20" />
+            <ImageView android:gravity="center_vertical" android:id="@id/zg5" android:padding="0.0dip" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginLeft="6.0dip" android:src="@drawable/cha" />
+        </LinearLayout>
+        <ImageView android:id="@id/zg6" android:padding="11.0dip" android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="4.0dip" android:src="@drawable/n1x" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:orientation="vertical" android:id="@id/zf9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/zg4">
+        <RelativeLayout android:id="@id/luv" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_marginTop="9.0dip" android:layout_marginBottom="7.0dip">
+            <LinearLayout android:orientation="horizontal" android:id="@id/lv_" android:paddingLeft="8.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingStart="8.0dip">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/lv9" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginLeft="8.0dip" android:scaleType="centerInside" android:layout_marginStart="8.0dip" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/zg7" android:visibility="gone" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginLeft="8.0dip" android:scaleType="centerInside" android:layout_marginStart="8.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="18.0dip" android:textColor="#ffffffff" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/lv1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:maxEms="12" android:layout_centerInParent="true" />
+            <ProgressBar android:id="@id/lv0" android:visibility="gone" android:layout_width="19.0dip" android:layout_height="19.0dip" android:layout_marginLeft="2.0dip" android:layout_toLeftOf="@id/lv1" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <com.tencent.qqmini.sdk.widget.WebViewProgressBar android:id="@id/luy" android:background="@color/amc" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_marginTop="-2.0dip" android:layout_below="@id/luv" />
+        <com.tencent.qqmini.sdk.widget.CapsuleButton android:id="@id/lux" android:layout_width="80.0dip" android:layout_height="30.0dip" android:layout_marginTop="9.0dip" android:layout_marginRight="12.5dip" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <View android:id="@id/zf8" android:background="@color/amd" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+</RelativeLayout>

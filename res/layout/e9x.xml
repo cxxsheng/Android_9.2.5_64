@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.widget.MaxHeightRelativelayout android:gravity="center_horizontal" android:id="@id/ic3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/mg" android:layout_marginRight="@dimen/mg" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/dmo" android:background="@drawable/jon" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="@dimen/mg" android:layout_marginRight="@dimen/mg" android:layout_marginBottom="15.0dip" android:minHeight="40.0dip" android:layout_below="@id/ic3">
+        <com.tencent.widget.XEditTextEx android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_tertiary" android:gravity="center_vertical" android:id="@id/input" android:background="@null" android:paddingLeft="18.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/l67" android:maxLines="2" android:layout_weight="1.0" android:inputType="text" android:imeOptions="actionDone" android:textCursorDrawable="@drawable/jom" />
+        <ImageButton android:id="@id/emo_btn" android:background="@drawable/qui_common_transparent_bg" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/forward_dialog_new_edit_emoji" android:scaleType="fitXY" android:contentDescription="@string/l6w" />
+    </LinearLayout>
+</merge>

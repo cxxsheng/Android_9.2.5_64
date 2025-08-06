@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/txh" android:background="@drawable/lmg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="4.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/txg" android:layout_width="140.0dip" android:layout_height="104.0dip" android:scaleType="fitCenter" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/cp4" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/txn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:singleLine="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/cp4" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/txf" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:singleLine="true" />
+        <FrameLayout android:id="@id/txd" android:background="@drawable/lme" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginLeft="19.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="19.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/bdl" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/txe" android:layout_width="fill_parent" android:layout_height="fill_parent" android:singleLine="true" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

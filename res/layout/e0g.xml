@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="24.0dip" android:paddingBottom="24.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="24.0dip" android:paddingEnd="24.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="开启AI智聊，话题回复更懂你" android:textFontWeight="500" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="变身聊天高手，聊天不卡壳，对方秒回复。" />
+    <com.tencent.qqnt.qbasealbum.view.RoundCornerImageView android:id="@id/ya4" android:layout_width="fill_parent" android:layout_height="193.0dip" android:layout_marginTop="24.0dip" android:scaleType="fitXY" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:layout_gravity="center_horizontal" android:id="@id/tj9" android:layout_width="168.0dip" android:layout_height="45.0dip" android:layout_marginTop="24.0dip" android:text="开启" style="@style/a66" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:id="@id/6k5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="开启后，将授权QQ使用你的聊天信息" />
+        <ImageView android:id="@id/0o0" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/qui_question_mark_circle_icon_secondary" android:contentDescription="协议详情" android:layout_marginStart="2.0dip" />
+    </LinearLayout>
+</LinearLayout>

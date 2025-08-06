@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/aav" android:layout_width="fill_parent" android:layout_height="fill_parent" android:alpha="0.0" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/wqy" android:background="@drawable/guild_feed_comment_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="top" android:id="@id/th2" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:layout_gravity="top" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:layout_gravity="top" android:orientation="vertical" android:id="@id/xun" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <View android:id="@id/wek" android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+                <include layout="@layout/er1" />
+                <View android:id="@id/uzn" android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="0.70000005dip" android:layout_marginBottom="12.0dip" />
+                <com.tencent.mobileqq.guild.feed.nativedetail.bottom.input.weight.GuildFeedCommentEmojiShortcutBar android:id="@id/uzm" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/mp" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+                <RelativeLayout android:orientation="horizontal" android:id="@id/wlz" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="32.0dip">
+                    <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/wlx" android:clickable="false" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="@dimen/ni" android:layout_marginStart="16.0dip" android:layout_alignParentStart="true" />
+                    <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_primary" android:id="@id/wm0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ng" android:text="@string/0s9" android:fontFamily="PingFangSC-Regular" android:layout_marginStart="@dimen/ng" android:layout_toEndOf="@id/wlx" />
+                    <TextView android:textSize="@dimen/aw5" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/wly" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ng" android:singleLine="true" android:fontFamily="PingFangSC-Regular" android:layout_marginStart="@dimen/ng" android:layout_marginEnd="10.0dip" android:layout_toEndOf="@id/wm0" />
+                </RelativeLayout>
+            </LinearLayout>
+            <FrameLayout android:id="@id/x0h" android:layout_width="fill_parent" android:layout_height="300.0dip" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

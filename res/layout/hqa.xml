@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="224.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/lq1" android:layout_width="fill_parent" android:layout_height="198.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" />
+    <com.tencent.mobileqq.widget.RoundImageView android:layout_gravity="center_horizontal" android:id="@id/svb" android:layout_width="64.0dip" android:layout_height="64.0dip" android:scaleType="centerCrop" app:ap0="fic" app:ap4="fic" app:ap_="fic" app:oi="32.0dip" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/svo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dip" app:ap0="fic" app:ap4="fic" app:ap9="@id/svb">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/svm" android:background="@drawable/mz_" android:layout_width="24.0dip" android:layout_height="12.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:id="@id/sw5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" />
+    </LinearLayout>
+    <TextView android:textSize="12.0sp" android:textColor="#7affffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dip" android:text="@string/02h" app:ap0="fic" app:ap4="fic" app:ap9="@id/svo" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/vjv" android:background="@drawable/lq3" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="24.0dip" android:layout_marginRight="24.0dip" android:layout_marginBottom="36.0dip" android:text="立即关注" android:fontFamily="PingFangSC-Semibold" app:aoh="fic" app:ap0="fic" app:ap4="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

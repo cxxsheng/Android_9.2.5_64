@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#80000000" android:layout_width="fill_parent" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/iag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <ImageView android:id="@id/tc5" android:padding="16.0dip" android:visibility="gone" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/nv8" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/tc4" android:padding="18.0dip" android:visibility="gone" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/fto" android:scaleType="fitCenter" android:layout_centerVertical="true" android:contentDescription="@null" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/h5t" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_toLeftOf="@id/iag" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/tc3" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/os6" android:layout_marginStart="12.0dip" />
+        <com.tencent.mobileqq.qwallet.home.tips.MarqueeTextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tc6" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="10.0dip" />
+    </LinearLayout>
+</RelativeLayout>

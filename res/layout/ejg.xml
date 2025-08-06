@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ta9" android:layout_width="68.0dip" android:layout_height="95.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.component.banner.BannerLayout android:id="@id/ta1" android:layout_width="62.0dip" android:layout_height="80.0dip" android:layout_marginTop="6.0dip" app:aad="true" app:ap0="fic" app:ap_="fic" />
+    <com.tencent.mobileqq.guild.widget.GuildDotIndicator android:orientation="horizontal" android:id="@id/djp" android:layout_width="wrap_content" android:layout_height="5.0dip" app:abh="@drawable/guild_skin_operation_banner_indicator" app:abi="5.0dip" app:abj="3.0dip" app:aoh="fic" app:ap0="@id/ta1" app:ap4="@id/ta1" />
+    <View android:id="@id/u5x" android:background="@drawable/guild_skin_operation_banner_close_bg" android:layout_width="16.0dip" android:layout_height="16.0dip" app:ap4="fic" app:ap_="fic" />
+    <ImageView android:id="@id/az7" android:layout_width="10.0dip" android:layout_height="10.0dip" android:src="@drawable/guild_close_ffffff" app:aoh="@id/u5x" app:ap0="@id/u5x" app:ap4="@id/u5x" app:ap_="@id/u5x" />
+</androidx.constraintlayout.widget.ConstraintLayout>

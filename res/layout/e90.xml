@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/e84" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include layout="@layout/e8z" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout android:id="@id/4ry" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ba5="false">
+                <com.tencent.mobileqq.flock.widget.FlockListRefreshHeader android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <androidx.coordinatorlayout.widget.CoordinatorLayout android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <com.google.android.material.appbar.AppBarLayout android:id="@id/vih" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="wrap_content" app:acn="0.0dip">
+                        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xic" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aq2="ii8">
+                            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/xif" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:text="热门话题" app:ap_="fic" />
+                            <androidx.recyclerview.widget.RecyclerView android:id="@id/xie" android:layout_width="fill_parent" android:layout_height="134.0dip" android:layout_marginTop="8.0dip" app:aoh="fic" app:ap0="fic" app:ap9="@id/xif" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </com.google.android.material.appbar.AppBarLayout>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/492" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" app:ao_="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior" />/> </androidx.coordinatorlayout.widget.CoordinatorLayout>
+            </com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout>
+            <com.tencent.mobileqq.flock.widget.FlockBlankView android:id="@id/vii" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </LinearLayout>
+    <ImageView android:layout_gravity="bottom|center|right" android:id="@id/ycj" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_marginRight="@dimen/mv" android:layout_marginBottom="@dimen/nc" android:src="@drawable/jny" android:scaleType="centerInside" />
+</FrameLayout>

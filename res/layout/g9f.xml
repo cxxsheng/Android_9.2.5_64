@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/16i" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginStart="12.0dip" android:layout_marginEnd="88.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/168" android:background="@color/chf" android:layout_width="wrap_content" android:layout_height="0.5dip" />
+    <FrameLayout android:id="@id/16h" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/cj0" android:id="@id/16g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/cj6" android:layout_gravity="end" android:id="@id/163" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3ll" android:includeFontPadding="false" android:layout_marginEnd="24.0dip" />
+        <ImageView android:layout_gravity="end" android:id="@id/162" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/ooh" android:scaleType="centerCrop" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/166" android:background="@drawable/l_m" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="78.0dip" android:layout_marginTop="8.0dip" android:paddingStart="10.0dip" android:paddingEnd="10.0dip">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center_vertical" android:id="@id/16a" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center" android:id="@id/164" android:clickable="false" android:layout_width="20.0dip" android:layout_height="20.0dip" app:8u="false" app:9g="@color/cgo" app:9h="0.5dip" app:ap6="fic" app:ap_="fic" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/cj6" android:id="@id/16d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="4.0dip" app:aoh="@id/164" app:ap5="@id/164" app:ap_="@id/164" />
+            <com.tencent.biz.qqcircle.widgets.QCircleAsyncTextView android:textSize="12.0dip" android:textColor="@color/cj0" android:ellipsize="end" android:id="@id/165" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_marginEnd="62.0dip" app:ap6="fic" app:ap9="@id/164" />
+            <ImageView android:id="@id/16f" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginTop="8.0dip" android:src="@drawable/nr6" app:ap6="fic" app:ap9="@id/165" />
+            <TextView android:textSize="11.0dip" android:textColor="@color/cj6" android:id="@id/16e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="2.0dip" app:aoh="@id/16f" app:ap5="@id/16f" app:ap_="@id/16f" />
+            <ImageView android:id="@id/16c" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginTop="8.0dip" android:src="@drawable/nr2" android:layout_marginStart="10.0dip" app:ap5="@id/16e" app:ap9="@id/165" />
+            <TextView android:textSize="11.0dip" android:textColor="@color/cj6" android:id="@id/16b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="2.0dip" app:aoh="@id/16c" app:ap5="@id/16c" app:ap_="@id/16c" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.tencent.biz.qqcircle.richframework.widget.SquareImageView android:layout_gravity="end|center" android:id="@id/167" android:layout_width="52.0dip" android:layout_height="52.0dip" android:scaleType="centerCrop" app:pw="4.0dip" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/cj0" android:layout_gravity="center_vertical" android:id="@id/169" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+    </FrameLayout>
+</LinearLayout>

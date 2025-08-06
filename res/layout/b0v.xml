@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/zvw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <RelativeLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.tencent.mobileqq.vas.flash.VipFlashNickNameView android:textStyle="bold" android:textColor="@color/skin_white" android:ellipsize="end" android:id="@id/xsu" android:background="@drawable/agn" android:visibility="gone" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+            <TextView android:textStyle="bold" android:textColor="@color/skin_white" android:ellipsize="end" android:id="@id/xsv" android:background="@drawable/agn" android:visibility="gone" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_below="@id/xsu" />
+            <com.tencent.mobileqq.vip.diy.ETTextViewPlus android:textStyle="bold" android:textColor="@color/skin_white" android:ellipsize="end" android:id="@id/aww" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/iar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/a0b" android:layout_toRightOf="@id/xsu">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/a15" android:visibility="gone" android:layout_width="@dimen/a0a" android:layout_height="@dimen/a0a" android:src="@drawable/br7" />
+                <RelativeLayout android:id="@id/ar9" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="12.0dip" android:textColor="@color/skin_color_white" android:ellipsize="none" android:gravity="center" android:id="@id/ar8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+                </RelativeLayout>
+                <com.tencent.mobileqq.troop.widget.troopmemberlevel.TroopMemberNewLevelView android:layout_gravity="center_vertical" android:id="@id/5yu" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:layout_marginTop="2.0dip" />
+                <com.tencent.mobileqq.troop.honor.widget.TroopHonorView android:id="@id/lc_" android:paddingLeft="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </RelativeLayout>
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/02p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" android:layout_marginStart="5.0dip" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/78j" android:visibility="visible" android:layout_width="40.0dip" android:layout_height="20.0dip" android:scaleType="fitCenter" />
+    </LinearLayout>
+</merge>

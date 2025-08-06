@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_skin_bg_draw" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/uxi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+        <com.tencent.mobileqq.guild.widget.CharacterCountEditText android:textSize="17.0dip" android:textColor="@color/brq" android:id="@id/wzc" android:background="@drawable/guild_drawable_ffffff_1d1d20" android:paddingLeft="16.0dip" android:paddingRight="32.0dip" android:layout_width="fill_parent" android:layout_height="56.0dip" android:singleLine="true" />
+        <ImageView android:id="@id/x8x" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/guild_delete_text" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <TextView android:textSize="12.0dip" android:textColor="#ff989eb4" android:layout_gravity="right" android:id="@id/wzb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginRight="16.0dip" />
+</LinearLayout>

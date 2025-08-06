@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/guild_skin_audio_split_line" />
+            <size android:height="0.5dip" />
+            <padding android:top="0.5dip" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/guild_skin_audio_bottom_bg" />
+        </shape>
+    </item>
+</layer-list>

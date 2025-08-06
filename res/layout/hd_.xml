@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/gmz" android:layout_width="fill_parent" android:layout_height="54.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:paddingLeft="18.0dip" android:paddingRight="18.0dip" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginBottom="10.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="#ff0099ff" android:gravity="center_vertical" android:id="@id/me6" android:layout_width="fill_parent" android:layout_height="24.0dip" android:text="\#失眠#" />
+        <TextView android:textSize="12.0sp" android:textColor="#51000000" android:gravity="center_vertical" android:id="@id/me7" android:layout_width="fill_parent" android:layout_height="24.0dip" android:text="2个好友，234万人添加该话题" android:layout_alignParentBottom="true" />
+        <ImageView android:id="@id/ln2" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="添加该话题" />
+    </RelativeLayout>
+</RelativeLayout>

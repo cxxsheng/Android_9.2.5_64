@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:id="@id/root" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:paddingLeft="16.0dip" android:paddingTop="8.0dip" android:paddingRight="16.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip" android:paddingVertical="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/603" android:layout_width="52.0dip" android:layout_height="52.0dip" android:importantForAccessibility="no" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_toLeftOf="@id/605" android:layout_toRightOf="@id/603">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.mobileqq.troop.troopnotification.render.richtext.TroopNotificationRichTextView android:layout_gravity="center" android:id="@id/60w" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <ImageView android:id="@id/43d" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginLeft="3.0dip" android:layout_marginTop="6.0dip" android:src="@drawable/qq_troop_bot_icon" />
+        </LinearLayout>
+        <ViewStub android:orientation="horizontal" android:id="@id/600" android:visibility="gone" android:layout="@layout/fsz" android:layout_width="fill_parent" android:layout_height="18.0dip" android:layout_marginTop="4.0dip" />
+        <LinearLayout android:orientation="vertical" android:id="@id/60l" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+        <ViewStub android:id="@id/609" android:layout="@layout/fsw" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/605" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <com.tencent.biz.qui.quibutton.QUIButton android:gravity="center" android:layout_gravity="center" android:id="@id/60n" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="29.0dip" android:minWidth="0.0dip" style="@style/a6h" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="center" android:id="@id/60e" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="29.0dip" android:maxLines="1" android:paddingHorizontal="12.0dip" />
+    </FrameLayout>
+</RelativeLayout>

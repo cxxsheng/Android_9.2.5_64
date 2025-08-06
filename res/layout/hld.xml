@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.widget.AlphaClickableImageView android:id="@id/dum" android:padding="9.0dip" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginBottom="7.0dip" android:layout_marginEnd="7.0dip" app:aoi="@id/sfn" app:aon="fic" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="分享至" android:layout_marginStart="16.0dip" android:textFontWeight="500" app:aoh="@id/dum" app:ap6="fic" app:ap_="@id/dum" />
+    <LinearLayout android:orientation="vertical" android:id="@id/sfn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="56.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic">
+        <com.tencent.robot.aio.bottombar.InterceptTouchEventRecyclerView android:id="@id/3qa" android:layout_width="fill_parent" android:layout_height="92.0dip" />
+        <com.tencent.robot.aio.bottombar.InterceptTouchEventRecyclerView android:id="@id/3q5" android:layout_width="fill_parent" android:layout_height="96.0dip" />
+    </LinearLayout>
+</merge>

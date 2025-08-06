@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:formItem="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:gravity="center_vertical" android:background="@color/qvideo_skin_color_icon_secondary" android:layout_width="fill_parent" android:layout_height="30.0dip" android:text="@string/42v" />
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/18v" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/436" formItem:qi="true" />
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/18w" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/437" formItem:qi="true" />
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/18r" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/430" formItem:qi="true" />
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/18s" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/431" formItem:qi="true" />
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/18q" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/42z" formItem:qi="true" />
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/10p" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/42k" formItem:qi="true" />
+</merge>

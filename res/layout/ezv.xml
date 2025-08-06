@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/5ib" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginHorizontal="10.0dip" app:fk="4.0dip">
+        <FrameLayout android:id="@id/5ic" android:layout_width="fill_parent" android:layout_height="wrap_content" app:fk="4.0dip" />
+        <FrameLayout android:id="@id/5id" android:background="#ff1d1d20" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/5ie" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/5if" android:layout_width="100.0dip" android:layout_height="100.0dip" />
+                <TextView android:textSize="19.0dip" android:textColor="@color/al3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:text="应用加载中…" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/5ih" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <ImageView android:layout_gravity="center" android:id="@id/5ii" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <com.airbnb.lottie.LottieAnimationView android:id="@id/5ig" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+                    <TextView android:textSize="16.0sp" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="应用加载中…" android:layout_marginStart="2.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+        <ImageView android:layout_gravity="center|right|top" android:id="@id/5hz" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_margin="16.0dip" android:src="@drawable/guild_media_third_app_close_icon" android:stateListAnimator="@animator/n" />
+        <LinearLayout android:gravity="end|center" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/5i7" android:background="@drawable/guild_media_third_app_info_bar_bg" android:paddingLeft="19.0dip" android:paddingRight="19.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="46.0dip" android:paddingHorizontal="19.0dip">
+            <com.tencent.mobileqq.guild.media.thirdapp.widget.GuildMediaThirdAppInfoBar android:id="@id/5i4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:layout_weight="1.0" />
+            <ImageView android:id="@id/5in" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/guild_media_third_app_zoom" android:stateListAnimator="@animator/n" />
+            <ImageView android:id="@id/5il" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/guild_switch_orientation_icon" android:stateListAnimator="@animator/n" />
+        </LinearLayout>
+    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+    <com.tencent.mobileqq.guild.media.widget.GuildMediaMemberListView android:id="@id/5im" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

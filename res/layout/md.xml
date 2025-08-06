@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.multicard.MultiCardCustomLayout android:id="@id/if5" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:qzone="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/47i" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/vq5" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="400.0dip" android:scaleType="centerCrop" />
+    <include layout="@layout/m1" />
+</com.tencent.mobileqq.multicard.MultiCardCustomLayout>

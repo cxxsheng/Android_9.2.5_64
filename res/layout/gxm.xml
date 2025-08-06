@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/sxg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/icon" android:background="@drawable/ng6" style="@style/bw" />
+    <com.tencent.mobileqq.widget.StatableSpanTextView android:ellipsize="end" android:id="@id/info" android:text="@string/52g" android:singleLine="true" style="@style/bz" />
+    <ImageView android:id="@id/yw" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:layout_marginTop="1.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" style="@style/bv" />
+</LinearLayout>

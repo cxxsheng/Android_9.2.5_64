@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/sfh" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minHeight="?63"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/shb" android:paddingLeft="@dimen/bj_" android:paddingRight="@dimen/bj_" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/shc" android:background="@null" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/j3r" android:contentDescription="@string/yl_" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/sh8" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <com.tencent.mm.ui.widget.AlbumChooserView android:textSize="@dimen/bdr" android:textColor="@color/b3p" android:gravity="center_vertical" android:id="@id/sgl" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/5o7" android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent">
+            <ImageView android:id="@id/5o4" android:visibility="gone" android:layout_width="@dimen/bi_" android:layout_height="@dimen/bi_" android:layout_marginEnd="@dimen/bj_" />
+            <TextView android:textSize="@dimen/bdr" android:textColor="@color/b3p" android:ellipsize="end" android:gravity="center_vertical" android:id="@android:id/text1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginEnd="@dimen/bha" />
+            <android.widget.ProgressBar android:id="@id/g1o" android:visibility="gone" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginStart="@dimen/bj_" style="@style/axd" />
+        </LinearLayout>
+        <TextView android:ellipsize="end" android:gravity="center_vertical" android:id="@android:id/text2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" style="@style/a16" />
+    </LinearLayout>
+</LinearLayout>

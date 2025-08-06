@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topRightRadius="12.0dip" android:bottomRightRadius="12.0dip" />
+    <solid android:color="@color/qui_common_fill_standard_primary" />
+    <stroke android:width="0.5dip" android:color="@color/qui_common_border_light" />
+</shape>

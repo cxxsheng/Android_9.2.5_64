@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:paddingLeft="@dimen/mp" android:paddingTop="@dimen/ni" android:paddingRight="@dimen/mp" android:paddingBottom="@dimen/ni" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/mp" android:paddingVertical="@dimen/ni"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/aym" android:textColor="@color/al3" android:id="@id/5lb" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <FrameLayout android:id="@id/5la" android:background="@drawable/kda" android:paddingLeft="@dimen/na" android:paddingRight="@dimen/na" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/n0" android:layout_marginLeft="@dimen/na" android:layout_marginTop="@dimen/mo" android:layout_toRightOf="@id/5lb" android:paddingHorizontal="@dimen/na">
+        <TextView android:textSize="@dimen/ayi" android:textStyle="bold" android:textColor="@color/al3" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NEW" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/aym" android:textColor="@color/al3" android:id="@id/5ld" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/5lb" />
+    <FrameLayout android:id="@id/5lc" android:background="@drawable/kda" android:paddingLeft="@dimen/na" android:paddingRight="@dimen/na" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/n0" android:layout_marginLeft="@dimen/na" android:layout_marginTop="@dimen/mo" android:layout_toRightOf="@id/5ld" android:layout_below="@id/5lb" android:paddingHorizontal="@dimen/na">
+        <TextView android:textSize="@dimen/ayi" android:textStyle="bold" android:textColor="@color/al3" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NEW" />
+    </FrameLayout>
+</RelativeLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/je9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bha" android:layout_marginTop="@dimen/bj_" android:layout_marginRight="@dimen/bha" android:minHeight="@dimen/bj2">
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/za7" android:layout_width="@dimen/bi_" android:layout_height="@dimen/bi_" android:layout_marginLeft="@dimen/bhv" android:layout_marginRight="@dimen/bha" android:scaleType="fitCenter" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/bfq" android:textColor="@color/c5n" android:id="@id/eqi" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/bjv" android:textColor="@color/bt2" android:ellipsize="end" android:id="@id/z8x" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        </LinearLayout>
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/i_m" android:layout_width="10.0dip" android:layout_height="20.0dip" android:layout_marginLeft="@dimen/bj_" android:layout_marginRight="@dimen/bhv" android:src="@raw/dl" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:aki="@color/arb" />
+    </LinearLayout>
+</LinearLayout>

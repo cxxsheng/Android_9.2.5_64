@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.component.RoundImageView android:layout_gravity="left" android:id="@id/w6u" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:scaleType="centerCrop" app:om="6.0dip" />
+    <LinearLayout android:orientation="vertical" android:id="@id/tvf" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="75.0dip" android:layout_marginTop="19.0dip" android:layout_marginRight="87.0dip" android:layout_marginBottom="19.0dip">
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="left" android:layout_gravity="left" android:id="@id/wz9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-1.0dip" android:maxLines="2" android:includeFontPadding="false" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="left" android:id="@id/w_j" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+        <LinearLayout android:gravity="start" android:orientation="horizontal" android:id="@id/x8j" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+    </LinearLayout>
+    <com.tencent.biz.qui.quibutton.QUIButton android:gravity="center" android:layout_gravity="center|right" android:id="@id/ygb" android:layout_width="60.0dip" android:layout_height="29.0dip" android:layout_marginRight="16.0dip" android:minWidth="60.0dip" android:text="加入" app:a3n="4rp" app:a3u="4f5" />
+</FrameLayout>

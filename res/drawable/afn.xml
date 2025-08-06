@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true" android:tint="@color/qui_common_icon_primary" android:drawable="@drawable/f1u" />
+    <item android:tint="@color/qui_common_icon_secondary" android:drawable="@drawable/f1t" />
+</selector>

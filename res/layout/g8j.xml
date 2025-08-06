@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:orientation="vertical" android:id="@id/li2" android:background="@color/qvideo_skin_color_bg_default" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/yub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="56.0dip">
+        <ImageView android:id="@id/y_k" android:layout_width="176.0dip" android:layout_height="132.0dip" android:scaleType="fitXY" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/6e6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:lineSpacingMultiplier="1.3" />
+        <com.tencent.biz.qqcircle.immersive.personal.widget.QFSPersonalQzoneAlumView android:id="@id/tib" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qvideo_skin_color_text_secondary" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/6e5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+        <TextView android:textSize="14.0dip" android:gravity="center" android:id="@id/tml" android:layout_width="164.0dip" android:layout_height="32.0dip" android:layout_marginTop="16.0dip" />
+    </LinearLayout>
+</FrameLayout>

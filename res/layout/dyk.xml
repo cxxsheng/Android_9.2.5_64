@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_vertical" android:id="@id/root" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="@dimen/c1j"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mm.plugin.appbrand.widget.actionbar.AppBrandActionBarNavButtonContainerLayout android:gravity="start|center" android:layout_gravity="start|center" android:id="@id/sh5" android:layout_width="wrap_content" android:layout_height="fill_parent" android:minWidth="@dimen/c1p">
+        <ViewStub android:id="@id/sh7" android:layout="@layout/dyp" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+        <ViewStub android:id="@id/sh1" android:layout="@layout/dyp" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+    </com.tencent.mm.plugin.appbrand.widget.actionbar.AppBrandActionBarNavButtonContainerLayout>
+    <FrameLayout android:layout_gravity="end|center" android:id="@id/sh9" android:layout_width="wrap_content" android:layout_height="@dimen/c1j">
+        <com.tencent.mm.plugin.appbrand.page.capsulebar.AppBrandCapsuleBarPlaceHolderView android:layout_gravity="end|center" android:id="@id/sgn" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="@dimen/c1w" android:layout_height="@dimen/c1v" android:layout_marginLeft="@dimen/c1g" android:layout_marginRight="@dimen/c1g" />
+        <ViewStub android:layout_gravity="end|center" android:id="@id/uiy" android:layout="@layout/dyl" android:layout_width="@dimen/c1q" android:layout_height="@dimen/c1q" android:layout_marginEnd="16.0dip" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/bcm" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/sha" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:maxLines="1" />
+    <ViewStub android:layout_gravity="end|center" android:id="@id/sh3" android:padding="3.0dip" android:visibility="gone" android:layout="@layout/dym" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+</merge>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.vas.avatar.AvatarLayout android:id="@id/dk3" android:layout_width="90.0dip" android:layout_height="90.0dip" android:layout_marginLeft="@dimen/c_9" android:layout_marginTop="28.0dip" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+        <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/a6e" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.mobileqq.vas.avatar.AvatarLayout>
+    <ImageView android:id="@id/dk7" android:layout_width="91.0dip" android:layout_height="91.0dip" android:layout_marginRight="-0.5dip" android:layout_marginBottom="-0.5dip" android:src="@drawable/agi" android:scaleType="fitCenter" android:layout_alignRight="@id/dk3" android:layout_alignBottom="@id/dk3" />
+    <ImageView android:id="@id/dfv" android:layout_width="110.0dip" android:layout_height="129.0dip" android:layout_marginLeft="6.0dip" android:scaleType="fitXY" />
+    <com.tencent.mobileqq.widget.VoteViewV2 android:gravity="center" android:id="@id/l0b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:minWidth="@dimen/c_5" android:minHeight="56.0dip" android:layout_alignParentRight="true" />
+    <RelativeLayout android:id="@id/gru" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c_6" android:layout_marginTop="37.0dip" android:layout_toLeftOf="@id/l0b" android:layout_toRightOf="@id/dk3">
+        <TextView android:textSize="22.0sp" android:textColor="#ff000000" android:ellipsize="end" android:id="@id/zw0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:fontFamily="PingFangSC-Medium" />
+        <RelativeLayout android:id="@id/5yw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/zw0">
+            <TextView android:textSize="22.0sp" android:textColor="#ff000000" android:ellipsize="end" android:id="@id/zvz" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:fontFamily="PingFangSC-Medium" />
+            <com.tencent.mobileqq.troop.widget.troopmemberlevel.TroopMemberNewLevelView android:id="@id/5yu" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/zvz" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <TextView android:textSize="14.0dip" android:textColor="@color/skin_black" android:ellipsize="end" android:id="@id/3se" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8q" android:singleLine="true" />
+        <com.tencent.mobileqq.widget.ProfileNameView android:textSize="22.0sp" android:textColor="@color/skin_black" android:id="@id/f9c" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/gmy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="@dimen/n6" android:layout_marginBottom="12.0dip" android:layout_toLeftOf="@id/l0b" android:layout_toRightOf="@id/dk3" android:layout_below="@id/gru">
+        <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:ellipsize="end" android:id="@id/gmx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:fontFamily="PingFangSC-Regular" />
+        <com.tencent.mobileqq.vas.qid.QidCoolTextView android:textColor="@color/skin_black" android:id="@id/30t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" />
+    </LinearLayout>
+</RelativeLayout>

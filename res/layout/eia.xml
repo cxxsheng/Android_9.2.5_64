@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.widget.immersive.ImmersiveTitleBar2 android:id="@id/jq6" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_alignParentTop="true" />
+    <com.tencent.mobileqq.widget.navbar.NavBarCommon android:gravity="center_vertical" android:id="@id/zre" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height" />
+    <com.tencent.mobileqq.guild.component.animator.ScanningLightView android:id="@id/efs" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/guild_calendar_search_loading" android:scaleType="fitStart" app:b9f="@color/qui_common_fill_standard_primary" />
+    <LinearLayout android:orientation="vertical" android:id="@id/b_7" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/zix" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:includeFontPadding="false" android:drawablePadding="6.0dip" android:paddingStart="4.0dip" android:layout_marginStart="16.0dip" android:drawableTint="@color/qui_common_icon_secondary" android:textFontWeight="600" />
+        <include android:id="@id/7do" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="16.0dip" android:paddingHorizontal="16.0dip" layout="@layout/eid" />
+        <View android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="4.0dip" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/i4m" android:paddingBottom="30.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip" />
+    </LinearLayout>
+</LinearLayout>

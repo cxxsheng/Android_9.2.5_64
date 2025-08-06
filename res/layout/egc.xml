@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/cgl"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/x34" android:background="@drawable/guild_bottom_button_press" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <TextView android:textSize="18.0dip" android:textColor="@color/qui_common_feedback_error" android:gravity="center" android:id="@id/6vt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="29.0dip" android:text="@string/1qt" android:drawableLeft="@drawable/guild_notice_delete_icon_selector" android:drawablePadding="9.0dip" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</LinearLayout>

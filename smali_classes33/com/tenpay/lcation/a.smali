@@ -1,0 +1,46 @@
+.class public final synthetic Lcom/tenpay/lcation/a;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tenpay/proxy/dlg/location/LocSelDlg$OnLocationLocationSelectedListener;
+
+
+# instance fields
+.field public final synthetic a:Lcom/tenpay/lcation/LocationInputFragment;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/tenpay/lcation/LocationInputFragment;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/tenpay/lcation/a;->a:Lcom/tenpay/lcation/LocationInputFragment;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onConfirmBtClicked(Ljava/lang/String;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tenpay/lcation/a;->a:Lcom/tenpay/lcation/LocationInputFragment;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p1}, Lcom/tenpay/lcation/LocationInputFragment;->Cg(Lcom/tenpay/lcation/LocationInputFragment;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

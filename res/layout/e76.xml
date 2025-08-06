@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/yan" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginBottom="8.0dip" app:aoi="@id/ykq" app:ap0="fic" app:ap4="fic" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ykq" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" app:apa="0.45">
+        <TextView android:textSize="22.0sp" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AI表情生成中" />
+        <ImageView android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="3.0dip" android:layout_marginTop="3.0dip" android:src="@drawable/jma" />
+    </LinearLayout>
+    <TextView android:textSize="13.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/kbr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="无需停留，稍后再来查看吧" app:ap0="@id/ykq" app:ap4="@id/ykq" app:ap9="@id/ykq" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_brand_standard" android:id="@id/6ni" android:background="@drawable/l23" android:paddingLeft="8.0dip" android:paddingTop="6.0dip" android:paddingRight="8.0dip" android:paddingBottom="6.0dip" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_marginTop="14.0dip" android:text="试试其他玩法" android:paddingHorizontal="8.0dip" android:paddingVertical="6.0dip" app:ap0="@id/ykq" app:ap4="@id/ykq" app:ap9="@id/kbr" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0dip" android:textColor="@color/black" android:layout_gravity="center|top" android:paddingTop="16.0dip" android:paddingBottom="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="设置页面" />
+    <View android:background="#ffcccccc" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tjo" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="16.0dip" android:text="查看聊天记录" />
+    <View android:background="#ffcccccc" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="10.0dip" />
+    <CheckBox android:textSize="17.0dip" android:textColor="@color/black" android:gravity="center_vertical" android:layout_gravity="center|top" android:id="@id/twe" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:button="@null" android:text="设为置顶" android:drawableRight="?android:listChoiceIndicatorMultiple" />
+    <View android:background="#ffcccccc" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="10.0dip" />
+    <CheckBox android:textSize="17.0dip" android:textColor="@color/black" android:gravity="center_vertical" android:layout_gravity="center|top" android:id="@id/tvx" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:button="@null" android:text="消息免打扰" android:drawableRight="?android:listChoiceIndicatorMultiple" />
+    <View android:background="#ffcccccc" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="10.0dip" />
+    <RelativeLayout android:orientation="horizontal" android:id="@id/ywy" android:layout_width="fill_parent" android:layout_height="50.0dip">
+        <TextView android:textSize="17.0dip" android:textColor="@color/black" android:gravity="center_vertical" android:background="@color/ajr" android:layout_width="wrap_content" android:layout_height="50.0dip" android:layout_marginLeft="16.0dip" android:text="群消息设置" />
+        <TextView android:textSize="15.0dip" android:textColor="#ff999999" android:gravity="center|right" android:id="@id/ywz" android:background="@color/ajr" android:layout_width="wrap_content" android:layout_height="50.0dip" android:layout_marginRight="20.0dip" android:text="接收消息但不提醒" android:layout_alignParentRight="true" />
+        <View android:background="#ffcccccc" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="10.0dip" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <TextView android:textSize="17.0dip" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tki" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="16.0dip" android:text="删除聊天记录" />
+    <View android:background="#ffcccccc" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tl_" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="16.0dip" android:text="聊天历史视频/图片" />
+    <View android:background="#ffcccccc" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tl6" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="16.0dip" android:text="聊天历史表情" />
+    <View android:background="#ffcccccc" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tl9" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="16.0dip" android:text="聊天历史链接" />
+    <View android:background="#ffcccccc" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tl8" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="16.0dip" android:text="聊天历史在线文档" />
+    <View android:background="#ffcccccc" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tl7" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="16.0dip" android:text="聊天历史日期" />
+    <View android:background="#ffcccccc" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+</LinearLayout>

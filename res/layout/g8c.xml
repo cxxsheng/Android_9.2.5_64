@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.drawer.QFSBannerRoundCorneredFrameLayout android:id="@id/19a" android:paddingTop="12.0dip" android:paddingBottom="20.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginRight="24.0dip" android:layout_marginHorizontal="24.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.immersive.views.banner.QFSImageBanner android:id="@id/19c" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.biz.qqcircle.immersive.views.mixfeed.QFSMixFeedBannerIndicator android:layout_gravity="bottom|center" android:id="@id/19b" android:background="@drawable/kle" android:visibility="gone" android:layout_width="25.0dip" android:layout_height="3.0dip" android:layout_marginBottom="4.0dip" app:aoh="@id/19a" app:ap0="fic" app:ap4="fic" />
+</com.tencent.biz.qqcircle.drawer.QFSBannerRoundCorneredFrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.setting.member.view.topcard.GuildMemberLoopView android:id="@id/t8o" android:layout_width="wrap_content" android:layout_height="wrap_content" app:9t="25.0dip" />
+    <ImageView android:layout_gravity="center_vertical" android:layout_width="7.0dip" android:layout_height="7.0dip" android:layout_marginLeft="7.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/guild_online_member_green_dot2" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/brs" android:layout_gravity="center_vertical" android:id="@id/jfb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="正在浏览" />
+</LinearLayout>

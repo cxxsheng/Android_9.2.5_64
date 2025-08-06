@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/0_i" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:id="@id/0_p" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="22.0dip">
+        <com.tenpay.sdk.view.MyTextView android:textSize="14.0sp" android:textColor="@color/fl" android:id="@id/0_k" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+        <com.tenpay.sdk.view.MyTextView android:textSize="14.0sp" android:textColor="@color/fl" android:id="@id/0_l" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+        <com.tenpay.sdk.view.MyTextView android:textSize="14.0sp" android:textColor="@color/fl" android:id="@id/0_m" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+        <com.tenpay.sdk.view.MyTextView android:textSize="14.0sp" android:textColor="@color/fl" android:id="@id/0_n" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+        <com.tenpay.sdk.view.MyTextView android:textSize="14.0sp" android:textColor="@color/fl" android:id="@id/0_o" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+    </LinearLayout>
+    <ImageView android:id="@id/0_j" android:layout_width="fill_parent" android:layout_height="90.0dip" android:layout_marginTop="1.0dip" />
+</LinearLayout>

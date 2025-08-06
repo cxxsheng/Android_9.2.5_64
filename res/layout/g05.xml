@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/qvideo_skin_color_bg_default" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/1_c" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="11.0dip" android:src="@drawable/qvideo_skin_icon_general_arrow_left_primary" android:scaleType="centerCrop" app:ap0="fic" app:ap_="fic" />
+    <com.tencent.image.URLImageView android:id="@id/1_d" android:layout_width="240.0dip" android:layout_height="240.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

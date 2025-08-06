@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom|center|right" android:id="@id/dg0" android:visibility="invisible" android:layout_width="75.0dip" android:layout_height="75.0dip" android:layout_marginRight="12.5dip" android:layout_marginBottom="64.5dip" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" app:aoh="fic" app:aon="fic"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/3hb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/nyc" />
+    <ImageView android:layout_gravity="center" android:id="@id/hgu" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/nvw" />
+</FrameLayout>

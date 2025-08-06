@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:id="@id/24c" android:background="@color/ch4" android:layout_width="fill_parent" android:layout_height="@dimen/cyr" android:paddingStart="12.0dip" android:paddingEnd="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center_vertical" android:id="@id/1s0" android:background="@drawable/kmz" android:layout_width="60.0dip" android:layout_height="40.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/2cc" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/qui_close_icon_white" android:paddingStart="18.0dip" android:paddingEnd="18.0dip" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="end|center" android:id="@id/1oj" android:background="@drawable/kmz" android:layout_width="wrap_content" android:layout_height="40.0dip">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/2ce" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="57.0dip" android:layout_height="fill_parent" android:src="@drawable/qui_play_filled_icon_white" android:paddingStart="16.5dip" android:paddingEnd="16.5dip" />
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tnm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="展示影集效果" style="@style/a5z" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tks" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="下载资源" style="@style/a5z" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tkt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="下载影集资源" style="@style/a5z" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/to1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="测试AAR" style="@style/a5z" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/to4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="测试流程" style="@style/a5z" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tnv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="中断流程" style="@style/a5z" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tlz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="媒体扫描" style="@style/a5z" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tjt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="清空推理缓存" style="@style/a5z" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tjw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="清空影集缓存" style="@style/a5z" />
+        <com.tencent.biz.richframework.part.block.base.NestScrollRecyclerView android:id="@id/ul0" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </LinearLayout>
+</FrameLayout>

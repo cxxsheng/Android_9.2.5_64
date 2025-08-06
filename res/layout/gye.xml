@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/root_layout" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/b64" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <View android:id="@id/icon" android:background="@drawable/qui_qq_zone" style="@style/bw" />
+        <RelativeLayout android:orientation="horizontal" android:layout_marginTop="0.0dip" android:layout_marginBottom="0.0dip" android:layout_marginStart="1.0dip" style="@style/by">
+            <TextView android:textSize="@dimen/uj" android:textColor="@color/qui_common_text_primary" android:id="@id/jj7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_centerVertical="true" android:fontFamily="PingFangSC-Regular" />
+            <LinearLayout android:gravity="center_vertical" android:id="@id/zuk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+                <TextView android:textSize="@dimen/uj" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/zuj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="40.0dip" android:singleLine="true" android:includeFontPadding="false" android:fontFamily="PingFangSC-Regular" />
+                <ImageView android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/kvp" android:scaleType="centerCrop" android:layout_marginStart="8.0dip" android:layout_marginEnd="3.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_link" android:gravity="center_vertical" android:id="@id/zul" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="40.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_centerVertical="true" android:fontFamily="PingFangSC-Regular" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <ImageView android:id="@id/dcv" style="@style/bv" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/dkt" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/a03" android:layout_marginRight="@dimen/a03" android:layout_marginBottom="@dimen/c8f" android:baselineAligned="false" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ax7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/a03" android:layout_marginRight="@dimen/a03" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.widget.qus.QUSHalfScreenFloatingView android:id="@id/3co" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/abp" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="86.0dip" android:layout_alignParentBottom="true">
+        <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        <TextView android:textColor="@color/qui_button_text_primary_default" android:gravity="center" android:id="@id/6_m" android:background="@drawable/qui_button_bg_primary_default_r4_selector" android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_marginTop="16.0dip" android:layout_marginStart="46.0dip" android:layout_marginEnd="46.0dip" />
+    </FrameLayout>
+</RelativeLayout>

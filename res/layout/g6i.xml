@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.richframework.widget.RoundCorneredFrameLayout android:layout_width="117.0dip" android:layout_height="156.0dip" android:layout_marginTop="6.0dip" android:layout_marginBottom="2.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.immersive.views.QFSRoundProgressView android:id="@id/18l" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:a5l="#73ffffff" app:a5m="#ffffffff" app:co="16.0dip" app:a5p="3.0dip" app:sw="#ffffffff" app:t2="11.0dip" />
+    <View android:layout_gravity="bottom" android:id="@id/1yo" android:background="@drawable/kj2" android:layout_width="fill_parent" android:layout_height="28.0dip" />
+    <ImageView android:layout_gravity="end|center|top" android:id="@id/1kz" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="6.0dip" android:src="@drawable/nr5" android:layout_marginEnd="6.0dip" />
+    <ImageView android:layout_gravity="center" android:id="@id/1l0" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/op5" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom|center|left" android:orientation="horizontal" android:id="@id/2pg" android:layout_width="wrap_content" android:layout_height="15.0dip" android:layout_marginBottom="4.5dip" android:layout_marginStart="6.0dip">
+        <ImageView android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/op4" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/cj0" android:id="@id/2ph" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="8.6万" android:includeFontPadding="false" />
+    </LinearLayout>
+</com.tencent.biz.qqcircle.richframework.widget.RoundCorneredFrameLayout>

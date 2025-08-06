@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.plugin.appbrand.widget.dialog.AppBrandDialogContentView android:layout_gravity="center_horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:orientation="vertical" android:id="@id/iig" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fillViewport="true" android:overScrollMode="never">
+        <RelativeLayout android:orientation="vertical" android:id="@id/3uh" android:paddingLeft="@dimen/bkp" android:paddingRight="@dimen/bkp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/3uq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip" android:layout_centerHorizontal="true">
+                <ImageView android:id="@id/3ul" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="8.0dip" android:layout_centerVertical="true" android:importantForAccessibility="no" />
+                <com.tencent.mm.ui.widget.EllipsizeLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:layout_weight="1.0">
+                    <TextView android:textSize="15.0dip" android:textStyle="bold" android:textColor="@color/b7c" android:ellipsize="end" android:id="@id/3um" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:maxLines="1" android:layout_centerVertical="true" android:importantForAccessibility="yes" />
+                    <TextView android:textSize="15.0dip" android:textColor="@color/c5n" android:id="@id/3uf" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/z5d" android:maxLines="1" android:layout_centerVertical="true" android:importantForAccessibility="yes" />
+                </com.tencent.mm.ui.widget.EllipsizeLayout>
+                <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/3up" android:padding="5.0dip" android:visibility="gone" android:layout_width="29.0dip" android:layout_height="29.0dip" android:src="@drawable/m92" android:scaleType="fitCenter" android:layout_centerVertical="true" app:aki="@color/ai4" />
+            </LinearLayout>
+            <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/c5n" android:id="@id/3uj" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/z5z" android:maxLines="2" android:layout_below="@id/3uq" android:layout_centerHorizontal="true" android:importantForAccessibility="yes" />
+            <TextView android:textSize="@dimen/bk1" android:textColor="@color/bem" android:id="@id/4pc" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bj_" android:layout_below="@id/3uj" android:importantForAccessibility="yes" />
+            <LinearLayout android:orientation="vertical" android:id="@id/3ui" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_below="@id/4pc" android:layout_centerHorizontal="true">
+                <ImageView style="@style/a0e" />
+                <com.tencent.mm.plugin.appbrand.ui.MaxHeightRecyclerView android:gravity="center" android:id="@id/3uo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="always" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/i8d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/bkp" style="@style/axd" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/aua" android:gravity="center_vertical" android:id="@id/3uk" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/z5r" />
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/tq4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c3l" android:layout_marginBottom="@dimen/c3j" android:layout_below="@id/3ui" android:layout_centerHorizontal="true">
+                <Button android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/clv" android:id="@id/3ug" android:layout_width="120.0dip" android:layout_height="40.0dip" android:text="@string/z6d" android:layout_weight="1.0" style="@style/a2b" />
+                <View android:layout_width="18.0dip" android:layout_height="fill_parent" />
+                <Button android:textSize="17.0dip" android:id="@id/3un" android:layout_width="120.0dip" android:layout_height="40.0dip" android:text="@string/z6_" android:layout_weight="1.0" style="@style/a25" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/5iu" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bhv" android:layout_marginBottom="@dimen/bih" android:layout_below="@id/3ui">
+                <Button android:textSize="@dimen/bdr" android:textStyle="bold" android:textColor="@color/clv" android:id="@id/sd4" android:layout_width="fill_parent" android:layout_height="@dimen/bit" android:text="@string/z6a" style="@style/a2b" />
+                <Button android:textSize="@dimen/bdr" android:textStyle="bold" android:textColor="@color/clv" android:id="@id/sui" android:layout_width="fill_parent" android:layout_height="@dimen/bit" android:layout_marginTop="@dimen/bj_" android:text="@string/z6b" style="@style/a2b" />
+                <Button android:textSize="@dimen/bdr" android:textStyle="bold" android:textColor="@color/clv" android:id="@id/i6k" android:layout_width="fill_parent" android:layout_height="@dimen/bit" android:layout_marginTop="@dimen/bj_" android:text="@string/z6c" style="@style/a2b" />
+            </LinearLayout>
+            <include layout="@layout/e08" />
+        </RelativeLayout>
+    </ScrollView>
+</com.tencent.mm.plugin.appbrand.widget.dialog.AppBrandDialogContentView>

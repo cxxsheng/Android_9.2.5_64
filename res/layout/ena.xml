@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/7ds" android:background="@drawable/guild_skin_bg_draw" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.widget.XPanelContainer android:id="@id/7n_" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.tencent.widget.SwipListView android:scrollbarThumbVertical="@drawable/trans" android:id="@id/546" android:focusable="false" android:layout_width="fill_parent" android:layout_height="0.0dip" android:divider="@null" android:layout_weight="1.0" android:fadeScrollbars="false" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/ysl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip">
+                <Button android:textSize="@dimen/ayp" android:textColor="@color/guild_skin_content_text2" android:id="@id/tis" android:background="@drawable/guild_welcome_radius_4dp_white_button" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginRight="5.0dip" android:minWidth="100.0dip" android:text="预览" android:layout_weight="1.0" android:layout_marginEnd="5.0dip" />
+                <Button android:textSize="@dimen/ayp" android:textColor="@color/al3" android:id="@id/tiw" android:background="@drawable/guild_background_radius_4dp_blue_button" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="5.0dip" android:minWidth="100.0dip" android:text="完成" android:layout_weight="1.0" android:layout_marginStart="5.0dip" />
+            </LinearLayout>
+            <include android:id="@id/uzs" android:visibility="gone" layout="@layout/egb" />
+        </LinearLayout>
+    </com.tencent.widget.XPanelContainer>
+</FrameLayout>

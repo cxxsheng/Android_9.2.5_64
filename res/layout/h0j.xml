@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ik9" android:background="@drawable/skin_searchbar_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/4cp" android:clickable="true" layout="@layout/b1x" />
+        <include android:id="@id/4cq" android:visibility="gone" android:clickable="true" layout="@layout/h0n" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.biz.ui.TouchWebView android:id="@id/7_m" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.tencent.mobileqq.widget.WebViewProgressBar android:id="@id/0a6" android:layout_width="fill_parent" android:layout_height="3.0dip" />
+        <View android:id="@id/75j" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</LinearLayout>

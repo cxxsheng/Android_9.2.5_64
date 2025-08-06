@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="16.0dip" android:paddingRight="14.0dip" android:layout_width="fill_parent" android:layout_height="54.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.widget.ThemeImageView android:id="@id/dvo" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/kj" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/dvo" android:layout_centerVertical="true">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:textColor="@color/color_qq_toast_text" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="啥的空间啥的空间啥的空间啥的空间" android:maxEms="10" android:singleLine="true" />
+            <TextView android:textSize="11.0sp" android:textColor="#ff999999" android:id="@id/kbp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="22:57" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip">
+            <ImageView android:id="@id/dvu" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="4.0dip" />
+            <TextView android:textSize="14.0sp" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/k6s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="用心表达了你的状态" android:singleLine="true" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

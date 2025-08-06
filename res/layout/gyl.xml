@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/0n6" android:background="@drawable/qui_common_bg_bottom_standard" android:layout_width="fill_parent" android:layout_height="340.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/4gx" android:background="@drawable/qui_common_bg_top_light_bg" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginTop="12.0dip">
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/4gy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:text="使用当前位置" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/4gt" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/common_loading6" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/4gq" android:background="@drawable/qui_common_bg_top_light_bg" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginTop="12.0dip">
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/4gr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:text="国家" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/4gs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="36.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:layout_marginRight="12.0dip" style="@style/axy" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/4gu" android:background="@drawable/qui_common_bg_top_light_bg" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginTop="0.5dip">
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/4gv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:text="省份" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/4gw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="36.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:layout_marginRight="12.0dip" style="@style/axy" />
+    </RelativeLayout>
+</LinearLayout>

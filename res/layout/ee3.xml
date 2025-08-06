@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom" android:id="@id/root" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/4lh" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="2.0dip" android:layout_alignBaseline="@id/tgu" />
+    <RelativeLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:id="@id/w2z" android:background="@drawable/guild_shape_round_stroke_8dp_radius" android:visibility="gone" android:layout_width="62.0dip" android:layout_height="62.0dip" android:layout_marginLeft="-2.0dip" android:layout_marginTop="-2.0dip" android:layout_alignLeft="@id/w2y" android:layout_alignTop="@id/w2y" />
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/w2y" android:visibility="gone" android:layout_width="58.0dip" android:layout_height="58.0dip" android:layout_marginTop="2.0dip" android:layout_marginBottom="22.0dip" android:layout_marginStart="18.0dip" android:layout_marginEnd="12.0dip" android:layout_alignParentStart="true" app:oi="8.0dip" />
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="18.0dip" layout="@layout/fah" />
+        <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/tgu" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="10.0dip" android:layout_marginTop="72.0dip" android:layout_alignBaseline="@id/w2y" app:bi9="8.0dip" app:bia="8.0dip" />
+    </RelativeLayout>
+</FrameLayout>

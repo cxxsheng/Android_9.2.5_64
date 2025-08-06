@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/z88" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.wink.view.RoundCornerImageView android:id="@id/7hk" android:layout_width="0.0dip" android:layout_height="0.0dip" android:scaleType="centerCrop" android:layout_marginStart="@dimen/na" android:layout_marginEnd="@dimen/na" app:aoh="fic" app:aom="3:4" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.mobileqq.wink.view.RoundCornerImageView android:id="@id/xgz" android:background="@color/bs" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/7hk" app:aon="@id/7hk" app:ap6="@id/7hk" app:ap_="@id/7hk" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="@id/7hk" app:aon="@id/7hk" app:ap6="@id/7hk" app:ap_="@id/7hk">
+        <TextView android:textSize="@dimen/aw8" android:textColor="@color/cj0" android:ellipsize="end" android:gravity="center" android:id="@id/7hl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:shadowColor="@color/cb5" android:shadowDy="1.0" android:shadowRadius="2.0" android:fontFamily="PingFangSC-Semibold" android:textFontWeight="500" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="@dimen/aw2" android:textColor="@color/cj0" android:ellipsize="end" android:gravity="center" android:id="@id/7hi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:shadowColor="@color/cb5" android:shadowDy="1.0" android:shadowRadius="2.0" android:fontFamily="PingFangSC-Regular" android:textFontWeight="500" app:aon="fic" app:ap6="fic" app:ap9="@id/7hl" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

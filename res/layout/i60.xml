@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/kt9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/734" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" />
+    <ImageView android:id="@id/736" android:padding="5.0dip" android:visibility="gone" android:layout_width="70.0dip" android:layout_height="70.0dip" android:src="@drawable/dhl" android:layout_centerInParent="true" />
+    <ImageView android:background="@drawable/m2v" android:layout_width="fill_parent" android:layout_height="132.0dip" android:layout_alignParentBottom="true" />
+    <LinearLayout android:id="@id/737" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="40.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <TextView android:textSize="36.0sp" android:textColor="@color/gg" android:gravity="center_horizontal" android:id="@id/735" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:layout_alignParentLeft="true" android:textAlignment="center" />
+        <TextView android:textSize="24.0sp" android:textColor="@color/alb" android:gravity="center_horizontal" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:text="/" />
+        <TextView android:textSize="36.0sp" android:textColor="@color/alb" android:gravity="center_horizontal" android:id="@id/73_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:layout_alignParentRight="true" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/vf_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <SeekBar android:layout_gravity="bottom" android:id="@id/738" android:layout_width="fill_parent" android:layout_height="1.0dip" style="@style/aum" />
+        <ImageView android:layout_gravity="bottom" android:id="@id/vh2" android:background="@drawable/l60" android:visibility="gone" android:layout_width="6.0dip" android:layout_height="6.0dip" />
+    </FrameLayout>
+    <com.tencent.mobileqq.wink.editor.view.WinkDownLoadingView android:id="@id/7hd" android:visibility="gone" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/ztu" android:visibility="gone" android:layout_width="64.0dip" android:layout_height="64.0dip" android:src="@drawable/ode" android:layout_centerInParent="true" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/7hf" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="52.0dip" android:layout_centerHorizontal="true">
+        <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/7he" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+        <ImageView android:id="@id/7hg" android:focusable="true" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_question_mark_circle_icon_white" android:layout_marginStart="6.0dip" app:ap6="@id/7he" />
+    </LinearLayout>
+</RelativeLayout>

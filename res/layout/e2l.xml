@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/iji" layout="@layout/e2k" />
+    <Button android:id="@id/cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:ap5="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

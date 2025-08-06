@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.qqnt.widget.SwipeMenuLayout android:id="@id/u0s" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="@dimen/au0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/aua" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/uq_" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+        <com.tencent.qqnt.chats.view.widget.DefaultRecentAvatarView android:id="@id/a2o" android:layout_width="@dimen/b97" android:layout_height="@dimen/ci6" android:layout_marginLeft="8.0dip" android:layout_centerVertical="true" />
+        <RelativeLayout android:id="@id/iag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:layout_toRightOf="@id/a2o" android:layout_centerVertical="true">
+            <LinearLayout android:orientation="horizontal" android:id="@id/jp7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:layout_alignParentRight="true">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/5o3" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:scaleType="fitXY" />
+                <com.tencent.qqnt.classadapter.SingleLineTextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_vertical" android:id="@id/title" android:paddingRight="16.0dip" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dip" android:includeFontPadding="true" />
+            </LinearLayout>
+            <com.tencent.qqnt.chats.view.RollingTextView android:id="@id/6tg" android:background="@drawable/skin_tips_newmessage" android:padding="0.0dip" android:duplicateParentState="true" android:layout_marginRight="@dimen/d_y" android:singleLine="false" android:includeFontPadding="true" android:layout_below="@id/jp7" android:layout_alignParentRight="true" style="@style/cg" />
+            <com.tencent.qqnt.chats.view.widget.SummaryLayout android:textSize="@dimen/j9" android:textColor="@color/qui_common_text_secondary" android:id="@id/j8_" android:paddingRight="10.0dip" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:includeFontPadding="true" android:layout_toLeftOf="@id/6tg" android:layout_below="@id/jp7" android:layout_alignLeft="@id/jp7" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <androidx.appcompat.widget.LinearLayoutCompat android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/u0a" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+</com.tencent.qqnt.widget.SwipeMenuLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/t_8" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="11.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/title" android:layout_width="fill_parent" android:layout_height="54.0dip">
+        <FrameLayout android:id="@id/ufv" android:background="@drawable/guild_token_fill_allblack_weak_oval" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:stateListAnimator="@animator/n">
+            <ImageView android:layout_gravity="center" android:layout_width="10.0dip" android:layout_height="19.0dip" android:src="@drawable/guild_btn_arrow_white" android:stateListAnimator="@animator/n" />
+        </FrameLayout>
+        <TextView android:textSize="19.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/wzf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dip" android:singleLine="true" android:layout_centerVertical="true" android:fontFamily="PingFangHK-Medium" android:layout_toEndOf="@id/ufv" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/title">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+            <ImageView android:id="@id/7_a" android:layout_width="69.0dip" android:layout_height="69.0dip" android:src="@drawable/guild_ban_red_tip" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="18.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/w7a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="36.0dip" android:layout_below="@id/7_a" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary_light" android:gravity="center" android:id="@id/t_7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="9.0dip" android:layout_marginRight="20.0dip" android:layout_below="@id/w7a" />
+            <Button android:textSize="18.0dip" android:textColor="@color/qui_button_text_primary_default" android:id="@id/w79" android:background="@drawable/guild_ban_blue_btn_selector" android:layout_width="168.0dip" android:layout_height="39.0dip" android:layout_marginTop="16.0dip" android:layout_below="@id/t_7" android:layout_centerHorizontal="true" />
+            <Button android:textSize="18.0dip" android:textColor="@color/qui_button_text_secondary_default" android:id="@id/w7_" android:background="@drawable/guild_ban_sub_btn_selector" android:layout_width="168.0dip" android:layout_height="39.0dip" android:layout_marginTop="16.0dip" android:layout_below="@id/w79" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

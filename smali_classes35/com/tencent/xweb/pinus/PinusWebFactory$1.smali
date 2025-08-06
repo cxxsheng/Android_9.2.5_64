@@ -1,0 +1,14 @@
+.class synthetic Lcom/tencent/xweb/pinus/PinusWebFactory$1;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/xweb/pinus/PinusWebFactory;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1009
+    name = null
+.end annotation

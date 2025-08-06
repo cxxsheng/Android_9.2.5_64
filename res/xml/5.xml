@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <paths>
+        <cache-path name="minibox_cache" path="tencent/minibox/" />
+        <external-cache-path name="minibox_external_cache" path="tencent/minibox/" />
+        <external-files-path name="minibox_external" path="tencent/minibox/" />
+        <files-path name="minibox" path="tencent/minibox/" />
+    </paths>
+</resources>

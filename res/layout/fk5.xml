@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="@dimen/cr9"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center|top" android:orientation="horizontal" android:id="@id/vod" android:paddingLeft="@dimen/cr6" android:paddingTop="@dimen/cr6" android:paddingRight="@dimen/cr6" android:layout_width="fill_parent" android:layout_height="@dimen/cr9" android:paddingStart="@dimen/cr6" android:paddingEnd="@dimen/cr6" style="?au5">
+        <com.google.android.material.button.MaterialButton android:gravity="center" android:layout_gravity="top" android:id="@id/ts2" android:padding="12.0dip" android:layout_width="@dimen/ct1" android:layout_height="@dimen/ct1" android:insetTop="0.0dip" android:insetBottom="0.0dip" android:contentDescription="@string/2i7" app:icon="@drawable/jx2" style="?au2" />
+        <FrameLayout android:id="@id/zmp" android:paddingLeft="@dimen/cra" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:paddingStart="@dimen/cra">
+            <TextView android:gravity="start|bottom|center" android:layout_gravity="start|center|top" android:id="@id/zmu" android:layout_width="fill_parent" android:layout_height="wrap_content" app:af3="@dimen/crr" style="?au7" />
+            <TextView android:gravity="start|bottom|center" android:layout_gravity="start|center|top" android:id="@id/zmo" android:paddingBottom="@dimen/crk" android:layout_width="fill_parent" android:layout_height="wrap_content" app:af3="@dimen/crl" app:il="@dimen/cr_" style="?au6" />
+        </FrameLayout>
+        <LinearLayout android:orientation="@integer/bw" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.google.android.material.button.MaterialButton android:layout_gravity="end|center|top" android:id="@id/u_l" android:layout_width="wrap_content" android:layout_height="@dimen/ct1" android:text="@string/2in" android:contentDescription="@string/2in" style="?au3" />
+            <include layout="@layout/fk8" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="@dimen/cr7" style="?au4" />
+</merge>

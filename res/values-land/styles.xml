@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="am0" parent="@style/7s">
+        <item name="bco">as_</item>
+        <item name="bcz">lhu</item>
+    </style>
+    <style name="arj" parent="@style/alm">
+        <item name="android:textAppearance">?be0</item>
+        <item name="android:textColor">?a78</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:maxLines">@integer/bx</item>
+    </style>
+    <style name="arm" parent="@style/8d">
+        <item name="android:layout_gravity">start|bottom|center</item>
+    </style>
+</resources>

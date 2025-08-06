@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/result_layout" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/d4l" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="bottom" android:id="@id/d3z" android:paddingLeft="15.0dip" android:paddingTop="12.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="bottom" android:id="@id/uog" android:paddingLeft="16.0dip" android:layout_width="fill_parent" android:layout_height="20.0dip" android:layout_below="@id/d3z" />
+        <View android:id="@id/jta" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="15.0dip" android:layout_marginTop="12.0dip" android:layout_below="@id/uog" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ylv" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/d4l">
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/6ke" android:background="@drawable/qui_common_fill_light_primary_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="17.0dip" android:layout_marginTop="16.0dip" android:text="@string/6ly" android:singleLine="true" />
+    </LinearLayout>
+    <com.tencent.widget.XListView android:id="@id/eap" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:listSelector="@color/ajr" android:scrollingCache="false" android:cacheColorHint="@android:color/transparent" android:divider="@null" android:dividerHeight="0.0dip" android:layout_below="@id/ylv" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/62w" android:background="@drawable/qui_common_fill_light_primary_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="25.0dip" android:layout_below="@id/eap" android:layout_centerHorizontal="true">
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/zwt" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="找不到文件？试试" android:singleLine="true" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_link" android:id="@id/62x" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="电脑全局搜索" android:singleLine="true" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/asn" android:paddingTop="100.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <ProgressBar android:id="@id/g1o" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="5.0dip" android:indeterminate="true" android:indeterminateDrawable="@drawable/jt" android:indeterminateBehavior="repeat" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/r23" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/fa2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="70.0dip" android:layout_marginRight="15.0dip" android:layout_centerHorizontal="true">
+        <TextView android:textSize="15.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/fa3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="没有找到与&quot;" android:singleLine="true" />
+        <TextView android:textSize="15.0dip" android:textColor="@color/qui_common_text_link" android:ellipsize="end" android:id="@id/fa1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+        <TextView android:textSize="15.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="&quot;相关的" android:singleLine="true" />
+        <TextView android:textSize="15.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/fa4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/bf3" android:background="@drawable/qui_common_fill_light_primary_bg" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/62w" android:layout_centerInParent="true">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/yl4" android:background="@drawable/qui_common_fill_light_primary_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/acl" android:background="@drawable/qui_common_bg_bottom_light_bg" android:focusable="true" android:visibility="invisible" android:clickable="true" android:layout_width="fill_parent" android:layout_height="75.0dip" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/6kc" android:visibility="invisible" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="16.0dip" android:layout_centerHorizontal="true" />
+        <LinearLayout android:gravity="center_horizontal" android:id="@id/ylu" android:background="@drawable/qui_common_bg_bottom_light_bg" android:focusable="true" android:visibility="invisible" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+            <View android:id="@id/yor" android:background="@drawable/qui_common_border_standard_bg" android:visibility="visible" android:layout_width="40.0dip" android:layout_height="0.5dip" android:layout_marginTop="24.0dip" android:layout_marginRight="5.0dip" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/6kd" android:background="@drawable/qui_common_fill_light_primary_bg" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="5.0dip" android:singleLine="true" />
+            <View android:id="@id/yoq" android:background="@drawable/qui_common_border_standard_bg" android:visibility="visible" android:layout_width="40.0dip" android:layout_height="0.5dip" android:layout_marginTop="24.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

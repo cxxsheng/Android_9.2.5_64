@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/0vo" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto"
+  xmlns:tencent="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/0yf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="保存到手机" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <com.tencent.widget.Switch android:id="@id/0ye" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

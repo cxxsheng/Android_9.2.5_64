@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.immersive.views.QFSSlideConflictView android:gravity="center" android:orientation="vertical" android:id="@id/2q4" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <cooperation.qqcircle.utils.QFSLiveFixVideoTransView android:gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <cooperation.qqcircle.utils.QFSMainProcessWebView android:id="@id/102" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/2q2" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.biz.qqcircle.widgets.QCirclePanelLoadingView android:layout_gravity="center" android:id="@id/2q3" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <com.tencent.biz.qqcircle.immersive.views.QFSFullScreenHintView android:id="@id/2c5" android:background="@color/al3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</com.tencent.biz.qqcircle.immersive.views.QFSSlideConflictView>

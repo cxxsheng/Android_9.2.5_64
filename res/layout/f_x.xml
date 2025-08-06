@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="55.0dip" android:paddingStart="53.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dip" android:textColor="@color/guild_skin_content_text" android:ellipsize="end" android:id="@id/tf0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+    <ImageView android:id="@id/51r" android:visibility="gone" android:layout_width="23.0dip" android:layout_height="23.0dip" android:src="@drawable/j3o" android:scaleType="fitXY" android:layout_marginEnd="18.0dip" />
+</LinearLayout>

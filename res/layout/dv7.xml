@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:theme="@style/ae7" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent" app:by="@color/ajr" app:bz="6.0dip" app:c0="0.0dip" app:b5_="@android:color/transparent" app:rx="@color/qui_common_brand_standard" app:ry="2.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <org.libpag.PAGView android:id="@id/yxr" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/bat" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <com.tencent.biz.qui.quicheckbox.QUICheckBox android:layout_gravity="center|right|top" android:id="@id/ax1" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginTop="11.0dip" android:layout_marginRight="11.0dip" style="@style/a6t" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/error_tip" android:background="@drawable/qui_common_overlay_light_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="画作走失了" />
+</com.google.android.material.card.MaterialCardView>

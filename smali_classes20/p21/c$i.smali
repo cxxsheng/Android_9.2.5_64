@@ -1,0 +1,90 @@
+.class public final Lp21/c$i;
+.super Lkotlin/jvm/internal/Lambda;
+.source "P"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lp21/c;->b(Ljava/lang/String;ZLcom/tencent/ntcompose/material/ao;Lcom/tencent/ntcompose/core/i;Lcom/tencent/ntcompose/core/i;Lcom/tencent/ntcompose/foundation/layout/base/Alignment;Ljava/lang/Float;Liq3/c;Ljava/lang/Integer;Ljava/lang/Float;Lkotlin/jvm/functions/Function0;Lt21/a;Landroidx/compose/runtime/Composer;III)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Leq3/b;",
+        "Lt21/a;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final m:Lp21/c$i;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lp21/c$i;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lp21/c$i;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lp21/c$i;->m:Lp21/c$i;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    invoke-direct {p0, v0}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Leq3/b;
+
+    .line 2
+    .line 3
+    new-instance p1, Lt21/a;
+
+    .line 4
+    .line 5
+    invoke-direct {p1}, Lt21/a;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-object p1
+.end method

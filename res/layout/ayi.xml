@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:quisecnavbar="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/zun" android:layout_width="fill_parent" android:layout_height="wrap_content" quisecnavbar:a4_="@string/cil" quisecnavbar:a4a="jfo" quisecnavbar:aqb="@drawable/qui_chevron_left_icon_navigation_01" quisecnavbar:aqe="xoa" quisecnavbar:pl="@string/dd" quisecnavbar:b58="jfo" />
+    <FrameLayout android:id="@id/dm6" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+</LinearLayout>

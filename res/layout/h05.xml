@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/ztz" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginTop="44.0dip" app:a7x="l2w" app:aon="fic" app:ap_="fic" app:b6b="3ci" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/4d3" android:background="@drawable/qui_common_bg_bottom_light_bg" android:paddingBottom="12.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="40.0dip" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" app:aon="fic" app:ap6="fic" app:ap9="@id/ztz" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/b9w" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/4d3">
+        <com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout android:id="@id/3rh" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="0.0dip" android:minHeight="500.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic">
+            <com.tencent.mobileqq.search.searchdetail.content.refresh.SearchDetailRefreshHeader android:id="@id/3re" android:layout_width="fill_parent" android:layout_height="80.0dip" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/i4m" android:paddingBottom="8.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout>
+        <ViewStub android:id="@id/v1g" android:layout="@layout/fm7" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ViewStub android:id="@id/loading_layout" android:layout="@layout/fmi" android:layout_width="100.0dip" android:layout_height="100.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ViewStub android:id="@id/7_7" android:background="@drawable/qui_common_bg_bottom_standard" android:visibility="gone" android:layout="@layout/h02" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/ztz" />
+    <com.tencent.mobileqq.search.voicesearch.VoiceSearchComponent android:id="@id/798" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

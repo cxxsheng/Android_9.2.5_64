@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Button android:textSize="@dimen/mv" android:textColor="#ff0099ff" android:gravity="center" android:id="@id/tq7" android:background="@drawable/guild_background_radius_4dp_white" android:layout_width="fill_parent" android:layout_height="33.0dip" android:layout_marginLeft="18.0dip" android:layout_marginRight="18.0dip" android:text="加入频道" android:contentDescription="@string/0nn" android:stateListAnimator="@animator/n"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

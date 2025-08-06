@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/ziy" android:paddingTop="@dimen/crj" android:paddingBottom="@dimen/crh" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <com.google.android.material.button.MaterialButton android:gravity="start|center" android:layout_gravity="start" android:id="@id/ziz" android:layout_width="wrap_content" android:layout_height="@dimen/cri" android:insetTop="0.0dip" android:insetBottom="0.0dip" app:icon="@drawable/jx8" app:akk="5dc" app:akn="4.0dip" style="?auc" />
+    </FrameLayout>
+    <com.google.android.material.button.MaterialButton android:gravity="center" android:id="@id/zj1" android:layout_width="@dimen/ct1" android:layout_height="@dimen/cri" android:insetTop="0.0dip" android:insetBottom="0.0dip" android:contentDescription="@string/2i5" app:icon="@drawable/jx6" style="?au_" />
+    <com.google.android.material.button.MaterialButton android:gravity="center" android:id="@id/zj0" android:layout_width="@dimen/ct1" android:layout_height="@dimen/cri" android:insetTop="0.0dip" android:insetBottom="0.0dip" android:contentDescription="@string/2i4" app:icon="@drawable/jx5" style="?au_" />
+</LinearLayout>

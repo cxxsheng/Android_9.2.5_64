@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.widget.immersive.ImmersiveTitleBar2 android:id="@id/jq6" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    <com.tencent.mobileqq.widget.navbar.NavBarCommon android:gravity="center_vertical" android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height" />
+    <androidx.core.widget.NestedScrollView android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.widget.RoundRelativeLayout android:id="@id/4cr" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginTop="6.0dip" android:layout_marginBottom="6.0dip" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip" app:px="8.0dip">
+                <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/search_box" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+            </com.tencent.widget.RoundRelativeLayout>
+            <com.tencent.widget.RoundRelativeLayout android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_marginBottom="6.0dip" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip" app:px="8.0dip">
+                <com.tencent.mobileqq.widget.gridpage.QQGridContainerView android:id="@id/v2d" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:paddingBottom="24.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </com.tencent.widget.RoundRelativeLayout>
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/bwi" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="85.0dip" />
+            </FrameLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

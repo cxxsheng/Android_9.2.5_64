@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/3oh" android:paddingTop="17.5dip" android:paddingBottom="13.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/3oj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginBottom="11.5dip" android:text="你可能感兴趣" />
+    <com.tencent.mobileqq.vas.adv.recommendad.RecommendAdRecyclerView android:id="@id/3oi" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/3oj" />
+</RelativeLayout>

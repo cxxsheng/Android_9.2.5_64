@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="3.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.qqnt.view.SquImageView android:id="@id/tzv" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/skin_searchbar_icon_theme_version2" android:layout_alignBottom="@id/tzw" android:layout_alignEnd="@id/tzw" />
+    <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/tzu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:layout_alignTop="@id/tzw" android:layout_alignEnd="@id/tzw" style="@style/aka" />
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom|center" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="50.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center|left" android:id="@id/0qj" android:background="@drawable/kfu" android:layout_width="142.0dip" android:layout_height="50.0dip">
+        <ImageView android:id="@id/0ql" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginLeft="23.0dip" android:src="@drawable/km9" />
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/0qm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="发视频" />
+    </LinearLayout>
+    <com.tencent.mobileqq.vas.ui.VasPagView android:layout_gravity="bottom|center|right" android:id="@id/tqh" android:visibility="gone" android:layout_width="80.0dip" android:layout_height="100.0dip" android:scaleType="fitCenter" android:foregroundGravity="bottom|center|right" />
+    <com.tencent.mobileqq.vas.ui.VasPagView android:layout_gravity="bottom|center|right" android:id="@id/5q7" android:visibility="gone" android:layout_width="176.0dip" android:layout_height="190.0dip" android:layout_marginBottom="12.0dip" android:scaleType="fitCenter" android:alpha="0.0" />
+</FrameLayout>

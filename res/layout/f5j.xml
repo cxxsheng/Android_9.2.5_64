@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.discoveryv2.content.view.DiscoveryV2RootView android:id="@id/tuy" android:layout_width="fill_parent" android:layout_height="288.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/wcd" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" app:bi5="@dimen/na" app:bi7="@dimen/na" />
+    <ImageView android:id="@id/wce" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="27.0dip" android:scaleType="fitStart" android:layout_marginStart="@dimen/ms" />
+    <LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/vln" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/t_1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:layout_marginTop="70.0dip" android:layout_marginRight="15.0dip">
+            <LinearLayout android:orientation="horizontal" android:id="@id/w2t" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginTop="12.0dip">
+                <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/wc2" android:layout_width="47.0dip" android:layout_height="47.0dip" android:scaleType="centerCrop" app:om="8.0dip" />
+                <LinearLayout android:gravity="start|center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="3.0dip" android:layout_weight="1.0">
+                    <LinearLayout android:gravity="start|center" android:orientation="horizontal" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="start" android:id="@id/wa_" android:layout_width="108.0dip" android:layout_height="wrap_content" android:text="元梦之星" android:maxLines="2" android:includeFontPadding="false" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="start|center" android:orientation="horizontal" android:id="@id/56n" android:visibility="gone" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+                        <com.tencent.biz.qui.quitagview.QUITagView android:id="@id/wca" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/w2u" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginTop="22.0dip">
+                <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/wc3" android:layout_width="47.0dip" android:layout_height="47.0dip" android:scaleType="centerCrop" app:om="8.0dip" />
+                <LinearLayout android:gravity="start|center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="3.0dip" android:layout_weight="1.0">
+                    <LinearLayout android:gravity="start|center" android:orientation="horizontal" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="start" android:id="@id/waa" android:layout_width="108.0dip" android:layout_height="wrap_content" android:text="元梦之星" android:maxLines="2" android:includeFontPadding="false" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="start|center" android:orientation="horizontal" android:id="@id/56o" android:visibility="gone" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+                        <com.tencent.biz.qui.quitagview.QUITagView android:id="@id/wcb" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/w2v" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginTop="22.0dip">
+                <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/wc4" android:layout_width="45.0dip" android:layout_height="45.0dip" android:scaleType="centerCrop" app:om="8.0dip" />
+                <LinearLayout android:gravity="start|center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="3.0dip" android:layout_weight="1.0">
+                    <LinearLayout android:gravity="start|center" android:orientation="horizontal" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="start" android:id="@id/wab" android:layout_width="108.0dip" android:layout_height="wrap_content" android:text="元梦之星" android:maxLines="2" android:includeFontPadding="false" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="start|center" android:orientation="horizontal" android:id="@id/56p" android:visibility="gone" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+                        <com.tencent.biz.qui.quitagview.QUITagView android:id="@id/wcc" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.tencent.mobileqq.guild.discoveryv2.content.view.DiscoveryV2RootView>

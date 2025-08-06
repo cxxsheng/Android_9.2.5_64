@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/vfr" android:background="@drawable/kie" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/vfx" android:background="@drawable/kid" android:layout_width="287.0dip" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/vfs" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="51.0dip" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/c8f" app:ap_="fic">
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/vfv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/c2" android:ellipsize="end" android:gravity="center" android:id="@id/vft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:maxWidth="251.0dip" android:maxLines="2" />
+            <ViewStub android:id="@id/1bs" android:layout="@layout/gbc" android:inflatedId="@id/vfl" android:layout_width="250.0dip" android:layout_height="92.0dip" android:layout_marginStart="@dimen/mp" android:layout_marginEnd="@dimen/mp" />
+        </LinearLayout>
+        <com.tencent.biz.qqcircle.immersive.feed.ad.QFSAdDownloadButton android:gravity="center" android:id="@id/1bt" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="16.0dip" android:layout_marginStart="18.0dip" android:layout_marginEnd="18.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/vfs" />
+        <LinearLayout android:gravity="center" android:id="@id/vfo" android:background="@drawable/kei" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_margin="16.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/vfs">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/vfq" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/n_h" android:scaleType="centerInside" android:layout_marginEnd="7.0dip" app:aoh="@id/vfp" app:ap0="@id/vfp" app:ap_="@id/vfp" />
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/al3" android:id="@id/vfp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="立即抢购" android:fontFamily="PingFangSC-Regular" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/ci4" android:id="@id/vfw" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/3yb" android:layout_below="@id/vfx" android:layout_centerHorizontal="true" />
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/vfu" android:layout_width="66.0dip" android:layout_height="66.0dip" android:layout_marginTop="-33.0dip" android:layout_alignTop="@id/vfx" android:layout_centerHorizontal="true" app:8u="false" app:9g="@color/ald" app:9h="1.5dip" app:9l="30" />
+</RelativeLayout>

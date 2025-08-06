@@ -1,0 +1,291 @@
+.class public final Lpg0/a;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/aio/api/factory/g;
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000R\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0004\u0018\u00002\u00020\u0001B\u0007\u00a2\u0006\u0004\u0008\u001a\u0010\u001bJ\u0008\u0010\u0003\u001a\u00020\u0002H\u0016J\u0008\u0010\u0005\u001a\u00020\u0004H\u0016J\u0008\u0010\u0007\u001a\u00020\u0006H\u0016J\u0008\u0010\t\u001a\u00020\u0008H\u0016J\u0008\u0010\u000b\u001a\u00020\nH\u0016J\n\u0010\r\u001a\u0004\u0018\u00010\u000cH\u0016J\n\u0010\u000f\u001a\u0004\u0018\u00010\u000eH\u0016J\n\u0010\u0011\u001a\u0004\u0018\u00010\u0010H\u0016J\u0008\u0010\u0013\u001a\u00020\u0012H\u0016J\u0008\u0010\u0015\u001a\u00020\u0014H\u0016J\n\u0010\u0017\u001a\u0004\u0018\u00010\u0016H\u0016J\n\u0010\u0019\u001a\u0004\u0018\u00010\u0018H\u0016\u00a8\u0006\u001c"
+    }
+    d2 = {
+        "Lpg0/a;",
+        "Lcom/tencent/aio/api/factory/g;",
+        "Lcom/tencent/aio/msgservice/a;",
+        "buildAIOMsgService",
+        "Lws/a;",
+        "buildActivityJumpService",
+        "Lcom/tencent/aio/api/factory/f;",
+        "buildBusinessLevel",
+        "Lcom/tencent/aio/api/help/d;",
+        "buildHelperProvider",
+        "Lcom/tencent/aio/api/factory/j;",
+        "buildMsgLevel",
+        "Lcom/tencent/aio/api/factory/d;",
+        "buildReserve1Level",
+        "Lcom/tencent/aio/api/factory/e;",
+        "buildReserve2Level",
+        "Ldt/b;",
+        "getBottomDialogFactory",
+        "Lcom/tencent/aio/part/root/panel/mvx/config/a;",
+        "getPanelFactory",
+        "",
+        "isDebugModel",
+        "Lcom/tencent/aio/base/log/f;",
+        "buildAIOLogger",
+        "Lcom/tencent/aio/api/factory/a;",
+        "buildFullBackgroundLevel",
+        "<init>",
+        "()V",
+        "aio-guild_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public buildAIOLogger()Lcom/tencent/aio/base/log/f;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+
+    .line 1
+    new-instance v0, Lcom/tencent/guild/aio/util/m;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/tencent/guild/aio/util/m;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public buildAIOMsgService()Lcom/tencent/aio/msgservice/a;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/tencent/guild/api/msg/service/ChannelAIOMsgService;->a:Lcom/tencent/guild/api/msg/service/ChannelAIOMsgService;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public buildActivityJumpService()Lws/a;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    sget-object v0, Lyg0/a;->a:Lyg0/a;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public buildBusinessLevel()Lcom/tencent/aio/api/factory/f;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    new-instance v0, Lpg0/a$a;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lpg0/a$a;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public buildFullBackgroundLevel()Lcom/tencent/aio/api/factory/a;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+
+    .line 1
+    new-instance v0, Lpg0/a$b;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lpg0/a$b;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public buildHelperProvider()Lcom/tencent/aio/api/help/d;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    new-instance v0, Lcom/tencent/guild/aio/help/GuildChosenAIOHelperProvider;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/tencent/guild/aio/help/GuildChosenAIOHelperProvider;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public buildMsgLevel()Lcom/tencent/aio/api/factory/j;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    new-instance v0, Lpg0/a$c;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lpg0/a$c;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public buildPanelArea()Lcom/tencent/aio/api/factory/c;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+
+    .line 1
+    invoke-static {p0}, Lcom/tencent/aio/api/factory/g$a;->d(Lcom/tencent/aio/api/factory/g;)Lcom/tencent/aio/api/factory/c;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method
+
+.method public buildReserve1Level()Lcom/tencent/aio/api/factory/d;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return-object v0
+.end method
+
+.method public buildReserve2Level()Lcom/tencent/aio/api/factory/e;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+
+    .line 1
+    new-instance v0, Lpg0/a$d;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lpg0/a$d;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public getBottomDialogFactory()Ldt/b;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return-object v0
+.end method
+
+.method public getPanelFactory()Lcom/tencent/aio/part/root/panel/mvx/config/a;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    new-instance v0, Ljj0/a;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljj0/a;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public isDebugModel()Z
+    .locals 1
+
+    .line 1
+    const-class v0, Lcom/tencent/guild/api/appsetting/IAppSetting;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lcom/tencent/mobileqq/qroute/QRoute;->api(Ljava/lang/Class;)Lcom/tencent/mobileqq/qroute/QRouteApi;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, Lcom/tencent/guild/api/appsetting/IAppSetting;
+
+    .line 8
+    .line 9
+    invoke-interface {v0}, Lcom/tencent/guild/api/appsetting/IAppSetting;->debug()Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    return v0
+.end method

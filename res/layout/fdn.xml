@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/l8_" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/uc7" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.luggage.opensdk.ui.QRCodeTransferQRDisplayWidget android:layout_gravity="center_horizontal" android:id="@id/397" android:layout_width="@dimen/bh6" android:layout_height="@dimen/bh6" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatButton android:textColor="@color/ap5" android:gravity="center" android:layout_gravity="center" android:id="@id/close" android:layout_width="@dimen/bgp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bhv" android:layout_marginBottom="@dimen/bit" android:text="@string/626" style="@style/a2b" />
+</LinearLayout>

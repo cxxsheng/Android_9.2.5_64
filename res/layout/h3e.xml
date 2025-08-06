@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/txa" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/c8f"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/5vs" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ni">
+        <ImageView android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:src="@drawable/qui_subscription" />
+        <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/aw5" android:textStyle="bold" android:textColor="@color/ctg" android:ellipsize="end" android:id="@id/5vt" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n1" android:layout_marginRight="@dimen/n1" android:maxLines="1" android:layout_weight="1.0" android:layout_marginHorizontal="@dimen/n1" android:lineHeight="@dimen/n2" />
+            <ImageView android:id="@id/5vr" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/z6m" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ni">
+        <ImageView android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:src="@drawable/qui_verified" />
+        <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/ctg" android:id="@id/z6p" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n1" android:layout_marginRight="@dimen/n1" android:text="群主为" android:layout_marginHorizontal="@dimen/n1" android:textFontWeight="400" />
+            <TextView android:textSize="@dimen/aw5" android:textStyle="bold" android:textColor="@color/ctg" android:ellipsize="end" android:id="@id/z6n" android:duplicateParentState="true" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n1" android:layout_marginRight="@dimen/n1" android:maxLines="1" android:layout_weight="1.0" android:layout_marginHorizontal="@dimen/n1" android:lineHeight="@dimen/n2" />
+            <TextView android:textColor="@color/ctg" android:id="@id/z6o" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n1" android:layout_marginRight="@dimen/n1" android:text="学生" android:layout_marginHorizontal="@dimen/n1" android:textFontWeight="400" />
+            <ImageView android:id="@id/z6l" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:src="@drawable/oe6" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

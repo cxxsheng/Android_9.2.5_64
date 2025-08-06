@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="52.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/1ce" android:background="@drawable/kje" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="24.0dip" android:paddingEnd="8.0dip">
+        <com.tencent.biz.qqcircle.widgets.RoundImageView android:id="@id/1ca" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+        <com.tencent.biz.qqcircle.widgets.RoundImageView android:layout_gravity="center_vertical" android:id="@id/1cs" android:layout_width="38.0dip" android:layout_height="16.0dip" android:src="@drawable/mi1" android:layout_marginStart="6.0dip" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/1cc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="PingFangSC-Semibold" android:layout_marginStart="8.0dip" />
+        <View android:layout_gravity="center_vertical" android:id="@id/1cb" android:background="@color/ala" android:layout_width="1.0dip" android:layout_height="8.0dip" android:layout_marginStart="6.0dip" android:layout_marginEnd="6.0dip" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/1ch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:maxEms="10" android:fontFamily="PingFangSC-Regular" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/1cf" android:background="@drawable/kje" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="52.0dip">
+        <com.tencent.biz.qqcircle.widgets.RoundImageView android:id="@id/1cd" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginLeft="8.0dip" android:layout_marginTop="8.0dip" />
+        <FrameLayout android:id="@id/1cg" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="13.0sp" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/1ci" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:maxLines="1" android:maxEms="10" android:fontFamily="PingFangSC-Semibold" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/1c_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="29.0dip">
+                <com.tencent.biz.qqcircle.widgets.RoundImageView android:layout_gravity="center_vertical" android:id="@id/1cr" android:layout_width="32.0dip" android:layout_height="14.0dip" android:layout_marginRight="4.0dip" android:src="@drawable/mi1" android:scaleType="fitXY" />
+                <TextView android:textSize="11.0sp" android:textColor="@color/cxf" android:id="@id/1c9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+            </LinearLayout>
+        </FrameLayout>
+        <Button android:textSize="12.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/1c8" android:background="@drawable/kjf" android:layout_width="64.0dip" android:layout_height="28.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="10.0dip" android:maxEms="4" android:fontFamily="PingFangSC-Semibold" />
+    </LinearLayout>
+</FrameLayout>

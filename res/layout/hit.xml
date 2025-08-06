@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/itn" android:background="@drawable/lgb" android:paddingTop="14.0dip" android:paddingBottom="14.0dip" android:focusable="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_weight="1.0">
+        <com.qzone.widget.MoodPicLabel android:id="@id/f0y" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:h_="@drawable/lgd" app:i6="添加标签" app:b5h="@layout/hiv" />
+        <com.qzone.widget.MoodPicLabel android:id="@id/f10" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" app:h_="@drawable/lge" app:i6="@string/gk2" app:b5h="@layout/hiv" />
+    </LinearLayout>
+</LinearLayout>

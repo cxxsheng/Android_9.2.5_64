@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root" android:background="@color/qvideo_skin_color_bg_default" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include android:id="@id/5m9" android:layout_width="fill_parent" android:layout_height="@dimen/co_" app:ap0="fic" app:ap_="fic" layout="@layout/i3s" />
+        <include android:id="@id/z5_" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoi="@id/tfg" app:ap0="fic" app:ap9="@id/5m9" layout="@layout/i45" />
+        <View android:id="@id/tfg" android:layout_width="fill_parent" android:layout_height="56.0dip" app:aoi="@id/z59" app:ap0="fic" />
+        <include android:id="@id/z59" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:ap0="fic" layout="@layout/i5z" />
+        <include android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap0="fic" app:ap9="@id/5m9" layout="@layout/i4m" />
+        <include android:id="@id/3ur" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap0="fic" app:ap9="@id/5m9" layout="@layout/i41" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:id="@id/cks" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

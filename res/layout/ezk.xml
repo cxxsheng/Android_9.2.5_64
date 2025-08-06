@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.media.widget.zoom.ZoomLayout android:id="@id/krz" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.mobileqq.guild.media.chat.widget.GuildMediaAnchorInfoBar android:layout_gravity="bottom" android:id="@id/svn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/cfn" />
+    <com.tencent.mobileqq.guild.media.widget.GuildMediaCountDownTimerView android:layout_gravity="start|center|top" android:id="@id/wx5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/cha" android:layout_marginStart="@dimen/ms" />
+</FrameLayout>

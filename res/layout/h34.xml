@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="60.0dip" android:layout_height="90.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/a2o" android:layout_width="54.0dip" android:layout_height="54.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <ImageView android:id="@id/im2" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/nid" app:ap4="@id/a2o" app:ap_="@id/a2o" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/black" android:ellipsize="end" android:gravity="center" android:id="@id/nickname" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxLines="1" android:fontFamily="PingFangSC-Semibold" app:ap0="fic" app:ap4="fic" app:ap9="@id/a2o" />
+    <TextView android:textSize="10.0sp" android:textColor="#b3000000" android:gravity="center" android:id="@id/aa0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:maxLines="1" android:fontFamily="PingFangSC-Regular" app:ap0="fic" app:ap4="fic" app:ap9="@id/nickname" />
+</androidx.constraintlayout.widget.ConstraintLayout>

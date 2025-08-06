@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/1df" android:background="@drawable/kif" android:layout_width="fill_parent" android:layout_height="fill_parent" android:alpha="0.4" />
+    <com.tencent.gdtad.views.shake.GdtShakeIconView android:id="@id/1dg" android:layout_width="46.669983dip" android:layout_height="49.319977dip" android:layout_marginTop="23.0dip" android:layout_marginStart="33.0dip" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:id="@id/1dj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="77.0dip" android:text="摇一摇看更多" android:singleLine="true" android:layout_marginStart="21.0dip" />
+</FrameLayout>

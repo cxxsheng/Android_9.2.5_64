@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/301" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/300" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/otw" android:scaleType="centerInside" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+    <com.tencent.timi.game.liveroom.impl.room.view.head.AnchorTopHeadView android:id="@id/303" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dip" app:ap5="@id/300" app:ap_="fic" />
+    <ViewStub android:layout_gravity="left" android:id="@id/2xm" android:visibility="gone" android:layout="@layout/dyf" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginLeft="7.0dip" android:layout_marginTop="4.0dip" app:ap5="@id/300" app:ap9="@id/303" />
+</androidx.constraintlayout.widget.ConstraintLayout>

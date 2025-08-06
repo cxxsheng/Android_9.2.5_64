@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/47l" android:background="@drawable/mut" android:paddingTop="31.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="152.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_horizontal" android:paddingLeft="17.0dip" android:paddingRight="17.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/yde" android:layout_width="149.0dip" android:layout_height="68.0dip" android:src="@drawable/mux" android:scaleType="fitCenter" />
+        <RelativeLayout android:id="@id/41k" android:background="@drawable/jp0" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_marginLeft="8.0dip" android:layout_toRightOf="@id/yde">
+            <ImageView android:id="@id/yfx" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="6.0dip" android:layout_marginRight="3.5dip" android:src="@drawable/mv1" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+            <TextView android:textSize="11.0dip" android:textColor="#fff97801" android:ellipsize="end" android:id="@id/6oj" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_toRightOf="@id/yfx" android:layout_centerVertical="true" />
+            <TextView android:textSize="11.0dip" android:textColor="#ff000000" android:ellipsize="end" android:id="@id/6oi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="皮肤Q币送不停" android:maxEms="7" android:singleLine="true" android:layout_toRightOf="@id/6oj" android:layout_centerVertical="true" />
+            <ImageView android:background="@drawable/muy" android:layout_width="5.0dip" android:layout_height="8.599976dip" android:layout_marginLeft="6.0dip" android:layout_toRightOf="@id/6oi" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/3zo" android:background="@drawable/jp0" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_marginLeft="8.0dip" android:layout_marginTop="8.0dip" android:layout_toRightOf="@id/yde" android:layout_below="@id/41k">
+            <ImageView android:id="@id/y80" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="6.0dip" android:src="@drawable/mv0" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+            <ImageView android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="6.0dip" android:src="@drawable/muw" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+            <TextView android:textSize="11.0dip" android:textColor="#ff000000" android:ellipsize="end" android:id="@id/6__" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.8499756dip" android:text="@string/z7k" android:maxEms="7" android:singleLine="true" android:layout_toRightOf="@id/y80" android:layout_centerVertical="true" />
+            <ImageView android:background="@drawable/muy" android:layout_width="5.0dip" android:layout_height="8.599976dip" android:layout_marginLeft="6.0dip" android:layout_toRightOf="@id/6__" android:layout_centerVertical="true" />
+            <ImageView android:background="@drawable/muv" android:layout_width="30.0dip" android:layout_height="14.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <TextView android:textSize="11.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/6gq" android:padding="5.0dip" android:layout_width="228.0dip" android:layout_height="wrap_content" android:layout_marginLeft="26.0dip" android:layout_marginTop="19.0dip" android:layout_marginBottom="13.5dip" android:text="@string/z7i" android:maxLines="1" android:layout_alignParentBottom="true" />
+</RelativeLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/voi" android:layout_width="fill_parent" android:layout_height="@dimen/nc">
+        <View android:id="@id/upf" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        <com.tencent.mobileqq.guild.feed.publish.widget.GuildFeedPublishHorizontalScrollView android:orientation="horizontal" android:id="@id/5q6" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toLeftOf="@id/08i" android:layout_marginEnd="@dimen/ms">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                <ImageView android:id="@id/uz9" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/guild_feed_publish_emoji_icon_selector" android:layout_marginStart="16.0dip" />
+                <ImageView android:id="@id/t3r" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/guild_feed_publish_at_icon_normal" android:layout_marginStart="18.0dip" android:stateListAnimator="@animator/n" />
+                <ImageView android:id="@id/xbq" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/guild_feed_publish_topic_icon_normal" android:layout_marginStart="18.0dip" android:stateListAnimator="@animator/n" />
+                <FrameLayout android:id="@id/5iq" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginTop="@dimen/n6">
+                    <ImageView android:id="@id/73a" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/guild_feed_publish_link_icon_normal" android:layout_marginStart="18.0dip" android:layout_marginEnd="@dimen/n0" android:stateListAnimator="@animator/n" />
+                    <TextView android:textSize="8.0dip" android:textColor="@color/qui_common_brand_standard" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/5bb" android:background="@drawable/guild_feed_insert_doc_tip_bg_normal" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="14.0dip" android:text="腾讯文档" android:paddingHorizontal="5.0dip" />
+                </FrameLayout>
+                <ImageView android:id="@id/0gj" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/guild_feed_publish_plus_icon_normal" android:layout_marginEnd="18.0dip" android:stateListAnimator="@animator/n" />
+                <ImageView android:id="@id/t3d" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/guild_feed_publish_article_icon_normal" android:stateListAnimator="@animator/n" />
+            </LinearLayout>
+        </com.tencent.mobileqq.guild.feed.publish.widget.GuildFeedPublishHorizontalScrollView>
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/08i" android:background="@drawable/guild_feed_select_part_desc_bg_selector" android:padding="6.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0rk" android:drawablePadding="2.0dip" android:layout_centerVertical="true" android:drawableEnd="@drawable/guild_feed_publish_switch_right_arrow" android:layout_marginEnd="10.0dip" android:layout_alignParentEnd="true" android:textFontWeight="400" />
+        <View android:id="@id/wkc" android:background="@drawable/guild_feed_publish_mask" android:visibility="gone" android:clickable="false" android:layout_width="31.0dip" android:layout_height="fill_parent" android:layout_toStartOf="@id/08i" />
+    </RelativeLayout>
+</RelativeLayout>

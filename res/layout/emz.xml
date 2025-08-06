@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/wc_" android:layout_width="@dimen/mv" android:layout_height="@dimen/mv" android:layout_marginLeft="@dimen/ni" android:layout_marginTop="@dimen/nj" android:layout_marginBottom="@dimen/nj" android:src="@drawable/qui_hashtag" android:scaleType="centerCrop" android:stateListAnimator="@animator/n" />
+    <TextView android:textSize="@dimen/mu" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/wci" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="@dimen/ni" android:singleLine="true" android:includeFontPadding="false" android:stateListAnimator="@animator/n" />
+</LinearLayout>

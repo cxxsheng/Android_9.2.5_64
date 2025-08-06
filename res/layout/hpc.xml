@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/w2s" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.054974" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/w2r" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.719895" />
+    <com.tencent.mobileqq.wink.view.RoundCorneredRelativeLayout android:id="@id/kt9" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoi="@id/w2r" app:aom="w,260:508" app:ap0="fic" app:ap4="fic" app:ap9="@id/w2s">
+        <com.tencent.image.URLImageView android:id="@id/734" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    </com.tencent.mobileqq.wink.view.RoundCorneredRelativeLayout>
+    <ImageView android:id="@id/736" android:visibility="gone" android:layout_width="68.0dip" android:layout_height="68.0dip" android:src="@drawable/dhl" android:scaleType="fitXY" app:aoh="@id/kt9" app:ap0="@id/kt9" app:ap4="@id/kt9" app:ap_="@id/kt9" />
+    <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="#80ffffff" android:id="@id/6mu" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="13.0dip" app:aoh="@id/kt9" app:ap0="@id/kt9" app:ap4="@id/kt9" />
+    <SeekBar android:id="@id/738" android:paddingTop="18.0dip" android:paddingBottom="19.0dip" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="38.0dip" android:layout_marginLeft="7.0dip" android:layout_marginRight="7.0dip" android:max="100" android:progress="0" app:aoh="@id/kt9" app:ap0="@id/kt9" app:ap4="@id/kt9" app:ap_="@id/w2r" style="@style/azg" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap9="@id/w2r">
+        <FrameLayout android:id="@id/jnz" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginStart="27.0dip" android:layout_marginEnd="10.0dip" app:aoo="@id/tle" app:ap6="fic" app:ap_="fic">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="19.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+                <TextView android:textColor="@color/qui_common_brand_standard" android:gravity="center_vertical" android:id="@id/485" android:background="@drawable/qui_common_brand_light_bg_corner_4" android:paddingLeft="6.0dip" android:paddingTop="2.0dip" android:paddingRight="6.0dip" android:paddingBottom="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="活动规则" android:lines="1" android:layout_marginStart="6.0dip" android:paddingHorizontal="6.0dip" android:paddingVertical="2.0dip" />
+            </LinearLayout>
+        </FrameLayout>
+        <ImageView android:id="@id/tle" android:padding="6.0dip" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@drawable/qui_star" android:scaleType="fitXY" app:aoh="@id/jnz" app:aoo="@id/ak9" app:ap_="@id/jnz" />
+        <ImageView android:id="@id/ak9" android:padding="6.0dip" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@drawable/qui_share" android:scaleType="fitXY" android:layout_marginEnd="10.0dip" app:aoh="@id/jnz" app:aon="fic" app:ap_="@id/jnz" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/umj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:singleLine="true" android:layout_marginEnd="22.0dip" app:ap6="@id/jnz" app:ap9="@id/jnz" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/jav" android:layout_width="300.0dip" android:layout_height="wrap_content" android:layout_marginTop="14.599976dip" app:ap6="@id/jnz" app:ap9="@id/umj" />
+        <androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:bz="4.0dip" app:c0="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/jav">
+            <ImageView android:id="@id/4vy" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+            <com.tencent.biz.qui.quibutton.QUIButton android:gravity="center" android:id="@id/4vx" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="开始制作" style="@style/a5z" />
+        </androidx.cardview.widget.CardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.mainframe.view.GuildDragFrameLayout android:id="@id/root_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/yji" android:background="@drawable/qui_common_bg_bottom_standard" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.guild.widget.OverScrollRecyclerViewWithHeaderFooter android:id="@id/xs0" android:background="@null" android:paddingBottom="45.0dip" android:scrollbars="none" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="0.0dip" android:listSelector="#00000000" android:scrollingCache="false" android:cacheColorHint="#00000000" android:childDivider="@null" android:divider="@color/ajr" android:headerDividersEnabled="false" android:overScrollMode="never" />
+    </LinearLayout>
+</com.tencent.mobileqq.guild.mainframe.view.GuildDragFrameLayout>

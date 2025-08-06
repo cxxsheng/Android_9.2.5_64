@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/x0m" android:paddingRight="4.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/tl2" android:paddingLeft="6.0dip" android:paddingTop="8.0dip" android:paddingRight="6.0dip" android:paddingBottom="8.0dip" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="36.0dip" android:layout_height="40.0dip" android:paddingHorizontal="6.0dip" android:paddingVertical="8.0dip">
+        <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="30.0dip" android:layout_height="24.0dip">
+            <ImageView android:id="@id/xq6" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/guild_little_world_author_entry_selector" app:ap0="fic" app:ap_="fic" />
+            <ImageView android:id="@id/3qs" android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/guild_red_dot_for_little_world_entry" android:translationX="-2.0dip" android:translationY="-4.0dip" app:aon="fic" app:ap_="fic" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+    <ImageView android:id="@id/xp4" android:paddingLeft="6.0dip" android:paddingTop="8.0dip" android:paddingRight="6.0dip" android:paddingBottom="8.0dip" android:layout_width="36.0dip" android:layout_height="40.0dip" android:src="@drawable/qui_search_icon_navigation_01_selector" android:paddingHorizontal="6.0dip" android:paddingVertical="8.0dip" />
+    <FrameLayout android:id="@id/tmh" android:paddingLeft="6.0dip" android:paddingTop="8.0dip" android:paddingRight="6.0dip" android:paddingBottom="8.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="36.0dip" android:layout_height="40.0dip" android:paddingHorizontal="6.0dip" android:paddingVertical="8.0dip">
+        <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="30.0dip" android:layout_height="24.0dip">
+            <ImageView android:id="@id/x0n" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/guild_status_bar_drawer_icon_selector" app:ap0="fic" app:ap_="fic" />
+            <com.tencent.mobileqq.guild.mainframe.view.GuildDragTextView android:textSize="10.0sp" android:textColor="@color/skin_qq_conversation_unread_red_text_color" android:gravity="center" android:id="@id/x0p" android:background="@drawable/guild_page_strong_unread_red_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:translationY="-6.0dip" app:ap4="fic" app:ap_="fic" style="@style/cg" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+</LinearLayout>

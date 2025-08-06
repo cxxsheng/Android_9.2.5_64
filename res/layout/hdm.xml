@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/idg" android:background="#b2000000" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/3zj" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true">
+        <RelativeLayout android:id="@id/40a" android:background="@color/c8r" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/yu_" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <LinearLayout android:gravity="center" android:id="@id/ywb" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/ye9" android:visibility="invisible" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/dwv" />
+                    <TextView android:textSize="17.0dip" android:textColor="#ffffddb2" android:ellipsize="end" android:id="@id/6ky" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginRight="5.0dip" android:singleLine="true" />
+                </LinearLayout>
+                <TextView android:textSize="29.0dip" android:textColor="@color/c8p" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="36.5dip" android:layout_marginTop="18.0dip" android:layout_marginRight="36.5dip" android:text="@string/5qg" android:singleLine="true" />
+            </LinearLayout>
+            <ImageView android:id="@id/y7x" android:background="@null" android:padding="15.0dip" android:visibility="invisible" android:layout_width="45.0dip" android:layout_height="45.0dip" android:src="@drawable/dws" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <com.tencent.mobileqq.qwallet.hb.view.FestivalHbPagView android:id="@id/y_f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="100.5dip" android:layout_alignBottom="@id/40a" />
+        <com.tencent.mobileqq.qwallet.hb.view.FestivalHbPagView android:id="@id/y_g" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="100.5dip" android:layout_alignBottom="@id/40a" />
+        <TextView android:textSize="20.0dip" android:textColor="@color/c8p" android:ellipsize="end" android:gravity="center" android:id="@id/md2" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="100.5dip" android:singleLine="true" android:includeFontPadding="false" android:shadowColor="@color/c8w" android:shadowDy="4.0" android:shadowRadius="4.0" android:layout_above="@id/y77" android:layout_alignLeft="@id/40a" android:layout_alignRight="@id/40a" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:id="@id/40_" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_marginBottom="16.5dip" android:layout_above="@id/y77" android:layout_centerHorizontal="true">
+            <com.tencent.mobileqq.qwallet.hb.view.RollNumberView android:id="@id/46j" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_centerVertical="true" app:pq="@color/uo" app:pr="48.0sp" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/c8p" android:id="@id/67y" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginBottom="21.0dip" android:text="@string/rgd" android:includeFontPadding="false" android:layout_toRightOf="@id/46j" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ecw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="36.5dip" android:layout_marginRight="36.5dip" android:layout_marginBottom="25.799988dip" android:layout_alignLeft="@id/40a" android:layout_alignRight="@id/40a" android:layout_alignBottom="@id/40a" android:layout_centerHorizontal="true">
+            <ImageView android:id="@id/y78" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="26.0dip" />
+            <TextView android:textSize="12.0dip" android:textColor="#fff8e4bd" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/68v" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="26.0dip" android:layout_marginLeft="4.0dip" android:layout_marginTop="2.0dip" android:singleLine="true" />
+            <ImageView android:id="@id/y76" android:background="@drawable/n9k" android:visibility="gone" android:layout_width="8.0dip" android:layout_height="8.0dip" android:layout_marginTop="2.5dip" />
+        </LinearLayout>
+        <ImageView android:id="@id/y77" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="68.0dip" android:layout_marginRight="68.0dip" android:layout_marginBottom="14.5dip" android:src="@drawable/n9h" android:layout_above="@id/ecw" android:layout_alignLeft="@id/40a" android:layout_alignRight="@id/40a" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/dum" android:background="@drawable/n9i" android:layout_width="@dimen/c_h" android:layout_height="@dimen/c_h" android:layout_marginTop="42.5dip" android:layout_below="@id/40a" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

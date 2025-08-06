@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.RoundRelativeLayout android:id="@id/j8y" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/e6u" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/qui_common_bg_bottom_standard" android:scaleType="centerCrop" />
+    <com.tencent.mobileqq.leba.zplan.widget.PullToZoomHeaderListView android:scrollbarStyle="outsideOverlay" android:id="@id/lebasv" android:paddingBottom="54.0dip" android:visibility="gone" android:fadingEdge="none" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@color/ajr" android:cacheColorHint="@null" android:foreground="@drawable/skin_header_bar_shadow" android:divider="@null" android:dividerHeight="0.0px" android:foregroundGravity="fill_horizontal|center|top" />
+    <com.tencent.mobileqq.leba.zplan.widget.PullToZoomHeaderFrameLayout android:id="@id/ymq" android:paddingBottom="54.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.leba.list.LebaPluginListView android:id="@id/0gf" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.mobileqq.leba.zplan.widget.PullToZoomHeaderFrameLayout>
+</com.tencent.mobileqq.widget.RoundRelativeLayout>

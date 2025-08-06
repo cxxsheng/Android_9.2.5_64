@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/tt7" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/tt1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <FrameLayout android:id="@id/tt0" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_alignParentTop="true" app:aoh="fic" app:aom="16:9" app:aon="fic" app:ap6="fic" app:ap_="fic">
+                <ImageView android:id="@id/tsw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+                <com.tencent.mobileqq.ad.cardad.views.CardAdVideoViewContainer android:id="@id/tts" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <FrameLayout android:layout_gravity="center" android:id="@id/tt5" android:background="@drawable/jfn" android:layout_width="50.0dip" android:layout_height="50.0dip">
+                    <ImageView android:layout_gravity="center" android:id="@id/tt4" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/jfq" />
+                </FrameLayout>
+                <FrameLayout android:layout_gravity="center" android:id="@id/tt9" android:background="@drawable/jfe" android:visibility="gone" android:layout_width="100.0dip" android:layout_height="100.0dip">
+                    <com.tencent.gdtad.views.shake.GdtShakeIconView android:layout_gravity="center" android:id="@id/tt8" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+                </FrameLayout>
+            </FrameLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/tsr" android:background="@drawable/jfg" android:layout_width="45.0dip" android:layout_height="20.0dip" android:layout_marginTop="7.0dip" android:layout_alignParentRight="true" android:layout_marginEnd="7.0dip">
+            <TextView android:textSize="11.0sp" android:textColor="#ffeeeeee" android:layout_gravity="center_vertical" android:id="@id/tst" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="广告" android:includeFontPadding="false" android:layout_marginStart="7.0dip" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/tss" android:layout_width="10.0dip" android:layout_height="10.0dip" android:src="@drawable/jfl" android:layout_marginStart="3.0dip" />
+        </LinearLayout>
+        <FrameLayout android:id="@id/ttq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="17.5dip" android:layout_below="@id/tt1">
+            <TextView android:textSize="14.0sp" android:textColor="@color/black" android:layout_gravity="bottom" android:id="@id/tsq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:textFontWeight="500" />
+        </FrameLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/tsn" android:background="#ff0099ff" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginTop="15.0dip" android:layout_below="@id/ttq">
+            <com.tencent.gdtad.views.shake.GdtShakeIconView android:layout_gravity="center_vertical" android:id="@id/tso" android:visibility="gone" android:layout_width="23.0dip" android:layout_height="23.0dip" android:layout_marginEnd="10.0dip" />
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tsp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="了解详情" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

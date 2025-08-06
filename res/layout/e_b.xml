@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/6xz" android:background="@drawable/qui_computer_lock" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aom="1:1" app:aon="fic" app:ap6="fic" app:ap_="fic" app:apa="0.3" app:apg="0.28" />
+    <TextView android:textSize="20.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/65w" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap9="@id/6xz" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center_horizontal" android:id="@id/677" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginStart="25.0dip" android:layout_marginEnd="25.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/65w" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/c1g" android:layout_width="fill_parent" android:layout_height="63.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.qqnt.base.widget.RoundRectImageView android:id="@id/zb9" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@mipmap/x" android:layout_marginStart="24.0dip" app:aoh="@id/u2n" app:ap6="fic" app:ap_="@id/u2n" />
+    <ImageView android:id="@id/zuq" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/n4c" android:layout_marginEnd="10.0dip" app:aoh="@id/ubb" app:aoo="@id/ubb" app:ap_="@id/ubb" />
+    <ImageView android:id="@id/ubb" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/n4a" android:layout_marginEnd="20.0dip" app:aoh="@id/u2n" app:aon="fic" app:ap_="@id/u2n" />
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/u2n" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/den" android:text="@string/yf0" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="11.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/zup" android:background="@drawable/n4b" android:paddingBottom="5.0dip" android:visibility="gone" android:layout_width="19.0dip" android:layout_height="18.0dip" android:text="99+" android:translationX="4.0dip" android:translationY="5.0dip" android:rotation="12.0" app:aoi="@id/ubb" app:aon="@id/ubb" app:ap6="@id/ubb" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

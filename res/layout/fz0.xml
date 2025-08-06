@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qui.quipagetabbar.QUIPageTabBar android:id="@id/zot" android:layout_width="fill_parent" android:layout_height="56.0dip" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/zou" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/c8f"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="#ff2b64f5" android:layout_width="0.0dip" android:layout_height="0.5dip" android:layout_weight="1.0" android:alpha="0.5" />
+    <TextView android:textSize="12.0dip" android:textColor="#ff2b64f5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:text="新消息" android:layout_marginHorizontal="8.0dip" />
+    <View android:background="#ff2b64f5" android:layout_width="0.0dip" android:layout_height="0.5dip" android:layout_weight="1.0" android:alpha="0.5" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/qui_button_bg_secondary_default" />
+    <stroke android:width="2.0px" android:color="@color/qui_button_border_secondary_default" />
+    <corners android:topRightRadius="4.0dip" android:bottomRightRadius="4.0dip" />
+</shape>

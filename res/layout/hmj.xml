@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:background="@drawable/lj2" android:paddingLeft="16.0dip" android:paddingTop="6.0dip" android:paddingRight="16.0dip" android:paddingBottom="6.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_vertical" android:id="@id/4h6" android:paddingLeft="0.5dip" android:paddingRight="0.5dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="写作风格" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/4h0" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginLeft="4.0dip" android:src="@drawable/qui_chevron_down_icon_secondary" android:scaleType="fitCenter" />
+</merge>

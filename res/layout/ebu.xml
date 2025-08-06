@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="287.0dip" android:layout_height="354.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/tc9" android:background="@drawable/mvk" android:paddingLeft="@dimen/n7" android:paddingTop="20.0dip" android:paddingRight="@dimen/n7" android:layout_width="287.0dip" android:layout_height="354.0dip">
+        <ImageView android:layout_gravity="right" android:id="@id/xji" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/mvy" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.biz.richframework.widget.RFWRoundImageView android:id="@id/xjj" android:layout_width="@dimen/n8" android:layout_height="@dimen/n8" android:scaleType="centerCrop" app:a5u="8.0dip" app:a5v="8.0dip" app:a5w="8.0dip" app:a5x="8.0dip" app:a5y="false" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="5.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_toRightOf="@id/xjj" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/6m1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_below="@id/xjj" />
+            <TextView android:textSize="12.0dip" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/6m2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_below="@id/6m1" />
+            <ImageView android:id="@id/y_4" android:layout_width="236.0dip" android:layout_height="138.0dip" android:layout_marginTop="12.0dip" android:layout_below="@id/6m2" />
+            <Button android:textSize="17.0dip" android:textColor="@android:color/white" android:gravity="center" android:id="@id/tjy" android:background="@drawable/i5" android:layout_width="fill_parent" android:layout_height="39.0dip" android:layout_marginTop="16.0dip" android:text="我知道了" android:layout_below="@id/y_4" />
+        </RelativeLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/t2w" android:layout_width="11.0dip" android:layout_height="48.0dip" android:src="@drawable/mvs" />
+    <ImageView android:id="@id/t2x" android:layout_width="11.0dip" android:layout_height="48.0dip" android:src="@drawable/mvt" android:layout_alignParentRight="true" />
+</RelativeLayout>

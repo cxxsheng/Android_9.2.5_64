@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/aym" android:textStyle="bold" android:textColor="@color/bdl" android:id="@id/kbp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:shadowColor="@color/bb5" android:shadowDx="1.0" android:shadowDy="1.0" android:shadowRadius="2.0" app:aoi="@id/vdd" app:aon="fic" app:ap6="fic" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/vdd" android:background="@drawable/l5r" android:layout_width="fill_parent" android:layout_height="256.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/z1u" android:layout_width="fill_parent" android:layout_height="60.0dip">
+                <ImageView android:id="@id/y4s" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="20.0dip" android:src="@drawable/oku" android:layout_alignParentLeft="true" />
+                <ImageView android:id="@id/y4u" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="20.0dip" android:src="@drawable/l9j" android:layout_alignParentRight="true" />
+                <ImageView android:id="@id/y55" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="20.0dip" android:src="@drawable/og1" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_gravity="bottom" android:id="@id/3z2" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.tencent.mobileqq.qqvideoedit.editor.clipping.timeline.widget.panel.TimelinePanel android:id="@id/75x" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <com.tencent.mobileqq.qqvideoedit.editor.clipping.timeline.reorder.ReorderContainerView android:id="@id/3t5" android:visibility="invisible" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/ysk" android:overScrollMode="never" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/ysk" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_above="@id/yso">
+                    <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/6p_" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="3秒" android:layout_weight="1.0" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/u4y" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="当前片段" android:layout_weight="1.0" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/st_" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="全片" android:layout_weight="1.0" />
+                </LinearLayout>
+                <View android:background="#33ffffff" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_above="@id/yso" />
+                <com.tencent.widget.HorizontalListView android:orientation="horizontal" android:id="@id/yso" android:layout_width="fill_parent" android:layout_height="28.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="7.5dip" android:layout_above="@id/3z5" />
+                <ImageView android:layout_gravity="bottom" android:id="@id/3z5" android:layout_width="fill_parent" android:layout_height="42.0dip" android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <com.tencent.mobileqq.vas.ui.VasPagView android:layout_gravity="center|left|top" android:id="@id/79p" android:visibility="gone" android:layout_width="160.0dip" android:layout_height="110.0dip" android:layout_marginTop="39.0dip" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

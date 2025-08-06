@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/i_m" android:visibility="visible" android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_marginRight="3.0dip" android:src="@drawable/lnp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:rotation="45.0" />
+    <RelativeLayout android:id="@id/b8q" android:background="@drawable/k07" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="4.0dip" android:minHeight="66.0dip">
+        <com.tencent.widget.RecentDynamicAvatarView android:id="@id/icon" android:focusable="false" android:clickable="false" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" android:scaleType="fitXY" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip" />
+        <RelativeLayout android:id="@id/iag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/icon" android:layout_centerVertical="true">
+            <com.tencent.widget.IntimateSingleLineTextView android:textSize="@dimen/j1" android:id="@id/title" android:paddingRight="12.0dip" android:duplicateParentState="true" android:layout_marginBottom="@dimen/ajw" android:includeFontPadding="true" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" style="@style/hn" />
+            <com.tencent.mobileqq.activity.recent.cur.DragTextView android:id="@id/unreadmsg" android:duplicateParentState="true" android:layout_marginRight="12.0dip" android:includeFontPadding="true" android:layout_below="@id/title" android:layout_alignParentRight="true" style="@style/cg" />
+            <com.tencent.widget.IntimateSingleLineTextView android:textSize="@dimen/j9" android:id="@id/bgt" android:paddingRight="10.0dip" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:includeFontPadding="true" android:layout_toLeftOf="@id/unreadmsg" android:layout_below="@id/title" android:layout_alignLeft="@id/title" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

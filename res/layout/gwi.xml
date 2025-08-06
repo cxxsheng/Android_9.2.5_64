@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="320.0dip" android:layout_height="497.0dip" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/zq1" android:background="@drawable/ktu" android:clipChildren="false" android:layout_width="320.0dip" android:layout_height="409.0dip">
+        <ImageView android:id="@id/zq0" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/ktw" />
+        <RelativeLayout android:id="@id/zq6" android:clipChildren="false" android:layout_width="215.0dip" android:layout_height="215.0dip" android:layout_marginTop="-28.0dip" android:layout_centerHorizontal="true">
+            <ImageView android:id="@id/zq_" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ImageView android:id="@id/zqa" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <RelativeLayout android:id="@id/zq3" android:layout_width="108.0dip" android:layout_height="108.0dip" android:layout_centerInParent="true">
+                <ImageView android:id="@id/zq2" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+                <ImageView android:id="@id/zqg" android:layout_width="42.0dip" android:layout_height="21.0dip" android:layout_marginTop="0.0dip" android:layout_alignParentTop="true" android:layout_marginEnd="0.0dip" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/zq5" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <TextView android:textSize="24.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/zqd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="兔年春节限定" android:lines="1" android:layout_centerInParent="true" android:textFontWeight="500" />
+                <ImageView android:id="@id/zqf" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_centerInParent="true" android:layout_marginStart="2.0dip" android:layout_toEndOf="@id/zqd" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <TextView android:textSize="15.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/zqh" android:layout_width="264.0dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="" android:layout_below="@id/zq6" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0dip" android:gravity="center" android:id="@id/zq9" android:background="@drawable/kto" android:layout_width="wrap_content" android:layout_height="25.0dip" android:layout_marginTop="8.0dip" android:text="未获得" android:layout_below="@id/zqh" android:layout_centerHorizontal="true" android:paddingStart="8.0dip" android:paddingEnd="8.0dip" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/zq8" android:layout_width="wrap_content" android:layout_height="25.0dip" android:layout_marginTop="8.0dip" android:text="曾经获得，已熄灭" android:layout_below="@id/zqh" android:layout_centerHorizontal="true" android:paddingStart="8.0dip" android:paddingEnd="8.0dip" />
+        <LinearLayout android:orientation="vertical" android:id="@id/zqe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="278.0dip" android:layout_centerHorizontal="true" />
+        <include android:id="@id/zpx" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8q" android:layout_marginTop="20.0dip" android:layout_marginRight="@dimen/c8q" android:layout_below="@id/zqe" android:layout_centerHorizontal="true" layout="@layout/gwg" />
+    </RelativeLayout>
+    <View android:id="@id/zpz" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/zq7" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/ktv" />
+</LinearLayout>

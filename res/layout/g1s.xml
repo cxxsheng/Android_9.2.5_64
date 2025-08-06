@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center" android:id="@id/0j1" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include android:id="@id/5m9" android:layout_width="fill_parent" android:layout_height="@dimen/co_" app:ap0="fic" app:ap_="fic" layout="@layout/g1t" />
+        <include android:id="@id/z5_" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoi="@id/abw" app:ap0="fic" app:ap9="@id/5m9" layout="@layout/i45" />
+        <FrameLayout android:id="@id/abw" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoi="@id/tfg" app:ap6="fic">
+            <ViewStub android:id="@id/56t" android:layout="@layout/g1y" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:ap6="fic" />
+            <include android:id="@id/z59" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:ap0="fic" layout="@layout/g1v" />
+        </FrameLayout>
+        <View android:id="@id/tfg" android:layout_width="fill_parent" android:layout_height="56.0dip" app:aoh="fic" app:ap0="fic" />
+        <include android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap0="fic" app:ap9="@id/5m9" layout="@layout/i4m" />
+        <ViewStub android:id="@id/3ur" android:layout="@layout/i41" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap6="fic" app:ap9="@id/5m9" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:id="@id/cks" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:id="@id/7ir" android:background="@drawable/kez" android:layout_width="140.0dip" android:layout_height="140.0dip" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="end" android:id="@id/dum" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/ojt" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/yxf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="38.0dip" android:text="网络异常\n内容下载失败" />
+        <View android:layout_gravity="bottom" android:background="@color/qvideo_skin_color_divider" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="20.0dip" />
+        <RelativeLayout android:gravity="center" android:id="@id/7is" android:layout_width="fill_parent" android:layout_height="42.0dip">
+            <ImageView android:id="@id/7ff" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/op_" />
+            <TextView android:textColor="@color/al3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="@string/610" android:layout_toRightOf="@id/7ff" />
+        </RelativeLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/z36" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/cxr" android:layout_marginRight="@dimen/cxr"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/z39" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" app:ap0="fic" app:ap_="fic" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/black" android:id="@id/z35" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" app:ap0="fic" app:ap4="fic" app:ap9="@id/z39" />
+    <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/z38" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_centerVertical="true" app:ap0="fic" app:ap9="@id/z35" />
+    <com.tencent.widget.Switch android:id="@id/z37" android:layout_width="wrap_content" android:layout_height="30.0dip" app:aof="@id/z38" app:ap4="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

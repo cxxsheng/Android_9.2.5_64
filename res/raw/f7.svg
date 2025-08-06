@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="60px" height="60px" viewBox="0 0 60 60" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>radio_on备份</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="radio_on备份">
+            <rect id="bounds" x="0" y="0" width="60" height="60"></rect>
+            <path d="M30,16 C22.16,16 16,22.16 16,30 C16,37.84 22.16,44 30,44 C37.84,44 44,37.84 44,30 C44,22.16 37.84,16 30,16 L30,16 Z M30,6 C16.8,6 6,16.8 6,30 C6,43.2 16.8,54 30,54 C43.2,54 54,43.2 54,30 C54,16.8 43.2,6 30,6 L30,6 Z M10,30 C10,19 19,10 30,10 C41,10 50,19 50,30 C50,41 41,50 30,50 C19,50 10,41 10,30 Z" id="Shape" fill="#018942" fill-rule="nonzero"></path>
+        </g>
+    </g>
+</svg>

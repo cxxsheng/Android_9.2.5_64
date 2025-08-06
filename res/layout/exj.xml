@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/guild_setting_top_round_rect_10_normal_f5" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ws0" android:background="@drawable/guild_drag_popup_top_gray_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mu" />
+    <ImageView android:id="@id/image" android:layout_width="wrap_content" android:layout_height="150.0dip" android:layout_marginTop="20.0dip" />
+    <TextView android:textSize="@dimen/ays" android:textColor="@color/guild_skin_content_text2" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="17.0dip" android:text="@string/0yp" />
+    <TextView android:textSize="@dimen/ayo" android:textColor="@color/guild_color_999999_5d6064" android:gravity="center" android:id="@id/v43" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/0yq" />
+    <Button android:textSize="@dimen/ayp" android:textColor="#ffffffff" android:id="@id/dialog_button_ok" android:background="@drawable/guild_goto_edit_btn_bg" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="44.0dip" android:text="@string/0yo" android:layout_marginHorizontal="20.0dip" />
+</LinearLayout>

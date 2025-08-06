@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:id="@id/7kj" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="28.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/7ki" android:layout_width="wrap_content" android:layout_height="104.0dip" android:layout_marginLeft="60.0dip" app:ap6="fic" app:ap_="fic">
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="26.0dip">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="@dimen/nb" android:layout_height="@dimen/nb" android:src="@drawable/nq9" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/al3" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="44.0dip" android:text="精选背景" android:shadowColor="#4d000000" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="2.0" />
+        </FrameLayout>
+    </FrameLayout>
+    <Button android:layout_gravity="center" android:id="@id/7kk" android:background="@drawable/ogd" android:layout_width="104.0dip" android:layout_height="104.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <FrameLayout android:id="@id/7kh" android:layout_width="wrap_content" android:layout_height="104.0dip" android:layout_marginEnd="@dimen/c92" app:aon="fic" app:ap_="fic">
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="26.0dip">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="@dimen/nb" android:layout_height="@dimen/nb" android:src="@drawable/oof" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/al3" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="44.0dip" android:text="自定义背景" android:shadowColor="#4d000000" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="2.0" />
+        </FrameLayout>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

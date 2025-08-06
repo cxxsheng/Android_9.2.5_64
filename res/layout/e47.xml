@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/5nn" android:visibility="gone" android:layout_width="@dimen/cpj" android:layout_height="@dimen/cpj" />
+        <ImageView android:id="@id/5no" android:visibility="gone" android:layout_width="@dimen/cpj" android:layout_height="@dimen/cpj" android:layout_marginLeft="@dimen/bpa" />
+        <ImageView android:id="@id/5np" android:visibility="gone" android:layout_width="@dimen/cpj" android:layout_height="@dimen/cpj" android:layout_marginLeft="@dimen/bpa" />
+        <ImageView android:id="@id/5nq" android:visibility="gone" android:layout_width="@dimen/cpj" android:layout_height="@dimen/cpj" android:layout_marginLeft="@dimen/bpa" />
+        <ImageView android:id="@id/5nr" android:visibility="gone" android:layout_width="@dimen/cpj" android:layout_height="@dimen/cpj" android:layout_marginLeft="@dimen/bpa" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/5ns" android:visibility="gone" android:layout_width="@dimen/cpj" android:layout_height="@dimen/cpj" android:layout_marginTop="@dimen/bkx" />
+        <ImageView android:id="@id/5nt" android:visibility="gone" android:layout_width="@dimen/cpj" android:layout_height="@dimen/cpj" android:layout_marginLeft="@dimen/bpa" android:layout_marginTop="@dimen/bkx" />
+        <ImageView android:id="@id/5nu" android:visibility="gone" android:layout_width="@dimen/cpj" android:layout_height="@dimen/cpj" android:layout_marginLeft="@dimen/bpa" android:layout_marginTop="@dimen/bkx" />
+        <ImageView android:id="@id/5nv" android:visibility="gone" android:layout_width="@dimen/cpj" android:layout_height="@dimen/cpj" android:layout_marginLeft="@dimen/bpa" android:layout_marginTop="@dimen/bkx" />
+    </LinearLayout>
+</LinearLayout>

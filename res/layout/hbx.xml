@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.wink.view.ShadowFrameLayout android:layout_width="76.0dip" android:layout_height="254.0dip" app:b72="#f21a1a1a" app:x6="8.0dip" app:b73="8.0dip" app:b74="8.0dip" app:b75="8.0dip" app:b76="#7f000000" app:b77="8.0dip" app:qh="8.0dip" app:b78="8.0dip" app:b79="8.0dip" app:b7_="8.0dip" app:b7a="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="182.0dip" android:layout_marginTop="20.0dip">
+            <SeekBar android:layout_gravity="center" android:id="@id/79e" android:duplicateParentState="true" android:layout_width="182.0dip" android:layout_height="wrap_content" android:maxHeight="6.0dip" android:max="300" android:progressDrawable="@drawable/l5e" android:minHeight="6.0dip" android:thumb="@drawable/l5f" android:thumbOffset="4.0dip" android:rotation="-90.0" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" android:splitTrack="false" android:min="0" />
+        </FrameLayout>
+        <TextView android:textSize="12.0dip" android:textColor="@color/bdl" android:layout_gravity="center_horizontal" android:id="@id/79f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="300" />
+    </LinearLayout>
+</com.tencent.mobileqq.wink.view.ShadowFrameLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/j1z" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    <include android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height" android:layout_below="@id/j1z" layout="@layout/ccl" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/jo9" android:layout_centerInParent="true">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/4r1" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dip" android:layout_height="0.0dip" android:overScrollMode="never" android:paddingStart="53.0dip" android:paddingEnd="53.0dip" app:aoi="@id/3ct" app:aon="fic" app:aot="496.0dip" app:ap6="fic" app:ap_="fic" app:apb="06p" app:ape="450.0dip" />
+        <Button android:enabled="true" android:textSize="17.0sp" android:textColor="@color/al3" android:id="@id/3ct" android:layout_width="194.0dip" android:layout_height="45.0dip" android:layout_marginTop="18.5dip" android:text="使用封面" app:aoi="@id/3p7" app:aon="fic" app:ap6="fic" app:ap9="@id/4r1" style="@style/t8" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/3p7" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginBottom="18.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ape="450.0dip">
+            <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text="上新封面" android:layout_marginStart="21.0dip" app:aoi="@id/3p8" app:ap6="fic" app:ap_="fic" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/3p8" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aom="856:250" app:aon="fic" app:ap6="fic" app:ape="450.0dip" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>

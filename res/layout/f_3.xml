@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/x1p" android:background="@drawable/qui_common_fill_light_secondary_bg_corner_16" android:layout_width="346.0dip" android:layout_height="wrap_content" android:layout_marginTop="44.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic">
+                <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="29.0dip" android:layout_marginTop="40.0dip" android:layout_marginRight="29.0dip" android:layout_marginBottom="40.0dip" android:layout_marginHorizontal="29.0dip">
+                    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_gravity="center" android:layout_width="68.0dip" android:layout_height="68.0dip" app:fk="@dimen/ng">
+                        <ImageView android:layout_gravity="center" android:id="@id/wpq" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+                    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+                    <RelativeLayout android:gravity="center_vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="68.0dip" android:layout_weight="1.0" android:layout_marginStart="13.0dip">
+                        <TextView android:textSize="22.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/wz9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" android:fontFamily="PingFangSC-Medium" android:layout_alignParentStart="true" />
+                        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/x8_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:layout_below="@id/wz9">
+                            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/x89" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                            <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_copy" android:layout_marginStart="4.0dip" />
+                        </LinearLayout>
+                    </RelativeLayout>
+                </LinearLayout>
+                <com.tencent.mobileqq.component.qrcode.QUIColorfulQRCodeView android:layout_gravity="center_horizontal" android:id="@id/x1o" android:layout_width="288.0dip" android:layout_height="288.0dip" android:layout_marginLeft="29.0dip" android:layout_marginRight="29.0dip" android:layout_marginBottom="44.0dip" android:layout_marginHorizontal="29.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/x7h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n7" android:text="扫一扫二维码，加入频道" app:aon="fic" app:ap6="fic" app:ap9="@id/x1p" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="300.0dip" android:layout_height="wrap_content" android:layout_marginTop="50.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/x7h">
+                <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/x1u" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="保存" android:drawableTop="@drawable/qui_download" android:drawablePadding="26.0dip" android:layout_weight="1.0" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/x1x" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="换彩色" android:drawableTop="@drawable/guild_vector_icon_transfer" android:drawablePadding="26.0dip" android:layout_weight="1.0" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/x1w" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="分享" android:drawableTop="@drawable/qui_share" android:drawablePadding="26.0dip" android:layout_weight="1.0" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include android:id="@id/x75" android:layout_width="322.0dip" android:layout_height="505.0dip" app:ap5="fic" layout="@layout/f_4" />
+</androidx.constraintlayout.widget.ConstraintLayout>

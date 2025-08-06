@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_gravity="center" android:background="#b2282727" android:layout_width="wrap_content" android:layout_height="@dimen/n_" app:a2_="8.0dip" app:a2b="8.0dip" app:bi9="8.0dip" app:bia="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:layout_gravity="center" android:id="@id/yzm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ms" android:layout_marginTop="@dimen/ng" android:layout_marginRight="@dimen/ms" android:layout_marginBottom="@dimen/ng" android:text="已锁定2倍速播放" android:includeFontPadding="false" />
+</com.tencent.mobileqq.guild.widget.RadiusFrameLayout>

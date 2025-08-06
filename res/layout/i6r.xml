@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_texture" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:formItem="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <com.tencent.mobileqq.widget.BounceScrollView android:scrollbarThumbVertical="@drawable/b2n" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="0.0px" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/akz">
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/zux" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/akz" formItem:b2="iwf" formItem:s7="false" formItem:sb="新版商城" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/uvb" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/akz" formItem:b2="iwf" formItem:s7="false" formItem:sb="动态页&amp;Portal引擎复用" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/7q3" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/akz" formItem:b2="iwf" formItem:s7="false" formItem:sb="商品购买失败" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/7q5" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/akz" formItem:b2="iwf" formItem:s7="false" formItem:sb="商品保存失败" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/7q4" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/akz" formItem:b2="iwf" formItem:s7="false" formItem:sb="支付失败" />
+        </LinearLayout>
+    </com.tencent.mobileqq.widget.BounceScrollView>
+</LinearLayout>

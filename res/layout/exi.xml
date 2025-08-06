@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.richframework.widget.RoundCorneredRelativeLayout android:id="@id/ic2" android:background="@drawable/guild_link_view_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.feed.widget.GuildLinkImageView android:id="@id/yak" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="1.0px" android:scaleType="centerCrop" android:layout_centerVertical="true" app:a23="6.0dip" app:bi5="6.0dip" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/yak" android:layout_centerVertical="true" android:layout_marginStart="@dimen/ms" android:layout_marginEnd="@dimen/n4">
+        <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/6f5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="This is Link Text" android:maxLines="2" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/6f4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="from x" android:maxLines="1" />
+    </LinearLayout>
+    <ImageView android:id="@id/az7" android:visibility="gone" android:layout_width="@dimen/mw" android:layout_height="@dimen/mw" android:layout_marginTop="@dimen/ng" android:src="@drawable/guild_simplified_publisher_close_icon" android:layout_alignParentTop="true" android:layout_marginEnd="@dimen/ng" android:layout_alignParentEnd="true" />
+</com.tencent.biz.qqcircle.richframework.widget.RoundCorneredRelativeLayout>

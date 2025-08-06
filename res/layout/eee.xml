@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.shadow.GuildShadowLayout android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:b9h="@color/qui_common_bg_middle_light" app:b9i="@color/qui_common_border_standard" app:b9j="0.5dip" app:b9l="12.0dip" app:b9o="#0f000000" app:b9p="20.0dip" app:b9q="scv|scf|sbr"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.RoundFrameLayout android:id="@id/0hn" android:paddingLeft="14.0dip" android:paddingTop="14.0dip" android:paddingRight="14.0dip" android:paddingBottom="14.0dip" android:layout_width="142.0dip" android:layout_height="52.0dip" android:outlineProvider="bounds">
+        <LinearLayout android:gravity="start|center" android:orientation="horizontal" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/bfq" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/guild_vector_icon_delete" android:scaleType="centerInside" />
+            <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_feedback_error" android:gravity="center|left" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="删除" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+    </com.tencent.mobileqq.widget.RoundFrameLayout>
+</com.tencent.mobileqq.guild.widget.shadow.GuildShadowLayout>

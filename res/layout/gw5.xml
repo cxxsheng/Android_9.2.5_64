@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/gmo" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/i6i" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="5.0dip" android:max="100" android:progressDrawable="@drawable/ana" android:minHeight="5.0dip" style="?android:progressBarStyleHorizontal" />
+    <TextView android:gravity="center" android:id="@id/an9" android:background="@drawable/b2f" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_marginLeft="16.0dip" android:maxWidth="88.0dip" android:minWidth="40.0dip" android:text="@null" android:singleLine="true" android:includeFontPadding="false" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:contentDescription="@string/lr0" style="@style/TitleBtn" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/h0w" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="96.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="96.0dip" android:layout_marginBottom="5.0dip" android:layout_centerInParent="true">
+        <ImageView android:id="@id/h0v" android:visibility="gone" android:layout_width="37.0dip" android:layout_height="37.0dip" android:src="@drawable/fl4" />
+        <TextView android:textSize="@dimen/ayp" android:textColor="@color/qui_common_text_primary" android:id="@id/ke5" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</RelativeLayout>

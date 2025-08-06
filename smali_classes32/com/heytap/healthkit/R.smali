@@ -1,0 +1,21 @@
+.class public final Lcom/heytap/healthkit/R;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/heytap/healthkit/R$string;
+    }
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

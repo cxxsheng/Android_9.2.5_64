@@ -1,0 +1,42 @@
+.class Lcom/tencent/mobileqq/shortvideo/filter/QQFilterRenderManager$FaceDetectParam;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/mobileqq/shortvideo/filter/QQFilterRenderManager;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xa
+    name = "FaceDetectParam"
+.end annotation
+
+
+# instance fields
+.field public mDataHeight:I
+
+.field public mDataWidth:I
+
+.field public mFaceData:[B
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method synthetic constructor <init>(Lcom/tencent/mobileqq/shortvideo/filter/QQFilterRenderManager$1;)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Lcom/tencent/mobileqq/shortvideo/filter/QQFilterRenderManager$FaceDetectParam;-><init>()V
+
+    return-void
+.end method

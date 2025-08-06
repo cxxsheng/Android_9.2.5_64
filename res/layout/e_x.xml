@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tkr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="预下载clip资源" style="@style/a5z" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tlu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="预加载clip" style="@style/a5z" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tk4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="clip推理" style="@style/a5z" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tk3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="clip取消推理" style="@style/a5z" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tk5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="clip相似度计算" style="@style/a5z" />
+    </LinearLayout>
+</FrameLayout>

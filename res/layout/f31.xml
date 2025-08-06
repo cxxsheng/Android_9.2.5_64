@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_select_zone_card" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_horizontal" android:background="@drawable/guild_dialog_center_gray_bar" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" android:layout_marginVertical="12.0dip" />
+    <com.tencent.mobileqq.guild.component.animator.ScanningLightView android:id="@id/4q5" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="254.0dip" android:layout_marginTop="20.0dip" android:layout_marginBottom="40.0dip" android:src="@drawable/guild_online_member_skeleton" />
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/content" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="36.0dip">
+            <LinearLayout android:orientation="vertical" android:id="@id/t8r" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="12.0sp" android:textColor="@color/guild_color_999999_5d6064" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="正在聊天" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/t8o" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="17.0dip" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/tyt" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="12.0sp" android:textColor="@color/guild_color_999999_5d6064" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="29.0dip" android:text="大家在这里" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/tys" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:layout_marginRight="10.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

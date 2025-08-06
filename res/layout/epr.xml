@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="@dimen/n2" android:layout_marginRight="@dimen/c8f" android:layout_marginHorizontal="@dimen/c8f"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:layout_gravity="left" android:id="@id/content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="正在热议" />
+</FrameLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ic2" android:background="@drawable/qui_common_bg_bottom_light_bg" android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ed2" android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:aos="4uv" app:ap6="fic" app:ap_="fic">
+        <com.tencent.mobileqq.guild.widget.GuildDefaultThemeNavBarCommon android:gravity="center_vertical" android:id="@id/rlCommenTitle" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height" />
+        <LinearLayout android:orientation="vertical" android:id="@id/ysm" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ysn" android:paddingLeft="16.0dip" android:paddingRight="4.0dip" android:layout_width="wrap_content" android:layout_height="32.0dip" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip">
+                <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/4f8" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="版块筛选" />
+                <ImageView android:id="@id/4f6" android:padding="8.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <include layout="@layout/eqy" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

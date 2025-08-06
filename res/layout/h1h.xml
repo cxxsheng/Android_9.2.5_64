@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_height="44.0dip" style="@style/a5v"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/usm" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="56.0dip" />
+    <TextView android:id="@id/usq" android:paddingRight="16.0dip" android:text="@string/qq_setting_xiangce" style="@style/a5s" />
+</LinearLayout>

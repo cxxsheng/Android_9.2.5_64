@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/j2j" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.qui.quiblurview.QQBlurView android:id="@id/ter" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignBottom="@id/b_y" android:layout_alignParentTop="true" />
+    <include android:id="@id/b_y" layout="@layout/e4x" />
+</RelativeLayout>

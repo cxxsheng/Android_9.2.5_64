@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="@dimen/nc"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:layout_marginLeft="@dimen/n7" android:src="@drawable/common_banner_tips_notice" android:contentDescription="提示" />
+    <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_vertical" android:id="@id/613" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="82.0dip" android:contentDescription="你有一个群主任务待接受" />
+    <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_link" android:layout_gravity="center|right" android:id="@id/614" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/c8u" android:text="去查看" android:contentDescription="去查看" />
+    <ImageView android:layout_gravity="center|right" android:id="@id/612" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:layout_marginRight="@dimen/c8f" android:src="@drawable/qui_close_icon_secondary_01_selector" android:contentDescription="关闭" />
+</FrameLayout>

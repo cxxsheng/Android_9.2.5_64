@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/2_c" android:background="@drawable/qui_common_bg_middle_light_top_r8" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="36.0dip" android:src="@drawable/qui_halfscreen_default_header_drag_icon" android:scaleType="center" />
+    <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4hw" />
+    <com.tencent.mobileqq.widget.listitem.QUISettingsRecyclerView android:id="@id/22a" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="38.0dip" />
+</LinearLayout>

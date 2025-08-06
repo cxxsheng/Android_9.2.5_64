@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:importantForAccessibility="no"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:mobileqq="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/gvi" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/vsr" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <Space android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="22.0" />
+        <TextView android:textSize="24.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/vss" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/53o" />
+        <Space android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="126.0" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="40.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/5el" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+86" android:layout_marginEnd="10.0dip" />
+            <TextView android:textSize="40.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/5fl" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <Space android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="16.0" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/5f1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Space android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="60.0" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/i9" android:gravity="center" android:id="@id/tmn" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="50.0dip" android:layout_marginRight="50.0dip" android:text="@string/53p" mobileqq:a3n="tco" mobileqq:a3u="0kp" />
+        <Space android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="20.0" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/i9" android:gravity="center" android:id="@id/tmb" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="50.0dip" android:layout_marginRight="50.0dip" android:text="@string/53q" mobileqq:a3n="tco" mobileqq:a3u="4f5" style="@style/a61" />
+        <Space android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="20.0" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/i9" android:gravity="center" android:id="@id/tmg" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="50.0dip" android:layout_marginRight="50.0dip" android:text="@string/53x" mobileqq:a3n="tco" mobileqq:a3u="4f5" style="@style/a61" />
+        <Space android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="20.0" />
+        <LinearLayout android:gravity="center_horizontal" android:id="@id/3rx" android:paddingTop="10.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.biz.qui.quicheckbox.QUICheckBox android:gravity="center_vertical" android:id="@id/3rw" android:layout_marginTop="2.0dip" android:checked="false" android:contentDescription="同意协议" android:layout_marginEnd="4.0dip" style="@style/a6y" />
+            <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_vertical" android:id="@id/3ry" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="已阅读并同意服务协议和QQ隐私保护指引\n以及运营商服务与隐私协议" android:lineSpacingExtra="3.0dip" />
+        </LinearLayout>
+        <Space android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="232.0" />
+        <RelativeLayout android:gravity="center_horizontal" android:id="@id/zjo" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/zjp" android:layout_width="75.0dip" android:layout_height="wrap_content">
+                <ImageView android:id="@id/zja" android:padding="14.0dip" android:focusable="true" android:clickable="true" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/qui_add" android:scaleType="fitXY" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/zjb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/53x" android:singleLine="true" />
+            </LinearLayout>
+        </RelativeLayout>
+        <Space android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="48.0" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/v5v" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    <FrameLayout android:gravity="center_vertical" android:id="@id/u6r" android:layout_width="fill_parent" android:layout_height="44.0dip">
+        <ImageView android:layout_gravity="center|left" android:id="@id/u6p" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/qui_arrow_left" android:paddingStart="8.0dip" android:paddingEnd="8.0dip" />
+        <TextView android:textSize="18.0dip" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/u6s" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="全部内容" android:singleLine="true" android:fontFamily="PingFangSC-Medium" />
+    </FrameLayout>
+    <com.tencent.qqnt.markdown.codeblock.ObservableScrollView android:id="@id/iig" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <FrameLayout android:gravity="center_vertical" android:id="@id/u6o" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.android.androidbypass.MarkdownTextView android:id="@id/u6q" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/ni" app:b61="code_full_screen" />
+        </FrameLayout>
+    </com.tencent.qqnt.markdown.codeblock.ObservableScrollView>
+    <RelativeLayout android:id="@id/ues" android:layout_width="fill_parent" android:layout_height="140.0dip">
+        <ImageView android:id="@id/uer" android:background="@drawable/qui_copy" android:layout_width="@dimen/b95" android:layout_height="@dimen/b95" android:layout_marginTop="30.0dip" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/black" android:id="@id/uex" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/aep" android:layout_below="@id/uer" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</LinearLayout>

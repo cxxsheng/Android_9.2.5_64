@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/05m" android:layout_width="29.0dip" android:layout_height="29.0dip" android:scaleType="centerCrop" />
+    <View android:layout_gravity="center|right|top" android:id="@id/3qt" android:background="@drawable/guild_aio_title_bar_red_dot" android:visibility="gone" android:layout_width="7.0dip" android:layout_height="7.0dip" android:layout_marginTop="3.0dip" />
+</merge>

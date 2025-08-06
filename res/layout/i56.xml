@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/ayo" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/7j2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="PingFangSC-Semibold" android:layout_marginStart="@dimen/c8f" app:ap0="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/7qw" android:layout_marginEnd="16.0dip" app:aoh="@id/7j2" app:ap4="fic" app:ap_="@id/7j2" />
+    <View android:id="@id/7j4" android:layout_width="80.0dip" android:layout_height="40.0dip" android:contentDescription="@string/7qw" app:aoi="@id/7j5" app:ap4="fic" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/7j5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" app:ap9="@id/7j2" />
+</androidx.constraintlayout.widget.ConstraintLayout>

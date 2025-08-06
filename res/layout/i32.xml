@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/ayo" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/7fn" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="@dimen/mv" android:text="更多玩法" android:layout_marginStart="@dimen/c8f" app:ap0="fic" app:ap_="fic" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/7fo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/n2" />
+</LinearLayout>

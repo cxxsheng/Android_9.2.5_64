@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/0zh" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="36.0dip" android:src="@drawable/qui_halfscreen_default_header_drag_icon" android:scaleType="center" />
+    <include android:id="@id/0zk" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dip" android:layout_marginEnd="4.0dip" layout="@layout/g3x" />
+    <com.tencent.biz.qqcircle.fragments.QCircleBlockContainer android:id="@id/0zg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="74.0dip">
+        <include android:id="@id/0zi" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/g1f" />
+    </com.tencent.biz.qqcircle.fragments.QCircleBlockContainer>
+    <include android:id="@id/0zj" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="94.0dip" layout="@layout/gqq" />
+</FrameLayout>

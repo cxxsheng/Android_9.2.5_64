@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_layout" android:background="@color/ckn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:minHeight="@dimen/cw6"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/z28" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" app:aod="true" app:aoi="@id/j64" app:aoo="@id/3xf" app:ap6="fic" app:ap_="fic" app:apn="16.0dip">
+        <RelativeLayout android:id="@id/z0o" android:layout_width="40.0dip" android:layout_height="@dimen/cw3" android:layout_marginStart="8.0dip" app:aoh="fic" app:ap0="fic" app:ap_="fic">
+            <ImageView android:id="@id/eh4" android:layout_width="@dimen/cw4" android:layout_height="@dimen/cw4" android:scaleType="fitCenter" android:layout_centerInParent="true" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+        </RelativeLayout>
+        <TextView android:textSize="16.0sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" app:aod="true" app:aoh="fic" app:aon="fic" app:aow="0.0" app:ap5="@id/z0o" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/u3" android:id="@id/j64" android:paddingBottom="16.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginRight="16.0dip" android:layout_marginStart="48.0dip" app:aod="true" app:aoh="fic" app:aoo="@id/3xf" app:aow="0.0" app:ap6="fic" app:ap9="@id/z28" style="@style/sy" />
+    <View android:id="@id/tg7" android:background="#1a000000" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    <androidx.constraintlayout.widget.Barrier android:id="@id/3xf" android:layout_width="wrap_content" android:layout_height="wrap_content" app:a19="e73" app:a87="right_arrow, right_selected" />
+    <ImageView android:id="@id/i_m" android:visibility="gone" android:layout_width="8.5dip" android:layout_height="11.5dip" android:layout_marginRight="16.0dip" android:src="@drawable/dvh" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    <ImageView android:id="@id/3y6" android:background="@drawable/osa" android:visibility="gone" android:clickable="false" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="16.0dip" android:importantForAccessibility="no" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

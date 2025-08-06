@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/jtk" android:background="@color/buy" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="56.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/bkm" android:paddingRight="@dimen/bkm" android:layout_width="fill_parent" android:layout_height="@dimen/bfo">
+        <include layout="@layout/hp0" />
+        <TextView android:textSize="@dimen/blc" android:textColor="@color/aiq" android:id="@id/52k" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/pb" android:layout_weight="1.0" />
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/52h" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/m92" app:aki="@color/ai4" />
+    </LinearLayout>
+</LinearLayout>

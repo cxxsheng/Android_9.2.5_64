@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/6yd" android:background="@drawable/guild_qui_common_bg_middle_light_bg_cornor_8" android:layout_width="fill_parent" android:layout_height="32.0dip" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/ws0" android:layout_width="wrap_content" android:layout_height="@dimen/cbz" android:src="@drawable/qui_halfscreen_default_header_drag_icon" android:scaleType="center" />
+</merge>

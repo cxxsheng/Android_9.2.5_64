@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/12f" android:layout_width="280.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/12h" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/12i" android:layout_width="fill_parent" android:layout_height="182.0dip" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+        <LinearLayout android:orientation="vertical" android:id="@id/t9o" android:background="@drawable/kgg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-2.0dip" android:layout_below="@id/12i">
+            <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_horizontal" android:id="@id/1rr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_horizontal" android:id="@id/1rs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="28.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="28.0dip" />
+            <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/c9n" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/w2j" android:background="@drawable/keu" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="24.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="24.0dip" android:layout_marginBottom="24.0dip" android:text="@string/4ht" android:singleLine="true" />
+        </LinearLayout>
+    </RelativeLayout>
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/12g" android:focusable="true" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_marginTop="32.0dip" android:src="@drawable/npe" />
+</LinearLayout>

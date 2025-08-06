@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="1.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/ya4" android:background="#ff010101" android:layout_width="224.0dip" android:layout_height="224.0dip" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/bdl" android:id="@id/md_" android:background="#80000000" android:layout_width="0.0dip" android:layout_height="wrap_content" android:ems="10" app:aoh="@id/ya4" app:ap0="@id/ya4" app:ap4="@id/ya4" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/bdl" android:id="@id/68o" android:background="#80000000" android:layout_width="0.0dip" android:layout_height="wrap_content" android:ems="10" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginTop="4.0dip" android:maxWidth="200.0dip" android:text="" app:ap0="@id/ya4" app:ap_="@id/ya4" />
+</androidx.constraintlayout.widget.ConstraintLayout>

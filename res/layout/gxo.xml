@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+  xmlns:formItem="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <TextView android:textSize="@dimen/mv" android:ellipsize="end" android:gravity="center|left" android:id="@id/zb2" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/mz" android:layout_marginLeft="@dimen/n8" android:layout_marginTop="@dimen/mv" android:layout_marginRight="164.0dip" android:layout_marginBottom="@dimen/c8a" android:text="@string/56n" android:contentDescription="@string/56n" />
+    <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/gsp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/al1" android:layout_marginBottom="@dimen/c8a" formItem:b2="evy" formItem:ih="@string/56h" formItem:qi="true" />
+    <RelativeLayout android:id="@id/2u6" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="@dimen/c8f" android:layout_marginRight="@dimen/c8f" android:layout_marginBottom="@dimen/c8f"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="fill_parent" app:by="@color/qui_common_fill_light_primary" app:bz="@dimen/ni" app:c0="@dimen/c8a" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic">
+            <com.tencent.mobileqq.widget.PinnedDividerListView android:scrollbarStyle="outsideOverlay" android:id="@id/ebs" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@color/ajr" android:divider="@null" android:dividerHeight="0.0dip" />
+        </androidx.cardview.widget.CardView>
+        <com.tencent.mobileqq.activity.contacts.alphabet.IndexBarTipsLayout android:id="@id/dji" android:layout_width="@dimen/tr" android:layout_height="fill_parent" android:layout_toLeftOf="@id/djh" app:qn="@color/eb" app:qp="@android:color/white" app:qs="@dimen/tv" app:qu="@drawable/ndv" />
+        <com.tencent.mobileqq.activity.contacts.alphabet.IndexBar android:id="@id/djh" android:layout_width="30.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n2" android:layout_marginBottom="74.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" app:qo="@dimen/tq" app:qp="@color/common_text_gray" app:qq="@color/skin_mode_selected_border_color" app:qr="@dimen/ts" app:qs="@dimen/tt" app:qt="@dimen/tu" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/30k" android:background="@drawable/lvz" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="@dimen/c8f" android:layout_marginRight="@dimen/c8f" android:layout_marginBottom="@dimen/c8f" android:layout_below="@id/gsp"
+      xmlns:android="http://schemas.android.com/apk/res/android" />
+</LinearLayout>

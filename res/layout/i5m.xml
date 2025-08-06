@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/7jk" android:background="@drawable/qvideo_skin_wink_template_main_skeleton_drawable" android:layout_width="160.0dip" android:layout_height="320.0dip" android:layout_marginTop="21.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <View android:id="@id/7jq" android:background="@drawable/qvideo_skin_wink_template_main_skeleton_drawable" android:layout_width="50.0dip" android:layout_height="14.0dip" android:layout_marginLeft="11.0dip" android:layout_marginTop="12.0dip" app:ap0="@id/7jk" app:ap9="@id/7jk" />
+    <View android:id="@id/7jl" android:background="@drawable/qvideo_skin_wink_template_main_skeleton_drawable" android:layout_width="146.0dip" android:layout_height="14.0dip" android:layout_marginLeft="11.0dip" android:layout_marginTop="9.0dip" app:ap0="@id/7jk" app:ap9="@id/7jq" />
+</androidx.constraintlayout.widget.ConstraintLayout>

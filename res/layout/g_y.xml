@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/1mf" android:layout_width="295.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.richframework.widget.RoundCorneredRelativeLayout android:background="@drawable/qvideo_skin_follow_dialog_radius_bg" android:layout_width="fill_parent" android:layout_height="440.0dip">
+        <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/qvideo_skin_color_text_primary" android:id="@id/1m7" android:layout_width="wrap_content" android:layout_height="22.0dip" android:layout_marginTop="18.0dip" android:layout_marginBottom="8.0dip" android:layout_centerHorizontal="true" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/1md" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/1m7" />
+    </com.tencent.biz.qqcircle.richframework.widget.RoundCorneredRelativeLayout>
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/1m6" android:focusable="true" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_marginTop="32.0dip" android:src="@drawable/npe" />
+</LinearLayout>

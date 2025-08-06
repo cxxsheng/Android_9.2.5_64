@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.activity.recent.cur.DragFrameLayout android:id="@id/urm" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.OverScrollRecyclerViewWithHeaderFooter android:id="@id/eap" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+    <com.tencent.mobileqq.guild.homev2.views.widget.GuildHomeVisitorJoinView android:layout_gravity="bottom|center" android:id="@id/xao" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.mobileqq.guild.widget.ShadowFrameLayout android:layout_gravity="end|bottom|center" android:id="@id/ugw" android:visibility="gone" android:layout_width="56.0dip" android:layout_height="59.0dip" android:layout_marginBottom="45.0dip" android:layout_marginEnd="18.0dip" app:dw="16.0dip" app:qd="#4d000000" app:qf="0.0dip" app:qg="1.0dip" app:qh="2.0dip">
+        <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:background="@drawable/qui_button_bg_primary_default_r4_selector" android:layout_width="56.0dip" android:layout_height="56.0dip" app:fk="16.0dip">
+            <ImageView android:layout_gravity="center" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_add_icon_white" />
+        </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+    </com.tencent.mobileqq.guild.widget.ShadowFrameLayout>
+</com.tencent.mobileqq.activity.recent.cur.DragFrameLayout>

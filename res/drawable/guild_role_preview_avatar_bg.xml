@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/guild_skin_preview_avatar_bg" />
+    <stroke android:width="0.39999998dip" android:color="@color/guild_skin_form_divider" />
+    <size android:height="46.0dip" android:width="46.0dip" />
+</shape>

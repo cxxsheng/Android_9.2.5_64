@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/tan" android:background="@color/qvideo_skin_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/tao" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="8.0dip" android:src="@drawable/qvideo_skin_icon_switch_bulletcomment_on" android:scaleType="fitXY" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+        <com.tencent.biz.qqcircle.widgets.comment.CommentEditText android:textSize="14.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:textColorHint="@color/qvideo_skin_color_text_secondary" android:id="@id/jha" android:background="@drawable/qvideo_skin_black_bg_input_radius" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:includeFontPadding="false" android:layout_toLeftOf="@id/7lj" android:layout_toRightOf="@id/tao" android:layout_centerVertical="true" android:inputType="textMultiLine" android:imeOptions="flagNoExtractUi" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/7lj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="11.0dip" android:layout_toLeftOf="@id/aiz" android:layout_centerVertical="true">
+            <TextView android:textSize="11.0dip" android:textColor="@color/qvideo_skin_color_text_warning" android:id="@id/6ol" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+            <TextView android:textSize="11.0dip" android:textColor="@color/qvideo_skin_color_text_secondary" android:id="@id/6om" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        </LinearLayout>
+        <Button android:textSize="14.0dip" android:textColor="@color/cj0" android:id="@id/aiz" android:background="@drawable/qvideo_skin_bg_btn_primary_normal" android:layout_width="64.0dip" android:layout_height="32.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip" android:scaleType="fitCenter" android:text="@string/3i5" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</LinearLayout>

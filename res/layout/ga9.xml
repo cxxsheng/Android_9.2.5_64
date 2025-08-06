@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/24r" android:background="#4d000000" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="50.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/24s" android:layout_width="wrap_content" android:layout_height="36.0dip">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/vd2" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/nsl" android:alpha="0.8" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/4f3" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginLeft="-3.0dip" android:src="@drawable/nsl" android:alpha="0.2" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/24u" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="@string/4ce" android:includeFontPadding="false" />
+        </LinearLayout>
+    </FrameLayout>
+    <ViewStub android:layout_gravity="center_horizontal" android:id="@id/24p" android:layout="@layout/gck" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="55.0dip" />
+    <LinearLayout android:layout_gravity="bottom|center" android:orientation="horizontal" android:id="@id/24q" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="90.0dip">
+        <com.tencent.biz.qqcircle.widgets.QFSPagAnimView android:layout_gravity="center_vertical" android:id="@id/24t" android:layout_width="6.0dip" android:layout_height="15.0dip" />
+        <TextView android:textSize="10.0dip" android:textColor="#8cffffff" android:layout_gravity="center_vertical" android:id="@id/24x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="@string/4c_" android:includeFontPadding="false" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="@color/qzone_skin_feed_qq_story_banner_item_decoration_color" />
+            <corners android:radius="15.0dip" />
+        </shape>
+    </item>
+</selector>

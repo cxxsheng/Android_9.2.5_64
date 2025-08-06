@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/u7r" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/6l1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n4" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/c8f">
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="start" android:id="@id/6l4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我的服务" android:layout_weight="1.0" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="end" android:id="@id/6l2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1ea" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/4jv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginRight="@dimen/c8f" />
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/yv4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip">
+            <TextView android:textColor="@color/qui_common_text_secondary" android:id="@id/zkf" android:layout_width="@dimen/b2l" android:layout_height="@dimen/b2l" android:text="@string/1g8" android:includeFontPadding="false" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/zkd" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginLeft="2.5dip" android:src="@drawable/qui_chevron_down_icon_secondary" android:scaleType="fitXY" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/6_g" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/6_j" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我的指令" android:layout_weight="1.0" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/6_h" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1ea" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/u7t" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="4.0dip" />
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/yv1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip">
+            <TextView android:textColor="@color/qui_common_text_secondary" android:id="@id/zjv" android:layout_width="@dimen/b2l" android:layout_height="@dimen/b2l" android:text="@string/1g6" android:includeFontPadding="false" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/zjt" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginLeft="2.5dip" android:src="@drawable/qui_chevron_down_icon_secondary" android:scaleType="fitXY" />
+        </LinearLayout>
+    </LinearLayout>
+</merge>

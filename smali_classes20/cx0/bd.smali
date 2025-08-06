@@ -1,0 +1,176 @@
+.class public final Lcx0/bd;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# direct methods
+.method public static final a(Lgx0/o;Ldx0/a;Landroidx/compose/runtime/Composer;I)V
+    .locals 8
+    .param p0    # Lgx0/o;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p1    # Ldx0/a;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Landroidx/compose/runtime/Composer;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+    .annotation build Landroidx/compose/runtime/Composable;
+    .end annotation
+
+    .line 1
+    const v0, 0x786442c7
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p2, v0}, Landroidx/compose/runtime/Composer;->startRestartGroup(I)Landroidx/compose/runtime/Composer;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p2
+
+    .line 8
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v1
+
+    .line 12
+    if-eqz v1, :cond_0
+
+    .line 13
+    .line 14
+    const/4 v1, -0x1
+
+    .line 15
+    const-string/jumbo v2, "com.tencent.hippykotlin.demo.pages.nearby.mood_group.view.shoot.ShootEntranceView (ShootEntranceView.kt:36)"
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-static {v0, p3, v1, v2}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    :cond_0
+    sget-object v0, Lcom/tencent/ntcompose/core/i;->a:Lcom/tencent/ntcompose/core/i$a;
+
+    .line 22
+    .line 23
+    iget v1, p0, Lgx0/o;->j:F
+
+    .line 24
+    .line 25
+    invoke-static {v0, v1}, Lcom/tencent/ntcompose/foundation/layout/ComposeLayoutPropUpdaterKt;->y(Lcom/tencent/ntcompose/core/i;F)Lcom/tencent/ntcompose/core/i;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v1
+
+    .line 29
+    new-instance v0, Lcx0/bd$a;
+
+    .line 30
+    .line 31
+    invoke-direct {v0, p0}, Lcx0/bd$a;-><init>(Lgx0/o;)V
+
+    .line 32
+    .line 33
+    .line 34
+    const v2, 0x19a8cf81
+
+    .line 35
+    .line 36
+    .line 37
+    const/4 v3, 0x1
+
+    .line 38
+    invoke-static {p2, v2, v3, v0}, Landroidx/compose/runtime/internal/ComposableLambdaKt;->composableLambda(Landroidx/compose/runtime/Composer;IZLjava/lang/Object;)Landroidx/compose/runtime/internal/ComposableLambda;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object v4
+
+    .line 42
+    const/4 v2, 0x0
+
+    .line 43
+    const/4 v3, 0x0
+
+    .line 44
+    const/16 v6, 0xc08
+
+    .line 45
+    .line 46
+    const/4 v7, 0x6
+
+    .line 47
+    move-object v5, p2
+
+    .line 48
+    invoke-static/range {v1 .. v7}, Lcom/tencent/ntcompose/foundation/layout/BoxKt;->a(Lcom/tencent/ntcompose/core/i;Lcom/tencent/ntcompose/foundation/layout/base/Alignment;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    .line 52
+    .line 53
+    .line 54
+    move-result v0
+
+    .line 55
+    if-eqz v0, :cond_1
+
+    .line 56
+    .line 57
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    .line 58
+    .line 59
+    .line 60
+    :cond_1
+    invoke-interface {p2}, Landroidx/compose/runtime/Composer;->endRestartGroup()Landroidx/compose/runtime/ScopeUpdateScope;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object p2
+
+    .line 64
+    if-nez p2, :cond_2
+
+    .line 65
+    .line 66
+    goto :goto_0
+
+    .line 67
+    :cond_2
+    new-instance v0, Lcx0/bd$b;
+
+    .line 68
+    .line 69
+    invoke-direct {v0, p0, p1, p3}, Lcx0/bd$b;-><init>(Lgx0/o;Ldx0/a;I)V
+
+    .line 70
+    .line 71
+    .line 72
+    invoke-interface {p2, v0}, Landroidx/compose/runtime/ScopeUpdateScope;->updateScope(Lkotlin/jvm/functions/Function2;)V
+
+    .line 73
+    .line 74
+    .line 75
+    :goto_0
+    return-void
+.end method

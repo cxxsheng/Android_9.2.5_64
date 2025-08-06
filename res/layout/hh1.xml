@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/3f5" android:paddingBottom="20.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include layout="@layout/hh0" />
+        <RelativeLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="@color/bd0" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="支付方式" android:singleLine="true" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/4hv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/4hw" android:background="@drawable/dvy" android:visibility="visible" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginRight="5.0dip" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/bd0" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/4hy" android:visibility="visible" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="180.0dip" android:singleLine="true" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/4hu" android:background="@drawable/osb" android:visibility="visible" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_marginLeft="2.0dip" />
+            </LinearLayout>
+        </RelativeLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="19.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="19.0dip" android:layout_marginBottom="28.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.tenpay.password.PasswordEditText android:textColor="@color/wq" android:textColorHint="@color/wr" android:id="@id/iwz" android:background="@null" android:focusable="true" android:focusableInTouchMode="true" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:singleLine="true" android:maxLength="6" android:inputType="number" />
+                <include android:visibility="gone" layout="@layout/afc" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.tenpay.api.MyKeyboardWindow android:id="@id/je9" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</merge>

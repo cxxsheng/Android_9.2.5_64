@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/wid" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.media.widget.RoundCornerLayout android:id="@id/wif" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic">
+        <View android:background="@color/b75" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.tencent.mobileqq.guild.feed.video.GuildFeedListBaseVideoView android:layout_gravity="center" android:id="@id/xac" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/wiq" android:background="@drawable/guild_feed_list_item_media_place" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <ImageView android:id="@id/wir" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/guild_feed_item_video_play_icon" android:layout_centerInParent="true" />
+        <FrameLayout android:background="@drawable/guild_feed_video_bottom_shadow_shape" android:layout_width="fill_parent" android:layout_height="27.0dip" android:layout_alignParentBottom="true">
+            <TextView android:textSize="@dimen/ayj" android:textColor="@color/qui_common_text_allwhite_primary" android:layout_gravity="bottom|center|left" android:id="@id/wis" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ni" android:layout_marginStart="9.0dip" />
+            <FrameLayout android:layout_gravity="bottom|center|right" android:id="@id/wmk" android:layout_width="25.0dip" android:layout_height="25.0dip">
+                <ImageView android:layout_gravity="bottom|center|right" android:id="@id/wml" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:layout_marginBottom="9.0dip" android:src="@drawable/guild_feed_item_voice_mute" android:layout_marginEnd="9.0dip" />
+            </FrameLayout>
+        </FrameLayout>
+    </com.tencent.mobileqq.guild.media.widget.RoundCornerLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

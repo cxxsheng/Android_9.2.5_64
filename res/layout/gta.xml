@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.BounceScrollView android:scrollbarThumbVertical="@drawable/b2n" android:id="@id/2sk" android:background="@drawable/bg_texture" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="0.0px" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/2t1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+        <TextView android:textSize="17.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/2ta" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="16.0dip" android:text="清理素材文件" />
+        <com.tencent.mobileqq.widget.inputview.QUISingleLineInputView android:layout_gravity="center_vertical" android:id="@id/2td" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" app:b3z="3as" app:b49="3ay" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/2tc" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="16.0dip" android:text="播放透明视频" />
+        <FrameLayout android:id="@id/2tb" android:background="#260000ff" android:layout_width="fill_parent" android:layout_height="600.0dip" android:layout_marginTop="16.0dip" />
+    </LinearLayout>
+</com.tencent.mobileqq.widget.BounceScrollView>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape>
+            <corners android:topLeftRadius="4.0dip" android:bottomLeftRadius="4.0dip" />
+            <solid android:color="@color/qui_common_brand_light" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <corners android:topLeftRadius="4.0dip" android:bottomLeftRadius="4.0dip" />
+            <solid android:color="@color/qui_common_fill_standard_primary" />
+        </shape>
+    </item>
+</selector>

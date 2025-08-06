@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/6tk" android:background="@drawable/guild_unread_bubble_bg" android:layout_width="132.0dip" android:layout_height="36.0dip" app:fk="@dimen/n2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/w3g" android:layout_width="22.0dip" android:layout_height="22.0dip" app:ec="false" app:ei="true" />
+        <TextView android:textSize="@dimen/mv" android:textColor="#ff0099ff" android:id="@id/6tp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="未读消息" />
+        <ImageView android:id="@id/6to" android:background="@drawable/guild_channel_unread_bubble_up" android:layout_width="@dimen/mv" android:layout_height="@dimen/mv" android:layout_marginLeft="4.0dip" />
+    </LinearLayout>
+</com.tencent.mobileqq.guild.widget.RadiusFrameLayout>

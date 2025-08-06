@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/bmt" android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="@dimen/c8b" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/uq3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:background="@drawable/qui_divider_border_standard" android:layout_width="0.0dip" android:layout_height="@dimen/c8b" android:layout_marginRight="@dimen/nj" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_secondary_light" android:id="@id/uq7" android:layout_width="wrap_content" android:layout_height="@dimen/n2" />
+        <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_link" android:id="@id/uq4" android:paddingLeft="@dimen/ni" android:layout_width="wrap_content" android:layout_height="@dimen/n2" android:stateListAnimator="@animator/n" />
+        <View android:background="@drawable/qui_divider_border_standard" android:layout_width="0.0dip" android:layout_height="@dimen/c8b" android:layout_marginLeft="@dimen/nj" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

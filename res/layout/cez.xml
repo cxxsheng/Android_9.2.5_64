@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/search_box" android:layout_width="fill_parent" android:layout_height="@dimen/c92" app:b6b="3ci" />
+    <com.tencent.mobileqq.relation.widget.RecommendFriendContainerV2 android:id="@id/scl" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

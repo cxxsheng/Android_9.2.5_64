@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/ags" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/sy8" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginTop="48.0dip" android:layout_marginBottom="24.0dip" android:scaleType="fitCenter" />
+    <TextView android:textSize="@dimen/bdn" android:textColor="@color/c5n" android:gravity="center" android:id="@id/sy9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/26b" />
+    <TextView android:textSize="@dimen/blc" android:textColor="@color/bt2" android:gravity="center" android:id="@id/sy_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="24.0dip" />
+    <Button android:textSize="@dimen/blc" android:gravity="center" android:id="@id/sy7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="36.0dip" android:text="进入首页" style="@style/a2i" />
+</LinearLayout>

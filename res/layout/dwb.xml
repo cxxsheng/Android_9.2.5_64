@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/zl9" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/zlb" android:background="@drawable/j85" android:paddingLeft="@dimen/mv" android:paddingTop="@dimen/ms" android:paddingRight="@dimen/mv" android:paddingBottom="@dimen/ng" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/y9g" android:layout_width="48.0dip" android:layout_height="48.0dip" android:scaleType="centerCrop" android:contentDescription="file icon" app:ap4="@id/zlb" app:ap_="@id/zlb" />
+        <ProgressBar android:id="@id/lz7" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_marginTop="6.0dip" android:max="100" android:progressDrawable="@drawable/q8" app:aon="@id/y9g" app:ap6="@id/k73" app:ap9="@id/tar" style="?android:progressBarStyleHorizontal" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_bubble_guest_text_primary" android:ellipsize="end" android:id="@id/kbs" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="file name" android:maxLines="2" android:includeFontPadding="true" android:lineSpacingExtra="0.0dip" android:lineSpacingMultiplier="1.0" android:layout_marginEnd="@dimen/mv" app:aoo="@id/y9g" app:ap6="fic" app:ap_="@id/zlb" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_bubble_guest_text_secondary" android:ellipsize="none" android:id="@id/k73" android:layout_width="0.0dip" android:layout_height="@dimen/n0" android:layout_marginTop="@dimen/ng" android:text="file size" android:singleLine="true" app:aon="fic" app:ap6="@id/kbs" app:ap9="@id/kbs" />
+        <androidx.constraintlayout.widget.Barrier android:id="@id/tar" android:layout_width="wrap_content" android:layout_height="wrap_content" app:a19="abp" app:a87="iv_file_icon,tv_desc" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <RelativeLayout android:id="@id/zm7" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</RelativeLayout>

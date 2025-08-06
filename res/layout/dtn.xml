@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/sl7" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/cks" android:background="@color/ajr" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.qui.quiblurview.QQBlurViewWrapper android:id="@id/tey" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/chy" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    <LinearLayout android:orientation="vertical" android:id="@id/55x" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="@dimen/chy" app:aoh="fic" app:aon="fic" app:ap6="fic">
+        <com.google.android.material.tabs.TabLayout android:theme="@style/ack" android:id="@id/j_o" android:layout_width="fill_parent" android:layout_height="@dimen/c8u" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" app:aoh="fic" app:aon="fic" app:ap6="fic" app:bcm="@color/ajr" app:sh="0.0dip" app:bd4="@color/ajr" />
+    </LinearLayout>
+    <View android:id="@id/55y" android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="@dimen/c8b" app:aoi="@id/55x" app:aon="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

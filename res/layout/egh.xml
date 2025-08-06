@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.ShadowFrameLayout android:orientation="horizontal" android:id="@id/root_layout" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginBottom="12.0dip" android:paddingHorizontal="4.0dip" app:dw="100.0dip" app:g0="@color/qui_common_bg_bottom_light" app:qg="2.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:id="@id/iex" android:paddingTop="6.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="16.0dip" android:paddingVertical="6.0dip">
+        <ImageView android:id="@id/y6d" android:layout_width="20.0dip" android:layout_height="20.0dip" android:tint="@color/qui_common_icon_primary" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/685" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="4.0dip" />
+        <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:id="@id/y5y" android:paddingLeft="7.3299866dip" android:paddingRight="8.669983dip" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="32.0dip" app:ahl="@drawable/guild_vector_icon_add_circle_filled" app:ahm="1.37" />
+        <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:id="@id/y8a" android:paddingLeft="7.3299866dip" android:paddingRight="8.669983dip" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="32.0dip" app:ahl="@drawable/guild_vector_icon_delete_circle_filled" app:ahm="1.37" />
+    </LinearLayout>
+</com.tencent.mobileqq.guild.widget.ShadowFrameLayout>

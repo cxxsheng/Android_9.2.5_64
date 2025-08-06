@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/237" android:background="@drawable/qui_common_bg_bottom_light_bg" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/22q" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/239" android:layout_width="fill_parent" android:layout_height="wrap_content" app:a4_="@string/4b1" app:a4a="jfo" app:aqb="@drawable/qui_chevron_left" app:aqe="xoa" app:b58="xoa" />
+        <ScrollView android:id="@id/238" android:scrollbars="none" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <com.airbnb.lottie.LottieAnimationView android:id="@id/22o" android:layout_width="998.0dip" android:layout_height="998.0dip" app:aoh="@id/230" app:aon="@id/230" app:ap6="@id/230" app:ap_="@id/230" app:ec="true" app:ei="true" />
+                <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/230" android:layout_width="96.0dip" android:layout_height="96.0dip" android:layout_marginTop="85.0dip" app:8u="false" app:9g="@color/qui_common_border_standard" app:9h="0.5dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/231" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:textFontWeight="600" app:aon="fic" app:ap6="fic" app:ap9="@id/230" />
+                <View android:id="@id/22p" android:layout_width="0.0dip" android:layout_height="76.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/231" />
+                <GridLayout android:orientation="vertical" android:id="@id/23_" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginRight="24.0dip" android:columnCount="3" app:aon="fic" app:ap6="fic" app:ap9="@id/22p" />
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="96.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/23_">
+                    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <ImageView android:id="@id/236" android:layout_width="20.0dip" android:layout_height="20.0dip" />
+                        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/232" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/44a" android:layout_marginStart="4.0dip" />
+                    </LinearLayout>
+                    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/22z" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/446" />
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </ScrollView>
+    </LinearLayout>
+    <ViewStub android:id="@id/23k" android:visibility="gone" android:layout="@layout/gk9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:layout_gravity="top" android:id="@id/22y" android:layout="@layout/gjh" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</FrameLayout>

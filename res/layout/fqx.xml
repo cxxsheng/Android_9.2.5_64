@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="57.0dip" android:layout_height="57.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.qqnt.qbasealbum.view.SquareImageView android:id="@id/0jz" android:layout_width="55.0dip" android:layout_height="55.0dip" android:scaleType="centerCrop" app:ap0="fic" app:ap_="fic" app:pw="1.0dip" />
+    <ImageView android:id="@id/0jy" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/k9e" />
+    <ImageView android:id="@id/0jw" android:background="@drawable/k99" android:padding="3.0dip" android:visibility="gone" android:layout_width="17.0dip" android:layout_height="17.0dip" android:layout_marginBottom="5.0dip" android:src="@drawable/qui_edit_icon_white" android:layout_marginStart="5.0dip" app:aoh="fic" app:ap0="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

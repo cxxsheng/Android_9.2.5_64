@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/k6w" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/jod" android:background="@drawable/k6z" android:layout_width="fill_parent" android:layout_height="54.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary_selector" android:gravity="center_horizontal" android:id="@id/aou" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="@string/2uh" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/jq2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/2un" android:layout_centerInParent="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary_selector" android:id="@id/u98" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:text="@string/2ui" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <com.tencent.mobileqq.widget.inputview.QUISingleLineInputView android:id="@id/xv8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="52.0dip" app:b42="@string/2uk" app:b45="12" app:b47="false" app:b49="3ay" />
+</LinearLayout>

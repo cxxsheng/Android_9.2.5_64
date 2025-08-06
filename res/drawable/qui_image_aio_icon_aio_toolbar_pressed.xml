@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bitmap android:src="@drawable/qui_aio_plus_panel_pic_simple" android:tint="@color/qui_common_icon_aio_toolbar_normal" android:alpha="0.5"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

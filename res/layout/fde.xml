@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/5ei" android:background="@drawable/llw" android:layout_width="wrap_content" android:layout_height="36.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:layout_gravity="center" android:id="@id/jfb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="9.5dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="9.5dip" android:text="引导气泡" android:includeFontPadding="false" />
+    </FrameLayout>
+    <com.tencent.mobileqq.stt.sub.ui.GuideBalloonArrow android:id="@id/yw" android:layout_width="11.0dip" android:layout_height="6.0dip" android:color="#ff03081a" app:aon="@id/5ei" app:ap6="@id/5ei" app:ap9="@id/5ei" />
+</androidx.constraintlayout.widget.ConstraintLayout>

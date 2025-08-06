@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/ctf" />
+    <corners android:radius="@dimen/c8s" />
+    <stroke android:width="@dimen/mo" android:color="@color/qui_button_border_secondary_pressed" />
+</shape>

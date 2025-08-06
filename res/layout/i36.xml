@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.wink.inspirationlibrary.part.view.WinkInspirationPageTabBar android:id="@id/7fq" android:layout_width="fill_parent" android:layout_height="@dimen/c8x" android:layout_marginStart="@dimen/c8f" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/7fr" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

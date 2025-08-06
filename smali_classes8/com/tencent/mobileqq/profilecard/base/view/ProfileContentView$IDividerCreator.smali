@@ -1,0 +1,19 @@
+.class public interface abstract Lcom/tencent/mobileqq/profilecard/base/view/ProfileContentView$IDividerCreator;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/mobileqq/profilecard/base/view/ProfileContentView;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "IDividerCreator"
+.end annotation
+
+
+# virtual methods
+.method public abstract createDivider(Landroid/content/Context;)Landroid/view/View;
+.end method

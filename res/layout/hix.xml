@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/3js" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <cooperation.qzone.widget.RoundCornerLinearLayout android:orientation="vertical" android:id="@id/3jr" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+        <include layout="@layout/hj5" />
+        <include layout="@layout/hir" />
+        <include layout="@layout/hiz" />
+        <include layout="@layout/hja" />
+        <include layout="@layout/hiy" />
+        <include layout="@layout/hj9" />
+    </cooperation.qzone.widget.RoundCornerLinearLayout>
+    <include layout="@layout/hj8" />
+</LinearLayout>

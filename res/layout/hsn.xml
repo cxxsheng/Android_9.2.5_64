@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/3u5" android:background="@drawable/lsx" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="18.0dip" app:ap4="fic" app:ap_="fic">
+        <View android:layout_gravity="center" android:id="@id/3u6" android:background="@drawable/qvideo_skin_icon_profilepage_menu_jubao" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/v6c" android:background="@drawable/lsx" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginRight="8.0dip" app:ap3="@id/3u5" app:ap_="@id/3u5">
+        <View android:layout_gravity="center" android:id="@id/v6d" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+    </FrameLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/vjt" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="112.0dip" android:layout_marginTop="16.0dip" app:aoy="1.0" app:ap0="fic" app:ap3="@id/v6c" app:ap_="fic">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:gravity="center" android:id="@id/vju" android:background="@drawable/lsz" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="32.0dip" android:layout_marginRight="8.0dip" android:text="关注" android:layout_weight="1.0" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/vk6" android:background="@drawable/lsx" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="32.0dip" android:layout_marginRight="8.0dip" android:text="已关注" android:layout_weight="1.0" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/v6_" android:background="@drawable/lsx" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="32.0dip" android:layout_marginRight="8.0dip" android:layout_weight="1.0">
+            <View android:layout_gravity="center" android:id="@id/v6a" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/v6b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="加群" />
+        </LinearLayout>
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/z2k" android:background="@drawable/lsx" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="32.0dip" android:layout_marginRight="8.0dip" android:text="管理" android:layout_weight="1.0" />
+    </LinearLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/0bs" android:background="@drawable/lsx" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="32.0dip" android:layout_marginLeft="102.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="18.0dip" android:text="个人主页" android:layout_weight="1.0" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

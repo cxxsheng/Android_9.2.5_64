@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/jr_" android:layout_width="fill_parent" android:layout_height="617.0dip" />
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/gamecenter_strategy_select_game" android:id="@id/6r0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="15.0dip" android:text="选择游戏" android:layout_alignParentLeft="true" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ubl" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_below="@id/6r0">
+        <TextView android:textSize="14.0sp" android:textColor="#ff999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="没有找到相关游戏?" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/gamecenter_qa_apply_game" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="申请收录" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:src="@drawable/gamecenter_qa_appy_game_arrow" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/b98" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ProgressBar android:layout_gravity="center_horizontal" android:layout_width="20.0dip" android:layout_height="20.0dip" android:indeterminateDrawable="@drawable/jqa" android:indeterminateBehavior="repeat" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="加载中，请稍候..." />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/uc8" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <com.tencent.image.URLImageView android:id="@id/xqx" android:layout_width="154.0dip" android:layout_height="192.0dip" android:scaleType="fitXY" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/gamecenter_qa_game_list_loading_failed_txt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="加载失败，请检查网络" />
+    </LinearLayout>
+    <com.tencent.widget.GridView android:id="@id/vqi" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="540.0dip" android:layout_marginTop="17.0dip" android:listSelector="@android:color/transparent" android:horizontalSpacing="2.0dip" android:verticalSpacing="10.0dip" android:stretchMode="none" android:numColumns="4" android:layout_below="@id/ubl" />
+    <ImageView android:id="@id/xk5" android:padding="16.0dip" android:clickable="true" android:layout_width="46.0dip" android:layout_height="46.0dip" android:src="@drawable/mwn" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+</RelativeLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/b8q" android:background="@drawable/guild_profile_joined_item_bg" android:layout_width="fill_parent" android:layout_height="66.0dip">
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/ws6" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginLeft="8.0dip" android:scaleType="centerCrop" android:layout_centerVertical="true" app:oi="@dimen/ng" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_toRightOf="@id/ws6" android:layout_centerVertical="true">
+            <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/wz9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6.0dip" android:maxEms="9" android:singleLine="true" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/jbb" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.tencent.mobileqq.guild.main.topchannel.widget.ChannelStatusView android:id="@id/ws5" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/c8j" android:layout_marginEnd="6.0dip" style="@style/awr" />
+                <TextView android:layout_gravity="center_horizontal" android:id="@id/ws8" android:visibility="gone" android:layout_marginEnd="6.0dip" style="@style/aws" />
+                <TextView android:textSize="@dimen/ms" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/ws9" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" />
+                <TextView android:textSize="@dimen/ms" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/ws7" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</merge>

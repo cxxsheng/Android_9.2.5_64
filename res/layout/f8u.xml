@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/4aq" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="0.0dip" android:layout_height="50.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/br9" android:id="@id/4ar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="接受的人" />
+        <View android:id="@id/4ap" android:background="@drawable/guild_schedule_detail_member_0099ff_bg" android:layout_width="64.0dip" android:layout_height="3.0dip" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center_horizontal" android:id="@id/4at" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="0.0dip" android:layout_height="50.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="16.0sp" android:textColor="@color/br9" android:id="@id/4au" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="拒绝的人" />
+        <View android:id="@id/4as" android:background="@drawable/guild_schedule_detail_member_0099ff_bg" android:visibility="visible" android:layout_width="64.0dip" android:layout_height="3.0dip" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</LinearLayout>

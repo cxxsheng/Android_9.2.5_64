@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/bnd" android:layout_width="wrap_content" android:layout_height="@dimen/ald" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ikf" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/text1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="网络查找&quot;" android:maxLines="1" android:layout_marginStart="15.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_brand_standard" android:ellipsize="end" android:id="@id/title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" app:aoh="fic" app:aoo="@id/text2" app:aow="0.0" app:aox="06p" app:ap5="@id/text1" app:ap_="fic" app:apd="7ll" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/text2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/5um" android:maxLines="1" android:layout_marginEnd="3.0dip" app:aoh="fic" app:aoo="@id/i_m" app:ap5="@id/title" app:ap_="fic" />
+        <ImageView android:id="@id/i_m" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:layout_marginRight="@dimen/ajx" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:contentDescription="@null" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

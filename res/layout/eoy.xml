@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="#ff000000" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/wf0" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" android:src="@drawable/guild_feed_gallery_action_up" />
+    <TextView android:textSize="@dimen/aw2" android:textColor="#ffe3e4e6" android:gravity="center" android:id="@id/wf1" android:background="@drawable/guild_feed_gallery_action_widget_text_bg" android:paddingLeft="2.0dip" android:paddingTop="1.0dip" android:paddingRight="2.0dip" android:paddingBottom="1.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ni" android:text="123" android:includeFontPadding="false" android:layout_marginStart="@dimen/mu" android:paddingHorizontal="2.0dip" android:paddingVertical="1.0dip" />
+</FrameLayout>

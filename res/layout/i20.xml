@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/och" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/az7" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="10.0dip" android:src="@drawable/qui_chevron_left" android:layout_marginStart="10.0dip" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="18.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/sn0" android:layout_width="wrap_content" android:layout_height="25.0dip" android:layout_marginTop="9.5dip" android:text="@string/7mz" android:fontFamily="PingFangSC-Medium" android:textFontWeight="500" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/a32" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="64.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <com.tencent.mobileqq.wink.aiavatar.view.WinkAvatarCropView android:id="@id/vcv" android:layout_width="325.0dip" android:layout_height="325.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    </LinearLayout>
+    <com.tencent.mobileqq.wink.aiavatar.view.WinkAIAvatarGenerateBtn android:id="@id/vuy" android:layout_width="325.0dip" android:layout_height="48.0dip" android:layout_marginTop="30.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/a32" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/556" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" app:aon="@id/vuy" app:ap6="@id/vuy" app:ap9="@id/vuy">
+        <com.tencent.biz.qui.quicheckbox.QUICheckBox android:layout_gravity="center_vertical" android:id="@id/555" android:focusable="false" android:clickable="false" android:layout_width="16.0dip" android:layout_height="16.0dip" android:checked="false" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/558" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="分享到QQ空间" android:layout_marginStart="4.0dip" android:textFontWeight="400" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/068" android:background="@drawable/ocf" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="94.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/vuy">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/3pa" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="53.0dip" android:layout_marginStart="8.699982dip" android:layout_marginEnd="8.699982dip" app:aon="fic" app:ap6="fic" />
+        <TextView android:textSize="15.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/069" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:text="一键生成AI头像" android:layout_marginStart="15.299988dip" android:textFontWeight="500" app:aoi="@id/3pa" app:ap6="@id/3pa" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/vv0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:layout_marginEnd="15.299988dip" android:textFontWeight="400" app:aoi="@id/3pa" app:aon="@id/3pa" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

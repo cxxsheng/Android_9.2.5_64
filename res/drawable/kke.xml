@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="40" android:drawable="@drawable/n_w" />
+    <item android:duration="40" android:drawable="@drawable/n_x" />
+    <item android:duration="40" android:drawable="@drawable/n_y" />
+    <item android:duration="40" android:drawable="@drawable/n_z" />
+    <item android:duration="40" android:drawable="@drawable/na0" />
+    <item android:duration="40" android:drawable="@drawable/na1" />
+    <item android:duration="40" android:drawable="@drawable/na2" />
+    <item android:duration="40" android:drawable="@drawable/na3" />
+    <item android:duration="40" android:drawable="@drawable/na4" />
+    <item android:duration="40" android:drawable="@drawable/na5" />
+    <item android:duration="40" android:drawable="@drawable/na6" />
+    <item android:duration="40" android:drawable="@drawable/na7" />
+    <item android:duration="40" android:drawable="@drawable/na8" />
+    <item android:duration="40" android:drawable="@drawable/na9" />
+    <item android:duration="40" android:drawable="@drawable/na_" />
+    <item android:duration="40" android:drawable="@drawable/naa" />
+    <item android:duration="40" android:drawable="@drawable/nab" />
+    <item android:duration="40" android:drawable="@drawable/nac" />
+    <item android:duration="40" android:drawable="@drawable/nad" />
+    <item android:duration="840" android:drawable="@drawable/nae" />
+</animation-list>

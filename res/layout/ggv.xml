@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/204" android:background="@drawable/klk" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.richframework.widget.tab.SlidingTabLayout android:id="@id/214" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="48.0dip" android:layout_marginLeft="-1.0dip" android:layout_marginRight="-1.0dip" app:bhd="0.0dip" app:bhf="true" app:bhg="13.0dip" app:bhk="scm" app:bhl="@color/qui_common_brand_standard" app:bhm="14.0sp" app:bhn="@color/qui_common_text_primary_selector_brand_standard" app:bho="14.0dip" />
+    <com.tencent.biz.qqcircle.immersive.views.QFSViewPager android:id="@id/215" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

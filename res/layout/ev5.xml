@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/b9n" android:background="@drawable/guild_header_notice_feed_msg_bg" android:layout_width="wrap_content" android:layout_height="40.0dip">
+        <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/6v0" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="13.0dip" />
+        <com.tencent.biz.richframework.widget.RFWRoundImageView android:id="@id/w2w" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="13.0dip" app:a5u="12.0dip" app:a5v="12.0dip" app:a5w="12.0dip" app:a5x="12.0dip" app:a5y="false" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/5l5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="10.0dip" />
+        <ImageView android:id="@id/ygy" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_arrow_right_icon_secondary_01" android:contentDescription="" android:layout_marginStart="4.0dip" android:layout_marginEnd="13.0dip" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/qui_button_bg_primary_default" />
+        </shape>
+    </item>
+    <item android:height="60.0dip" android:width="60.0dip">
+        <bitmap android:gravity="center" android:src="@drawable/qui_add" android:tint="@color/qui_button_text_primary_default" />
+    </item>
+</layer-list>

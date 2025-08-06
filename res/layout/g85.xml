@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/qvideo_skin_color_bg_default" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <ImageView android:id="@id/yfa" android:padding="14.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginLeft="@dimen/cy5" android:src="@drawable/qvideo_skin_icon_nav_arrow_left" android:layout_centerVertical="true" />
+        <TextView android:textSize="18.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/42t" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <TextView android:textSize="18.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:gravity="center_vertical" android:background="@color/qvideo_skin_color_icon_secondary" android:layout_width="fill_parent" android:layout_height="30.0dip" android:text="@string/42p" />
+    <TextView android:textSize="13.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:id="@id/20f" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="18.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:gravity="center_vertical" android:background="@color/qvideo_skin_color_icon_secondary" android:layout_width="fill_parent" android:layout_height="30.0dip" android:text="@string/43c" />
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/1_k" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/42x" formItem:qi="true" />
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/1_l" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/435" formItem:qi="true" />
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/20g" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/43b" formItem:qi="true" />
+    <TextView android:textSize="18.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:gravity="center_vertical" android:background="@color/qvideo_skin_color_icon_secondary" android:layout_width="fill_parent" android:layout_height="30.0dip" android:text="@string/42m" />
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/2bd" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/42o" formItem:qi="true" />
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/11z" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/42l" formItem:qi="true" />
+    <TextView android:textSize="18.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:gravity="center_vertical" android:id="@id/1im" android:background="@color/qvideo_skin_color_icon_secondary" android:layout_width="fill_parent" android:layout_height="30.0dip" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/1il" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

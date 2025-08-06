@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.flexbox.FlexboxLayout android:paddingTop="20.0dip" android:paddingBottom="32.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:7v="vhw" app:af9="47w" app:ank="as_" app:ao7="4za"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tqq" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="45.0dip" android:text="提交" app:apl="1.0" style="@style/a5z" />
+</com.google.android.flexbox.FlexboxLayout>

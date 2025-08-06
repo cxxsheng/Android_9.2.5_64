@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/k3p" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/jp7" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoi="@id/jp6" app:ap0="fic" app:ap4="fic">
+        <View android:layout_gravity="center_horizontal" android:id="@id/joy" android:background="@drawable/k3q" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginTop="14.5dip" android:layout_marginBottom="16.699982dip" />
+    </FrameLayout>
+    <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/black" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/jp6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.6999817dip" android:text="@string/2mv" android:singleLine="true" app:aoi="@id/umh" app:ap0="fic" app:ap4="fic" />
+    <TextView android:textSize="16.0sp" android:textColor="#ff8c8c8c" android:gravity="center_horizontal" android:id="@id/umh" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="18.199982dip" android:text="@string/2mt" android:maxLines="2" android:layout_below="@id/jp6" app:aoi="@id/t_t" app:ap0="fic" app:ap4="fic" />
+    <com.tencent.mobileqq.guild.widget.RadiusConstraintLayout android:id="@id/t_t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.799988dip" app:fk="8.0dip" app:aoi="@id/t_z" app:ap0="fic" app:ap4="fic">
+        <com.tencent.mobileqq.guild.component.banner.BannerLayout android:id="@id/ta1" android:layout_width="333.0dip" android:layout_height="0.0dip" app:9d="false" app:ary="false" />
+    </com.tencent.mobileqq.guild.widget.RadiusConstraintLayout>
+    <com.tencent.mobileqq.nearbypro.part.guide.NearbyProGuideBannerIndicator android:id="@id/t_z" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="19.599976dip" android:layout_centerHorizontal="true" app:al_="@drawable/k3m" app:ala="8.0dip" app:alb="6.0dip" app:alc="@drawable/k3n" app:ald="6.0dip" app:ale="6.0dip" app:alf="6.0dip" app:aoi="@id/bxj" app:ap0="fic" app:ap4="fic" />
+    <Button android:textSize="17.0sp" android:textColor="#ffffffff" android:id="@id/bxj" android:background="@drawable/k3o" android:layout_width="168.0dip" android:layout_height="45.0dip" android:layout_marginBottom="30.0dip" android:text="@string/2mx" app:aoh="fic" app:ap0="fic" app:ap4="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

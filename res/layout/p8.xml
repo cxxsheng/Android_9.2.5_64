@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center" android:orientation="vertical" android:id="@id/root" android:background="@drawable/bg_texture" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:src="@drawable/abo" android:contentDescription="@string/n6u" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/skin_gray2" android:gravity="center" android:id="@id/b84" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/csj" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/b82" android:visibility="gone" android:layout_width="wrap_content" android:layout_marginTop="24.0dip" android:text="@string/csx" style="@style/a6f" />
+</merge>

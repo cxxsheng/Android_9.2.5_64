@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ConstraintSet android:id="@id/xuc">
+        <Constraint android:id="@id/326" android:background="#ffffffff" android:visibility="visible" android:layout_width="21.0dip" android:layout_height="4.0dip" android:layout_marginTop="2.5dip" android:backgroundTint="@color/qwallet_home_header_bg_color" app:aon="@id/32_" app:ap6="@id/32_" app:ap9="@id/32_" app:bmc="dbl" />
+        <Constraint android:id="@id/329" android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/ni3" app:ap5="@id/32_" app:ap_="@id/32_" app:bmc="dbl" />
+        <Constraint android:id="@id/327" android:visibility="gone" android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/ni3" app:ap5="@id/328" app:ap_="@id/328" app:bmc="dbl" />
+        <Constraint android:id="@id/32b" android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/ni3" app:ap5="@id/32c" app:ap_="@id/32c" app:bmc="dbl" />
+    </ConstraintSet>
+    <ConstraintSet android:id="@id/ujg" app:aa0="@id/xuc">
+        <Constraint android:id="@id/326" android:visibility="visible" android:layout_width="21.0dip" android:layout_height="4.0dip" android:layout_marginTop="2.5dip" app:aon="@id/32_" app:ap6="@id/32_" app:ap9="@id/32_" />
+    </ConstraintSet>
+    <ConstraintSet android:id="@id/u6t" app:aa0="@id/xuc">
+        <Constraint android:id="@id/326" android:visibility="visible" android:layout_width="21.0dip" android:layout_height="4.0dip" android:layout_marginTop="2.5dip" app:aon="@id/328" app:ap6="@id/328" app:ap9="@id/328" />
+    </ConstraintSet>
+    <ConstraintSet android:id="@id/06n" app:aa0="@id/xuc">
+        <Constraint android:id="@id/326" android:visibility="visible" android:layout_width="21.0dip" android:layout_height="4.0dip" android:layout_marginTop="2.5dip" app:aon="@id/32c" app:ap6="@id/32c" app:ap9="@id/32c" />
+    </ConstraintSet>
+    <Transition app:a85="@id/ujg" app:a86="@id/xuc" />
+</MotionScene>

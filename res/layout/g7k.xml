@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/u8o" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.biz.qqcircle.utils.QFSCommentSheetView android:id="@id/20x" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <include android:layout_gravity="bottom" android:id="@id/u7v" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/g7h" />
+    </FrameLayout>
+    <ImageView android:id="@id/y9h" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/cz4" />
+    <ImageView android:id="@id/ydq" android:visibility="gone" android:layout_width="66.0dip" android:layout_height="66.0dip" />
+</FrameLayout>

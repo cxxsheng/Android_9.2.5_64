@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/ued" android:paddingLeft="1.0dip" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="38.0dip" android:layout_toLeftOf="@id/ba3" android:layout_centerVertical="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/uee" android:layout_width="36.0dip" android:layout_height="38.0dip" android:src="@drawable/lvr" android:scaleType="center" android:includeFontPadding="false" android:layout_centerVertical="true" />
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentRight="true">
+        <View android:id="@id/33k" android:background="@drawable/skin_tips_newmessage" android:visibility="gone" android:layout_width="8.0dip" android:layout_height="8.0dip" />
+    </FrameLayout>
+</RelativeLayout>

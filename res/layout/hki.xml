@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/3vt" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@id/3vm" android:layout_width="fill_parent" android:layout_height="wrap_content" app:by="@android:color/transparent" app:bz="16.0dip" app:c0="2.0dip" app:dr="1.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/3vv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:adjustViewBounds="true" />
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

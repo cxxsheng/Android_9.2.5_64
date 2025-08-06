@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/lsg" android:layout_width="456.0dip" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="right" android:orientation="vertical" android:id="@id/ulw" android:layout_width="wrap_content" android:layout_height="154.0dip" android:layout_marginRight="40.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="40.0dip" android:layout_alignParentEnd="true" />
+</RelativeLayout>

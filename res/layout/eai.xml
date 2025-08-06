@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/tng" android:layout_width="220.0dip" android:layout_height="50.0dip" />
+    <Button android:id="@id/tnn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="显示schema信息" android:layout_alignParentEnd="true" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/499" android:background="#ff00ff00" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="10.0dip" android:layout_below="@id/tng" />
+</RelativeLayout>

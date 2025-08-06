@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/506" android:background="@drawable/ld7" android:paddingTop="19.0dip" android:paddingBottom="19.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="70.0dip" android:layout_alignParentBottom="true" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="#ff2d77e5" android:id="@id/507" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="了解更多" app:aoh="fic" app:ap6="fic" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/al3" android:id="@id/508" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="7.0dip" android:layout_marginEnd="18.0dip" app:aod="true" app:aoi="@id/507" app:aoo="@id/505" app:aow="0.0" app:ap6="fic" app:ap_="fic" />
+        <ImageView android:id="@id/505" android:background="@drawable/lbv" android:layout_width="23.0dip" android:layout_height="23.0dip" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/50a" android:background="@drawable/ld8" android:paddingTop="42.0dip" android:paddingBottom="30.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="190.0dip" android:layout_alignParentBottom="true" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <CheckBox android:id="@id/50_" android:layout_width="25.0dip" android:layout_height="22.0dip" android:checked="false" android:button="@drawable/lcx" android:paddingEnd="6.0dip" app:aoo="@id/50b" app:aox="06p" app:ap6="fic" app:ap_="@id/50b" />
+        <TextView android:textSize="16.0sp" android:textColor="#ff999999" android:id="@id/50b" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:text="我已知悉并同意QQ钱包验证当前页面信息用于学生身份核验" app:aod="true" app:aon="fic" app:ap5="@id/50_" app:ap_="fic" />
+        <Button android:enabled="false" android:id="@id/509" android:layout_width="168.0dip" android:layout_height="45.0dip" android:text="发起验证" app:aoh="fic" app:aon="fic" app:ap6="fic" style="@style/ay3" />
+        <Button android:id="@id/504" android:visibility="gone" android:layout_width="168.0dip" android:layout_height="45.0dip" android:text="返回上一级" app:aoh="fic" app:aon="fic" app:ap6="fic" style="@style/ay3" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>

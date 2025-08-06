@@ -1,0 +1,152 @@
+.class public final Lfu3/bb;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation build Landroidx/compose/runtime/internal/StabilityInferred;
+    parameters = 0x0
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0006\n\u0002\u0010\u000b\n\u0002\u0008\t\u0008\u0007\u0018\u00002\u00020\u0001B\u001e\u0012\u0008\u0008\u0002\u0010\u0008\u001a\u00020\u0002\u0012\u0008\u0008\u0002\u0010\u000f\u001a\u00020\t\u00f8\u0001\u0000\u00a2\u0006\u0004\u0008\u0010\u0010\u0011R+\u0010\u0008\u001a\u00020\u00028\u0006@\u0006X\u0086\u000e\u00f8\u0001\u0000\u00f8\u0001\u0001\u00f8\u0001\u0002\u00a2\u0006\u0012\n\u0004\u0008\u0003\u0010\u0004\u001a\u0004\u0008\u0003\u0010\u0005\"\u0004\u0008\u0006\u0010\u0007R\"\u0010\u000f\u001a\u00020\t8\u0006@\u0006X\u0086\u000e\u00a2\u0006\u0012\n\u0004\u0008\n\u0010\u000b\u001a\u0004\u0008\n\u0010\u000c\"\u0004\u0008\r\u0010\u000e\u0082\u0002\u000f\n\u0002\u0008\u0019\n\u0005\u0008\u00a1\u001e0\u0001\n\u0002\u0008!\u00a8\u0006\u0012"
+    }
+    d2 = {
+        "Lfu3/bb;",
+        "",
+        "Lkotlin/ULong;",
+        "a",
+        "J",
+        "()J",
+        "d",
+        "(J)V",
+        "robotTid",
+        "",
+        "b",
+        "Z",
+        "()Z",
+        "c",
+        "(Z)V",
+        "isBlackRobot",
+        "<init>",
+        "(JZLkotlin/jvm/internal/DefaultConstructorMarker;)V",
+        "ntcompose-base_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+.end annotation
+
+
+# instance fields
+.field private a:J
+
+.field private b:Z
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method constructor <init>(JZ)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 3
+    iput-wide p1, p0, Lfu3/bb;->a:J
+
+    .line 4
+    iput-boolean p3, p0, Lfu3/bb;->b:Z
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(JZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    and-int/lit8 p5, p4, 0x1
+
+    if-eqz p5, :cond_0
+
+    const-wide/16 p1, 0x0
+
+    :cond_0
+    and-int/lit8 p4, p4, 0x2
+
+    if-eqz p4, :cond_1
+
+    const/4 p3, 0x0
+
+    :cond_1
+    const/4 p4, 0x0
+
+    .line 5
+    invoke-direct {p0, p1, p2, p3, p4}, Lfu3/bb;-><init>(JZLkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(JZLkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3}, Lfu3/bb;-><init>(JZ)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()J
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, Lfu3/bb;->a:J
+
+    .line 2
+    .line 3
+    return-wide v0
+.end method
+
+.method public final b()Z
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lfu3/bb;->b:Z
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public final c(Z)V
+    .locals 0
+
+    .line 1
+    iput-boolean p1, p0, Lfu3/bb;->b:Z
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public final d(J)V
+    .locals 0
+
+    .line 1
+    iput-wide p1, p0, Lfu3/bb;->a:J
+
+    .line 2
+    .line 3
+    return-void
+.end method

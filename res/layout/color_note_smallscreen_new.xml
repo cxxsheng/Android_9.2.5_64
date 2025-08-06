@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.colornote.smallscreen.ColorNoteSmallScreenRelativeLayoutV2 android:layout_width="@dimen/c5r" android:layout_height="@dimen/c5q" android:elevation="5.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/u7h" android:visibility="gone" android:layout_width="@dimen/c5o" android:layout_height="@dimen/c5o" />
+    <com.tencent.mobileqq.colornote.smallscreen.NoteFlowerView android:id="@id/u7f" android:layout_width="@dimen/c5p" android:layout_height="@dimen/c5p" />
+    <View android:id="@id/cgl" android:focusable="true" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_centerInParent="true" />
+</com.tencent.mobileqq.colornote.smallscreen.ColorNoteSmallScreenRelativeLayoutV2>

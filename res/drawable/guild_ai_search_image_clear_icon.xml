@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="15.0dip" android:width="15.0dip">
+        <shape android:shape="oval">
+            <solid android:color="@color/qui_common_bg_middle_light" />
+        </shape>
+    </item>
+    <item android:height="15.0dip" android:width="15.0dip">
+        <bitmap android:src="@drawable/guild_image_close_icon" />
+    </item>
+</layer-list>

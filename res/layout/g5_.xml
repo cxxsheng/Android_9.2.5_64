@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.widgets.QFSPressEffectLinearLayout android:gravity="center" android:id="@id/bsl" android:background="@drawable/qui_button_bg_primary_default_bg_corner_4" android:visibility="gone" android:layout_width="188.0dip" android:layout_height="40.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/nrr" />
+    <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/qui_button_text_primary_default" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="@string/3pw" />
+</com.tencent.biz.qqcircle.widgets.QFSPressEffectLinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@color/al3" android:layout_width="300.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:textColor="@color/black" android:id="@id/5ey" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:minHeight="50.0dip" android:hint="一级key" android:editable="true" android:inputType="text" android:textIsSelectable="true" />
+    <EditText android:textColor="@color/black" android:id="@id/5fv" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:minHeight="50.0dip" android:hint="二级key" android:editable="true" android:inputType="text" android:textIsSelectable="true" />
+    <EditText android:textColor="@color/black" android:id="@id/5g8" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:minHeight="50.0dip" android:hint="value" android:editable="true" android:inputType="text" android:textIsSelectable="true" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center" android:id="@id/5cq" android:background="@color/clm" android:layout_width="fill_parent" android:layout_height="40.0dip" android:text="改变Wns" />
+</LinearLayout>

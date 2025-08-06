@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.troop.widget.RatioConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.RoundImageView android:id="@id/y1u" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aom="H,1:1" app:aon="fic" app:ap6="fic" app:ap_="fic" app:oi="4.5dip" />
+    <com.tencent.widget.media.QUIPlayIconView android:id="@id/y2q" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" app:b9e="4rp" />
+    <com.tencent.mobileqq.troop.homework.common.widget.mediaedit.view.HWMediaUploadStateView android:id="@id/y2z" android:background="@drawable/kdy" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.widget.RoundRectImageView android:id="@id/xzf" android:background="@drawable/kdx" android:padding="@dimen/n1" android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:src="@drawable/qui_close_icon" app:aon="fic" app:ap_="fic" />
+</com.tencent.mobileqq.troop.widget.RatioConstraintLayout>

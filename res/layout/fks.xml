@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/zor" android:background="@drawable/k2g" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/zoi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="5.0dip" app:ap6="fic" app:ap_="fic">
+        <FrameLayout android:gravity="center_vertical" android:id="@id/zo5" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/zof" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="@string/2ku" android:lineSpacingMultiplier="1.3" />
+        <com.tencent.mobileqq.multishare.widget.MultiShareIconListView android:id="@id/zoh" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginStart="4.0dip" />
+        <ImageView android:id="@id/zog" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/qui_arrow_right_icon_secondary_01" android:layout_marginStart="4.0dip" />
+        <View android:layout_width="8.0dip" android:layout_height="36.0dip" />
+    </LinearLayout>
+    <ImageView android:id="@id/zo3" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/qui_close" app:aon="fic" app:ap_="fic" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/49f" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:paddingStart="8.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/zoi" />
+    <View android:id="@id/zo6" android:background="@drawable/qui_common_border_standard_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginStart="16.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/49f" />
+    <FrameLayout android:id="@id/zod" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap9="@id/49f">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/zo1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/zo_" android:background="@drawable/qui_common_bg_middle_light_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="200.0dip" android:layout_marginTop="5.0dip">
+            <com.tencent.mobileqq.widget.inputview.QUIMultiLineInputView android:id="@id/zo8" android:layout_width="0.0dip" android:layout_height="0.0dip" android:imeOptions="actionDone" app:aoi="@id/zob" app:aox="4uw" app:ap0="fic" app:ap3="@id/zo9" app:ap_="fic" app:apb="4uw" app:b41="true" app:b42="@string/2kn" app:b47="false" app:b48="false" app:b49="3ay" />
+            <FrameLayout android:id="@id/zo9" android:layout_width="80.0dip" android:layout_height="110.0dip" android:layout_marginTop="14.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="16.0dip" app:aox="4uw" app:ap1="@id/zo8" app:ap4="fic" app:ap_="fic" />
+            <LinearLayout android:orientation="vertical" android:id="@id/zob" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap9="@id/zo8" app:apb="4uw">
+                <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/zoa" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginBottom="20.0dip" android:text="@string/2kr" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" style="@style/a5z" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+    <View android:id="@id/zo7" android:layout_width="fill_parent" android:layout_height="1.0dip" app:ap0="fic" app:ap4="fic" app:ap9="@id/zod" />
+    <FrameLayout android:id="@id/zo2" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap0="fic" app:ap4="fic" app:ap9="@id/zod" />
+</androidx.constraintlayout.widget.ConstraintLayout>

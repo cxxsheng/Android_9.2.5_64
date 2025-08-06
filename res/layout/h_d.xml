@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="26.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:layout_marginEnd="28.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/0ph" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="展示QQ群" />
+        <androidx.cardview.widget.CardView android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="14.0dip" app:by="#00000000" app:bz="12.0dip" app:c0="0.0dip">
+            <ImageView android:id="@id/0pd" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </androidx.cardview.widget.CardView>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginStart="4.0dip">
+            <TextView android:textSize="13.0dip" android:textColor="@color/qvideo_skin_color_text_hashtag" android:ellipsize="end" android:id="@id/0pe" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:layout_weight="1.0" />
+            <ImageView android:id="@id/0pf" android:padding="2.0dip" android:layout_width="wrap_content" android:layout_height="18.0dip" android:src="@drawable/koo" android:scaleType="centerInside" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/0pg" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right_icon_secondary" />
+</LinearLayout>

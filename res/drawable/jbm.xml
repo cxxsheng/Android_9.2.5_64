@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="16.0dip" android:width="16.0dip">
+        <bitmap android:src="@drawable/qui_chevron_right" android:tint="@color/qui_common_icon_tertiary" />
+    </item>
+</layer-list>

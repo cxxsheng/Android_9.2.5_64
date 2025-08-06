@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/vld" android:background="@drawable/ld4" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include android:id="@id/rlCommenTitle" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height" layout="@layout/hdz" />
+        <View android:background="#ffebedf5" android:layout_width="fill_parent" android:layout_height="1.0px" android:alpha="0.5" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/lpj" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textColor="@color/qwallet_black_fit_night_mode_color" android:id="@id/lhr" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="10.0dip" android:text="@string/e6e" style="@style/tp" />
+        <TextView android:textColor="@color/qwallet_black_fit_night_mode_color" android:id="@id/vcf" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="15.0dip" android:text="@string/e6d" style="@style/tp" />
+    </LinearLayout>
+</FrameLayout>

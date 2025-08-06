@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:quisecnavbar="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="wrap_content" quisecnavbar:a4_="选择加群方式" quisecnavbar:a4a="jfo" quisecnavbar:aqe="xoa" quisecnavbar:b58="jfo" />
+    <com.tencent.mobileqq.widget.listitem.QUISettingsRecyclerView android:id="@id/5yd" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/jo9" />
+    <com.tencent.richframework.compat.window.inset.KeyboardAdjustingView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentBottom="true">
+        <com.tencent.mobileqq.troop.jointype.view.TroopJoinTypeFloatingView android:id="@id/vif" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.richframework.compat.window.inset.KeyboardAdjustingView>
+</RelativeLayout>

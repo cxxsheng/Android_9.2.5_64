@@ -1,0 +1,23 @@
+.class public interface abstract Lcom/tencent/mobileqq/guild/home/views/embeddable/GuildHomeMainProcessWebView$a;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/mobileqq/guild/home/views/embeddable/GuildHomeMainProcessWebView;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "a"
+.end annotation
+
+
+# virtual methods
+.method public abstract a(Landroid/view/View;[I)V
+    .param p2    # [I
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+.end method

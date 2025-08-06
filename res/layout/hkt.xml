@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:id="@id/vam" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/vag" android:visibility="gone" android:layout_marginRight="12.0dip" android:button="@null" android:layout_alignParentLeft="true" android:layout_centerVertical="true" style="@style/a6t" />
+    <com.tencent.biz.qqcircle.richframework.widget.RoundCornerImageView android:id="@id/c_u" android:layout_width="40.0dip" android:layout_height="40.0dip" android:scaleType="centerCrop" android:layout_toRightOf="@id/vag" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/vai" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_toLeftOf="@id/0dd" android:layout_toRightOf="@id/c_u" android:layout_centerVertical="true">
+        <com.tencent.biz.qui.profileskin.widget.QUITextView android:textSize="@dimen/ayp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/c_x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        <com.tencent.biz.qui.profileskin.widget.QUITextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/vaj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+    </LinearLayout>
+    <com.tencent.mobileqq.richmedialist.widget.ProgressIcon android:id="@id/0dd" android:visibility="gone" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:layout_marginLeft="15.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <ImageView android:layout_gravity="center" android:id="@id/vb6" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" android:src="@drawable/jms" />
+    </com.tencent.mobileqq.richmedialist.widget.ProgressIcon>
+</RelativeLayout>

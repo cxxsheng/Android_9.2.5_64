@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.listitem.QUISingleLineListItem android:id="@id/54r" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/54q" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="32.0dip" android:layout_marginBottom="12.0dip" android:text="@string/7_m" android:layout_below="@id/54r" />
+</RelativeLayout>

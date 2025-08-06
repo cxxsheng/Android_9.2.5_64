@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/xce" android:layout_width="@dimen/chk" android:layout_height="@dimen/chf" android:layout_marginLeft="26.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="26.0dip" android:layout_marginBottom="10.0dip" android:src="@drawable/fpw" android:layout_marginHorizontal="26.0dip" app:aoi="@id/xd5" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0sp" android:textColor="#9affffff" android:id="@id/xcd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:maxLines="1" app:aoh="@id/xce" app:aon="@id/xce" app:ap6="@id/xce" />
+    <com.tencent.mobileqq.qwallet.hb.view.FestivalHbPagView android:id="@id/va6" android:layout_width="192.0dip" android:layout_height="240.0dip" app:aoh="@id/xce" app:aon="@id/xce" app:ap6="@id/xce" app:ap_="@id/xce" />
+    <TextView android:id="@id/xd5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="26.0dip" app:aoh="fic" app:ap6="fic" style="@style/a7_" />
+</merge>

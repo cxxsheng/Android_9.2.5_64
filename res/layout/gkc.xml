@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/gio" />
+    <com.tencent.biz.qqcircle.immersive.views.QFSCircleProgressView android:id="@id/14l" android:layout_width="19.0dip" android:layout_height="19.0dip" android:layout_margin="5.0dip" app:a5l="@color/cjt" app:a5m="@color/cjr" app:co="8.0dip" app:a5p="1.5999756dip" app:aoh="fic" app:ap6="fic" />
+    <ImageView android:layout_width="11.0dip" android:layout_height="11.0dip" android:src="@drawable/qvideo_skin_white_icon_general_rocket_primary" app:aoh="@id/14l" app:aon="@id/14l" app:ap6="@id/14l" app:ap_="@id/14l" />
+    <TextView android:textSize="11.0dip" android:textStyle="bold" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/2ly" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:layout_marginStart="5.0dip" app:aoh="@id/14l" app:ap5="@id/14l" app:ap_="@id/14l" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/3wm" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n0">
+        <ImageView android:id="@id/3wk" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/mnk" android:layout_centerVertical="true" android:importantForAccessibility="no" />
+        <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_allwhite_primary" android:id="@id/3wl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/yup" android:layout_centerVertical="true" android:layout_marginStart="2.0dip" android:layout_toEndOf="@id/3wk" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/3wg" android:background="@drawable/j_g" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/ayp" android:textColor="@color/qui_common_bubble_host_text_primary" android:ellipsize="end" android:id="@id/3wj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:maxLines="2" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_marginBottom="12.0dip" android:layout_below="@id/3wj" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip">
+            <TextView android:textSize="@dimen/ayk" android:textColor="@color/qui_common_bubble_host_text_secondary" android:ellipsize="end" android:id="@id/3wh" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="3" android:layout_weight="1.0" android:lineHeight="@dimen/n0" />
+            <com.tencent.mobileqq.aio.widget.CommonImageView android:layout_gravity="center_vertical" android:id="@id/3wi" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/mni" android:importantForAccessibility="no" android:layout_marginStart="18.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/idg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/2dj" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/2dk" android:background="@drawable/l_e" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.biz.richframework.part.block.base.NestScrollRecyclerView android:id="@id/3vo" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip" android:layout_marginHorizontal="16.0dip">
+            <com.tencent.biz.qqcircle.widgets.QFSPressEffectTextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/14e" android:background="@drawable/l_h" android:layout_width="0.0dip" android:layout_height="40.0dip" android:layout_marginRight="6.0dip" android:text="@string/cancel" android:layout_weight="1.0" />
+            <com.tencent.biz.qqcircle.widgets.QFSPressEffectTextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_button_text_primary" android:gravity="center" android:id="@id/18d" android:background="@drawable/l_g" android:layout_width="0.0dip" android:layout_height="40.0dip" android:text="@string/ctx" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</merge>

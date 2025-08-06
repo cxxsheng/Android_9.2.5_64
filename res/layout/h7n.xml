@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom" android:background="@drawable/k24" android:layout_width="fill_parent" android:layout_height="394.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:id="@id/u31" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="选择座位" android:layout_centerHorizontal="true" />
+        <com.tencent.mobileqq.qqlive.room.multichat.view.entrance.ChooseSeatNoLayout android:id="@id/u32" android:layout_width="fill_parent" android:layout_height="246.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="12.0dip" android:layout_below="@id/u31" />
+        <Button android:textSize="14.0sp" android:textColor="#ff000000" android:id="@id/u2y" android:background="@drawable/k21" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="24.0dip" android:layout_marginRight="24.0dip" android:layout_marginBottom="24.0dip" android:text="确定" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</FrameLayout>

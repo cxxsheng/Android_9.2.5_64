@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <solid android:color="@color/ajr" />
+            <stroke android:width="@dimen/c8b" android:color="@color/qui_common_overlay_standard_primary" />
+            <corners android:radius="26.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <solid android:color="@color/ajr" />
+            <stroke android:width="@dimen/c8b" android:color="@color/qui_common_icon_nav_secondary" />
+            <corners android:radius="26.0dip" />
+        </shape>
+    </item>
+</selector>

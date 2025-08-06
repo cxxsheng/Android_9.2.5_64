@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height" android:layout_alignParentTop="true" layout="@layout/is" />
+    <LinearLayout android:orientation="vertical" android:id="@id/imj" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/jo9">
+        <TextView android:textSize="13.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center|left" android:id="@id/im1" android:background="@drawable/skin_group_list_sub_entry" android:paddingLeft="10.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="40.0dip" android:singleLine="true" android:layout_above="@id/imi" />
+        <com.tencent.mobileqq.selectmember.SelectedAndSearchBar android:id="@id/imi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/ac1" android:layout_below="@id/imj">
+        <LinearLayout android:orientation="vertical" android:id="@id/ebk" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.tencent.common.app.InnerFrameManager android:id="@id/kwa" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <ViewStub android:id="@id/coq" android:layout="@layout/byb" android:inflatedId="@id/cop" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <ViewStub android:id="@id/b8g" android:layout="@layout/by5" android:inflatedId="@id/b8f" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <ViewStub android:id="@id/jzp" android:layout="@layout/byj" android:inflatedId="@id/jzm" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <ViewStub android:id="@id/bm8" android:layout="@layout/byi" android:inflatedId="@id/bm7" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <ViewStub android:id="@id/i17" android:layout="@layout/byf" android:inflatedId="@id/i16" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <ViewStub android:id="@id/cnz" android:layout="@layout/bya" android:inflatedId="@id/cny" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <ViewStub android:id="@id/k07" android:layout="@layout/bym" android:inflatedId="@id/k05" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <ViewStub android:id="@id/bm_" android:layout="@layout/by9" android:inflatedId="@id/bm9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <ViewStub android:id="@id/cno" android:layout="@layout/by_" android:inflatedId="@id/bm9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <ViewStub android:id="@id/jwn" android:layout="@layout/c0y" android:inflatedId="@id/jwm" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            </com.tencent.common.app.InnerFrameManager>
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@id/result_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/ac1" android:layout_below="@id/imj" />
+    <FrameLayout android:id="@id/ac1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <FrameLayout android:id="@id/bbu" android:background="@drawable/qui_common_fill_light_primary_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/bbt" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="10.0dip" android:text="@string/t9f" style="@style/a5z" />
+            <ViewStub android:id="@id/7ky" android:layout="@layout/hnh" android:inflatedId="@id/7kx" android:layout_width="fill_parent" android:layout_height="71.0dip" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/cc8" android:background="@drawable/qui_common_fill_light_primary_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="60.0dip">
+            <com.tencent.biz.qui.quibutton.QUIButton android:layout_gravity="center" android:id="@id/aii" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="8.0dip" style="@style/a6h" />
+        </FrameLayout>
+    </FrameLayout>
+</RelativeLayout>

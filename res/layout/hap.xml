@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/yw_" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_gravity="center" android:id="@id/3z2" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.wink.editor.music.lyric.widget.RoundCorneredFrameLayout android:layout_gravity="center" android:id="@id/3n1" android:layout_width="@dimen/b97" android:layout_height="@dimen/b97" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" app:od="4">
+            <ImageView android:id="@id/ye1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+            <View android:id="@id/ye2" android:background="@drawable/l62" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </com.tencent.mobileqq.wink.editor.music.lyric.widget.RoundCorneredFrameLayout>
+    </RelativeLayout>
+</LinearLayout>

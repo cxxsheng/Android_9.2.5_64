@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="50.0dip" app:fk="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/7d7" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginStart="12.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/7d9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="未来2小时不会下雨" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="48.0dip" />
+    <TextView android:textSize="10.0sp" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/7d4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:text="深圳市" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="48.0dip" />
+    <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:ellipsize="end" android:gravity="right" android:layout_gravity="center|right" android:id="@id/7d_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="26.0dip" android:text="09月15日 11:43发布" android:singleLine="true" android:includeFontPadding="false" />
+    <ImageView android:layout_gravity="center|right" android:id="@id/7d8" android:layout_width="6.0dip" android:layout_height="10.0dip" android:src="@drawable/njg" android:scaleType="centerCrop" android:layout_marginEnd="12.0dip" />
+</FrameLayout>

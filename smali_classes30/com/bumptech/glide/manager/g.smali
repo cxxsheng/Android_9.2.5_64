@@ -1,0 +1,8 @@
+.class interface abstract Lcom/bumptech/glide/manager/g;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# virtual methods
+.method public abstract a(Landroid/app/Activity;)V
+.end method

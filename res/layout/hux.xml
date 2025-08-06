@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/a7w" android:layout_width="wrap_content" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <com.tencent.timi.game.userinfo.impl.view.widget.InnerTagMeasureLinear android:orientation="horizontal" android:id="@id/56v" android:layout_width="wrap_content" android:layout_height="12.0dip">
+        <ImageView android:id="@id/zvq" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="12.0dip" />
+        <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="9.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/zvr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" />
+    </com.tencent.timi.game.userinfo.impl.view.widget.InnerTagMeasureLinear>
+</merge>

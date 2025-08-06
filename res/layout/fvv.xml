@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/lcz" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="42.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="@color/qwallet_black_fit_night_mode_color" android:id="@id/09i" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" />
+        <ImageView android:id="@id/u33" android:background="@drawable/qq_account_select_icon" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="15.0dip" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <View android:background="#ffebedf5" android:layout_width="fill_parent" android:layout_height="1.0px" android:alpha="0.5" />
+</LinearLayout>

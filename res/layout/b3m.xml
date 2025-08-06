@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/jjl" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <EditText android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_secondary" android:gravity="top" android:id="@id/btq" android:background="@null" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textCursorDrawable="@drawable/qui_input_cursor" />
+</RelativeLayout>

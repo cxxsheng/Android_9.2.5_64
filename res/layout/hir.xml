@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/3ie" android:visibility="gone" style="@style/ays"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/3id" android:src="@drawable/qzone_publish_icon_make_long_pic" style="@style/ayv" />
+    <TextView android:id="@id/3ig" android:text="@string/s5h" style="@style/ayt" />
+    <com.tencent.widget.Switch android:id="@id/3if" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ayw" />
+    <View android:layout_gravity="bottom" style="@style/ayu" />
+</FrameLayout>

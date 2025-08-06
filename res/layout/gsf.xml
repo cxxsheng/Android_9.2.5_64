@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/3yf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="29.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/3yq" android:layout_width="110.0dip" android:layout_height="110.0dip" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+        <ImageView android:layout_gravity="center" android:id="@id/3yg" android:layout_width="88.0dip" android:layout_height="88.0dip" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+        <ImageView android:layout_gravity="center" android:id="@id/3yr" android:visibility="invisible" android:layout_width="110.0dip" android:layout_height="110.0dip" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+        <ImageView android:layout_gravity="center" android:id="@id/3yt" android:layout_width="88.0dip" android:layout_height="88.0dip" android:src="@drawable/olr" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/ib_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="14.0dip">
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/3ys" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/g2z" android:layout_centerInParent="true" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/ib9" android:focusable="true" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/g33" />
+        <ImageView android:id="@id/iav" android:visibility="gone" android:duplicateParentState="true" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="4.0dip" android:src="@drawable/qui_chevron_right" android:scaleType="fitXY" android:layout_toRightOf="@id/ib9" android:layout_alignParentTop="true" />
+    </RelativeLayout>
+</merge>

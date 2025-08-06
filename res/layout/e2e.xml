@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/chat_item_content_layout" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.customviews.VideoProgressView android:id="@id/aw5" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:id="@id/aw3" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="70.0dip" />
+    </FrameLayout>
+    <ImageView android:id="@id/u0_" android:layout_width="@dimen/dh4" android:layout_height="@dimen/dh4" android:layout_marginLeft="@dimen/dh3" android:layout_marginTop="@dimen/dh3" android:src="@drawable/ll2" />
+</RelativeLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/cnt" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/52o" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="@dimen/bfo">
+            <LinearLayout android:gravity="center_vertical" android:background="@drawable/lp3" android:paddingLeft="@dimen/bkm" android:paddingRight="@dimen/bkm" android:layout_width="fill_parent" android:layout_height="@dimen/bfo">
+                <TextView android:textSize="@dimen/blc" android:textColor="@color/aiq" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/zfa" android:layout_weight="1.0" android:layout_centerVertical="true" />
+                <include android:id="@id/52j" layout="@layout/fim" />
+            </LinearLayout>
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/bk1" android:textColor="@color/ai7" android:id="@id/52l" android:paddingTop="@dimen/bkp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bkm" android:text="@string/zf_" />
+        <com.tencent.mm.msgsubscription.ui.MaxRecyclerView android:id="@id/52i" android:background="@drawable/lp3" android:paddingTop="1.0px" android:paddingBottom="1.0px" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bpa" android:nestedScrollingEnabled="false" />
+    </LinearLayout>
+</ScrollView>

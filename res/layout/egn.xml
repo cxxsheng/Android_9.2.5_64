@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/0fa" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/0ff" android:background="@drawable/n0a" android:layout_width="256.0dip" android:layout_height="192.0dip" android:layout_centerInParent="true" />
+        <TextView android:textColor="#ff999999" android:id="@id/0fc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="19.0dip" android:text="内容加载中请稍等" android:layout_below="@id/0ff" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <com.tencent.widget.RoundRectImageView android:id="@id/0k3" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+    <androidx.cardview.widget.CardView android:id="@id/kq5" android:background="@color/ajr" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" app:bz="8.0dip" app:c0="0.0dip">
+        <RelativeLayout android:layout_gravity="center" android:id="@id/0kh" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:layout_gravity="center" android:id="@id/0fm" android:visibility="invisible" android:layout_width="60.0dip" android:layout_height="60.0dip" android:src="@drawable/dfh" />
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView android:id="@id/uiu" android:background="@color/ajr" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" app:bz="8.0dip" app:c0="0.0dip" />
+</RelativeLayout>

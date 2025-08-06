@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/csn" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="性别" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/z2i" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="29.0dip" android:layout_marginTop="6.0dip" android:layout_below="@id/csn" android:layout_alignLeft="@id/f5e">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/z2j" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_male" />
+        <TextView android:textSize="14.0dip" android:textColor="#ff0099ff" android:layout_gravity="center_vertical" android:paddingLeft="3.0dip" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="男" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/va1" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="29.0dip" android:layout_marginLeft="8.0dip" android:layout_toRightOf="@id/z2i" android:layout_alignTop="@id/z2i">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/va2" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_female" />
+        <TextView android:textSize="14.0dip" android:textColor="#ffff80bf" android:layout_gravity="center_vertical" android:paddingLeft="3.0dip" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="女" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/6t9" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="29.0dip" android:layout_marginLeft="8.0dip" android:layout_toRightOf="@id/va1" android:layout_alignTop="@id/va1">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/6t_" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_asexuality" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_vertical" android:paddingLeft="3.0dip" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="无性别" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/iet" android:background="@drawable/jpj" android:layout_width="fill_parent" android:layout_height="52.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/ve0" android:clickable="true" android:layout_width="52.0dip" android:layout_height="52.0dip">
+        <com.tencent.gamecenter.wadl.biz.widget.WadlRoundProgressBar android:layout_gravity="center" android:id="@id/g1g" android:layout_width="32.0dip" android:layout_height="32.0dip" app:a1l="#ffe6e6e6" app:a5q="2.0dip" app:a9t="@android:color/holo_blue_dark" />
+        <com.tencent.biz.richframework.widget.RFWRoundImageView android:layout_gravity="center" android:id="@id/d_7" android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/mw0" app:wf="0.0dip" app:a5y="true" />
+        <ImageView android:layout_gravity="center" android:id="@id/ufl" android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/jpm" />
+        <ImageView android:layout_gravity="center" android:id="@id/4wh" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/mw1" />
+        <TextView android:textSize="10.0sp" android:textColor="@android:color/white" android:layout_gravity="center" android:id="@id/4wf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="完成" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ytm" android:layout_width="90.0dip" android:layout_height="52.0dip" android:layout_marginLeft="4.0dip" android:layout_marginRight="5.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/black" android:id="@id/jo5" android:layout_width="90.0dip" android:layout_height="wrap_content" android:maxWidth="90.0dip" android:text="下载完成100%" android:maxLines="1" android:singleLine="true" />
+        <TextView android:textSize="10.0sp" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/51i" android:layout_width="90.0dip" android:layout_height="12.0dip" android:maxWidth="80.0dip" android:text="点此安装" android:maxLines="1" android:singleLine="true" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center" android:id="@id/u5v" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/mvy" />
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.widgets.QFSPressEffectLinearLayout android:orientation="vertical" android:id="@id/yue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ytw" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_hashtag" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="2.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:id="@id/yx7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginStart="18.0dip">
+        <TextView android:textSize="11.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/6oc" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:layout_gravity="center_vertical" android:background="@drawable/qui_common_text_secondary_bg" android:layout_width="1.0dip" android:layout_height="8.0dip" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" />
+        <TextView android:textSize="11.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/6oo" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <TextView android:textSize="11.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/k6s" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxWidth="130.0dip" android:singleLine="true" android:layout_marginStart="18.0dip" />
+</com.tencent.biz.qqcircle.widgets.QFSPressEffectLinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/2gx" android:background="@drawable/qui_common_bg_bottom_light_bg" android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="15.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/2gy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="话题探索" app:ap6="fic" app:ap_="fic" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/2gw" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:nestedScrollingEnabled="false" app:aon="fic" app:ap6="fic" app:ap9="@id/2gy" />
+    <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="0.0dip" android:layout_height="0.5dip" android:layout_marginLeft="2.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="2.0dip" android:layout_marginHorizontal="2.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/2gw" />
+</androidx.constraintlayout.widget.ConstraintLayout>

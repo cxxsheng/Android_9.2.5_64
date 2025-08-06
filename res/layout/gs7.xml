@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/2sb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-8.0dip">
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="22.0dip" android:layout_marginRight="16.0dip" layout="@layout/gsb" />
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="22.0dip" android:layout_marginRight="16.0dip" layout="@layout/h_a" />
+        <ViewStub android:id="@id/2s8" android:layout="@layout/gry" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="22.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+        <ViewStub android:id="@id/0pi" android:layout="@layout/h_d" android:inflatedId="@id/0pi" android:layout_width="fill_parent" android:layout_height="26.0dip" android:layout_marginTop="22.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+        <ViewStub android:id="@id/2s9" android:layout="@layout/gs_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="22.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="22.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" layout="@layout/h_c" />
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="22.0dip" layout="@layout/gs4" />
+        <ViewStub android:id="@id/2rt" android:layout="@layout/grq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="22.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="22.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="11.0dip" layout="@layout/gsd" />
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" layout="@layout/grz" />
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" layout="@layout/grw" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

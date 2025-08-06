@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_gravity="bottom" android:id="@id/b8q" android:layout_width="fill_parent" android:layout_height="628.0dip">
+        <FrameLayout android:id="@id/leb" android:background="@drawable/l5r" android:layout_width="fill_parent" android:layout_height="fill_parent" app:a1i="0.0dip" app:ao_="com.google.android.material.bottomsheet.BottomSheetBehavior">
+            <View android:id="@id/i4q" android:background="@drawable/l7v" android:visibility="invisible" android:layout_width="6.0dip" android:layout_height="6.0dip" />
+            <FrameLayout android:layout_gravity="bottom" android:id="@id/06y" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="60.0dip" />
+            <View android:id="@id/vyu" android:layout_width="fill_parent" android:layout_height="11.0dip" android:layout_marginTop="60.0dip" />
+        </FrameLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</FrameLayout>

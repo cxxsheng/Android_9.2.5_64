@@ -1,0 +1,79 @@
+.class public Lcom/qzone/personalize/flashnickname/protocol/QZoneGetFNNRequest;
+.super Lcom/qzone/common/protocol/request/QZoneRequest;
+.source "P"
+
+
+# static fields
+.field private static final CMD:Ljava/lang/String; = "getNickBlinkFlag"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const-string/jumbo v0, "getNickBlinkFlag"
+
+    .line 1
+    invoke-direct {p0, v0}, Lcom/qzone/common/protocol/request/QZoneRequest;-><init>(Ljava/lang/String;)V
+
+    .line 2
+    new-instance v0, LNS_MOBILE_MAIN_PAGE/mobile_get_uimbitmap_req;
+
+    invoke-direct {v0}, LNS_MOBILE_MAIN_PAGE/mobile_get_uimbitmap_req;-><init>()V
+
+    .line 3
+    iput-object v0, p0, Lcom/qzone/common/protocol/request/QZoneRequest;->req:Lcom/qq/taf/jce/JceStruct;
+
+    return-void
+.end method
+
+.method public constructor <init>(J)V
+    .locals 1
+
+    const-string/jumbo v0, "getNickBlinkFlag"
+
+    .line 4
+    invoke-direct {p0, v0}, Lcom/qzone/common/protocol/request/QZoneRequest;-><init>(Ljava/lang/String;)V
+
+    .line 5
+    new-instance v0, LNS_MOBILE_MAIN_PAGE/mobile_get_uimbitmap_req;
+
+    invoke-direct {v0}, LNS_MOBILE_MAIN_PAGE/mobile_get_uimbitmap_req;-><init>()V
+
+    .line 6
+    iput-wide p1, v0, LNS_MOBILE_MAIN_PAGE/mobile_get_uimbitmap_req;->uin:J
+
+    .line 7
+    iput-object v0, p0, Lcom/qzone/common/protocol/request/QZoneRequest;->req:Lcom/qq/taf/jce/JceStruct;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getReportEventName()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/qzone/common/protocol/request/QZoneRequest;->getRequestCmd()Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method
+
+.method public uniKey()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    const-string/jumbo v0, "getNickBlinkFlag"
+
+    .line 2
+    .line 3
+    .line 4
+    return-object v0
+.end method

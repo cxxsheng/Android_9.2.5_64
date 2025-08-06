@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="fill_parent" app:by="@color/qui_common_overlay_light" app:bz="4.0dip" app:c0="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:layout_gravity="center" android:id="@id/56x" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingStart="11.0dip" android:paddingEnd="11.0dip" />
+</androidx.cardview.widget.CardView>

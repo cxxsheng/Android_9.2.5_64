@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="@dimen/dds"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.image.URLImageView android:id="@id/za_" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="@dimen/ddt" android:src="@drawable/o7z" android:scaleType="centerInside" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="10.0dip" android:textColor="@color/al3" android:id="@id/013" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text="上麦申请" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/t25" android:background="@drawable/luq" android:visibility="invisible" android:layout_width="9.0dip" android:layout_height="9.0dip" app:aon="@id/za_" app:ap_="@id/za_" />
+</androidx.constraintlayout.widget.ConstraintLayout>

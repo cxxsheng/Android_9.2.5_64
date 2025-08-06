@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/g2p" />
+    <com.tencent.biz.qqcircle.immersive.QFSBlockContainer android:id="@id/vn2" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="47.0dip" />
+</FrameLayout>

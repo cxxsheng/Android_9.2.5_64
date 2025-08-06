@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/guild_feed_square_new_feed_nav_bg" android:layout_width="wrap_content" android:layout_height="40.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_brand_standard" android:layout_gravity="center_vertical" android:id="@id/w4u" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:text="有新帖" android:singleLine="true" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/w4s" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="11.0dip" android:src="@drawable/guild_feed_square_nav_arrow_blue" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/utz" android:background="@drawable/ky9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="16.0dip" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/utt" android:focusable="false" android:layout_width="80.0dip" android:layout_height="80.0dip" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+        <include android:layout_width="fill_parent" android:layout_height="78.0dip" android:layout_toRightOf="@id/utt" android:layout_marginStart="12.0dip" layout="@layout/h1n" />
+    </RelativeLayout>
+</FrameLayout>

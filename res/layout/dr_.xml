@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="@dimen/bx0" android:layout_height="@dimen/bwz"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/02r" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+    <ImageView android:id="@id/2u7" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginLeft="24.0dip" android:layout_marginTop="30.0dip" android:src="@drawable/brand_qq_01" app:ap0="fic" app:ap_="fic" />
+    <ImageView android:id="@id/2u8" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/ofp" app:aoh="@id/2u7" app:ap1="@id/2u7" app:ap_="@id/2u7" />
+    <TextView android:textSize="20.0dip" android:textStyle="bold" android:textColor="@android:color/black" android:ellipsize="end" android:gravity="right" android:id="@id/30j" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:layout_marginRight="24.0dip" android:maxLines="1" android:includeFontPadding="false" app:ap1="@id/2u8" app:ap4="fic" app:ap_="fic" />
+    <TextView android:textSize="16.0dip" android:textColor="@android:color/black" android:ellipsize="end" android:gravity="right" android:id="@id/4m2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:maxLines="1" android:includeFontPadding="false" app:ap4="@id/30j" app:ap9="@id/30j" />
+    <ImageView android:id="@id/02s" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="24.0dip" android:layout_marginTop="104.0dip" android:layout_marginRight="24.0dip" android:src="@drawable/mht" android:scaleType="fitXY" app:aom="h,381:403" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <com.tencent.image.URLImageView android:id="@id/02t" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="35.5dip" android:scaleType="fitCenter" app:aoi="@id/twv" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <ImageView android:id="@id/ynb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/mhw" app:aoi="@id/4mj" app:ap0="fic" />
+    <ImageView android:id="@id/twv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@drawable/mhu" android:scaleType="fitXY" android:layout_weight="1.0" app:aoh="@id/ynb" app:ap1="@id/ynb" app:ap3="@id/3xm" app:ap_="@id/ynb" />
+    <ImageView android:id="@id/3xm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/mhx" app:aoh="@id/ynb" app:ap4="fic" app:ap_="@id/ynb" />
+    <Space android:id="@id/4mj" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="11.0dip" app:ap0="fic" app:ap_="@id/4mi" />
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="20.5dip" app:aoh="fic" layout="@layout/dra" />
+</androidx.constraintlayout.widget.ConstraintLayout>

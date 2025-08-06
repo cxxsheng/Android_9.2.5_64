@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.emoticonview.searchemo.SearchEmoHeaderView android:id="@id/v0_" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/iji" android:layout_width="fill_parent" android:layout_height="@dimen/b96">
+        <Button android:textSize="16.0sp" android:textColor="@color/qui_common_text_link_selector" android:gravity="center" android:id="@id/v0a" android:background="@null" android:paddingLeft="@dimen/mv" android:paddingRight="@dimen/c8f" android:layout_width="wrap_content" android:layout_height="fill_parent" android:minWidth="0.0dip" android:text="@string/yrx" android:singleLine="true" android:layout_alignParentRight="true" />
+        <RelativeLayout android:id="@id/v03" android:layout_width="fill_parent" android:layout_height="@dimen/n_" android:layout_marginLeft="@dimen/c8f" android:layout_toLeftOf="@id/v0a" android:layout_centerVertical="true">
+            <ImageView android:id="@id/ydx" android:padding="10.0dip" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@drawable/qui_close_filled_icon_secondary_01_selector" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/yrj" />
+            <EditText android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:textColorHighlight="#ff00cafc" android:textColorHint="@color/qui_common_text_secondary" android:gravity="center|left" android:id="@id/v0b" android:background="@null" android:paddingLeft="@dimen/mp" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="@string/yrw" android:singleLine="true" android:drawablePadding="@dimen/nd" android:layout_toLeftOf="@id/ydx" android:layout_centerVertical="true" android:inputType="text" android:imeOptions="actionSearch" android:contentDescription="@string/kby" android:textCursorDrawable="@drawable/bc" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <com.tencent.biz.qui.quipagetabbar.QUIPageTabBar android:id="@id/v05" android:layout_width="fill_parent" android:layout_height="@dimen/c91" android:layout_below="@id/iji" />
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center_vertical" android:id="@id/v04" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="4.0dip" android:layout_marginRight="@dimen/c8f" android:layout_below="@id/iji" />
+</com.tencent.mobileqq.emoticonview.searchemo.SearchEmoHeaderView>

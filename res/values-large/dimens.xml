@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="buu">440.0dip</dimen>
+    <item type="dimen" name="buz">60.000004%</item>
+    <item type="dimen" name="bv0">90.0%</item>
+    <item type="dimen" name="bv1">60.000004%</item>
+    <item type="dimen" name="bv2">90.0%</item>
+    <item type="dimen" name="bv5">55.000008%</item>
+    <item type="dimen" name="bv6">79.99999%</item>
+    <dimen name="cvz">16.0dip</dimen>
+</resources>

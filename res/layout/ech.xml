@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/vrs" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/vrr" />
+    <RelativeLayout android:id="@id/vrr" android:background="@drawable/jr_" android:layout_width="fill_parent" android:layout_height="510.0dip" android:maxHeight="510.0dip" android:layout_alignParentBottom="true">
+        <ImageView android:background="@drawable/jrm" android:layout_width="32.0dip" android:layout_height="4.0dip" android:layout_marginTop="12.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:id="@id/ypp" android:layout_width="fill_parent" android:layout_height="25.0dip" android:layout_marginTop="44.0dip" android:layout_marginBottom="20.0dip" android:layout_alignParentTop="true">
+            <TextView android:textSize="18.0sp" android:textColor="@color/gamecenter_strategy_expert_text" android:id="@id/6q3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:text="认证大神" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <LinearLayout android:gravity="center_vertical" android:id="@id/uc0" android:visibility="invisible" android:clickable="true" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true">
+                <ImageView android:id="@id/v4r" android:background="@drawable/mx5" android:layout_width="13.0dip" android:layout_height="13.0dip" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/gamecenter_strategy_expert_want_text" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="2.0dip" android:text="我也想当大神" android:includeFontPadding="false" />
+                <ImageView android:background="@drawable/gamecenter_qa_title_head_more_arrow" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginLeft="2.0dip" android:layout_marginRight="15.0dip" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/uch" android:background="@drawable/jrn" android:paddingLeft="18.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/ypp">
+            <TextView android:textSize="15.0sp" android:textColor="@color/gamecenter_strategy_expert_text" android:id="@id/6qn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="我在线上" android:includeFontPadding="false" android:layout_alignParentTop="true" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/guild_guide_dialog_bottom_hint_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_marginBottom="10.0dip" android:text="退出频道5分钟后自动下线" android:includeFontPadding="false" android:layout_below="@id/6qn" android:layout_alignParentLeft="true" />
+            <com.tencent.widget.Switch android:id="@id/54s" android:background="@color/ajr" android:layout_width="47.0dip" android:layout_height="26.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:u5="@drawable/jpx" app:ut="@drawable/jpu" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/kw5" android:layout_width="fill_parent" android:layout_height="21.0dip" android:layout_alignParentBottom="true">
+            <View android:background="@drawable/jr9" android:layout_width="120.0dip" android:layout_height="3.0dip" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <com.tencent.widget.XListView android:id="@id/ype" android:background="@color/ajr" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@color/ajr" android:scrollingCache="false" android:cacheColorHint="@android:color/transparent" android:divider="@null" android:dividerHeight="0.0dip" android:layout_above="@id/kw5" android:layout_below="@id/uch" />
+    </RelativeLayout>
+</RelativeLayout>

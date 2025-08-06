@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/0tw" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/3ot" formItem:qi="true" />
+</FrameLayout>

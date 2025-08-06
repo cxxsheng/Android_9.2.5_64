@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="52.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="小程序身份提示" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <ImageView android:gravity="center" android:id="@id/close" android:background="@drawable/jzg" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginRight="@dimen/mu" android:src="@drawable/qui_close_btn_large" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

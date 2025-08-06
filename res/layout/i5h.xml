@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center|left|top" android:id="@id/7ip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n3" android:layout_marginTop="48.0dip" android:src="@drawable/nte" />
+    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-88.0dip" android:src="@drawable/qvideo_skin_icon_brand_qqworld_color" />
+    <TextView android:textSize="18.0sp" android:textColor="@color/black" android:layout_gravity="center" android:id="@id/7io" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-32.0dip" android:text="@string/619" />
+    <ProgressBar android:layout_gravity="center" android:id="@id/g1o" android:layout_width="120.0dip" android:layout_height="4.0dip" android:layout_marginLeft="34.0dip" android:layout_marginRight="34.0dip" android:max="100" android:progressDrawable="@drawable/m5r" android:layout_marginHorizontal="34.0dip" style="@style/ala" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/guild_request_exception" android:contentDescription="@string/1jd" />
+    <Button android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/x2q" android:background="@drawable/guild_schedule_list_reload_button_background" android:layout_width="88.0dip" android:layout_height="30.0dip" android:layout_marginTop="20.0dip" android:text="@string/1cu" />
+</LinearLayout>

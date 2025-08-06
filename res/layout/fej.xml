@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/textView1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:text="账号" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    <EditText android:id="@id/uvy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="37.0dip" android:ems="10" android:layout_toRightOf="@id/textView1" android:layout_alignBaseline="@id/textView1" android:layout_alignBottom="@id/textView1" android:inputType="number">
+        <requestFocus />
+    </EditText>
+    <EditText android:id="@id/xmd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:hint="请输入QQ号码" android:ems="10" android:layout_alignLeft="@id/uvy" android:inputType="number" />
+    <TextView android:id="@id/jfq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="38.0dip" android:text="密码" android:layout_toLeftOf="@id/uvy" android:layout_below="@id/uvy" />
+    <EditText android:id="@id/xm8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:hint="请输入密码" android:ems="10" android:layout_alignLeft="@id/xmd" android:layout_alignBottom="@id/jfq" android:inputType="textPassword" />
+    <Button android:id="@id/xm7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="50.0dip" android:text="登录" android:layout_below="@id/xm8" android:layout_centerHorizontal="true" />
+</RelativeLayout>

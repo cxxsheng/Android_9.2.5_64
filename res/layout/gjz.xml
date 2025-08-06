@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/gk7" />
+    <include layout="@layout/gk6" />
+    <include android:id="@id/xsf" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/gii" />
+</LinearLayout>

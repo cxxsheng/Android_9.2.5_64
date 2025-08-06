@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/kjk" android:layout_width="72.0dip" android:layout_height="@dimen/cyn"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/2od" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center_horizontal" android:id="@id/1fx" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="10.0dip" app:8v="12.0dip" app:8y="12.0dip" app:9g="@color/cgo" app:9h="1.0dip" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/cj0" android:ellipsize="end" android:gravity="center" android:id="@id/1g3" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:maxLines="1" android:singleLine="true" />
+        <TextView android:textSize="@dimen/mp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/1g4" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="bottom|center" android:orientation="vertical" android:id="@id/1mj" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <com.tencent.biz.qqcircle.widgets.QFSFollowView android:textSize="10.0dip" android:textColor="@color/cj0" android:ellipsize="end" android:gravity="center" android:id="@id/1g1" android:background="@drawable/qcircle_skin_bg_input_radius" android:layout_width="40.0dip" android:layout_height="18.0dip" android:layout_marginBottom="10.0dip" android:maxLines="1" app:b30="@drawable/koe" app:b31="@drawable/qvideo_skin_bg_btn_primary_disable" app:b3e="false" app:b3k="@drawable/qvideo_skin_bg_btn_primary_normal" />
+    </LinearLayout>
+</LinearLayout>

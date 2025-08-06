@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/lxh" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:paddingBottom="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="@dimen/c8f" android:layout_marginRight="@dimen/c8f"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/c91">
+        <TextView android:textSize="@dimen/mz" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/h4o" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/zxj" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_brand_standard" android:id="@id/zxl" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <ImageView android:id="@id/zxk" android:background="@drawable/qui_chevron_right_text_secondary" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:layout_marginLeft="4.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <TextView android:textSize="@dimen/c8f" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/zxm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8f" android:maxLines="3" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/zyb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms" />
+</LinearLayout>

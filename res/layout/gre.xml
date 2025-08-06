@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="340.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/537" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="96.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="18.0dip" android:layout_marginRight="16.0dip" layout="@layout/gqc" />
+    <include android:id="@id/538" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="96.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="18.0dip" android:layout_marginRight="16.0dip" layout="@layout/gqc" />
+    <include android:id="@id/539" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="96.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="18.0dip" android:layout_marginRight="16.0dip" layout="@layout/gqc" />
+</LinearLayout>

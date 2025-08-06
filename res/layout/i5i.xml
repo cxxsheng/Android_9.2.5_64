@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/l5r" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tencent="http://schemas.android.com/apk/res-auto">
+    <androidx.viewpager.widget.ViewPager android:id="@id/7j_" android:layout_width="344.0dip" android:layout_height="226.0dip" android:layout_marginTop="@dimen/mr" android:layout_marginBottom="16.0dip" tencent:aoi="@id/7il" tencent:ap0="fic" tencent:ap4="fic" tencent:ap_="fic" />
+    <com.tencent.mobileqq.wink.view.WinkPageIndicator android:id="@id/7il" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ne" tencent:a5r="8.0dip" tencent:cq="3.0dip" tencent:g0="#ffffffff" tencent:aoh="fic" tencent:ap0="fic" tencent:ap4="fic" tencent:lz="#8cffffff" tencent:r4="true" tencent:ry="0.0dip" />
+</androidx.constraintlayout.widget.ConstraintLayout>

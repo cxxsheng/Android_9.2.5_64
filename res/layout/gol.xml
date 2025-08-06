@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_middle_light_top_r8" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+        <TextView android:textSize="17.0dip" android:textColor="@color/cip" android:layout_gravity="center" android:id="@id/22_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        <ImageView android:layout_gravity="end|center" android:id="@id/1m1" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_close" android:layout_marginEnd="10.0dip" />
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/1rd" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="6.0dip" />
+</LinearLayout>

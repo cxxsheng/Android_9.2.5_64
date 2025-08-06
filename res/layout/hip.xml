@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/hkh" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:focusable="true" android:focusableInTouchMode="true" android:layout_width="0.0dip" android:layout_height="0.0dip">
+        <requestFocus />
+    </LinearLayout>
+    <include android:id="@id/3fs" layout="@layout/hjc" />
+    <com.qzone.widget.ExtendScrollView android:id="@id/3jz" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="54.0dip" android:fillViewport="true" android:layout_below="@id/3fs">
+        <LinearLayout android:orientation="vertical" android:id="@id/3jm" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="100.0dip" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:background="@drawable/lg7" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <include layout="@layout/hih" />
+                <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="2.0dip" layout="@layout/hj7" />
+                <ViewStub android:id="@id/3jn" android:layout="@layout/hiq" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <ViewStub android:id="@id/3la" android:background="@drawable/lg7" android:layout="@layout/hj_" android:layout_marginTop="16.0dip" style="@style/ays" />
+        </LinearLayout>
+    </com.qzone.widget.ExtendScrollView>
+    <include android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/hid" />
+</FrameLayout>

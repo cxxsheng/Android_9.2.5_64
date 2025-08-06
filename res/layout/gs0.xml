@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/uwk" android:layout_width="fill_parent" android:layout_height="126.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/z67" android:layout_width="110.0dip" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_alignParentEnd="true">
+        <com.tencent.mobileqq.wink.view.RoundCornerImageView android:layout_gravity="center_vertical" android:id="@id/0wz" android:visibility="gone" android:layout_width="72.0dip" android:layout_height="97.0dip" android:scaleType="centerCrop" android:layout_marginStart="25.5dip" />
+        <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/0x1" android:layout_width="88.0dip" android:layout_height="120.0dip">
+            <com.tencent.mobileqq.wink.view.RoundCornerImageView android:layout_gravity="center_vertical" android:id="@id/0x0" android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+            <com.tencent.mobileqq.wink.view.RoundCornerImageView android:layout_gravity="center_vertical" android:id="@id/0wy" android:background="@color/cgx" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+            <ImageView android:id="@id/0wq" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@drawable/ndi" android:layout_centerInParent="true" />
+            <ImageView android:id="@id/0x7" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginTop="31.0dip" android:src="@drawable/npr" android:layout_centerHorizontal="true" android:contentDescription="@string/glo" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/0ww" android:background="@drawable/kp1" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginBottom="4.0dip" android:layout_alignParentBottom="true" android:layout_marginEnd="4.0dip" android:layout_alignParentEnd="true" />
+            <View android:id="@id/0x2" android:background="@drawable/m6l" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <FrameLayout android:id="@id/0wt" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/b2l" android:layout_alignParentBottom="true">
+                <ImageView android:background="@drawable/kp0" android:layout_width="fill_parent" android:layout_height="32.0dip" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_allwhite_primary" android:gravity="center" android:layout_width="fill_parent" android:layout_height="28.0dip" android:text="选封面" />
+            </FrameLayout>
+        </RelativeLayout>
+    </FrameLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="98.0dip" android:layout_toStartOf="@id/z67">
+        <com.tencent.biz.qqcircle.publish.view.edittext.ExtendEditText android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_secondary" android:gravity="top" android:id="@id/bys" android:background="@color/ajr" android:paddingTop="6.0dip" android:paddingBottom="6.0dip" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="145.0dip" android:hint="写下想法让更多人看见你~" android:maxLines="8" android:minLines="1" android:inputType="textMultiLine" android:imeOptions="actionDone" android:textCursorDrawable="@drawable/qvideo_skin_publish_mood_new_style_edittext_cursor_drawable" android:paddingStart="16.0dip" android:paddingEnd="10.0dip" />
+    </RelativeLayout>
+</RelativeLayout>

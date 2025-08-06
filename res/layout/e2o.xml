@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_standard_bg" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.widget.listitem.QUISettingsRecyclerView android:id="@id/4kp" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:id="@id/iem" android:background="@drawable/qui_common_bg_bottom_light_bg" android:paddingTop="12.0dip" android:paddingBottom="12.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip">
+        <RelativeLayout android:id="@id/iei" android:layout_width="49.0dip" android:layout_height="fill_parent" android:layout_alignTop="@id/ien" android:layout_alignBottom="@id/ien" android:layout_alignParentLeft="true">
+            <ImageView android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/common_black_tips_icon_info" android:scaleType="fitXY" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/ieg" android:layout_width="42.0dip" android:layout_height="fill_parent" android:layout_alignTop="@id/ien" android:layout_alignBottom="@id/ien" android:layout_alignParentRight="true">
+            <ImageView android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/qui_close" android:scaleType="fitXY" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/ien" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/ieg" android:layout_toRightOf="@id/iei" />
+    </RelativeLayout>
+</FrameLayout>

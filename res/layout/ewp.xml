@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.InputMethodLinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.inputview.QUIMultiLineInputView android:id="@id/wqu" android:layout_width="fill_parent" android:layout_height="197.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip" app:b41="true" app:b42="@string/1lq" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:layout_gravity="center" android:id="@id/vcl" android:layout_width="200.0dip" android:layout_height="48.0dip" android:layout_marginTop="32.0dip" android:text="@string/0mp" />
+</com.tencent.mobileqq.widget.InputMethodLinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="60.0dip" android:layout_height="98.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.widget.RoundRectUrlImageView android:id="@id/xkk" android:layout_width="fill_parent" android:layout_height="60.0dip" android:scaleType="fitXY" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/gamecenter_qa_game_name" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/6q9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="王者荣耀" android:maxLines="2" />
+</LinearLayout>

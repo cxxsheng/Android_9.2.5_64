@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffe6e6e6" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="#ffbbbbbb" android:gravity="center" android:id="@id/title" android:background="#ffffffff" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginBottom="0.5dip" />
+    <ListView android:id="@id/unx" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:listSelector="@drawable/lo4" android:cacheColorHint="@android:color/transparent" android:divider="#ffe6e6e6" android:dividerHeight="0.5dip" />
+    <View android:background="#fff2f2f2" android:layout_width="fill_parent" android:layout_height="5.0dip" />
+    <TextView android:textSize="16.0sp" android:textColor="#ff000000" android:gravity="center" android:id="@id/cancel" android:background="@drawable/lo4" android:layout_width="fill_parent" android:layout_height="50.0dip" android:text="取消" />
+</LinearLayout>

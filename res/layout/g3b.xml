@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/2ia" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_16" android:paddingLeft="12.0dip" android:paddingRight="16.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="32.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/0tn" android:layout_width="fill_parent" android:layout_height="54.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="倍速" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/0we" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" />
+    </LinearLayout>
+    <View android:id="@id/bmt" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <RelativeLayout android:id="@id/3zi" android:layout_width="fill_parent" android:layout_height="53.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="弹幕显示" />
+        <com.tencent.widget.Switch android:gravity="center_vertical" android:id="@id/12r" android:layout_width="47.0dip" android:layout_height="26.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</LinearLayout>

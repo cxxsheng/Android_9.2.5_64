@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.widget.RoundRectImageView android:id="@id/02c" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/n5j" android:scaleType="centerCrop" />
+    <View android:id="@id/02d" android:background="@drawable/k6d" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/02b" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginEnd="4.0dip" />
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/02e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/yl1" android:shadowColor="#40000000" android:shadowDx="0.0" android:shadowDy="0.0" android:shadowRadius="10.0" />
+            <View android:layout_gravity="center_vertical" android:id="@id/02h" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" />
+        </LinearLayout>
+        <com.tencent.mobileqq.onlinestatus.music.OnlineStatusLyricView android:textSize="14.0sp" android:textColor="#ff878b99" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/02k" android:visibility="gone" android:scrollbars="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@null" android:singleLine="true" android:includeFontPadding="false" android:shadowColor="#40000000" android:shadowDx="0.0" android:shadowDy="0.0" android:shadowRadius="10.0" android:alpha="0.8" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff878b99" android:id="@id/02j" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="状态副标题" android:shadowColor="#40000000" android:shadowDx="0.0" android:shadowDy="0.0" android:shadowRadius="10.0" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,46 @@
+.class public final synthetic Lcom/tencent/qqnt/aio/helper/eo;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Laq2/fi;
+
+
+# instance fields
+.field public final synthetic a:Lcom/tencent/qqnt/aio/helper/em$b;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/tencent/qqnt/aio/helper/em$b;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/tencent/qqnt/aio/helper/eo;->a:Lcom/tencent/qqnt/aio/helper/em$b;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onUpgradeGroupCallback(ILjava/lang/String;Ljava/util/ArrayList;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/qqnt/aio/helper/eo;->a:Lcom/tencent/qqnt/aio/helper/em$b;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p1, p2, p3}, Lcom/tencent/qqnt/aio/helper/em$b;->b(Lcom/tencent/qqnt/aio/helper/em$b;ILjava/lang/String;Ljava/util/ArrayList;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

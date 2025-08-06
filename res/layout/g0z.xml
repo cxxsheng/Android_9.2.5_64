@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="78.0dip" android:layout_height="102.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:background="@drawable/nak" android:layout_width="44.0dip" android:layout_height="44.0dip" android:layout_marginTop="17.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:layout_gravity="center_horizontal" android:id="@id/yql" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="查看更多" />
+</LinearLayout>

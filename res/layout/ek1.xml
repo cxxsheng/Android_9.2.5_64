@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/guild_me_check_avatar_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/wra" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/com" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+    <Button android:textSize="@dimen/mz" android:textColor="#ffffffff" android:id="@id/w86" android:background="@drawable/guild_background_radius_4dp_blue_button" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="@dimen/n0" android:layout_marginRight="@dimen/n0" android:layout_marginBottom="@dimen/nc" android:text="@string/1m0" android:layout_alignParentBottom="true" />
+</RelativeLayout>

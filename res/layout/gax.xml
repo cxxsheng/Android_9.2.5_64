@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/yua" android:background="@drawable/qvideo_skin_shape_default_bg_top_r8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/d2x" android:paddingEnd="@dimen/d2x"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="15.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:id="@id/6a3" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="19.0dip" android:textStyle="bold" android:textColor="@color/qvideo_skin_color_text_primary" android:id="@id/6a2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:includeFontPadding="false" />
+            <ImageView android:id="@id/ydt" android:layout_width="15.0dip" android:layout_height="15.0dip" android:layout_marginLeft="4.0dip" android:src="@drawable/qvideo_skin_icon_general_question_secondary" />
+        </LinearLayout>
+        <TextView android:textSize="12.0dip" android:textColor="@color/qvideo_skin_color_text_secondary" android:id="@id/6nn" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <FrameLayout android:layout_gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="7.0dip">
+            <View android:layout_gravity="center_vertical" android:background="@drawable/l_2" android:layout_width="fill_parent" android:layout_height="8.0dip" android:layout_marginRight="7.0dip" />
+            <View android:layout_gravity="center_vertical" android:id="@id/2_b" android:background="@drawable/l_3" android:layout_width="94.0dip" android:layout_height="8.0dip" android:layout_marginRight="7.0dip" />
+            <ImageView android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/ybl" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_marginLeft="99.0dip" />
+            <ImageView android:layout_gravity="end|center" android:id="@id/yev" android:layout_width="34.0dip" android:layout_height="34.0dip" />
+        </FrameLayout>
+        <TextView android:textSize="12.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:gravity="center" android:id="@id/6gl" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_marginLeft="92.0dip" android:layout_marginTop="48.0dip" android:text="普通宝箱" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:gravity="center" android:layout_gravity="end" android:id="@id/6mb" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_marginTop="48.0dip" android:text="超级宝箱" />
+    </FrameLayout>
+    <View android:background="@color/qvideo_skin_color_text_secondary" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="16.0dip" />
+</LinearLayout>

@@ -1,0 +1,63 @@
+.class public Lh80/d;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# instance fields
+.field private a:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const-string/jumbo v0, ""
+
+    .line 5
+    .line 6
+    .line 7
+    iput-object v0, p0, Lh80/d;->a:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public static b(Ljava/lang/String;)Lh80/d;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lh80/d;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lh80/d;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    iput-object p0, v0, Lh80/d;->a:Ljava/lang/String;
+
+    .line 7
+    .line 8
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public a()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lh80/d;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method

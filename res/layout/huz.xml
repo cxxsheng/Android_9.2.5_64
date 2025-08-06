@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/k8" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/dcy" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <FrameLayout android:id="@id/vdm" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/button_back" android:background="@drawable/qui_filled_allblack_weak_oval" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="10.0dip">
+            <ImageView android:layout_gravity="center" android:background="@drawable/qui_close_icon_white" android:layout_width="20.0dip" android:layout_height="20.0dip" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="right" android:id="@id/ves" android:background="@drawable/qui_filled_allblack_weak_oval" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="16.0dip">
+            <ImageView android:layout_gravity="center" android:id="@id/xpm" android:background="@drawable/qui_voice_high_icon_white" android:layout_width="20.0dip" android:layout_height="20.0dip" />
+        </FrameLayout>
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="78.0dip">
+            <ImageView android:id="@id/e7j" android:layout_width="37.0dip" android:layout_height="45.0dip" android:layout_marginRight="5.0dip" android:scaleType="centerCrop" />
+            <TextView android:textSize="30.0dip" android:textColor="@color/qui_common_text_allwhite_primary" android:id="@id/tcj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="QQ全城助力" android:fontFamily="PingFangSC" android:textAlignment="center" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="24.0dip" android:textColor="@color/qui_common_text_allwhite_primary" android:id="@id/6ai" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="24.0dip" android:textAlignment="center" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="center" />
+        </LinearLayout>
+        <com.tencent.biz.qui.quibutton.QUIButton android:layout_gravity="bottom|center" android:id="@id/tpg" android:layout_width="168.0dip" android:layout_height="45.0dip" android:layout_marginBottom="78.0dip" android:text="" style="@style/a5z" />
+    </FrameLayout>
+</FrameLayout>

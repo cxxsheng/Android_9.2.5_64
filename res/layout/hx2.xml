@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/5xw" android:paddingLeft="@dimen/ng" android:paddingRight="@dimen/ng" android:layout_width="wrap_content" android:layout_height="24.0dip" android:paddingHorizontal="@dimen/ng"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.troop.widget.troopmemberlevel.TroopMemberNewLevelView android:id="@id/5xv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

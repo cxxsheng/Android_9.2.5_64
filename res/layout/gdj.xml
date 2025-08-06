@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.tencent.biz.qqcircle.widgets.QCirclePanelLoadingView android:layout_gravity="center" android:id="@id/vn9" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.tencent.biz.qqcircle.immersive.views.QFSPageTurnContainer android:id="@id/vn_" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/1tg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_alignParentBottom="true" />
+        <FrameLayout android:id="@id/vom" android:background="@color/black" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/d1l" android:layout_alignParentBottom="true">
+            <ViewStub android:id="@id/1th" android:layout="@layout/gdc" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <FrameLayout android:id="@id/1uv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <ViewStub android:id="@id/1v1" android:layout="@layout/gde" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <ViewStub android:id="@id/1v3" android:layout="@layout/gdh" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <ViewStub android:id="@id/1tj" android:layout="@layout/gba" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            </FrameLayout>
+            <ViewStub android:id="@id/1uz" android:layout="@layout/gdk" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ViewStub android:id="@id/20k" android:layout="@layout/g9y" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ViewStub android:id="@id/10r" android:layout="@layout/g8y" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ViewStub android:id="@id/1pz" android:layout="@layout/gd5" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ViewStub android:id="@id/1v0" android:layout="@layout/gdg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ViewStub android:id="@id/1uy" android:layout="@layout/gdf" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ViewStub android:id="@id/1uw" android:visibility="gone" android:layout="@layout/gdd" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ViewStub android:id="@id/1qs" android:layout="@layout/gd6" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/1um" android:layout="@layout/gd8" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/14g" android:layout="@layout/gb9" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </FrameLayout>
+        <com.tencent.biz.qqcircle.immersive.views.QFSFullScreenHintView android:id="@id/vn4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ViewStub android:gravity="center" android:id="@id/1tp" android:background="@color/ch4" android:visibility="gone" android:layout="@layout/g9z" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <include layout="@layout/gdo" />
+        <ViewStub android:layout_gravity="bottom|center" android:id="@id/1uo" android:layout="@layout/gd_" android:layout_width="fill_parent" android:layout_height="200.0dip" android:layout_marginBottom="1.0dip" android:layout_alignParentBottom="true" />
+        <ViewStub android:id="@id/115" android:visibility="gone" android:layout="@layout/fzv" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="12.0dip" android:layout_alignParentBottom="true" />
+        <ViewStub android:id="@id/2iz" android:visibility="gone" android:layout="@layout/g3l" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="12.0dip" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <ViewStub android:id="@id/2j9" android:visibility="gone" android:layout="@layout/gqf" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="56.0dip" android:layout_marginRight="16.0dip" />
+    <ViewStub android:id="@id/u8p" android:visibility="gone" android:layout="@layout/g7j" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/u8q" android:visibility="gone" android:layout="@layout/g7k" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/2bn" android:visibility="gone" android:layout="@layout/gnt" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/23k" android:visibility="gone" android:layout="@layout/gk9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/25i" android:visibility="gone" android:layout="@layout/gl9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/11x" android:visibility="gone" android:layout="@layout/gb8" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/2ib" android:visibility="gone" android:layout="@layout/g3c" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/28l" android:visibility="gone" android:layout="@layout/gmp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="44.0dip" />
+    <ViewStub android:id="@id/sss" android:visibility="gone" android:layout="@layout/fzx" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/sst" android:visibility="gone" android:layout="@layout/fzy" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/0va" android:visibility="gone" android:layout="@layout/g1h" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/1ul" android:visibility="gone" android:layout="@layout/gd7" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/1us" android:visibility="gone" android:layout="@layout/gdb" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/5s7" android:visibility="gone" android:layout="@layout/g3y" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/2l8" android:visibility="gone" android:layout="@layout/gqm" android:layout_width="fill_parent" android:layout_height="128.0dip" android:layout_marginTop="56.0dip" />
+    <ViewStub android:id="@id/2_d" android:layout="@layout/gn1" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/2_a" android:layout="@layout/gn0" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:layout_gravity="bottom" android:id="@id/2cg" android:background="@color/ch4" android:layout="@layout/gnz" android:layout_width="fill_parent" android:layout_height="@dimen/d1l" android:layout_alignParentBottom="true" />
+    <ViewStub android:layout_gravity="bottom" android:id="@id/2cd" android:background="@color/ch4" android:layout="@layout/gny" android:layout_width="fill_parent" android:layout_height="@dimen/d1l" android:layout_alignParentBottom="true" />
+    <ViewStub android:id="@id/2i9" android:layout="@layout/gq4" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/194" android:layout="@layout/g0l" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:layout_gravity="bottom" android:id="@id/1ti" android:background="@color/ch4" android:paddingBottom="22.0dip" android:layout="@layout/gb_" android:layout_width="fill_parent" android:layout_height="90.0dip" android:paddingStart="12.0dip" android:paddingEnd="16.0dip" />
+    <ViewStub android:layout_gravity="bottom" android:id="@id/24z" android:background="@color/ch4" android:layout="@layout/gkv" android:layout_width="fill_parent" android:layout_height="56.0dip" />
+    <ViewStub android:layout_gravity="bottom" android:id="@id/24i" android:background="@color/ch4" android:layout="@layout/gku" android:layout_width="fill_parent" android:layout_height="@dimen/cyr" />
+    <ViewStub android:id="@id/2a_" android:visibility="gone" android:layout="@layout/gr5" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/13w" android:layout="@layout/g68" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/1_a" android:layout="@layout/g8i" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/1y7" android:layout="@layout/gf7" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

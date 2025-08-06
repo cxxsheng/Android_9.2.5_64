@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="270.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/1la" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/1l9" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/cja" android:ellipsize="end" android:id="@id/1l_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        </LinearLayout>
+        <com.tencent.biz.qqcircle.widgets.QCircleAsyncTextView android:textSize="14.0dip" android:textColor="@color/ciw" android:ellipsize="end" android:gravity="left" android:layout_gravity="left" android:id="@id/1lb" android:scrollbars="none" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:maxWidth="270.0dip" android:maxLines="2" android:includeFontPadding="false" android:layout_below="@id/1l9" android:lineSpacingExtra="2.0dip" android:fadeScrollbars="false" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/1ld" android:background="@drawable/l_k" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_below="@id/1la">
+        <ImageView android:id="@id/1lc" android:layout_width="40.0dip" android:layout_height="32.0dip" />
+        <ImageView android:id="@id/1lg" android:background="@drawable/mi5" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="40.0dip" />
+        <RelativeLayout android:id="@id/1lm" android:background="@drawable/ken" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="fill_parent" android:layout_alignParentStart="true" />
+        <RelativeLayout android:id="@id/1lf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:alpha="0.0">
+            <ImageView android:id="@id/1le" android:background="@drawable/mi5" android:layout_width="32.0dip" android:layout_height="40.0dip" android:layout_centerInParent="true" android:layout_alignParentStart="true" />
+            <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/al3" android:id="@id/1lh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="王者荣耀" android:maxEms="10" android:singleLine="true" android:layout_toEndOf="@id/1le" />
+        </RelativeLayout>
+        <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/1li" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="王者荣耀" android:singleLine="true" android:layout_alignParentTop="true" android:layout_alignParentBottom="true" android:textAlignment="center" android:layout_marginStart="1.5dip" android:layout_toEndOf="@id/1lc" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/1ll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="王者荣耀" android:layout_alignParentTop="true" android:layout_alignParentBottom="true" android:textAlignment="center" android:layout_marginEnd="4.0dip" android:layout_toStartOf="@id/1lk" />
+        <ImageView android:id="@id/1lk" android:background="@drawable/mi6" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="7.0999756dip" android:scaleType="center" android:layout_marginEnd="4.0dip" android:layout_alignParentEnd="true" />
+        <ImageView android:id="@id/1lj" android:visibility="gone" android:layout_width="62.0dip" android:layout_height="32.0dip" android:src="@drawable/nck" android:scaleType="fitXY" android:layout_alignParentStart="true" />
+    </RelativeLayout>
+</RelativeLayout>

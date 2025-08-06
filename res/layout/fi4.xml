@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/lky" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/c4c">
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:layout_gravity="center_vertical" android:id="@id/icon" android:layout_width="@dimen/c4e" android:layout_height="@dimen/c4e" android:layout_marginLeft="@dimen/c4d" android:scaleType="fitCenter" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bhv" android:layout_marginBottom="@dimen/bhv" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/c4h" android:textColor="@color/c5n" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c4d" />
+            <TextView android:textSize="@dimen/c4g" android:textColor="@color/b7w" android:id="@id/bg6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c4d" android:layout_marginTop="2.0dip" android:maxLines="2" />
+        </LinearLayout>
+        <LinearLayout android:gravity="right" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:textSize="0.0dip" android:id="@id/3ls" android:background="@drawable/lk1" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bj_" android:layout_marginRight="@dimen/c4d" android:button="@null" android:text="" android:drawablePadding="0.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:layout_gravity="bottom" android:id="@id/bmt" android:layout_marginLeft="@dimen/c4d" style="@style/a0e" />
+</LinearLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/23t" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.utils.QFSSlidBottomView android:id="@id/23u" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/23q" android:background="@drawable/qui_common_bg_middle_light_top_r8" android:paddingBottom="52.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="right" android:id="@id/23p" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/qui_close_icon_secondary" />
+            <ImageView android:layout_width="70.0dip" android:layout_height="70.0dip" android:src="@drawable/nru" />
+            <TextView android:textSize="22.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/4bx" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:text="@string/4bw" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_brand_standard" android:id="@id/23r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" />
+            <LinearLayout android:orientation="horizontal" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="37.0dip">
+                <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/23o" android:focusable="true" android:layout_width="fill_parent" android:layout_marginRight="10.0dip" android:text="@string/3he" android:layout_weight="1.0" style="@style/a61" />
+                <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/23s" android:focusable="true" android:layout_width="fill_parent" android:text="@string/4by" android:layout_weight="1.0" style="@style/a5z" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.tencent.biz.qqcircle.utils.QFSSlidBottomView>
+</FrameLayout>

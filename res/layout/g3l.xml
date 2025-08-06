@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/2j0" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="12.0dip" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:background="@drawable/kgb" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <ImageView android:id="@id/2jb" android:paddingLeft="4.0dip" android:paddingTop="5.0dip" android:paddingRight="4.0dip" android:paddingBottom="10.0dip" android:layout_width="28.0dip" android:layout_height="fill_parent" android:src="@drawable/nsc" />
+        <TextView android:textSize="13.0dip" android:textColor="#ffffffff" android:gravity="center_vertical" android:id="@id/2jc" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/3rb" />
+        <TextSwitcher android:textSize="13.0dip" android:textColor="#ffffffff" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/2j_" android:layout_width="0.0dip" android:layout_height="fill_parent" android:maxLines="1" android:maxEms="20" android:layout_weight="1.0" />
+        <View android:background="#66ffffff" android:layout_width="1.0dip" android:layout_height="8.0dip" android:layout_marginLeft="8.0dip" />
+        <TextView android:textSize="13.0dip" android:textColor="#8cffffff" android:gravity="center_vertical" android:id="@id/2ja" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:layout_marginRight="11.0dip" android:text="@string/3r_" />
+    </LinearLayout>
+    <Button android:textSize="13.0dip" android:textStyle="bold" android:textColor="@color/cj0" android:gravity="center" android:id="@id/2j1" android:background="@drawable/kgc" android:layout_width="72.0dip" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:text="@string/3r9" />
+</LinearLayout>

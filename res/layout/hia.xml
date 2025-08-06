@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/3k4" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/3k_" android:background="@color/cw3" android:paddingTop="8.0dip" android:paddingBottom="9.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+        <RelativeLayout android:layout_gravity="center" android:id="@id/3k9" android:background="@drawable/lgw" android:layout_width="226.0dip" android:layout_height="40.0dip">
+            <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_centerVertical="true">
+                <com.qzone.widget.AvatarImageView android:id="@id/3k6" android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/bvj" android:layout_centerVertical="true" />
+                <com.qzone.widget.AvatarImageView android:id="@id/3k7" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="16.0dip" android:src="@drawable/bvj" android:layout_centerVertical="true" />
+                <com.qzone.widget.AvatarImageView android:id="@id/3k8" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="32.0dip" android:src="@drawable/bvj" android:layout_centerVertical="true" />
+            </FrameLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                <TextView android:textSize="14.0dip" android:textColor="@color/black" android:id="@id/3ka" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:text="跳到还没看的位置" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/3k5" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/nvt" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

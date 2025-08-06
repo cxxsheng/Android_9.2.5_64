@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true" android:drawable="@drawable/guild_ad_voice_mute_icon" />
+    <item android:drawable="@drawable/guild_ad_voice_low_icon" />
+</selector>

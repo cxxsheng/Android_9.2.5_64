@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/vx4" android:background="#ffd8d8d8" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <include android:id="@id/vx8" layout="@layout/hdl" />
+    <RelativeLayout android:id="@id/vx5" android:layout_width="fill_parent" android:layout_height="260.0dip" android:layout_marginTop="4.0dip" android:layout_above="@id/d_j" android:layout_below="@id/vx8" android:layout_centerHorizontal="true">
+        <ImageView android:id="@id/vx6" android:layout_width="75.0dip" android:layout_height="75.0dip" android:src="@drawable/o1p" android:layout_centerInParent="true" />
+        <TextView android:textSize="26.0px" android:textColor="#ff878b99" android:gravity="center" android:id="@id/vx7" android:layout_width="fill_parent" android:layout_height="15.0dip" android:layout_marginTop="6.0dip" android:text="列表拉取失败，请稍后尝试" android:layout_below="@id/vx6" />
+    </RelativeLayout>
+    <com.tencent.mobileqq.widget.QQViewPager android:id="@id/vxb" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="260.0dip" android:layout_marginLeft="13.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="13.0dip" android:layout_above="@id/d_j" android:layout_below="@id/vx8" android:layout_centerHorizontal="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/yuf" android:background="#fff1f1f1" android:layout_width="wrap_content" android:layout_height="4.0dip" android:layout_marginTop="29.0dip" android:layout_below="@id/vxb" android:layout_centerHorizontal="true" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/vxa" android:background="@drawable/guild_gift_recharge_shape" android:layout_width="wrap_content" android:layout_height="36.329987dip" android:layout_below="@id/yuf" android:layout_alignParentRight="true">
+        <ImageView android:background="@drawable/o1r" android:layout_width="14.329987dip" android:layout_height="14.329987dip" android:layout_marginLeft="20.0dip" />
+        <TextView android:textSize="12.669983sp" android:textColor="@color/black" android:id="@id/vx2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="2.0dip" android:text="@string/g4j" android:singleLine="true" />
+        <ImageView android:background="@drawable/o1q" android:layout_width="11.0dip" android:layout_height="11.0dip" android:layout_marginRight="10.0dip" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.RoundFrameLayout android:layout_gravity="center" android:id="@id/ibc" android:layout_width="270.0dip" android:layout_height="168.0dip">
+        <RelativeLayout android:layout_gravity="center" android:id="@id/tez" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/a82" android:layout_width="270.0dip" android:layout_height="168.0dip" android:scaleType="fitXY" />
+            <com.tencent.mobileqq.vas.ui.VasPagView android:id="@id/sx5" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="166.0dip" android:layout_centerInParent="true" />
+            <com.tencent.mobileqq.vas.ui.VasPagView android:id="@id/sx6" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="166.0dip" android:layout_centerInParent="true" />
+            <ImageView android:id="@id/xl4" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+            <RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentBottom="true">
+                <ImageView android:id="@id/icon" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="2.0dip" android:layout_centerVertical="true" />
+                <TextView android:textSize="12.0sp" android:textColor="#ff8c8c8c" android:id="@id/jfb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="换SVIP专属聊天气泡" android:layout_toRightOf="@id/icon" android:layout_centerVertical="true" />
+                <Button android:textSize="10.0sp" android:textColor="#ff9a5810" android:gravity="center" android:id="@id/ama" android:background="@drawable/k5t" android:layout_width="52.0dip" android:layout_height="20.0dip" android:text="就这个" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </com.tencent.mobileqq.widget.RoundFrameLayout>
+</FrameLayout>

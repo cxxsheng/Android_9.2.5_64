@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root" android:background="@drawable/qui_common_bg_bottom_standard" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/jtx" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/but" android:background="#fff8f8f8" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_alignParentTop="true" android:paddingStart="15.0dip" android:paddingEnd="15.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="#ff8f5600" android:id="@id/ah1" android:background="#00000000" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="@string/m7p" android:includeFontPadding="false" android:drawableRight="@drawable/o2y" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+            <TextView android:textSize="@dimen/b3x" android:textColor="#8e000000" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tkx" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="开通SVIP，收藏表情数提升至1000" android:singleLine="true" android:drawableLeft="@drawable/n97" android:drawablePadding="10.0dip" android:layout_toLeftOf="@id/ah1" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/btd" android:background="#fff8f8f8" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_alignParentTop="true">
+            <TextView android:textSize="14.0sp" android:textColor="#ff878b99" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="17.0dip" android:text="第一个表情将自动设为分组图标" android:layout_alignParentLeft="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/bum" android:background="#ffffffff" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_alignParentBottom="true" android:alpha="0.8">
+        <Button android:textSize="15.0sp" android:textColor="#ff00a5e0" android:id="@id/buo" android:background="@drawable/m7" android:paddingLeft="14.0dip" android:paddingRight="14.0dip" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:text="@string/awp" android:layout_weight="1.0" />
+        <ImageView android:id="@id/uys" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/skin_qqemoticonpanel_fav_icon_move" android:layout_weight="1.0" />
+        <ImageView android:id="@id/lg4" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/skin_qqemoticonpanel_fav_icon_download" android:layout_weight="1.0" />
+        <ImageView android:id="@id/uyt" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/skin_qqemoticonpanel_fav_icon_send" android:layout_weight="1.0" />
+        <ImageView android:textSize="17.0sp" android:id="@id/bun" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/skin_qqemoticonpanel_fav_icon_delete" android:layout_weight="1.0" />
+    </LinearLayout>
+    <com.tencent.widget.GestureSelectGridView android:id="@id/bus" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@color/ajr" android:numColumns="4" android:layout_above="@id/bum" android:layout_below="@id/jtx" />
+</RelativeLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_fill_light_secondary_bg_corner_8" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/3a0" android:layout_width="70.0dip" android:layout_height="wrap_content" />
+        <com.tencent.mobileqq.widget.inputview.QUISingleLineInputView android:textSize="17.0sp" android:id="@id/h29" android:layout_width="0.0dip" android:layout_height="56.0dip" android:maxLines="1" android:singleLine="true" android:layout_weight="1.0" android:textAlignment="center" app:b42="输入问题" app:b45="10" app:b47="false" app:b49="3az" />
+        <ImageView android:id="@id/bfl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:src="@drawable/guild_delete_light_selector" app:aon="fic" />
+    </LinearLayout>
+    <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:layout_width="70.0dip" android:layout_height="wrap_content" android:text="@string/0xi" />
+        <com.tencent.mobileqq.widget.inputview.QUISingleLineInputView android:textSize="17.0sp" android:id="@id/sxh" android:layout_width="0.0dip" android:layout_height="56.0dip" android:maxLines="1" android:singleLine="true" android:layout_weight="1.0" android:textAlignment="center" app:b42="输入答案" app:b45="10" app:b47="false" app:b49="3az" />
+    </LinearLayout>
+</LinearLayout>

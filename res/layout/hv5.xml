@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/iet" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/4lg" android:background="@color/bx" android:layout_width="fill_parent" android:layout_height="fill_parent" android:alpha="0.0" />
+    <LinearLayout android:orientation="vertical" android:id="@id/b9r" android:background="@drawable/luz" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="275.0dip" android:layout_alignParentBottom="true">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="12.0dip">
+            <ImageView android:layout_width="23.0dip" android:layout_height="23.0dip" android:src="@drawable/icon" />
+            <TextView android:textSize="12.5dip" android:textColor="#ff878b99" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.5dip" android:text="QQ丨申请" />
+        </LinearLayout>
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/black" android:id="@id/umc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_marginRight="14.0dip" />
+        <TextView android:textSize="12.5dip" android:textStyle="bold" android:textColor="#ff878b99" android:id="@id/umd" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_marginTop="20.5dip" android:layout_marginRight="14.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="14.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="14.0dip" android:layout_marginBottom="40.0dip">
+            <TextView android:textSize="15.0dip" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/vxq" android:background="@drawable/lui" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="暂不" android:layout_weight="1.0" />
+            <TextView android:textSize="15.0dip" android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:id="@id/t4n" android:background="@drawable/lug" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="6.0dip" android:text="授权" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.tencent.timi.game.base.ui.TimiGamePageLoadingView android:id="@id/ef6" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

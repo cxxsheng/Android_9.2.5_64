@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/zrw" android:background="@drawable/guild_navigation_item_vas_bg_selector" android:layout_width="@dimen/cgh" android:layout_height="@dimen/cgh"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/zrv" android:layout_width="@dimen/cgg" android:layout_height="@dimen/cgg" />
+    <com.tencent.mobileqq.guild.widget.ExcludeFontPaddingTextView android:textSize="@dimen/cgi" android:textColor="@color/qui_common_text_secondary_light" android:layout_gravity="center_horizontal" android:id="@id/zrx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6.0dip" android:lines="1" android:includeFontPadding="false" />
+</LinearLayout>

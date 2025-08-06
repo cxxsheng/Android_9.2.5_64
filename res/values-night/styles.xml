@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="acm" parent="@style/ack" />
+    <style name="acn" parent="@style/ack" />
+    <style name="aco" parent="@style/act" />
+    <style name="acp" parent="@style/acu" />
+    <style name="acq" parent="@style/acv" />
+    <style name="acr" parent="@style/acw" />
+    <style name="acs" parent="@style/ad5" />
+    <style name="adq" parent="@style/adj" />
+    <style name="adr" parent="@style/adk" />
+    <style name="ads" parent="@style/adl" />
+    <style name="adt" parent="@style/adm" />
+    <style name="adu" parent="@style/adn" />
+    <style name="adv" parent="@style/ado" />
+    <style name="adw" parent="@style/adp" />
+    <style name="ady" parent="@style/adx" />
+    <style name="aea" parent="@style/ae7" />
+    <style name="aeb" parent="@style/ae8" />
+    <style name="aec" parent="@style/ae9" />
+    <style name="aed" parent="@style/ae7" />
+    <style name="aee" parent="@style/ae9" />
+    <style name="aef" parent="@style/aeq" />
+    <style name="aeg" parent="@style/aer" />
+    <style name="aeh" parent="@style/aes" />
+    <style name="aei" parent="@style/aet" />
+    <style name="aej" parent="@style/aeu" />
+    <style name="aek" parent="@style/aev" />
+    <style name="ael" parent="@style/aew" />
+    <style name="aem" parent="@style/aex" />
+    <style name="aen" parent="@style/aey" />
+    <style name="aeo" parent="@style/afg" />
+    <style name="aep" parent="@style/afh" />
+    <style name="aft" parent="@style/afr" />
+    <style name="agl" parent="@style/agk" />
+    <style name="aps" parent="@style/apu" />
+    <style name="apx" parent="@style/apy" />
+    <style name="aq6" parent="@style/aq4" />
+    <style name="aq9" parent="@style/aq7" />
+    <style name="arz" parent="@style/arv" />
+    <style name="asc" parent="@style/asa" />
+    <style name="at2" parent="@style/at3" />
+</resources>

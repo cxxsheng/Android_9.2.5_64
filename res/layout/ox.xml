@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/qui_common_bg_bottom_brand_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qui.quipolarlight.QUIPolarLightView android:id="@id/0h7" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="320.0dip" android:scaleType="fitXY" />
+    <LinearLayout android:orientation="vertical" android:id="@id/cth" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:id="@id/ct7" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_weight="1.5" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/uts" android:background="@drawable/nfe" android:layout_width="144.0dip" android:layout_height="144.0dip" android:layout_marginTop="-27.0dip" android:layout_marginBottom="-27.0dip">
+            <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/cu1" android:layout_width="87.0dip" android:layout_height="87.0dip" android:src="@drawable/csy" android:scaleType="fitXY" />
+        </LinearLayout>
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center_horizontal" android:id="@id/vv5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="@string/bif" android:shadowColor="#b3ffffff" android:shadowRadius="1.0" />
+        <View android:id="@id/ct8" android:layout_width="fill_parent" android:layout_height="4.0dip" android:layout_weight="1.0" />
+        <com.tencent.mobileqq.gesturelock.LockPatternView android:layout_gravity="center_horizontal" android:id="@id/vv4" android:layout_width="296.0dip" android:layout_height="296.0dip" android:contentDescription="手势密码区" />
+        <View android:id="@id/ct9" android:layout_width="fill_parent" android:layout_height="10.0dip" android:layout_weight="1.5" />
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/cu3" android:layout_width="78.0dip" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/vv2" android:background="@drawable/jt2" android:padding="15.0dip" android:layout_width="54.0dip" android:layout_height="54.0dip" android:src="@drawable/qui_question_mark_circle" android:scaleType="fitXY" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:layout_gravity="center_horizontal" android:id="@id/vv3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/bii" android:singleLine="true" />
+        </LinearLayout>
+        <View android:id="@id/cta" android:layout_width="fill_parent" android:layout_height="10.0dip" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

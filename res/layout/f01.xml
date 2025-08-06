@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_horizontal" android:id="@id/vr_" android:layout_width="fill_parent" android:layout_height="177.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginHorizontal="10.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.widget.RoundRectImageView android:id="@id/vpm" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+    <ImageView android:id="@id/vpn" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+    <ImageView android:id="@id/u62" android:visibility="gone" android:layout_width="27.0dip" android:layout_height="27.0dip" android:layout_marginRight="@dimen/ms" android:src="@drawable/guild_media_game_close" app:aon="fic" app:ap_="@id/vqr" />
+    <com.tencent.widget.RoundRectImageView android:id="@id/vqr" android:layout_width="54.0dip" android:layout_height="54.0dip" android:layout_marginTop="22.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayp" android:textColor="@color/al3" android:id="@id/x91" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="王者荣耀" android:includeFontPadding="false" android:layout_below="@id/vqr" app:aon="@id/vqr" app:ap6="@id/vqr" app:ap9="@id/vqr" />
+    <Button android:textSize="@dimen/aym" android:textColor="@color/al3" android:id="@id/z63" android:background="@drawable/guild_blue_button_bg" android:layout_width="95.0dip" android:layout_height="34.0dip" android:layout_marginBottom="22.0dip" android:text="发起车队" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

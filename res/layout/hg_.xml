@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center" android:id="@id/y3p" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.qwallet.hb.panel.RecommendSkinView android:id="@id/3p_" android:layout_width="0.0dip" android:layout_height="fill_parent" app:ans="5.0dip" app:anu="9.0sp" app:anv="2.0dip" app:aom="168:250" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

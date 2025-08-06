@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="57.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@id/zvf" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/c8f" app:bz="4.0dip" app:c0="0.0dip">
+        <ImageView android:id="@id/zve" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ujb" android:background="@drawable/koz" android:layout_width="0.0dip" android:layout_height="fill_parent" app:aoh="fic" app:ap0="fic" app:ap3="@id/zvc" app:ap_="fic">
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/uje" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" app:aoi="@id/ujc" app:ap0="fic" app:ap4="fic" app:ap_="fic">
+                    <ImageView android:id="@id/ujd" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/l9u" />
+                    <TextView android:textSize="14.0dip" android:textColor="#ff000000" android:gravity="center_horizontal" android:id="@id/ujf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="发日常" />
+                </LinearLayout>
+                <TextView android:textSize="10.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center_horizontal" android:id="@id/ujc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="24小时可见" app:ap9="@id/uje" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/zvc" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:text="@string/fzq" app:aoh="fic" app:ap1="@id/ujb" app:ap4="fic" app:ap_="fic" style="@style/a5z" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="35" parent="@android:style/TextAppearance.Material.Widget.Button.Borderless.Colored" />
+    <style name="36" parent="@android:style/TextAppearance.Material.Widget.Button.Colored" />
+    <style name="3y" parent="@style/b0_" />
+    <style name="40" parent="@style/b0a" />
+    <style name="41" parent="@style/b0b" />
+    <style name="43" parent="@style/b0c" />
+    <style name="58" parent="@style/59">
+        <item name="android:colorBackground">@color/beq</item>
+        <item name="android:buttonBarButtonStyle">?a3c</item>
+        <item name="android:timePickerDialogTheme">@style/ahp</item>
+        <item name="android:datePickerDialogTheme">@style/ahp</item>
+        <item name="android:contextPopupMenuStyle">@style/as2</item>
+        <item name="62">@style/ahm</item>
+        <item name="63">@dimen/cuo</item>
+        <item name="65">@style/apu</item>
+        <item name="69">@style/ahd</item>
+        <item name="6q">@style/apv</item>
+        <item name="6t">@style/as4</item>
+        <item name="7t">@style/ahq</item>
+        <item name="8_">@style/apy</item>
+        <item name="a1z">@style/aqf</item>
+        <item name="a24">@style/aq7</item>
+        <item name="a27">@style/ahl</item>
+        <item name="a3c">@style/aqf</item>
+        <item name="a4n">@style/aqz</item>
+        <item name="a6v">?a7o</item>
+        <item name="a72">@color/ber</item>
+        <item name="a7i">@color/bex</item>
+        <item name="a7k">@color/bey</item>
+        <item name="afh">@style/ar4</item>
+        <item name="ar0">@style/as3</item>
+        <item name="ats">@style/ahu</item>
+        <item name="au1">@style/ai2</item>
+        <item name="aua">@style/ar8</item>
+        <item name="aub">@style/ai1</item>
+        <item name="auo">@style/ai8</item>
+        <item name="axp">@style/as0</item>
+        <item name="b18">@style/as1</item>
+        <item name="b4e">@style/ar0</item>
+        <item name="b_0">@style/aqk</item>
+        <item name="b_1">@style/as8</item>
+        <item name="b_2">@style/as_</item>
+        <item name="s_">@style/ar1</item>
+        <item name="bd7">@style/asa</item>
+        <item name="be7">?beg</item>
+        <item name="bef">?beg</item>
+        <item name="bet">@style/asi</item>
+        <item name="beu">@style/ask</item>
+        <item name="bev">@style/ash</item>
+        <item name="bex">@style/asm</item>
+        <item name="bey">@style/aso</item>
+        <item name="bez">@style/asl</item>
+        <item name="bf0">@style/ash</item>
+        <item name="bhx">@style/at0</item>
+        <item name="bma">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+    </style>
+    <style name="5_" parent="@style/5a">
+        <item name="android:colorBackground">@color/beq</item>
+        <item name="android:contextPopupMenuStyle">@style/as2</item>
+        <item name="62">@style/ahm</item>
+        <item name="63">@dimen/cuo</item>
+        <item name="65">@style/apu</item>
+        <item name="69">@style/ahd</item>
+        <item name="6q">@style/apv</item>
+        <item name="6t">@style/as4</item>
+        <item name="7t">@style/ahq</item>
+        <item name="8_">@style/apy</item>
+        <item name="a1z">@style/aqf</item>
+        <item name="a24">@style/aq7</item>
+        <item name="a3c">@style/aqh</item>
+        <item name="a4n">@style/aqz</item>
+        <item name="a6v">?a7o</item>
+        <item name="a72">@color/ber</item>
+        <item name="a7i">@color/bex</item>
+        <item name="a7k">@color/bey</item>
+        <item name="a7o">@color/bf0</item>
+        <item name="afh">@style/ar4</item>
+        <item name="ar0">@style/as3</item>
+        <item name="ats">@style/ahu</item>
+        <item name="axp">@style/as0</item>
+        <item name="b18">@style/as1</item>
+        <item name="b4e">@style/ar0</item>
+        <item name="b_0">@style/aqk</item>
+        <item name="b_1">@style/as8</item>
+        <item name="b_2">@style/as_</item>
+        <item name="s_">@style/ar1</item>
+        <item name="bd7">@style/asa</item>
+        <item name="be7">?beg</item>
+        <item name="bef">?beg</item>
+        <item name="bet">@style/asi</item>
+        <item name="beu">@style/ask</item>
+        <item name="bev">@style/ash</item>
+        <item name="bex">@style/asm</item>
+        <item name="bey">@style/aso</item>
+        <item name="bez">@style/asl</item>
+        <item name="bf0">@style/ash</item>
+        <item name="bhx">@style/at0</item>
+        <item name="bma">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+    </style>
+    <style name="5b" parent="@style/5c">
+        <item name="android:colorBackground">@color/bf3</item>
+        <item name="android:buttonBarButtonStyle">?a3c</item>
+        <item name="android:timePickerDialogTheme">@style/ahp</item>
+        <item name="android:datePickerDialogTheme">@style/ahp</item>
+        <item name="android:contextPopupMenuStyle">@style/as2</item>
+        <item name="62">@style/ahs</item>
+        <item name="63">@dimen/cuo</item>
+        <item name="65">@style/ar5</item>
+        <item name="6q">@style/apv</item>
+        <item name="6t">@style/as4</item>
+        <item name="7t">@style/ahq</item>
+        <item name="8_">@style/apw</item>
+        <item name="a1z">@style/aqf</item>
+        <item name="a24">@style/aq7</item>
+        <item name="a27">@style/ahl</item>
+        <item name="a3c">@style/aqf</item>
+        <item name="a4n">@style/aqz</item>
+        <item name="a6v">?a7o</item>
+        <item name="a72">@color/bf4</item>
+        <item name="a7i">@color/bf_</item>
+        <item name="a7k">@color/bfa</item>
+        <item name="afh">@style/ar4</item>
+        <item name="ar0">@style/as3</item>
+        <item name="ats">@style/ahu</item>
+        <item name="au1">@style/ai2</item>
+        <item name="aua">@style/ar8</item>
+        <item name="aub">@style/ai1</item>
+        <item name="auo">@style/ai8</item>
+        <item name="axp">@style/as0</item>
+        <item name="b18">@style/as1</item>
+        <item name="b4e">@style/ar0</item>
+        <item name="b_0">@style/aqk</item>
+        <item name="b_1">@style/as8</item>
+        <item name="b_2">@style/as_</item>
+        <item name="s_">@style/ar1</item>
+        <item name="bd7">@style/asa</item>
+        <item name="be7">?beg</item>
+        <item name="bef">?beg</item>
+        <item name="bet">@style/asi</item>
+        <item name="beu">@style/ask</item>
+        <item name="bev">@style/ash</item>
+        <item name="bex">@style/asm</item>
+        <item name="bey">@style/aso</item>
+        <item name="bez">@style/asl</item>
+        <item name="bf0">@style/ash</item>
+        <item name="bhx">@style/at0</item>
+        <item name="bma">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+    </style>
+    <style name="5e" parent="@style/5f">
+        <item name="android:colorBackground">@color/bf3</item>
+        <item name="android:contextPopupMenuStyle">@style/as2</item>
+        <item name="62">@style/ahs</item>
+        <item name="63">@dimen/cuo</item>
+        <item name="65">@style/ar5</item>
+        <item name="6q">@style/apv</item>
+        <item name="6t">@style/as4</item>
+        <item name="7t">@style/ahq</item>
+        <item name="8_">@style/apw</item>
+        <item name="a1z">@style/aqf</item>
+        <item name="a24">@style/aq7</item>
+        <item name="a3c">@style/aqh</item>
+        <item name="a4n">@style/aqz</item>
+        <item name="a6v">?a7o</item>
+        <item name="a72">@color/bf4</item>
+        <item name="a7i">@color/bf_</item>
+        <item name="a7k">@color/bfa</item>
+        <item name="a7o">@color/bfc</item>
+        <item name="afh">@style/ar4</item>
+        <item name="ar0">@style/as3</item>
+        <item name="ats">@style/ahu</item>
+        <item name="axp">@style/as0</item>
+        <item name="b18">@style/as1</item>
+        <item name="b4e">@style/ar0</item>
+        <item name="b_0">@style/aqk</item>
+        <item name="b_1">@style/as8</item>
+        <item name="b_2">@style/as_</item>
+        <item name="s_">@style/ar1</item>
+        <item name="bd7">@style/asa</item>
+        <item name="be7">?beg</item>
+        <item name="bef">?beg</item>
+        <item name="bet">@style/asi</item>
+        <item name="beu">@style/ask</item>
+        <item name="bev">@style/ash</item>
+        <item name="bex">@style/asm</item>
+        <item name="bey">@style/aso</item>
+        <item name="bez">@style/asl</item>
+        <item name="bf0">@style/ash</item>
+        <item name="bhx">@style/at0</item>
+        <item name="bma">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+    </style>
+    <style name="aaf" parent="@style/aae" />
+    <style name="aai" parent="@style/aad" />
+    <style name="aak" parent="@style/aaj" />
+    <style name="aam" parent="@style/aal" />
+    <style name="b0_" parent="@style/52">
+        <item name="android:contextPopupMenuStyle">@style/ap2</item>
+    </style>
+    <style name="b0a" parent="@style/54">
+        <item name="android:contextPopupMenuStyle">@style/ap2</item>
+    </style>
+    <style name="b0b" parent="@style/55">
+        <item name="android:contextPopupMenuStyle">@style/ap2</item>
+    </style>
+    <style name="b0c" parent="@style/57">
+        <item name="android:contextPopupMenuStyle">@style/ap2</item>
+    </style>
+</resources>

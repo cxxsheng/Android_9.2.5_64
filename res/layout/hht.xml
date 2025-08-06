@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:focusable="true" android:clickable="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qzone.reborn.feedx.widget.QZMBubbleView android:id="@id/3g5" android:layout_width="wrap_content" android:layout_height="wrap_content" app:a2z="@color/qui_common_bg_top_light" app:a30="6.0dip" app:a31="true" app:a32="i_b" app:a33="6.0dip" app:a34="0.4" app:a35="12.0dip" app:a3_="4.0dip" app:a3a="#1a000000">
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:paddingTop="7.0dip" android:paddingBottom="7.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="10.0dip" android:paddingEnd="15.0dip">
+            <FrameLayout android:layout_gravity="center_vertical" android:id="@id/3fx" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.qzone.reborn.feedx.widget.QZoneUserAvatarView android:layout_gravity="center_vertical" android:id="@id/3g7" android:layout_width="20.0dip" android:layout_height="20.0dip" app:wd="@color/al3" app:wf="1.0dip" />
+                <com.qzone.reborn.feedx.widget.QZoneUserAvatarView android:layout_gravity="center_vertical" android:id="@id/3g8" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginStart="19.0dip" app:wd="@color/al3" app:wf="1.0dip" />
+            </FrameLayout>
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/3g6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="记录此刻，分享快乐" android:maxEms="9" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="5.0dip" />
+        </LinearLayout>
+    </com.qzone.reborn.feedx.widget.QZMBubbleView>
+</FrameLayout>

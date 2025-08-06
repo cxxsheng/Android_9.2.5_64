@@ -1,0 +1,82 @@
+.class Lcom/tencent/mobileqq/qqguildsdk/engine/GProSdkGenWrapperImpl$183;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/qqnt/kernelgpro/nativeinterface/IGProFetchGuildInfoAndMemberListCallback;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/mobileqq/qqguildsdk/engine/GProSdkGenWrapperImpl;->a2(Lcom/tencent/mobileqq/qqguildsdk/data/genc/df;Laq2/aq;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:I
+
+.field final synthetic b:Laq2/aq;
+
+.field final synthetic c:Lcom/tencent/mobileqq/qqguildsdk/engine/GProSdkGenWrapperImpl;
+
+
+# direct methods
+.method constructor <init>(Lcom/tencent/mobileqq/qqguildsdk/engine/GProSdkGenWrapperImpl;ILaq2/aq;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/mobileqq/qqguildsdk/engine/GProSdkGenWrapperImpl$183;->c:Lcom/tencent/mobileqq/qqguildsdk/engine/GProSdkGenWrapperImpl;
+
+    .line 2
+    .line 3
+    iput p2, p0, Lcom/tencent/mobileqq/qqguildsdk/engine/GProSdkGenWrapperImpl$183;->a:I
+
+    .line 4
+    .line 5
+    iput-object p3, p0, Lcom/tencent/mobileqq/qqguildsdk/engine/GProSdkGenWrapperImpl$183;->b:Laq2/aq;
+
+    .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public onFetchGuildInfoAndMemberList(ILjava/lang/String;Lcom/tencent/qqnt/kernelgpro/nativeinterface/GProGuildInfoAndMemberListRsp;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mobileqq/qqguildsdk/engine/GProSdkGenWrapperImpl$183;->c:Lcom/tencent/mobileqq/qqguildsdk/engine/GProSdkGenWrapperImpl;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lcom/tencent/mobileqq/qqguildsdk/engine/GProSdkGenWrapperImpl;->b:Landroid/os/Handler;
+
+    .line 4
+    .line 5
+    new-instance v1, Lcom/tencent/mobileqq/qqguildsdk/engine/GProSdkGenWrapperImpl$183$1;
+
+    .line 6
+    .line 7
+    invoke-direct {v1, p0, p1, p2, p3}, Lcom/tencent/mobileqq/qqguildsdk/engine/GProSdkGenWrapperImpl$183$1;-><init>(Lcom/tencent/mobileqq/qqguildsdk/engine/GProSdkGenWrapperImpl$183;ILjava/lang/String;Lcom/tencent/qqnt/kernelgpro/nativeinterface/GProGuildInfoAndMemberListRsp;)V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method

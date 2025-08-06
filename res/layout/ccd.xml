@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/3cr" android:paddingLeft="@dimen/b7r" android:paddingTop="12.0dip" android:paddingRight="@dimen/b7r" android:scrollbars="none" android:fadingEdge="none" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true" android:layout_above="@id/4j4" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/kcg" android:paddingLeft="@dimen/b7q" android:layout_width="fill_parent" android:layout_height="@dimen/cxp">
+                <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/mc2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:text="@string/645" />
+                <LinearLayout android:gravity="center|right" android:orientation="horizontal" android:id="@id/lq_" android:paddingRight="10.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+                <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/lc4" android:layout_marginEnd="14.0dip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/yks" android:background="@drawable/kcg" android:paddingLeft="@dimen/b7q" android:paddingRight="@dimen/b7q" android:layout_width="fill_parent" android:layout_height="@dimen/cxp" android:layout_marginTop="@dimen/cxq">
+                <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/mcz" android:paddingRight="20.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/rfu" android:drawablePadding="5.0dip" />
+                <EditText android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_tertiary" android:gravity="center|right" android:id="@id/ro" android:background="@null" android:layout_width="0.0dip" android:layout_height="fill_parent" android:hint="@string/3av" android:singleLine="true" android:maxLength="7" android:layout_weight="1.0" android:inputType="numberDecimal" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/md3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:text="@string/ehr" />
+            </LinearLayout>
+            <RelativeLayout android:gravity="center_vertical" android:background="@drawable/kcg" android:layout_width="fill_parent" android:layout_height="@dimen/cxp" android:layout_marginTop="@dimen/cxq">
+                <EditText android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_tertiary" android:ellipsize="end" android:id="@id/lgj" android:background="@null" android:paddingLeft="@dimen/b7q" android:paddingRight="@dimen/b7q" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="@string/rfv" android:maxLines="2" android:maxLength="16" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/z7v" android:padding="3.0dip" android:visibility="gone" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/n9e" android:layout_centerVertical="true" android:contentDescription="@string/iwp" android:layout_marginEnd="17.0dip" android:layout_alignParentEnd="true" />
+                <ImageView android:id="@id/z7w" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/n9g" android:layout_centerVertical="true" android:layout_marginEnd="17.0dip" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="64.0dip" android:layout_marginBottom="121.0dip" android:layout_weight="1.0" layout="@layout/fw1" />
+        </LinearLayout>
+    </ScrollView>
+    <TextView android:textSize="13.0sp" android:textColor="@color/qui_common_text_secondary_light" android:id="@id/4j4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:text="未领取的红包，将于24小时后发起退款" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

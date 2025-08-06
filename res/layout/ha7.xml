@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ytc" android:background="#ff1a1a1a" android:layout_width="fill_parent" android:layout_height="@dimen/dh9" android:layout_alignParentBottom="true">
+        <com.tencent.mobileqq.wink.editor.music.lyric.WinkMusicWaveView android:layout_gravity="center_vertical" android:id="@id/sm_" android:layout_width="fill_parent" android:layout_height="@dimen/dhj" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="20.0dip">
+            <TextView android:textSize="10.0dip" android:textColor="@color/cs8" android:id="@id/6lq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/6jr" android:background="@drawable/m3t" android:padding="6.0dip" android:visibility="gone" android:layout_width="100.0dip" android:layout_height="36.0dip" android:text="@string/ynm" android:layout_centerInParent="true" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/cxn" android:gravity="center" android:id="@id/kbq" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="22.0dip" android:text="@string/ynn" android:layout_centerInParent="true" />
+            <TextView android:textSize="10.0dip" android:textColor="@color/cs8" android:id="@id/6bn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/vek" android:background="@drawable/l5r" android:layout_width="fill_parent" android:layout_height="@dimen/dhg" android:layout_above="@id/ytc" />
+    <com.tencent.mobileqq.wink.editor.music.lyric.interaction.MoreLyricLayout android:orientation="vertical" android:id="@id/zhc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/ytc" android:layout_alignParentTop="true" />
+    <RelativeLayout android:id="@id/z1u" android:layout_width="fill_parent" android:layout_height="68.0dip" android:layout_above="@id/ytc">
+        <ImageView android:id="@id/y7h" android:padding="8.0dip" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="8.0dip" android:layout_marginTop="15.0dip" android:src="@drawable/oku" android:contentDescription="@string/ynk" />
+        <ImageView android:id="@id/y84" android:padding="8.0dip" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/l9j" android:layout_alignParentRight="true" android:contentDescription="@string/ynl" />
+    </RelativeLayout>
+</RelativeLayout>

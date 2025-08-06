@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.poke.NTPokeAndEmoPanel android:id="@id/emoview" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ja2" android:background="@drawable/qui_common_bg_nav_bottom_aio_bg" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_alignParentBottom="true" />
+    <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_alignTop="@id/ja2" />
+    <com.tencent.mobileqq.widget.QQViewPager android:id="@id/fkf" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/ja2" />
+</com.tencent.mobileqq.poke.NTPokeAndEmoPanel>

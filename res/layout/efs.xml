@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/qui_common_bg_nav_bottom_aio_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.viewpager.widget.ViewPager android:id="@id/0go" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="196.0dip" android:layout_centerVertical="true" />
+    <com.tencent.guild.aio.panel.plus.subitem.GuildPagerRadioGroup android:orientation="horizontal" android:id="@id/0gm" android:layout_width="wrap_content" android:layout_height="10.0dip" android:layout_marginBottom="28.0dip" android:layout_alignParentBottom="true" android:layout_centerInParent="true" />
+</RelativeLayout>

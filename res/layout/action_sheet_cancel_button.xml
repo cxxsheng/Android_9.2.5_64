@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/sgh" android:background="@drawable/j3h" android:layout_width="fill_parent" android:layout_height="12.0dip" />
+    <Button android:textColor="@color/action_sheet_button_black" android:id="@id/sge" android:background="@drawable/p" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/hz" style="@style/action_sheet_btn_style" />
+    <Button android:textStyle="bold" android:id="@id/action_sheet_btnCancel" android:background="@drawable/p" android:paddingLeft="@dimen/c5s" android:paddingRight="@dimen/c5s" android:layout_width="fill_parent" android:layout_height="@dimen/hz" android:text="取消" style="@style/action_sheet_btn_style" />
+</LinearLayout>

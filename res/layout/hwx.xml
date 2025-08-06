@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/5v_" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginTop="6.0dip">
+        <View android:layout_gravity="center" android:id="@id/5v9" android:background="@drawable/lw7" android:layout_width="34.0dip" android:layout_height="34.0dip" />
+        <com.tencent.gdtad.views.video.circle.DonutProgress android:layout_gravity="center" android:id="@id/5vb" android:background="@color/ajr" android:layout_width="36.0dip" android:layout_height="36.0dip" app:aaw="-90" app:aay="#ff0099ff" app:aaz="1.0dip" app:ab7="false" app:abb="@color/al3" app:abc="1.0dip" />
+        <ImageView android:id="@id/5va" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginTop="4.0dip" android:scaleType="centerCrop" android:layout_marginStart="4.0dip" />
+    </FrameLayout>
+</FrameLayout>

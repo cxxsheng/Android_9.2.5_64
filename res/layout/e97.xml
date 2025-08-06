@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="84.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.flock.widget.AvatarView android:id="@id/vil" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginLeft="16.0dip" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_toLeftOf="@id/vik" android:layout_toRightOf="@id/vil" android:layout_centerVertical="true">
+        <LinearLayout android:orientation="horizontal" android:id="@id/vip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="18.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/vio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PekoPekoPekoPekoPeko" android:maxLines="1" android:layout_weight="1.0" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/vim" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="48.0dip" android:layout_height="18.0dip" android:layout_marginLeft="4.0dip" android:layout_marginRight="10.0dip" android:text="发起人" android:layout_toRightOf="@id/vio" />
+        </LinearLayout>
+        <com.tencent.mobileqq.flock.widget.UserLabelView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/vin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="男" android:maxLines="1" />
+    </LinearLayout>
+    <Button android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/vik" android:background="@drawable/jnh" android:layout_width="64.0dip" android:layout_height="29.0dip" android:layout_marginRight="10.0dip" android:text="加好友" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

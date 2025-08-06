@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_width="194.0dip" android:layout_height="146.0dip" app:fk="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/guild_home_active_channel_audio_normal_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/tv_" android:layout_width="0.0dip" android:layout_height="0.0dip" android:src="@drawable/guild_audio_room_bg_icon" android:alpha="0.08" app:aoh="fic" app:aom="1:1" app:ap4="fic" app:apg="0.55" />
+        <LinearLayout android:gravity="center_vertical" android:id="@id/tyo" android:background="@drawable/guild_home_active_channel_status_icon_bg" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginStart="12.0dip" app:ap0="fic" app:ap_="fic">
+            <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center_vertical" android:id="@id/tz4" android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_marginStart="4.0dip" app:ei="true" app:ash="-1" />
+            <TextView android:textSize="10.0dip" android:textColor="#ff31ff83" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tz5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="3.0dip" android:layout_marginEnd="4.0dip" />
+        </LinearLayout>
+        <FrameLayout android:background="@drawable/guild_background_radius_4dp_white" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="11.5dip" android:layout_marginEnd="11.5dip" app:ap4="fic" app:ap_="fic">
+            <com.tencent.mobileqq.guild.component.RoundImageView android:layout_gravity="center" android:id="@id/wpj" android:layout_width="23.0dip" android:layout_height="23.0dip" app:om="4.0dip" />
+        </FrameLayout>
+        <com.tencent.mobileqq.guild.discoveryv2.hotlive.view.VoicingLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/t8o" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="11.0dip" android:layout_marginRight="11.0dip" android:layout_marginBottom="15.0dip" android:layout_marginHorizontal="11.0dip" app:aoh="fic" app:ap_="fic" />
+        <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/al3" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/ato" android:layout_width="fill_parent" android:layout_height="25.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="27.0dip" android:maxLines="1" android:includeFontPadding="false" android:layout_marginHorizontal="12.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/tgh" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginBottom="11.0dip" android:layout_marginStart="12.0dip" app:aoh="fic" app:ap0="fic">
+            <ImageView android:id="@id/z74" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_guild_active_perple_icon" android:contentDescription="@null" android:layout_marginEnd="2.0dip" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_allwhite_secondary" android:id="@id/adg" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.tencent.mobileqq.guild.widget.RadiusFrameLayout>

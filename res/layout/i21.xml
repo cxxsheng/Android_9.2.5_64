@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/7eg" android:layout_width="wrap_content" android:layout_height="22.0dip" android:layout_marginTop="15.0dip" app:ap6="fic" app:ap_="fic">
+        <TextView android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="start|center" android:id="@id/7ee" android:paddingTop="1.0dip" android:paddingBottom="0.0dip" android:layout_width="wrap_content" android:layout_height="22.0dip" android:maxLines="1" android:lines="1" android:includeFontPadding="false" android:fontFamily="PingFangSC-Regular" android:layout_marginEnd="4.0dip" android:textFontWeight="400" />
+        <RelativeLayout android:id="@id/7ec" android:background="@drawable/m2k" android:paddingRight="5.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="18.0dip" android:minWidth="30.0dip" android:paddingStart="5.0dip">
+            <TextView android:textSize="10.0sp" android:textColor="@color/qui_common_text_white" android:gravity="center" android:id="@id/7ed" android:layout_width="wrap_content" android:layout_height="18.0dip" android:text="限免" android:lines="1" android:layout_centerInParent="true" android:fontFamily="PingFangSC-Medium" android:textFontWeight="500" />
+        </RelativeLayout>
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/7ef" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/7eg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

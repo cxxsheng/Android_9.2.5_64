@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="d1" parent="@android:style/Theme.Black">
+        <item name="android:textAppearance">@style/auf</item>
+        <item name="android:textColorPrimaryInverse">@android:color/black</item>
+        <item name="android:buttonStyle">@style/94</item>
+        <item name="android:windowBackground">@null</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleSize">0.0dip</item>
+        <item name="android:windowTitleBackgroundStyle">@style/ch</item>
+        <item name="android:autoCompleteTextViewStyle">@style/n0</item>
+        <item name="android:checkboxStyle">@style/n1</item>
+        <item name="android:editTextStyle">@style/n4</item>
+        <item name="android:listViewStyle">@style/n6</item>
+        <item name="android:radioButtonStyle">@style/n_</item>
+        <item name="android:textViewStyle">@style/ach</item>
+        <item name="android:typeface">sans</item>
+        <item name="android:windowAnimationStyle">@style/actAnimation</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:datePickerDialogTheme">@style/aua</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

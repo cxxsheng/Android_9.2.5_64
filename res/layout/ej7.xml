@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/wt5" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/w8s" android:visibility="visible" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <ImageView android:id="@id/w8x" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/guild_list_channel_icon" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_alignParentStart="true" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="left" android:id="@id/w93" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="40.0dip" android:singleLine="true" android:layout_toRightOf="@id/w8x" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/w92" android:layout_width="8.0dip" android:layout_height="16.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:scaleType="centerCrop" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/w94" android:background="@drawable/guild_qui_chat_settings_secondary" android:visibility="gone" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/w8u" android:background="@drawable/guild_skin_bg_draw" android:paddingTop="24.0dip" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="left" android:id="@id/w95" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="60.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_alignParentLeft="true" />
+        <ImageView android:id="@id/w8v" android:background="@drawable/guild_dot_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/w8t" android:background="@drawable/guild_drawable_ffffff_1d1d20" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <TextView android:textSize="16.0dip" android:textColor="@color/guild_skin_form_text_gray" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="@string/0ij" android:singleLine="true" android:includeFontPadding="false" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <View android:id="@id/w8w" android:background="@null" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="12.0dip" />
+</RelativeLayout>

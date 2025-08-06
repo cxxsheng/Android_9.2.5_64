@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clipChildren="true" android:layout_width="fill_parent" android:layout_height="44.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="fill_parent" android:layout_height="30.0dip" android:src="@drawable/o6k" android:scaleType="fitXY" android:layout_alignParentBottom="true" />
+    <com.tencent.timi.game.ui.widget.TopCropImageView android:id="@id/vvm" android:layout_width="54.0dip" android:layout_height="54.0dip" android:layout_marginLeft="24.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_marginLeft="4.0dip" android:layout_toRightOf="@id/vvm" android:layout_alignParentBottom="true">
+        <TextView android:textSize="12.0dip" android:textColor="#fffffabb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="本车接待金主，赠送" />
+        <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/al3" android:id="@id/vvx" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="12.0dip" android:textColor="#fffffabb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="可上车" />
+    </LinearLayout>
+</RelativeLayout>

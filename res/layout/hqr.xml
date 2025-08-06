@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ubh" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/bim" android:background="@drawable/lqo" android:paddingBottom="35.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="16.0dip" android:textColor="@color/al3" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:layout_marginBottom="18.0dip" android:text="一起玩条件设置" android:includeFontPadding="false" />
+            <ImageView android:layout_gravity="end|center" android:id="@id/up5" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/o3s" android:scaleType="center" />
+        </FrameLayout>
+        <com.tencent.timi.game.liveroom.impl.room.playtogether.widget.AnchorAccountBindView android:id="@id/suq" android:background="#26ff6767" android:layout_width="fill_parent" android:layout_height="40.0dip" />
+        <TextView android:textSize="12.0dip" android:textColor="#ff878b99" android:paddingLeft="16.0dip" android:paddingTop="24.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="设置观众加入条件" android:includeFontPadding="false" />
+        <FrameLayout android:id="@id/u9s" android:layout_width="fill_parent" android:layout_height="60.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="不限条件可加入" />
+            <ImageView android:layout_gravity="end|center" android:id="@id/u9r" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/otm" />
+        </FrameLayout>
+        <View android:background="#ff252544" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" />
+        <FrameLayout android:id="@id/u9v" android:layout_width="fill_parent" android:layout_height="60.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="评论后可加入" />
+            <ImageView android:layout_gravity="end|center" android:id="@id/u9u" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/otm" />
+        </FrameLayout>
+        <View android:background="#ff252544" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" />
+        <FrameLayout android:id="@id/u9y" android:layout_width="fill_parent" android:layout_height="60.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="关注后可加入" />
+            <ImageView android:layout_gravity="end|center" android:id="@id/u9x" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/otm" />
+        </FrameLayout>
+        <View android:background="#ff252544" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" />
+        <FrameLayout android:id="@id/u_1" android:layout_width="fill_parent" android:layout_height="60.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="不开启一起玩" />
+            <ImageView android:layout_gravity="end|center" android:id="@id/u_0" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/otm" />
+        </FrameLayout>
+        <com.tencent.timi.game.liveroom.impl.room.playtogether.widget.AnchorConditionOperationView android:id="@id/u_3" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginTop="12.0dip" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/root" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="68.0dip" android:layout_height="@dimen/bj2" android:contentDescription="@null" android:importantForAccessibility="no">
+        <ImageView android:id="@id/xk1" android:background="@drawable/lhi" android:layout_width="@dimen/biy" android:layout_height="@dimen/biy" android:layout_marginTop="@dimen/bj_" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:contentDescription="@null" android:importantForAccessibility="no" />
+        <ImageView android:id="@id/xk2" android:background="@drawable/lhk" android:visibility="gone" android:layout_width="@dimen/biy" android:layout_height="@dimen/biy" android:layout_marginTop="@dimen/bj_" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:contentDescription="@null" android:alpha="0.2" android:importantForAccessibility="no" />
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/icon" android:layout_width="@dimen/c49" android:layout_height="@dimen/c49" android:layout_marginTop="@dimen/bhz" android:scaleType="fitCenter" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/xjz" android:visibility="gone" android:layout_width="@dimen/bhv" android:layout_height="@dimen/bhv" android:layout_marginRight="10.0dip" android:layout_marginBottom="10.0dip" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+        <ImageView android:id="@id/i4v" android:visibility="gone" android:layout_width="@dimen/bha" android:layout_height="@dimen/bha" android:layout_alignParentTop="true" android:layout_alignParentRight="true" style="@style/aiz" />
+        <FrameLayout android:layout_width="@dimen/biy" android:layout_height="@dimen/biy" android:layout_marginTop="@dimen/bgg" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+            <com.tencent.mm.ui.widget.button.WeButton android:layout_gravity="center" android:id="@id/4g7" android:visibility="gone" android:text="@string/zgn" style="@style/9k" />
+        </FrameLayout>
+        <ImageView android:id="@id/4h_" android:visibility="gone" android:layout_width="@dimen/bhz" android:layout_height="@dimen/bhz" android:layout_marginTop="-8.0dip" android:src="@raw/ci" android:scaleType="fitXY" android:layout_alignTop="@id/xk1" android:layout_marginEnd="-8.0dip" android:layout_alignEnd="@id/xk1" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/c4a" android:textColor="@color/ai7" android:gravity="center|top" android:id="@id/title" android:layout_width="@dimen/biy" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bj_" android:maxLines="2" />
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.component.banner.BannerLayout android:id="@id/t_n" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="118.0dip" android:layout_marginTop="14.0dip" app:fk="4.0dip" />
+</FrameLayout>

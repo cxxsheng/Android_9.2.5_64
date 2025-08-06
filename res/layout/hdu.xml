@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.activity.home.view.TitleVasContentLayout android:id="@id/6z5" android:layout_width="fill_parent" android:layout_height="200.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.image.URLImageView android:layout_gravity="bottom" android:id="@id/di_" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </LinearLayout>
+    <cooperation.vip.qqbanner.widget.NakedEyesView android:id="@id/xp8" android:visibility="gone" android:layout_width="200.0dip" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+    <ImageView android:id="@id/lla" android:visibility="visible" android:layout_width="200.0dip" android:layout_height="fill_parent" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    <com.tencent.biz.qqcircle.widgets.QFSPagAnimView android:id="@id/xp1" android:visibility="visible" android:layout_width="200.0dip" android:layout_height="fill_parent" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    <RelativeLayout android:id="@id/ue6" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include layout="@layout/e4x" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/lpk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_below="@id/ue6">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="27.0dip" android:layout_centerVertical="true">
+            <TextView android:textSize="14.0dip" android:ellipsize="end" android:id="@id/k9g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textSize="14.0dip" android:ellipsize="end" android:id="@id/kai" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textSize="14.0dip" android:ellipsize="end" android:orientation="vertical" android:id="@id/6lc" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="27.0dip" android:singleLine="true" android:layout_centerVertical="true" />
+        </LinearLayout>
+        <ImageView android:id="@id/xrp" android:visibility="gone" android:clickable="false" android:layout_width="36.0dip" android:layout_height="wrap_content" android:src="@drawable/oag" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/close" />
+        <ImageView android:id="@id/dij" android:clickable="false" android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@drawable/fyw" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/close" />
+    </RelativeLayout>
+</com.tencent.mobileqq.activity.home.view.TitleVasContentLayout>

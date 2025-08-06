@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/5bk" android:background="@color/c53" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/5bl" style="@style/a0e" />
+    <com.tenpay.android.wechat.TenPayRelativeLayout android:id="@id/5bm" android:background="@drawable/lpv" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="30.0dip" android:contentDescription="@string/34l" app:5w="android.widget.Button">
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@raw/b_" android:layout_centerInParent="true" app:aki="@color/b6b" />
+    </com.tenpay.android.wechat.TenPayRelativeLayout>
+    <com.tenpay.android.wechat.MyKeyboardWindow android:id="@id/je9" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

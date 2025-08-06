@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/adk" />
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/smk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="45.0dip" android:text="QQ钱包支付用户服务协议及隐私政策" android:layout_below="@id/jo9" android:layout_centerHorizontal="true" />
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip" android:layout_above="@id/smh" android:layout_below="@id/smk">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textSize="16.0sp" android:textColor="@color/black" android:id="@id/smi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/cxr" android:layout_marginRight="@dimen/cxr" android:text="尊敬的QQ钱包用户，为了保障您的合法权益，更好地向您提供安全、快捷、便利的QQ钱包支付服务，财付通公司依照国家法律法规，对支付账户进行实名制管理、履行反洗钱职责并采取风险防控措施。您需要向财付通公司提交身份信息、联系方式等信息以完成实名认证操作。\n财付通公司将严格依据国家法律法规收集、存储、使用您的个人信息，确保信息安全。请您审慎阅读并充分理解《财付通服务协议》 《QQ钱包支付用户服务协议》及《财付通隐私政策》《财付通儿童隐私保护声明》，若您同意接受前述协议，请点击“同意”并继续开通QQ钱包支付账户服务，否则，请点击“不同意”，中止开通QQ钱包支付账户服务。" />
+            <include layout="@layout/fw9" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:id="@id/smh" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginBottom="30.0dip" android:layout_alignParentBottom="true" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <Button android:textSize="17.0sp" android:textColor="@color/black" android:id="@id/uon" android:background="@drawable/kcb" android:layout_width="0.0dip" android:layout_height="45.0dip" android:text="不同意" android:layout_weight="1.0" />
+        <Button android:textSize="17.0sp" android:textColor="@color/al3" android:id="@id/jd" android:layout_width="0.0dip" android:layout_height="45.0dip" android:text="同意" android:layout_weight="1.0" android:layout_marginStart="7.0dip" style="@style/ay3" />
+    </LinearLayout>
+    <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/jo9" layout="@layout/fw6" />
+</RelativeLayout>

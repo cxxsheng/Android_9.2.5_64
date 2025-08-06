@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="70.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/t6f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/t6n" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:layout_marginStart="5.0dip" android:layout_marginEnd="5.0dip" app:aod="true" app:aoh="fic" app:aoo="@id/t6_" app:aow="1.0" app:ap5="@id/t6f" app:ap_="fic" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/t6_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/zae" app:aoh="fic" app:aon="fic" app:ap_="fic" style="@style/a6h" />
+    <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="1.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/b8q" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.richmedia.capture.view.QQSlidingTabView android:id="@id/g30" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_alignParentTop="true" app:sg="#ffff9466" app:sh="3.0dip" app:si="8.0dip" app:sj="18.0dip" app:sl="4.0dip" app:sm="#ffffffff" app:sn="#ffa7a7a7" app:so="14.0dip" app:sp="#00ffffff" app:sq="0.0dip" />
+    <View android:id="@id/g31" android:background="@color/al7" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_below="@id/g30" />
+    <FrameLayout android:id="@id/g2x" android:layout_width="fill_parent" android:layout_height="206.0dip" android:layout_below="@id/g30" />
+    <com.tencent.mobileqq.richmedia.capture.view.QQSlidingTabView android:id="@id/g2v" android:background="@color/c2" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_alignParentBottom="true" app:sg="#ff11befd" app:sh="3.0dip" app:si="8.0dip" app:sj="18.0dip" app:sl="4.0dip" app:sm="#ffffffff" app:sn="#ffa7a7a7" app:so="14.0dip" app:sp="#00ffffff" app:sq="0.0dip" />
+</RelativeLayout>

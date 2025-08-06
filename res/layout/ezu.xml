@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/5ia" android:background="#ff353536" android:layout_width="fill_parent" android:layout_height="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <EditText android:textSize="17.0dip" android:textColor="@color/al3" android:gravity="center_vertical" android:id="@id/5i_" android:background="@drawable/guild_media_third_app_input_text_bg" android:paddingLeft="14.0dip" android:paddingRight="14.0dip" android:layout_width="0.0dip" android:layout_height="40.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="10.0dip" android:layout_weight="1.0" android:textCursorDrawable="@drawable/guild_media_third_app_input_cursor" android:paddingHorizontal="14.0dip" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/5i9" android:background="@drawable/guild_media_third_app_input_btn_bg" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginRight="16.0dip" android:stateListAnimator="@animator/n" android:paddingHorizontal="16.0dip" />
+</LinearLayout>

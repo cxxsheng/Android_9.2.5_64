@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.motion.widget.MotionLayout android:id="@id/32a" android:layout_width="fill_parent" android:layout_height="50.0dip" app:ao4="@xml/a2">
+        <ImageView android:id="@id/320" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/cr1" android:layout_centerVertical="true" android:paddingStart="16.0dip" android:paddingEnd="12.0dip" android:paddingVertical="5.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_nav_secondary" android:id="@id/32_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="精选" app:aoh="fic" app:aoo="@id/328" app:ap5="@id/320" app:ap_="fic" />
+        <ImageView android:id="@id/329" android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/ni3" app:ap5="@id/32_" app:ap_="@id/32_" />
+        <View android:id="@id/326" android:background="#ffffffff" android:visibility="visible" android:layout_width="21.0dip" android:layout_height="4.0dip" android:layout_marginTop="2.5dip" android:backgroundTint="@color/qwallet_home_header_bg_color" app:aon="@id/32_" app:ap6="@id/32_" app:ap9="@id/32_" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_nav_secondary" android:id="@id/328" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="金豆" android:layout_centerInParent="true" app:aoh="fic" app:aoo="@id/32c" app:ap5="@id/32_" app:ap_="fic" />
+        <ImageView android:id="@id/327" android:visibility="gone" android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/ni3" app:ap5="@id/328" app:ap_="@id/328" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_nav_secondary" android:id="@id/32c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="消息" android:layout_centerInParent="true" app:aoh="fic" app:aoo="@id/325" app:ap5="@id/328" app:ap_="fic" />
+        <ImageView android:id="@id/32b" android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/ni3" app:ap5="@id/32c" app:ap_="@id/32c" />
+        <ImageView android:id="@id/325" android:padding="5.0dip" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/hxy" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:layout_marginHorizontal="10.0dip" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    </androidx.constraintlayout.motion.widget.MotionLayout>
+</merge>

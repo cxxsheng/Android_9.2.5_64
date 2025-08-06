@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/53c" android:padding="@dimen/n1" android:visibility="gone" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" android:scaleType="centerCrop" />
+    <com.tencent.qqnt.classadapter.SingleLineTextView android:textSize="@dimen/j9" android:gravity="center" android:layout_gravity="top" android:id="@id/53e" android:visibility="gone" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="@dimen/c8j" android:layout_marginRight="2.0dip" android:includeFontPadding="false" />
+    <com.tencent.qqnt.classadapter.SingleLineTextView android:textSize="@dimen/j9" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="top" android:id="@id/53b" android:visibility="gone" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="@dimen/c8j" android:layout_marginRight="2.0dip" android:includeFontPadding="false" />
+    <com.tencent.qqnt.chats.view.widget.GuildSingleLineTextView android:textSize="@dimen/j9" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="top" android:id="@id/53d" android:clickable="false" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="@dimen/c8j" android:includeFontPadding="false" />
+</merge>

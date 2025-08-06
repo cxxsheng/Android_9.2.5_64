@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/3tj" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/3tl" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_vertical" android:id="@id/3tm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0qv" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/3tk" android:layout_width="@dimen/mv" android:layout_height="@dimen/mv" android:src="@drawable/qui_arrow_down" android:rotation="180.0" android:layout_marginStart="2.0dip" android:layout_marginEnd="8.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/3tn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="4.0dip">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/3to" android:layout_width="@dimen/mu" android:layout_height="@dimen/mu" android:src="@drawable/qui_arrow_down" android:rotation="180.0" />
+        <TextView android:textSize="@dimen/aw4" android:textStyle="bold" android:textColor="@color/qui_common_text_secondary_light" android:id="@id/3tp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/oxy" />
+    </LinearLayout>
+</FrameLayout>

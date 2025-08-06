@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:background="@drawable/guild_media_raise_hand_dialog_bg" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:layout_gravity="center" android:id="@id/xdu" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="16.0dip" android:layout_centerVertical="true" android:contentDescription="@null" />
+    <TextView android:textSize="16.0sp" android:textColor="#ffe8e9ea" android:ellipsize="end" android:id="@id/6vd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:maxLines="1" android:maxEms="8" android:includeFontPadding="false" android:layout_toRightOf="@id/xdu" android:layout_centerVertical="true" />
+    <LinearLayout android:id="@id/3ya" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <FrameLayout android:id="@id/i6k" android:background="@drawable/guild_raise_hand_reject_bg" android:layout_width="60.0dip" android:layout_height="29.0dip" android:layout_marginRight="10.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="#ffe8e9ea" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="拒绝" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/w" android:background="@drawable/guild_raise_hand_accept_bg" android:layout_width="60.0dip" android:layout_height="29.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="#ffe8e9ea" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="允许" />
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@id/3xa" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <FrameLayout android:id="@id/t2a" android:background="@drawable/guild_raise_hand_reject_bg" android:layout_width="60.0dip" android:layout_height="29.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="#ffe8e9ea" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="已允许" />
+        </FrameLayout>
+    </LinearLayout>
+    <View android:background="@drawable/guild_raise_hand_divider_bg" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="66.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

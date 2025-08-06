@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/41f" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="52.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="52.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <ImageView android:id="@id/du6" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="@dimen/cy5" android:src="@drawable/qui_chevron_left" android:layout_centerVertical="true" />
+        <TextView android:textSize="18.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/kbs" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_toLeftOf="@id/yeb" android:layout_toRightOf="@id/du6" android:layout_centerInParent="true" />
+        <FrameLayout android:id="@id/25k" android:background="@drawable/qui_common_overlay_light_r14" android:visibility="gone" android:layout_width="96.0dip" android:layout_height="28.0dip" android:layout_marginRight="8.0dip" android:layout_toLeftOf="@id/yeb" android:layout_centerVertical="true">
+            <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="燃值榜" />
+            <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center|right" android:id="@id/25m" android:clickable="false" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="4.0dip" app:8u="false" app:9h="0.0dip" />
+            <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center|right" android:id="@id/25l" android:clickable="false" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="12.0dip" app:8u="false" app:9h="0.0dip" />
+            <ImageView android:layout_gravity="center|right" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/o3c" />
+        </FrameLayout>
+        <ImageView android:id="@id/yeb" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="@dimen/cy6" android:src="@drawable/qui_share" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/y8x" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="@dimen/cy6" android:src="@drawable/qui_edit" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</LinearLayout>

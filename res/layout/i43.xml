@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.wink.picker.core.view.MediaRecyclerView android:id="@id/z58" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="0.0dip" android:overScrollMode="never" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" />
+    <RelativeLayout android:layout_gravity="end" android:id="@id/0d7" android:background="@drawable/oln" android:visibility="invisible" android:layout_width="160.0dip" android:layout_height="fill_parent" />
+    <com.tencent.mobileqq.wink.picker.core.view.WinkMediaListTimelineView android:gravity="end" android:id="@id/0d6" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip">
+        <RelativeLayout android:id="@id/0d8" android:visibility="invisible" android:layout_width="160.0dip" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/0d3" android:background="@drawable/qvideo_skin_pick_time_bubble_background" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="32.0dip" android:layout_alignParentRight="true">
+            <TextView android:textSize="12.0sp" android:textColor="@color/qvideo_skin_color_text_primary" android:id="@id/0d4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:height="17.0dip" android:layout_marginStart="12.0dip" />
+            <ImageView android:id="@id/0d5" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qvideo_skin_icon_general_scroll_primary" android:layout_toRightOf="@id/0d4" android:layout_marginStart="4.0dip" android:layout_marginEnd="4.0dip" android:layout_toEndOf="@id/0d4" />
+        </RelativeLayout>
+    </com.tencent.mobileqq.wink.picker.core.view.WinkMediaListTimelineView>
+</FrameLayout>

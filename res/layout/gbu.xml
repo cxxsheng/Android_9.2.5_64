@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom|center|left" android:id="@id/vgc" android:paddingLeft="@dimen/d1f" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="88.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="bottom|center|left" android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/1gu" android:paddingTop="42.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.biz.qqcircle.widgets.QFSWatchGalleryView android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/1xi" android:background="@drawable/knm" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginBottom="10.0dip" android:paddingStart="12.0dip" android:paddingEnd="12.0dip" android:layout_marginStart="38.0dip">
+                <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/nr5" />
+                <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:id="@id/2ns" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dip" />
+                <View android:id="@id/2nt" android:background="@color/ala" android:layout_width="1.0dip" android:layout_height="8.0dip" android:layout_marginStart="6.0dip" android:layout_marginEnd="6.0dip" />
+                <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:id="@id/2nu" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </com.tencent.biz.qqcircle.widgets.QFSWatchGalleryView>
+            <ViewStub android:id="@id/1k0" android:layout="@layout/g_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip" />
+            <FrameLayout android:id="@id/1k9" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ViewStub android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/1kd" android:layout="@layout/g_a" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginTop="4.0dip" android:layout_marginBottom="8.0dip" />
+                <ViewStub android:gravity="center_vertical" android:id="@id/1k3" android:paddingLeft="8.0dip" android:paddingRight="6.0dip" android:layout="@layout/g_7" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_marginLeft="-8.0dip" />
+            </FrameLayout>
+            <ViewStub android:orientation="horizontal" android:id="@id/1iy" android:background="@drawable/kjp" android:layout="@layout/gbv" android:layout_width="wrap_content" android:layout_height="64.0dip" android:layout_marginBottom="10.0dip" />
+            <com.tencent.biz.qqcircle.widgets.QFSPressEffectRelativeLayout android:id="@id/1jj" android:background="@drawable/kjt" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginBottom="8.0dip">
+                <ImageView android:id="@id/1jk" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="4.0dip" android:layout_marginRight="1.0dip" android:src="@drawable/or1" android:layout_centerVertical="true" />
+                <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/cjw" android:id="@id/1ji" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4b4" android:layout_toRightOf="@id/1jk" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/1jl" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/or0" android:layout_toRightOf="@id/1ji" android:layout_centerVertical="true" />
+                <Space android:layout_width="6.0dip" android:layout_height="fill_parent" android:layout_toRightOf="@id/1jl" />
+            </com.tencent.biz.qqcircle.widgets.QFSPressEffectRelativeLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/1gt" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/13n" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:id="@id/2la" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ViewStub android:id="@id/1is" android:layout="@layout/g9w" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginBottom="10.0dip" />
+                    <ViewStub android:id="@id/159" android:layout="@layout/g6h" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginBottom="10.0dip" />
+                    <ViewStub android:id="@id/2pr" android:layout="@layout/gr9" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginBottom="10.0dip" />
+                    <ViewStub android:id="@id/2jl" android:layout="@layout/g6h" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginBottom="10.0dip" />
+                    <ViewStub android:id="@id/1y6" android:layout="@layout/g9x" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginBottom="10.0dip" />
+                    <ImageView android:id="@id/ysd" android:visibility="gone" android:layout_width="56.0dip" android:layout_height="20.0dip" android:scaleType="centerCrop" />
+                    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/vg6" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip">
+                        <com.tencent.biz.qqcircle.widgets.QFSVipNickNameAndIconView android:id="@id/vg7" android:clipToPadding="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_weight="1.0" app:akl="8.0dip" app:ami="true" app:ay6="@color/cj0" app:bls="16.0dip" app:bmb="15.0dip" />
+                        <com.tencent.biz.qqcircle.richframework.widget.SquareImageView android:id="@id/1ex" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:scaleType="fitCenter" />
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/1hh" android:background="@drawable/kja" android:visibility="gone" android:layout_width="47.0dip" android:layout_height="20.0dip" android:layout_marginLeft="8.0dip">
+                            <ImageView android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/l9v" />
+                            <TextView android:textSize="12.0dip" android:textColor="#ff0099ff" android:id="@id/1hi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dip" android:text="日常" />
+                        </LinearLayout>
+                        <TextView android:textSize="14.0dip" android:textColor="@color/cj6" android:id="@id/1jn" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" />
+                    </LinearLayout>
+                    <ViewStub android:id="@id/2_s" android:paddingBottom="2.0dip" android:scrollbars="none" android:layout="@layout/g8n" android:inflatedId="@id/2_r" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+                    <ViewStub android:id="@id/1h0" android:layout="@layout/g9_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+                    <ImageView android:id="@id/vfz" android:background="@drawable/mi1" android:visibility="gone" android:layout_width="38.0dip" android:layout_height="17.0dip" android:layout_marginTop="2.0dip" />
+                </LinearLayout>
+                <ViewStub android:id="@id/1j0" android:layout="@layout/gh3" android:layout_width="fill_parent" android:layout_height="20.0dip" android:layout_marginTop="3.0dip" />
+            </LinearLayout>
+            <com.tencent.biz.qqcircle.widgets.RoundFrameLayout android:gravity="center_horizontal" android:id="@id/1hj" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="@dimen/czr">
+                <TextView android:textSize="14.0dip" android:textColor="#ffc7c7c7" android:layout_gravity="center" android:id="@id/1hk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3gp" />
+            </com.tencent.biz.qqcircle.widgets.RoundFrameLayout>
+            <ViewStub android:id="@id/1kw" android:layout="@layout/g_o" android:inflatedId="@id/1eg" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="8.0dip" />
+            <ViewStub android:id="@id/1hn" android:layout="@layout/g9j" android:inflatedId="@id/1hn" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="@dimen/czr" />
+            <ViewStub android:id="@id/1gl" android:layout="@layout/g99" android:layout_width="260.0dip" android:layout_height="32.0dip" android:layout_marginTop="@dimen/czr" />
+            <ViewStub android:layout_gravity="bottom" android:id="@id/13z" android:layout="@layout/g_6" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="@dimen/czr" />
+            <ViewStub android:layout_gravity="bottom" android:id="@id/1kn" android:layout="@layout/g_h" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="@dimen/czr" />
+            <ViewStub android:layout_gravity="bottom" android:id="@id/1ms" android:layout="@layout/ga3" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="@dimen/czr" />
+            <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/138" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="@dimen/czr">
+                <ViewStub android:layout_gravity="bottom" android:id="@id/1r1" android:layout="@layout/g9s" android:layout_width="fill_parent" android:layout_height="32.0dip" />
+                <ViewStub android:layout_gravity="bottom" android:id="@id/1r3" android:layout="@layout/g9t" android:layout_width="fill_parent" android:layout_height="32.0dip" />
+                <ViewStub android:layout_gravity="bottom" android:id="@id/2i8" android:layout="@layout/g_f" android:layout_width="fill_parent" android:layout_height="32.0dip" />
+                <ViewStub android:layout_gravity="bottom" android:id="@id/1mw" android:layout="@layout/ga4" android:layout_width="fill_parent" android:layout_height="32.0dip" />
+                <ViewStub android:layout_gravity="bottom" android:id="@id/1a4" android:layout="@layout/g8r" android:layout_width="fill_parent" android:layout_height="32.0dip" />
+                <ViewStub android:layout_gravity="bottom" android:id="@id/2c7" android:layout="@layout/g9b" android:layout_width="fill_parent" android:layout_height="32.0dip" />
+            </LinearLayout>
+            <ViewStub android:id="@id/2ps" android:layout="@layout/gr_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/czr" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

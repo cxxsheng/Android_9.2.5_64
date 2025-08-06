@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="392.0dip" android:layout_marginBottom="25.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.intimate.QUIRoundCornerPolarLightView android:id="@id/xxe" android:background="@drawable/qui_common_fill_light_secondary_bg_corner_16" android:layout_width="fill_parent" android:layout_height="392.0dip" android:scaleType="fitXY" />
+    <ImageView android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/jvi" />
+    <View android:id="@id/xxd" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.mobileqq.intimate.CircleLayout android:layout_gravity="center_horizontal" android:id="@id/xx9" android:visibility="gone" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="56.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="23.5dip" android:layout_marginStart="26.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/xx7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="成为好友" android:includeFontPadding="false" app:ap0="fic" app:ap_="fic" />
+        <TextView android:textSize="32.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/xx6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:includeFontPadding="false" app:ap0="fic" app:ap_="fic" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="24.0dip" android:text="天" android:includeFontPadding="false" android:layout_marginStart="2.0dip" app:aoh="@id/xx6" app:ap1="@id/xx6" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/xxg" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_4" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ap0="fic" app:ap9="@id/xx6">
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginBottom="2.0dip" android:text="密友值" android:layout_marginStart="8.0dip" />
+            <ImageView android:layout_width="0.5dip" android:layout_height="12.0dip" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" android:src="@drawable/j7g" android:layout_marginStart="4.0dip" android:layout_marginEnd="4.0dip" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/xxf" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginTop="2.0dip" android:layout_marginBottom="2.0dip" android:layout_marginEnd="4.0dip" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="176.0dip">
+        <LinearLayout android:gravity="center" android:id="@id/xxi" android:background="@drawable/juz" android:layout_width="40.0dip" android:layout_height="40.0dip" app:aps="44.0dip">
+            <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/xxh" android:layout_width="38.0dip" android:layout_height="38.0dip" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center" android:id="@id/xx_" android:layout_width="38.0dip" android:layout_height="33.0dip" android:src="@drawable/jv4" />
+        <ImageView android:layout_gravity="center" android:id="@id/xx8" android:background="@drawable/qui_common_fill_light_secondary_bg_oval" android:padding="10.0dip" android:visibility="gone" android:layout_width="44.0dip" android:layout_height="44.0dip" />
+        <ImageView android:layout_gravity="center" android:id="@id/xxa" android:visibility="gone" android:layout_width="38.0dip" android:layout_height="33.0dip" android:src="@drawable/jv4" />
+        <LinearLayout android:gravity="center" android:id="@id/xxc" android:background="@drawable/juz" android:layout_width="40.0dip" android:layout_height="40.0dip">
+            <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/xxb" android:layout_width="38.0dip" android:layout_height="38.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_link" android:layout_gravity="center_horizontal" android:id="@id/xxj" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginTop="348.0dip" android:text="去绑定专属关系" android:fontFamily="sans-serif-medium" />
+</FrameLayout>

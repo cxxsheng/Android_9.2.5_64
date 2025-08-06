@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_texture" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.QFormSimpleItem android:id="@id/vy1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" formItem:b2="iwf" formItem:e5="@dimen/j2" formItem:ih="发布页" formItem:qi="true" />
+    <com.tencent.mobileqq.widget.QFormSimpleItem android:id="@id/vxw" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" formItem:b2="iwf" formItem:e5="@dimen/j2" formItem:ih="详情页" formItem:qi="true" />
+    <com.tencent.mobileqq.widget.QFormSimpleItem android:id="@id/vy0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" formItem:b2="iwf" formItem:e5="@dimen/j2" formItem:ih="参与列表页" formItem:qi="true" />
+    <com.tencent.mobileqq.widget.QFormSimpleItem android:id="@id/vxx" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" formItem:b2="iwf" formItem:e5="@dimen/j2" formItem:ih="群搭子列表页" formItem:qi="true" />
+    <com.tencent.mobileqq.widget.QFormSimpleItem android:id="@id/vy2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" formItem:b2="iwf" formItem:e5="@dimen/j2" formItem:ih="推荐搭子列表页" formItem:qi="true" />
+    <com.tencent.mobileqq.widget.QFormSimpleItem android:id="@id/vxy" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" formItem:b2="iwf" formItem:e5="@dimen/j2" formItem:ih="个人主页" formItem:qi="true" />
+</LinearLayout>

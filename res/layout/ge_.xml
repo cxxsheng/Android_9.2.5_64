@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.tvideo.view.TVideoIntroScrollInterceptFrameLayout android:id="@id/7de" android:background="@color/ajr" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:id="@id/v62" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="@dimen/dfm" app:aom="h,16:9" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+        <com.tencent.mobileqq.tvideo.webview.TVideoPublicWebView android:id="@id/vob" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap9="@id/v62" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.tencent.mobileqq.tvideo.view.TVideoIntroScrollInterceptFrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/spn" android:background="@drawable/guild_aio_slow_bg" android:paddingLeft="19.332977dip" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="25.0dip" app:apa="0.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/sq3" android:layout_width="17.666992dip" android:layout_height="17.666992dip" android:layout_marginTop="5.0dip" android:layout_marginRight="7.3329773dip" android:layout_marginBottom="3.0dip" android:src="@drawable/guild_token_input_slow_mode_icon" />
+    <TextView android:textSize="12.666992sp" android:textColor="@color/qui_common_text_secondary_light" android:ellipsize="end" android:layout_gravity="center" android:id="@id/sq4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginBottom="3.0dip" android:singleLine="true" android:includeFontPadding="false" />
+</LinearLayout>

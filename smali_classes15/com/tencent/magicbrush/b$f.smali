@@ -1,0 +1,227 @@
+.class public final Lcom/tencent/magicbrush/b$f;
+.super Lkotlin/jvm/internal/Lambda;
+.source "P"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/magicbrush/b;->a(JJJ)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+
+# static fields
+.field static $redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+
+# instance fields
+.field public final synthetic a:J
+
+.field public final synthetic b:J
+
+.field public final synthetic c:J
+
+
+# direct methods
+.method public constructor <init>(JJJ)V
+    .locals 4
+
+    .line 1
+    iput-wide p1, p0, Lcom/tencent/magicbrush/b$f;->a:J
+
+    .line 2
+    .line 3
+    iput-wide p3, p0, Lcom/tencent/magicbrush/b$f;->b:J
+
+    .line 4
+    .line 5
+    iput-wide p5, p0, Lcom/tencent/magicbrush/b$f;->c:J
+
+    .line 6
+    .line 7
+    const/4 v0, 0x0
+
+    .line 8
+    invoke-direct {p0, v0}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 9
+    .line 10
+    .line 11
+    sget-object v1, Lcom/tencent/magicbrush/b$f;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 12
+    .line 13
+    if-eqz v1, :cond_0
+
+    .line 14
+    .line 15
+    const/4 v2, 0x1
+
+    .line 16
+    invoke-interface {v1, v2}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v3
+
+    .line 20
+    if-eqz v3, :cond_0
+
+    .line 21
+    .line 22
+    const/4 v3, 0x4
+
+    .line 23
+    new-array v3, v3, [Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    aput-object p0, v3, v0
+
+    .line 26
+    .line 27
+    invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p1
+
+    .line 31
+    aput-object p1, v3, v2
+
+    .line 32
+    .line 33
+    const/4 p1, 0x2
+
+    .line 34
+    invoke-static {p3, p4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object p2
+
+    .line 38
+    aput-object p2, v3, p1
+
+    .line 39
+    .line 40
+    const/4 p1, 0x3
+
+    .line 41
+    invoke-static {p5, p6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p2
+
+    .line 45
+    aput-object p2, v3, p1
+
+    .line 46
+    .line 47
+    invoke-interface {v1, v2, v3}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(S[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 48
+    .line 49
+    .line 50
+    :cond_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Lcom/tencent/luggage/wxa/o8/c;
+    .locals 8
+
+    .line 1
+    sget-object v0, Lcom/tencent/magicbrush/b$f;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x2
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    check-cast v0, Lcom/tencent/luggage/wxa/o8/c;
+
+    .line 17
+    .line 18
+    return-object v0
+
+    .line 19
+    :cond_0
+    new-instance v0, Lcom/tencent/luggage/wxa/o8/c;
+
+    .line 20
+    .line 21
+    iget-wide v2, p0, Lcom/tencent/magicbrush/b$f;->a:J
+
+    .line 22
+    .line 23
+    iget-wide v4, p0, Lcom/tencent/magicbrush/b$f;->b:J
+
+    .line 24
+    .line 25
+    iget-wide v6, p0, Lcom/tencent/magicbrush/b$f;->c:J
+
+    .line 26
+    .line 27
+    move-object v1, v0
+
+    .line 28
+    invoke-direct/range {v1 .. v7}, Lcom/tencent/luggage/wxa/o8/c;-><init>(JJJ)V
+
+    .line 29
+    .line 30
+    .line 31
+    return-object v0
+.end method
+
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/tencent/magicbrush/b$f;->a()Lcom/tencent/luggage/wxa/o8/c;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="350.0dip" android:layout_height="245.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.richframework.video.rfw.view.QFSSearchVideoView android:id="@id/kvb" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ap6="fic" app:ap_="fic" />
+    <androidx.constraintlayout.utils.widget.ImageFilterView android:id="@id/bat" android:layout_width="0.0dip" android:layout_height="0.0dip" android:scaleType="centerCrop" app:aoh="@id/kvb" app:aon="@id/kvb" app:ap6="@id/kvb" app:ap_="@id/kvb" app:b5k="4.0dip" />
+    <View android:background="@drawable/k4y" android:layout_width="0.0dip" android:layout_height="40.0dip" app:aon="@id/kvb" app:ap6="@id/kvb" app:ap_="@id/kvb" />
+    <View android:background="@drawable/k4x" android:layout_width="0.0dip" android:layout_height="40.0dip" app:aoh="@id/kvb" app:aon="@id/kvb" app:ap6="@id/kvb" />
+    <ImageView android:id="@id/zpt" android:paddingLeft="10.0dip" android:paddingTop="12.0dip" android:paddingRight="10.0dip" android:paddingBottom="12.0dip" android:visibility="gone" android:layout_width="44.0dip" android:layout_height="48.0dip" android:src="@drawable/qui_voice_high_icon_white_primary" android:paddingHorizontal="10.0dip" android:paddingVertical="12.0dip" app:aon="@id/kvb" app:ap_="@id/kvb" />
+    <ImageView android:id="@id/lzl" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="38.0dip" android:layout_height="40.0dip" android:src="@drawable/qui_play_filled_icon_white" android:paddingStart="4.0dip" android:paddingEnd="10.0dip" android:paddingVertical="8.0dip" app:aoh="@id/kvb" app:aon="@id/kvb" />
+    <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_allwhite_primary" android:gravity="center_vertical" android:id="@id/0fn" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_marginBottom="10.0dip" android:text="00:00" android:textFontWeight="500" app:aoh="@id/kvb" app:aoo="@id/lzl" />
+    <androidx.constraintlayout.widget.Group android:id="@id/zu7" android:layout_width="0.0dip" android:layout_height="0.0dip" app:a87="video_view,cover" />
+</merge>

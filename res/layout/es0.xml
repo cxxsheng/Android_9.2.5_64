@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.feed.search.widget.GuildSearchFeedItemLayout android:orientation="vertical" android:id="@id/v9o" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:paddingTop="16.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="16.0dip">
+        <ViewStub android:id="@id/wfp" android:layout="@layout/f9d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8.0dip" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ViewStub android:id="@id/whp" android:layout="@layout/f9e" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/why" android:layout="@layout/f9f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+            <ViewStub android:id="@id/x7n" android:layout="@layout/f_i" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+            <ViewStub android:id="@id/x7q" android:layout="@layout/f_k" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" />
+            <ViewStub android:id="@id/wic" android:layout="@layout/eqg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ni" />
+            <ViewStub android:id="@id/wig" android:layout="@layout/eqh" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ni" />
+            <ViewStub android:id="@id/wij" android:layout="@layout/esv" android:layout_width="fill_parent" android:layout_height="66.0dip" android:layout_marginTop="8.0dip" />
+            <ViewStub android:id="@id/wld" android:layout="@layout/esb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+            <ViewStub android:id="@id/wl3" android:layout="@layout/erz" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:id="@id/bmt" android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="@dimen/c8b" />
+</com.tencent.mobileqq.guild.feed.search.widget.GuildSearchFeedItemLayout>

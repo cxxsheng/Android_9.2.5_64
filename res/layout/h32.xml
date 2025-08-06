@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="@dimen/c91"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.widget.qqui.RoundRectImageView android:textColor="@color/skin_black_group_item" android:id="@id/head" android:layout_width="@dimen/c8u" android:layout_height="@dimen/c8u" android:layout_centerInParent="true" android:layout_marginStart="@dimen/c8f" android:layout_alignParentStart="true" />
+    <TextView android:textSize="@dimen/ayp" android:textColor="@color/qui_common_text_primary" android:id="@id/44a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_marginStart="@dimen/ms" android:layout_toEndOf="@id/head" />
+    <ImageView android:id="@id/41v" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:src="@drawable/qui_arrow_right_icon_secondary_01" android:layout_centerInParent="true" android:layout_marginEnd="@dimen/c8f" android:layout_alignParentEnd="true" />
+    <View android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="@dimen/c8b" android:layout_alignParentBottom="true" android:layout_alignStart="@id/44a" />
+</RelativeLayout>

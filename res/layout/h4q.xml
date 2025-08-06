@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="44.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+            <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/ukp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="昨天" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_marginStart="20.0dip" />
+            <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:id="@id/ukh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="08/22" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_marginStart="8.0dip" android:layout_toEndOf="@id/ukp" />
+            <ImageView android:id="@id/va7" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_centerVertical="true" android:layout_marginStart="8.0dip" android:layout_toEndOf="@id/ukh" />
+        </RelativeLayout>
+        <View android:id="@id/ukl" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/ukk" android:layout_width="40.0dip" android:layout_height="40.0dip" android:scaleType="fitCenter" android:layout_centerVertical="true" android:layout_toStartOf="@id/ukl" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/uki" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="多云" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_marginStart="46.0dip" android:layout_alignStart="@id/ukk" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/black" android:id="@id/ukj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="28°" android:includeFontPadding="false" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="58.0dip" />
+        <TextView android:textSize="15.0sp" android:textColor="#ff999999" android:id="@id/ukm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20°" android:includeFontPadding="false" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="20.0dip" />
+    </RelativeLayout>
+</FrameLayout>

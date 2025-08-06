@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/4a2" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.component.animator.ScanningLightView android:id="@id/4a5" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/k3s" android:scaleType="fitStart" />
+</FrameLayout>

@@ -1,0 +1,308 @@
+.class Lcom/tencent/biz/pubaccount/weishi/comment/q$d;
+.super Lcom/tencent/biz/pubaccount/weishi/net/common/b;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/biz/pubaccount/weishi/comment/q;->h(LUserGrowth/stSimpleMetaFeed;LUserGrowth/stSimpleMetaComment;LUserGrowth/stSimpleMetaReply;Ljava/util/ArrayList;)J
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/tencent/biz/pubaccount/weishi/net/common/b<",
+        "LUserGrowth/stPostCommentReplyV2Rsp;",
+        "LUserGrowth/stPostCommentReplyV2Rsp;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic a:LUserGrowth/stSimpleMetaReply;
+
+.field final synthetic b:Lcom/tencent/biz/pubaccount/weishi/comment/q;
+
+
+# direct methods
+.method constructor <init>(Lcom/tencent/biz/pubaccount/weishi/comment/q;LUserGrowth/stSimpleMetaReply;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/biz/pubaccount/weishi/comment/q$d;->b:Lcom/tencent/biz/pubaccount/weishi/comment/q;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/tencent/biz/pubaccount/weishi/comment/q$d;->a:LUserGrowth/stSimpleMetaReply;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Lcom/tencent/biz/pubaccount/weishi/net/common/b;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method protected a(Lcom/tencent/biz/pubaccount/weishi/net/common/j;)V
+    .locals 1
+
+    .line 1
+    const-string/jumbo p1, "WsCommentBusiness"
+
+    .line 2
+    .line 3
+    .line 4
+    const-string/jumbo v0, "\u6dfb\u52a0\u56de\u590d\u5931\u8d25new\uff01"
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-static {p1, v0}, Lcom/tencent/biz/pubaccount/weishi/util/x;->f(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method protected bridge synthetic c(Lcom/tencent/biz/pubaccount/weishi/net/common/g;Lcom/qq/taf/jce/JceStruct;Lcom/tencent/biz/pubaccount/weishi/net/d;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p2, LUserGrowth/stPostCommentReplyV2Rsp;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2, p3}, Lcom/tencent/biz/pubaccount/weishi/comment/q$d;->e(Lcom/tencent/biz/pubaccount/weishi/net/common/g;LUserGrowth/stPostCommentReplyV2Rsp;Lcom/tencent/biz/pubaccount/weishi/net/d;)LUserGrowth/stPostCommentReplyV2Rsp;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    return-object p1
+.end method
+
+.method protected bridge synthetic d(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, LUserGrowth/stPostCommentReplyV2Rsp;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lcom/tencent/biz/pubaccount/weishi/comment/q$d;->f(LUserGrowth/stPostCommentReplyV2Rsp;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method protected e(Lcom/tencent/biz/pubaccount/weishi/net/common/g;LUserGrowth/stPostCommentReplyV2Rsp;Lcom/tencent/biz/pubaccount/weishi/net/d;)LUserGrowth/stPostCommentReplyV2Rsp;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/tencent/biz/pubaccount/weishi/net/common/g<",
+            "LUserGrowth/stPostCommentReplyV2Rsp;",
+            ">;",
+            "LUserGrowth/stPostCommentReplyV2Rsp;",
+            "Lcom/tencent/biz/pubaccount/weishi/net/d;",
+            ")",
+            "LUserGrowth/stPostCommentReplyV2Rsp;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object p1, p2, LUserGrowth/stPostCommentReplyV2Rsp;->reply:LUserGrowth/stSimpleMetaReply;
+
+    .line 2
+    .line 3
+    if-eqz p1, :cond_0
+
+    .line 4
+    .line 5
+    iget-object p1, p1, LUserGrowth/stSimpleMetaReply;->poster:LUserGrowth/stSimpleMetaPerson;
+
+    .line 6
+    .line 7
+    if-eqz p1, :cond_0
+
+    .line 8
+    .line 9
+    iget-object p3, p0, Lcom/tencent/biz/pubaccount/weishi/comment/q$d;->a:LUserGrowth/stSimpleMetaReply;
+
+    .line 10
+    .line 11
+    iget-object p3, p3, LUserGrowth/stSimpleMetaReply;->poster:LUserGrowth/stSimpleMetaPerson;
+
+    .line 12
+    .line 13
+    iget-object p1, p1, LUserGrowth/stSimpleMetaPerson;->id:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    iput-object p1, p3, LUserGrowth/stSimpleMetaPerson;->id:Ljava/lang/String;
+
+    .line 16
+    .line 17
+    :cond_0
+    return-object p2
+.end method
+
+.method protected f(LUserGrowth/stPostCommentReplyV2Rsp;)V
+    .locals 5
+
+    .line 1
+    invoke-super {p0, p1}, Lcom/tencent/biz/pubaccount/weishi/net/common/b;->d(Ljava/lang/Object;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/tencent/biz/pubaccount/weishi/comment/q$d;->b:Lcom/tencent/biz/pubaccount/weishi/comment/q;
+
+    .line 5
+    .line 6
+    const/4 v1, 0x7
+
+    .line 7
+    new-array v1, v1, [Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    const/4 v2, 0x4
+
+    .line 10
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v3
+
+    .line 14
+    const/4 v4, 0x0
+
+    .line 15
+    aput-object v3, v1, v4
+
+    .line 16
+    .line 17
+    const/16 v3, 0x3e8
+
+    .line 18
+    .line 19
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v3
+
+    .line 23
+    const/4 v4, 0x1
+
+    .line 24
+    aput-object v3, v1, v4
+
+    .line 25
+    .line 26
+    const/4 v3, 0x2
+
+    .line 27
+    const-string/jumbo v4, ""
+
+    .line 28
+    .line 29
+    .line 30
+    aput-object v4, v1, v3
+
+    .line 31
+    .line 32
+    const/4 v3, 0x3
+
+    .line 33
+    aput-object p1, v1, v3
+
+    .line 34
+    .line 35
+    iget-object p1, p0, Lcom/tencent/biz/pubaccount/weishi/comment/q$d;->a:LUserGrowth/stSimpleMetaReply;
+
+    .line 36
+    .line 37
+    aput-object p1, v1, v2
+
+    .line 38
+    .line 39
+    const/4 v2, 0x5
+
+    .line 40
+    iget-object p1, p1, LUserGrowth/stSimpleMetaReply;->id:Ljava/lang/String;
+
+    .line 41
+    .line 42
+    aput-object p1, v1, v2
+
+    .line 43
+    .line 44
+    iget-object p1, p0, Lcom/tencent/biz/pubaccount/weishi/comment/q$d;->b:Lcom/tencent/biz/pubaccount/weishi/comment/q;
+
+    .line 45
+    .line 46
+    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
+
+    .line 47
+    .line 48
+    .line 49
+    move-result p1
+
+    .line 50
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p1
+
+    .line 54
+    const/4 v2, 0x6
+
+    .line 55
+    aput-object p1, v1, v2
+
+    .line 56
+    .line 57
+    invoke-virtual {v0, v1}, Lcom/tencent/biz/pubaccount/weishi/comment/q;->q([Ljava/lang/Object;)Lwz/a;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object p1
+
+    .line 61
+    invoke-static {}, Lcom/tencent/biz/qqstory/base/c;->a()Lcom/tribe/async/dispatch/Dispatcher;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object v0
+
+    .line 65
+    invoke-interface {v0, p1}, Lcom/tribe/async/dispatch/Dispatcher;->dispatch(Lcom/tribe/async/dispatch/Dispatcher$Dispatchable;)V
+
+    .line 66
+    .line 67
+    .line 68
+    return-void
+.end method

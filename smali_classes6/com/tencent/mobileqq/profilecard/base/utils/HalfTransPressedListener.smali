@@ -1,0 +1,169 @@
+.class public Lcom/tencent/mobileqq/profilecard/base/utils/HalfTransPressedListener;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Landroid/view/View$OnTouchListener;
+
+
+# static fields
+.field static $redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector; = null
+
+.field private static final ALPHA_NORMAL:F = 1.0f
+
+.field private static final ALPHA_PRESSED:F = 0.5f
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 3
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Lcom/tencent/mobileqq/profilecard/base/utils/HalfTransPressedListener;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_0
+
+    .line 7
+    .line 8
+    const/4 v1, 0x1
+
+    .line 9
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v2
+
+    .line 13
+    if-eqz v2, :cond_0
+
+    .line 14
+    .line 15
+    invoke-interface {v0, v1, p0}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;)Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
+    .locals 3
+
+    .line 1
+    sget-object v0, Lcom/tencent/mobileqq/profilecard/base/utils/HalfTransPressedListener;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x2
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0, p1, p2}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    check-cast p1, Ljava/lang/Boolean;
+
+    .line 17
+    .line 18
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p1
+
+    .line 22
+    return p1
+
+    .line 23
+    :cond_0
+    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result p2
+
+    .line 27
+    if-eqz p2, :cond_2
+
+    .line 28
+    .line 29
+    const/4 v0, 0x1
+
+    .line 30
+    if-eq p2, v0, :cond_1
+
+    .line 31
+    .line 32
+    const/4 v0, 0x3
+
+    .line 33
+    if-eq p2, v0, :cond_1
+
+    .line 34
+    .line 35
+    goto :goto_0
+
+    .line 36
+    :cond_1
+    const/high16 p2, 0x3f800000    # 1.0f
+
+    .line 37
+    .line 38
+    invoke-virtual {p1, p2}, Landroid/view/View;->setAlpha(F)V
+
+    .line 39
+    .line 40
+    .line 41
+    goto :goto_0
+
+    .line 42
+    :cond_2
+    const/high16 p2, 0x3f000000    # 0.5f
+
+    .line 43
+    .line 44
+    invoke-virtual {p1, p2}, Landroid/view/View;->setAlpha(F)V
+
+    .line 45
+    .line 46
+    .line 47
+    :goto_0
+    const/4 p1, 0x0
+
+    .line 48
+    return p1
+.end method

@@ -1,0 +1,256 @@
+.class public final Lju1/p;
+.super Lju1/c;
+.source "P"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000F\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010!\n\u0000\n\u0002\u0010\u0008\n\u0000\n\u0002\u0010\u000b\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\u0008\u0004\u0018\u00002\u00020\u0001B\u0007\u00a2\u0006\u0004\u0008\u0016\u0010\u0017J\u0008\u0010\u0003\u001a\u00020\u0002H\u0016J&\u0010\u000b\u001a\u00020\n2\u0006\u0010\u0005\u001a\u00020\u00042\u000c\u0010\u0007\u001a\u0008\u0012\u0004\u0012\u00020\u00040\u00062\u0006\u0010\t\u001a\u00020\u0008H\u0014J\u0008\u0010\u000c\u001a\u00020\u0008H\u0016J4\u0010\u0015\u001a\u00020\u00142\u0006\u0010\u000e\u001a\u00020\r2\u0006\u0010\u0010\u001a\u00020\u000f2\u001a\u0010\u0013\u001a\u0016\u0012\u0012\u0012\u0010\u0012\u000c\u0008\u0001\u0012\u0008\u0012\u0004\u0012\u00020\u00040\u00120\u00110\u0006H\u0016\u00a8\u0006\u0018"
+    }
+    d2 = {
+        "Lju1/p;",
+        "Lju1/c;",
+        "",
+        "c",
+        "Lcom/tencent/mobileqq/guild/feed/feedsquare/data/i;",
+        "item",
+        "",
+        "items",
+        "",
+        "position",
+        "",
+        "d",
+        "getLayoutId",
+        "Landroid/view/ViewGroup;",
+        "parent",
+        "Landroid/view/View;",
+        "itemView",
+        "Ljava/lang/Class;",
+        "Lcom/tencent/biz/richframework/part/adapter/section/Section;",
+        "sections",
+        "",
+        "initSection",
+        "<init>",
+        "()V",
+        "qqguild_feed_impl_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lju1/c;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public c()Ljava/lang/String;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    const-string/jumbo v0, "GuildFeedSquareSystemPrompt"
+
+    .line 2
+    .line 3
+    .line 4
+    return-object v0
+.end method
+
+.method protected d(Lcom/tencent/mobileqq/guild/feed/feedsquare/data/i;Ljava/util/List;I)Z
+    .locals 0
+    .param p1    # Lcom/tencent/mobileqq/guild/feed/feedsquare/data/i;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Ljava/util/List;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/tencent/mobileqq/guild/feed/feedsquare/data/i;",
+            "Ljava/util/List<",
+            "Lcom/tencent/mobileqq/guild/feed/feedsquare/data/i;",
+            ">;I)Z"
+        }
+    .end annotation
+
+    .line 1
+    const-string/jumbo p3, "item"
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p1, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 5
+    .line 6
+    .line 7
+    const-string/jumbo p3, "items"
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {p2, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {p1}, Lcom/tencent/mobileqq/guild/feed/feedsquare/data/i;->b()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    const/16 p2, 0x13
+
+    .line 18
+    .line 19
+    if-ne p1, p2, :cond_0
+
+    .line 20
+    .line 21
+    const/4 p1, 0x1
+
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 24
+    :goto_0
+    return p1
+.end method
+
+.method public getLayoutId()I
+    .locals 1
+
+    .line 1
+    const v0, 0x7f0d079b
+
+    .line 2
+    .line 3
+    .line 4
+    return v0
+.end method
+
+.method public initSection(Landroid/view/ViewGroup;Landroid/view/View;Ljava/util/List;)V
+    .locals 1
+    .param p1    # Landroid/view/ViewGroup;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Landroid/view/View;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Ljava/util/List;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/view/ViewGroup;",
+            "Landroid/view/View;",
+            "Ljava/util/List<",
+            "Ljava/lang/Class<",
+            "+",
+            "Lcom/tencent/biz/richframework/part/adapter/section/Section<",
+            "Lcom/tencent/mobileqq/guild/feed/feedsquare/data/i;",
+            ">;>;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    const-string/jumbo v0, "parent"
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 5
+    .line 6
+    .line 7
+    const-string/jumbo p1, "itemView"
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    const-string/jumbo p1, "sections"
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-static {p3, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 17
+    .line 18
+    .line 19
+    const-class p1, Lcom/tencent/mobileqq/guild/feed/feedsquare/section/bm;
+
+    .line 20
+    .line 21
+    invoke-interface {p3, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 22
+    .line 23
+    .line 24
+    const-class p1, Lcom/tencent/mobileqq/guild/feed/feedsquare/section/q;
+
+    .line 25
+    .line 26
+    invoke-interface {p3, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 27
+    .line 28
+    .line 29
+    return-void
+.end method
+
+.method public bridge synthetic isForViewType(Ljava/lang/Object;Ljava/util/List;I)Z
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcom/tencent/mobileqq/guild/feed/feedsquare/data/i;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2, p3}, Lju1/p;->d(Lcom/tencent/mobileqq/guild/feed/feedsquare/data/i;Ljava/util/List;I)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    return p1
+.end method

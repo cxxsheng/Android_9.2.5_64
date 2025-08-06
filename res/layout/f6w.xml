@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView android:id="@id/b_7" android:background="@drawable/qui_common_bg_middle_standard_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include layout="@layout/f70" />
+            <include layout="@layout/f6x" />
+            <include layout="@layout/f6z" />
+            <include layout="@layout/f6y" />
+            <include layout="@layout/f71" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_feedback_error" android:gravity="center" android:layout_gravity="center" android:id="@id/6jm" android:background="@drawable/qui_common_fill_light_secondary_bg_corner_8" android:layout_width="fill_parent" android:layout_height="@dimen/c91" android:layout_marginTop="@dimen/ms" android:text="@string/1gi" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/c8f" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_feedback_error" android:gravity="center" android:layout_gravity="center" android:id="@id/67m" android:background="@drawable/qui_common_fill_light_secondary_bg_corner_8" android:layout_width="fill_parent" android:layout_height="@dimen/c91" android:layout_marginTop="@dimen/ms" android:text="@string/1a7" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/c8f" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/67n" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/1a5" android:layout_marginStart="@dimen/c8f" />
+            <View android:layout_width="fill_parent" android:layout_height="55.0dip" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include layout="@layout/f73" />
+    <FrameLayout android:id="@id/efs" android:background="@drawable/qui_common_bg_top_light_bg" android:paddingRight="@dimen/c8f" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="214.0dip" android:layout_marginTop="32.0dip">
+        <com.tencent.mobileqq.guild.component.animator.ScanningLightView android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/guild_loading_member_line" />
+    </FrameLayout>
+</FrameLayout>

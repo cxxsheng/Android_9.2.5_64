@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/kjm" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="32.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.widgets.QCircleAsyncTextView android:textColor="@color/al3" android:gravity="center_vertical" android:id="@id/6bz" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLines="1" android:singleLine="true" android:layout_toLeftOf="@id/y97" android:layout_alignParentLeft="true" />
+    <ImageView android:id="@id/y97" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="8.0dip" android:src="@drawable/ok5" android:layout_toLeftOf="@id/ah5" android:contentDescription="\@" />
+    <ImageView android:id="@id/ah5" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/ok6" android:scaleType="fitCenter" android:layout_alignParentRight="true" />
+</RelativeLayout>

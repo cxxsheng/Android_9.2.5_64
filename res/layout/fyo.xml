@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/c8f"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/4op" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingEnd="@dimen/ms">
+        <TextView android:textSize="@dimen/ayp" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_tertiary" android:ellipsize="end" android:id="@id/y46" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:fontFamily="PingFangSC" app:aod="true" app:aoo="@id/y40" app:aow="0.0" app:aox="06p" app:ap6="fic" app:ap_="fic" />
+        <com.google.android.flexbox.FlexboxLayout android:orientation="horizontal" android:id="@id/y40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/ni" app:7v="as_" app:af9="47w" app:af_="7ll" app:aoh="@id/y46" app:aon="fic" app:ap5="@id/y46" app:ap_="@id/y46" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.tencent.mobileqq.widget.inputview.CharacterCountEditText android:textSize="@dimen/ayp" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_tertiary" android:ellipsize="end" android:id="@id/y45" android:background="@null" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:fontFamily="PingFangSC" android:paddingEnd="@dimen/c8f" />
+    <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:id="@id/y3z" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="PingFangSC" android:paddingEnd="@dimen/c8f" />
+    <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="@dimen/c8f" />
+</LinearLayout>

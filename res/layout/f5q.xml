@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.ShadowFrameLayout android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="288.0dip" app:dw="4.0dip" app:g0="@color/qui_common_fill_light_secondary" app:qd="#14000000" app:qf="0.0dip" app:qg="0.0dip" app:qh="15.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/vlr" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/wcf" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" app:bi5="@dimen/na" app:bi7="@dimen/na" />
+        <ImageView android:id="@id/wcg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="27.0dip" android:scaleType="fitStart" android:layout_marginStart="@dimen/ms" />
+        <LinearLayout android:gravity="start|center" android:orientation="horizontal" android:id="@id/tvb" android:layout_width="fill_parent" android:layout_height="190.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="75.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="22.0dip" android:baselineAligned="true">
+            <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/3os" android:clipChildren="false" android:clipToPadding="false" android:layout="@layout/en3" android:layout_width="109.0dip" android:layout_height="190.0dip" app:om="6.0dip" />
+            <LinearLayout android:gravity="center|top" android:orientation="vertical" android:layout_width="54.0dip" android:layout_height="190.0dip" android:layout_marginStart="4.0dip">
+                <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/3ot" android:layout="@layout/emu" android:layout_width="fill_parent" android:layout_height="93.0dip" app:om="6.0dip" />
+                <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/3ou" android:layout="@layout/emu" android:layout_width="fill_parent" android:layout_height="93.0dip" android:layout_marginTop="4.0dip" app:om="6.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</com.tencent.mobileqq.guild.widget.ShadowFrameLayout>

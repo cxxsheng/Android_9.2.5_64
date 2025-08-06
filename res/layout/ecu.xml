@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="18.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c_o" android:layout_marginTop="@dimen/ms" android:layout_marginRight="@dimen/c_o" android:layout_marginBottom="6.0dip">
+        <com.tencent.mobileqq.gamecenter.qa.view.FilterRichTextEditTextView android:textSize="@dimen/ayp" android:textStyle="bold" android:textColor="@color/cdy" android:textColorHint="@color/ce2" android:ellipsize="end" android:gravity="start" android:id="@id/4yl" android:background="@null" android:layout_width="fill_parent" android:layout_height="99.5dip" android:hint="@string/074" android:textCursorDrawable="@drawable/bc" />
+        <TextView android:textSize="@dimen/ayk" android:textColor="@color/ce0" android:id="@id/4yk" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/071" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/ayk" android:textColor="@color/ce0" android:id="@id/4yj" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4/50" android:layout_below="@id/4yl" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <View android:id="@id/4z6" android:background="@color/cda" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" />
+</LinearLayout>

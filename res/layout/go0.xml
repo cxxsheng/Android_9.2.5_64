@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/iir" android:layout_width="fill_parent" android:layout_height="56.0dip" app:b6b="3cj" />
+    <com.tencent.widget.XExpandableListView android:id="@id/ebs" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@android:color/transparent" android:groupIndicator="@null" android:childIndicator="@null" android:childDivider="@null" android:divider="@null" android:layout_below="@id/iir" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/4dm" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/iir" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/4cz" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:text="@string/49x" android:layout_below="@id/iir" android:layout_centerHorizontal="true" />
+</RelativeLayout>

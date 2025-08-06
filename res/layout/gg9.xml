@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/zl6" android:clipChildren="false" android:clipToPadding="false" android:layout_width="48.0dip" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="center_horizontal" android:id="@id/t91" android:visibility="gone" android:layout_width="46.0dip" android:layout_height="46.0dip" android:layout_marginTop="1.0dip" />
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center_horizontal" android:id="@id/du3" android:layout_width="@dimen/cyj" android:layout_height="@dimen/cyj" android:layout_marginTop="4.0dip" app:8v="17.0dip" app:8w="-2.0dip" app:8x="-3.0dip" app:8y="17.0dip" />
+    <ViewStub android:layout_gravity="center_horizontal" android:id="@id/zl7" android:layout="@layout/ggp" android:layout_width="@dimen/cyj" android:layout_height="@dimen/cyj" android:layout_marginTop="4.0dip" />
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="top" android:id="@id/t89" android:visibility="gone" android:layout_width="35.329987dip" android:layout_height="26.669983dip" android:layout_marginTop="-9.0dip" android:src="@drawable/nsi" android:layout_marginStart="16.0dip" />
+    <ImageView android:layout_gravity="center|right|top" android:id="@id/yfk" android:visibility="gone" android:layout_width="@dimen/d1_" android:layout_height="@dimen/d1_" android:layout_marginTop="3.0dip" android:layout_marginRight="3.0dip" />
+    <ViewStub android:layout_gravity="center" android:id="@id/1yw" android:clipChildren="false" android:layout="@layout/g5r" android:layout_width="40.0dip" android:layout_height="40.0dip" />
+    <View android:layout_gravity="center_vertical" android:id="@id/20j" android:background="@drawable/kmx" android:visibility="gone" android:layout_width="9.0dip" android:layout_height="9.0dip" android:layout_marginLeft="-10.0dip" app:b2d="4.5dip" />
+</FrameLayout>

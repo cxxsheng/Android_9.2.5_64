@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/y3p" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.troop.homework.common.widget.mediaedit.view.HWItemLoadImageView android:id="@id/y4g" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b5k="@dimen/na" />
+    <com.tencent.widget.media.QUIPlayIconView android:layout_gravity="center" android:id="@id/y2q" android:layout_width="wrap_content" android:layout_height="wrap_content" app:b9e="z4m" />
+</FrameLayout>

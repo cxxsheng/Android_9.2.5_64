@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom|center" android:orientation="vertical" android:id="@id/2k8" android:visibility="visible" android:clickable="true" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.utils.QFSSlidBottomView android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/2k_" android:background="@color/ajr" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="bottom|center" android:orientation="vertical" android:id="@id/2k3" android:background="@drawable/qui_common_bg_middle_light_top_r8" android:paddingBottom="52.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="right" android:id="@id/2k0" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/qui_close_icon_secondary" />
+            <ImageView android:id="@id/2k7" android:layout_width="44.0dip" android:layout_height="44.0dip" android:src="@drawable/qui_teenager_home_brand_standard" />
+            <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/2kl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/4jk" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/2k2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="32.0dip" android:text="@string/4ji" android:lineSpacingMultiplier="1.2" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/2k4" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginTop="12.0dip">
+                <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_brand_standard" android:id="@id/2k5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4jj" />
+                <ImageView android:id="@id/2k6" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right_brand_standard" />
+            </LinearLayout>
+            <com.tencent.biz.qui.quibutton.QUIButton android:enabled="true" android:id="@id/2k1" android:clickable="false" android:layout_width="168.0dip" android:layout_marginTop="20.0dip" android:text="@string/46w" style="@style/a68" />
+        </LinearLayout>
+    </com.tencent.biz.qqcircle.utils.QFSSlidBottomView>
+</FrameLayout>

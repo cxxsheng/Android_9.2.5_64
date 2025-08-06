@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/xzl" android:layout_width="fill_parent" android:layout_height="38.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/ayo" android:textColor="@color/qui_common_text_link_selector" android:gravity="center|left" android:id="@id/6e5" android:paddingLeft="52.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="展开全部身份组（5）" />
+</RelativeLayout>

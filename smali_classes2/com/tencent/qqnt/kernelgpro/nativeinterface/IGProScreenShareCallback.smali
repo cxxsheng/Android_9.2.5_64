@@ -1,0 +1,8 @@
+.class public interface abstract Lcom/tencent/qqnt/kernelgpro/nativeinterface/IGProScreenShareCallback;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# virtual methods
+.method public abstract onScreenShareCallback(ILjava/lang/String;Lcom/tencent/qqnt/kernelgpro/nativeinterface/GProSecurityResult;)V
+.end method

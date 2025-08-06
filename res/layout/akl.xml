@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/c3q" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height" android:layout_alignParentTop="true" layout="@layout/is" />
+    <com.tencent.mobileqq.activity.contacts.base.HeaderScrollView android:orientation="vertical" android:id="@id/d50" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/ac1" android:layout_below="@id/rlCommenTitle">
+        <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/gks" android:focusable="false" android:layout_width="fill_parent" android:layout_height="@dimen/c92" app:b6b="3cg" />
+        <com.tencent.biz.qui.quipagetabbar.QUIPageTabBar android:id="@id/j9z" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="56.0dip" />
+        <RelativeLayout android:id="@id/j_1" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.qqfav.widget.QfavSwipListView android:id="@id/c3r" android:focusable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@android:color/transparent" android:cacheColorHint="@android:color/transparent" android:divider="@android:color/transparent" />
+        </RelativeLayout>
+    </com.tencent.mobileqq.activity.contacts.base.HeaderScrollView>
+    <ViewStub android:id="@id/j5f" android:layout="@layout/aku" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/rlCommenTitle" />
+    <ViewStub android:id="@id/j5c" android:layout="@layout/aki" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/rlCommenTitle" />
+    <ViewStub android:id="@id/j5m" android:layout="@layout/akn" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignBottom="@id/c3r" />
+</RelativeLayout>

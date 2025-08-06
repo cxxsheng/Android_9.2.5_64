@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/guild_select_zone_card" android:paddingLeft="18.0dip" android:paddingTop="21.0dip" android:paddingRight="18.0dip" android:paddingBottom="30.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0sp" android:textColor="@color/guild_skin_content_text" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="安全提醒" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/guild_skin_content_text" android:id="@id/cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0fy" android:layout_alignParentRight="true" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/guild_skin_content_text" android:id="@id/k4b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="23.0dip" android:text="屏幕共享是快捷便利的分享方式，为保护你的隐私安全、维护频道和谐环境，需要注意：" android:layout_below="@id/title" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/yza" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginTop="29.0dip" android:src="@drawable/guild_lock" android:layout_below="@id/k4b" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/guild_skin_content_text" android:id="@id/yzo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:layout_toRightOf="@id/yza" android:layout_alignTop="@id/yza" />
+    <ImageView android:id="@id/ygt" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginTop="29.0dip" android:src="@drawable/guild_jubao" android:layout_below="@id/yzo" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/guild_skin_content_text" android:id="@id/ygv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:text="频道内禁止直播无版权，违法违规内容（正常视频飘屏中含赌博，色情等站点广告均算），如若出现违规行为，一经发现，平台将按照规则进行处罚，包括禁播、封号等。" android:layout_toRightOf="@id/ygt" android:layout_alignTop="@id/ygt" />
+    <ImageView android:id="@id/zzg" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginTop="29.0dip" android:src="@drawable/guild_notify" android:layout_below="@id/ygv" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/guild_skin_content_text" android:id="@id/zzr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:text="建议启用手机勿扰模式设置，以防隐私泄漏。" android:layout_toRightOf="@id/zzg" android:layout_alignTop="@id/zzg" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/axh" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="31.0dip" android:layout_below="@id/zzr">
+        <FrameLayout android:id="@id/vdx" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip">
+            <CheckBox android:id="@id/axa" android:background="@drawable/guild_live_ready_tips_checkbox_selector" android:layout_width="15.0dip" android:layout_height="15.0dip" android:checked="false" android:button="@null" />
+        </FrameLayout>
+        <TextView android:textSize="13.0sp" android:textColor="#ff999999" android:id="@id/yrr" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/198" android:includeFontPadding="false" android:paddingVertical="5.0dip" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/4vz" android:background="@drawable/guild_screenshare_security_long_btn_selector" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="21.0dip" android:layout_below="@id/axh">
+        <TextView android:textSize="17.0sp" android:textColor="#ffffffff" android:id="@id/4w0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我同意，开始共享" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</RelativeLayout>

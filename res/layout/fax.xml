@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/x8g" android:background="@drawable/guild_popup_drag_window_card_bg2" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <com.tencent.mobileqq.widget.UnderlineIndicator android:textSize="14.0dip" android:id="@id/x7x" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginLeft="0.0dip" android:layout_centerVertical="true" app:ca="@color/bkz" app:hg="25" app:hh="@color/bkz" app:hk="0.0dip" app:hl="0.0dip" app:hm="16.0dip" app:hn="16.0dip" app:se="16.0dip" app:sf="0.0dip" app:sk="0.0dip" app:v0="@color/guild_skin_content_text2" />
+    </RelativeLayout>
+    <com.tencent.mobileqq.guild.widget.qqui.QQViewPager android:id="@id/xah" android:background="@drawable/guild_popup_drag_window_card_bg2" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

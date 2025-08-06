@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="83.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/ayo" android:gravity="center" android:id="@id/z1v" android:layout_width="fill_parent" android:layout_height="45.0dip" android:text="立即创作" android:layout_centerInParent="true" android:layout_marginStart="@dimen/mz" android:layout_marginEnd="@dimen/mz" style="@style/a5z" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center_horizontal" android:id="@id/z1y" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="今天机会还剩2次" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/b8q" android:paddingTop="@dimen/cvu" android:paddingBottom="@dimen/cvu" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingVertical="@dimen/cvu">
+        <com.tencent.image.URLImageView android:id="@id/kzc" android:layout_width="@dimen/cvt" android:layout_height="@dimen/cvt" android:layout_marginLeft="16.0dip" android:src="@drawable/n5x" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:contentDescription="@null" />
+        <TextView android:textSize="17.0sp" android:textColor="#ff03081a" android:id="@id/kzf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="11.0dip" android:includeFontPadding="false" android:layout_toRightOf="@id/kzc" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/imc" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/mrx" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <Button android:textSize="17.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/bfz" android:background="#fffe5967" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="80.0dip" android:layout_height="fill_parent" android:text="@string/ppg" />
+</LinearLayout>

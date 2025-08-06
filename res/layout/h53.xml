@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="26.0sp" android:textColor="@color/qui_common_icon_secondary" android:gravity="center" android:id="@id/7c4" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="--" android:includeFontPadding="false" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_marginEnd="4.0dip" />
+    <ImageView android:id="@id/7c2" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/m1y" android:layout_toRightOf="@id/7c4" android:layout_alignParentTop="true" app:uc="@color/qui_common_icon_secondary" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/7c5" android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_toRightOf="@id/7c4" android:layout_alignParentBottom="true">
+        <TextView android:textSize="10.0sp" android:textColor="@color/qui_common_icon_secondary" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/7c6" android:layout_width="wrap_content" android:layout_height="14.0dip" android:includeFontPadding="false" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/qui_common_icon_secondary" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/7c3" android:layout_width="wrap_content" android:layout_height="14.0dip" android:text=" · " android:includeFontPadding="false" />
+        <com.tencent.mobileqq.weather.settingme.MarqueeText android:textSize="10.0sp" android:textColor="@color/qui_common_icon_secondary" android:ellipsize="marquee" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/uui" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxEms="4" android:scrollHorizontally="true" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/7c1" android:layout_width="10.0dip" android:layout_height="10.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:scaleType="centerInside" />
+    </LinearLayout>
+</RelativeLayout>

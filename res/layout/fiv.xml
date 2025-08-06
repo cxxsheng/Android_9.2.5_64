@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|left" android:id="@id/5o7" android:paddingLeft="0.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:minHeight="@dimen/bfo" android:layout_weight="1.0" style="@style/a1j"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center|left" android:orientation="vertical" android:paddingTop="@dimen/bhv" android:paddingBottom="@dimen/bhv" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/a1d">
+        <TextView android:ellipsize="end" android:id="@android:id/title" android:paddingRight="@dimen/bpa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" style="@style/a1d" />
+        <TextView android:ellipsize="end" android:gravity="left" android:id="@id/bg6" android:paddingRight="@dimen/bpa" android:visibility="gone" android:layout_width="wrap_content" android:layout_marginTop="@dimen/bge" android:lines="1" style="@style/a18" />
+    </LinearLayout>
+    <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" style="@style/a1d" />
+    <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/4w7" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="@dimen/bi_" android:layout_height="@dimen/bi_" android:src="@raw/dq" android:contentDescription="@string/208" app:aki="@color/ap5" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true" android:drawable="@drawable/guild_feed_publish_font_icon_normal" android:alpha="0.5" />
+    <item android:drawable="@drawable/guild_feed_publish_font_icon_normal" />
+</selector>

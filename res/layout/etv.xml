@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.widget.immersive.ImmersiveTitleBar2 android:id="@id/xrt" android:layout_width="fill_parent" android:layout_height="0.0dip" app:ap0="fic" app:ap_="fic" />
+    <include android:id="@id/wn8" layout="@layout/eu1" />
+    <include android:id="@id/wn2" layout="@layout/etw" />
+    <include android:id="@id/wn4" android:visibility="gone" layout="@layout/etz" />
+</androidx.constraintlayout.widget.ConstraintLayout>

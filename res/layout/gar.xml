@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ve9" android:clipChildren="false" android:layout_width="34.0dip" android:layout_height="34.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center|right" android:id="@id/ve8" android:background="@drawable/kjs" android:layout_width="34.0dip" android:layout_height="34.0dip">
+        <ImageView android:layout_gravity="center|left" android:id="@id/ybb" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="8.0dip" android:src="@drawable/kfe" />
+    </FrameLayout>
+    <TextView android:textSize="12.0dip" android:textColor="@color/cj0" android:ellipsize="end" android:layout_gravity="center|right" android:id="@id/698" android:visibility="gone" android:layout_width="52.0dip" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:text="取消静音" android:singleLine="true" />
+</FrameLayout>

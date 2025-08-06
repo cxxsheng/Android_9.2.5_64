@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/v2i" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="元梦app配置测试环境:" />
+        <CheckBox android:id="@id/v2h" android:background="@drawable/cm_blue_check_bg" android:layout_width="20.0dip" android:layout_height="20.0dip" android:checked="false" android:button="@null" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/vky" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/v2i">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="启动时强制使用本地VA安装包:" />
+        <CheckBox android:id="@id/vkx" android:background="@drawable/cm_blue_check_bg" android:layout_width="20.0dip" android:layout_height="20.0dip" android:checked="false" android:button="@null" />
+    </LinearLayout>
+    <EditText android:textSize="17.0sp" android:id="@id/v2g" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" android:hint="输入deeplink拼接参数，自动拼接到scheme后" android:layout_marginHorizontal="16.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/vky" />
+    <EditText android:textSize="17.0sp" android:id="@id/v2j" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" android:hint="输入云游戏gameid，进入指定云游戏环境" android:layout_marginHorizontal="16.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/v2g" />
+    <Button android:textSize="14.0sp" android:textColor="@android:color/black" android:id="@id/tm5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="start元梦预资源下载" app:aon="fic" app:ap6="fic" app:ap9="@id/v2j" />
+    <Button android:textSize="14.0sp" android:textColor="@android:color/black" android:id="@id/tm6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="stop元梦预资源下载" app:aon="fic" app:ap6="fic" app:ap9="@id/tm5" />
+    <Button android:textSize="14.0sp" android:textColor="@android:color/black" android:id="@id/tm2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="从文件安装" app:aon="fic" app:ap6="fic" app:ap9="@id/tm6" />
+    <TextView android:id="@id/kbs" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="已安装应用:" app:ap9="@id/tm2" />
+    <TextView android:id="@id/6as" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="预下载资源进度:" app:ap9="@id/kbs" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/49d" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap9="@id/6as" />
+    <ProgressBar android:id="@id/0no" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

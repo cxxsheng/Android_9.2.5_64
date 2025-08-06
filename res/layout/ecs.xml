@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/4xq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:id="@id/4xp" android:layout_width="283.0dip" android:layout_height="232.0dip" android:src="@drawable/mxk" />
+            <View android:background="@drawable/jrd" android:layout_width="283.0dip" android:layout_height="126.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/4xr" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_centerHorizontal="true">
+            <ImageView android:layout_width="283.0dip" android:layout_height="270.0dip" android:src="@drawable/mxl" />
+            <View android:background="@drawable/jrd" android:layout_width="283.0dip" android:layout_height="126.0dip" />
+            <View android:layout_width="283.0dip" android:layout_height="38.0dip" />
+        </LinearLayout>
+        <RelativeLayout android:layout_width="283.0dip" android:layout_height="262.0dip" android:layout_marginTop="-300.0dip" android:layout_below="@id/4xr" android:layout_centerHorizontal="true">
+            <TextView android:textSize="@dimen/ayo" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="45.0dip" android:text="@string/06j" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="@dimen/aym" android:textColor="@color/ce2" android:id="@id/4xz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="78.0dip" android:text="@string/06f" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="@dimen/aym" android:textColor="#ff0099ff" android:id="@id/4xx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="100.0dip" android:layout_marginRight="@dimen/c8f" android:layout_centerHorizontal="true" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/4xw" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="46.0dip" android:layout_marginTop="133.0dip" android:layout_centerHorizontal="true">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:src="@drawable/jro" />
+                    <TextView android:textSize="@dimen/ayo" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ni" android:text="@string/06d" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/aym" android:textColor="@color/ce2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ni" android:layout_marginTop="5.0dip" android:text="@string/06c" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/ayo" android:textColor="@color/black" android:id="@id/4xy" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="145.0dip" android:text="@string/06g" android:layout_centerHorizontal="true" />
+            <Button android:textSize="@dimen/ayp" android:textStyle="bold" android:textColor="@color/al3" android:id="@id/4xs" android:background="@drawable/jre" android:layout_width="fill_parent" android:layout_height="39.0dip" android:layout_marginLeft="28.0dip" android:layout_marginRight="28.0dip" android:layout_marginBottom="@dimen/n4" android:text="@string/06e" android:layout_alignParentBottom="true" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/4xu" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="39.0dip" android:layout_marginLeft="28.0dip" android:layout_marginRight="28.0dip" android:layout_marginBottom="@dimen/n4" android:weightSum="2.0" android:layout_alignParentBottom="true">
+                <Button android:textSize="@dimen/ayp" android:textStyle="bold" android:textColor="#ff0099ff" android:id="@id/4xt" android:background="@drawable/jrf" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="4.0dip" android:text="@string/06_" android:layout_weight="1.0" />
+                <Button android:textSize="@dimen/ayp" android:textStyle="bold" android:textColor="@color/al3" android:id="@id/4xv" android:background="@drawable/jre" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_weight="1.0" />
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

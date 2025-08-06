@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:id="@id/title" android:paddingLeft="16.0dip" android:paddingTop="10.0dip" android:paddingRight="16.0dip" android:paddingBottom="10.0dip" android:layout_width="0.0dip" android:layout_height="38.0dip" android:fontFamily="PingFangSC-Medium" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <View android:id="@id/bmt" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="@dimen/ml" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" app:ap9="@id/title" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/eap" android:paddingTop="6.0dip" android:paddingBottom="6.0dip" android:scrollbars="none" android:layout_width="0.0dip" android:layout_height="wrap_content" android:listSelector="@color/ajr" android:overScrollMode="never" app:ap0="fic" app:ap3="@id/df9" app:ap9="@id/bmt" />
+    <com.tencent.biz.qqstory.storyHome.discover.RoundCornerImageView android:id="@id/df9" android:paddingTop="12.0dip" android:paddingBottom="12.0dip" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginRight="16.0dip" android:scaleType="centerCrop" android:layout_centerVertical="true" android:paddingVertical="12.0dip" app:aoh="@id/eap" app:ap1="@id/eap" app:ap4="fic" app:ap_="@id/eap" />
+</androidx.constraintlayout.widget.ConstraintLayout>

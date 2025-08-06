@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/jp7" android:layout_width="fill_parent" android:layout_height="@dimen/nb" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/t9s" android:padding="6.0dip" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/n3b" android:layout_centerVertical="true" />
+    <RelativeLayout android:id="@id/5na" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dip" android:layout_toRightOf="@id/t9s" android:layout_centerVertical="true">
+        <TextView android:textSize="17.0sp" android:textColor="@color/black" android:id="@id/jp6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/2nn" android:textFontWeight="500" />
+        <TextView android:textSize="@dimen/ayi" android:gravity="center" android:id="@id/un2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/2no" android:layout_below="@id/jp6" />
+        <ImageView android:id="@id/uuv" android:layout_width="9.0dip" android:layout_height="9.0dip" android:layout_marginLeft="1.0dip" android:layout_marginTop="3.0dip" android:src="@drawable/k4l" android:layout_toRightOf="@id/un2" android:layout_below="@id/jp6" />
+    </RelativeLayout>
+    <ImageView android:id="@id/011" android:padding="1.0dip" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="15.5dip" android:src="@drawable/n3c" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/tzp" android:padding="1.0dip" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/n3f" android:layout_toLeftOf="@id/011" android:layout_centerVertical="true" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/6tr" android:visibility="gone" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ms" android:layout_marginBottom="@dimen/mu" android:singleLine="true" android:includeFontPadding="false" android:layout_alignLeft="@id/tzp" android:layout_alignBottom="@id/tzp" />
+</RelativeLayout>

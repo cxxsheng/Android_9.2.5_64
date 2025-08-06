@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/v8u" android:background="@color/black" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="27.0dip" android:layout_marginBottom="27.0dip">
+        <ImageView android:id="@id/v8w" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="5.0dip" android:src="@drawable/guild_loading_white" android:scaleType="centerCrop" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/bm_" android:id="@id/v8x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="加载中，请稍候..." />
+    </LinearLayout>
+</FrameLayout>

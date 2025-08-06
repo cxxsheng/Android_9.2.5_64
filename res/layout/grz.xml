@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/0ws" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/67c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="发文助手自主声明" android:maxEms="15" android:singleLine="true" android:layout_alignParentStart="true" />
+    <ImageView android:id="@id/y8e" android:paddingTop="1.0dip" android:layout_width="17.0dip" android:layout_height="16.0dip" android:layout_marginLeft="4.0dip" android:src="@drawable/qui_question_mark_circle_icon_secondary" android:scaleType="fitCenter" android:layout_toRightOf="@id/67c" android:layout_centerVertical="true" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center|right" android:id="@id/ul8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dip" android:maxLines="1" android:layout_toLeftOf="@id/yw3" android:layout_toRightOf="@id/y8e" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/yw3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true">
+        <com.tencent.mobileqq.wink.view.WinkPressEffectImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right_icon_secondary" />
+    </LinearLayout>
+</RelativeLayout>

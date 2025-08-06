@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="center" android:id="@id/6mi" android:paddingLeft="11.0dip" android:paddingRight="11.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="二次元" android:singleLine="true" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/6mg" android:layout_width="wrap_content" android:layout_height="48.0dip" android:scaleType="centerInside" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/6mh" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_centerInParent="true" />
+</RelativeLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/uxy" android:background="@drawable/l3i" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <FrameLayout android:id="@id/uy1" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="25.0dip" android:layout_marginLeft="18.0dip" android:layout_marginTop="13.0dip" android:layout_marginRight="18.0dip">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/uy2" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/l3h" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/uy3" android:layout_width="40.0dip" android:layout_height="24.0dip" android:text="@string/ztw" />
+        </FrameLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/uy4" android:layout_width="wrap_content" android:layout_height="25.0dip" android:layout_marginLeft="18.0dip" android:layout_marginTop="13.0dip" android:layout_marginRight="18.0dip">
+            <TextView android:textSize="@dimen/aw3" android:textColor="@color/cfa" android:gravity="center" android:id="@id/uy5" android:layout_width="40.0dip" android:layout_height="24.0dip" android:layout_marginRight="@dimen/c8f" android:text="@string/zts" />
+            <TextView android:textSize="@dimen/aw3" android:textColor="@color/cfa" android:gravity="center" android:id="@id/uy6" android:layout_width="40.0dip" android:layout_height="24.0dip" android:layout_marginRight="@dimen/c8f" android:text="@string/ztt" />
+            <TextView android:textSize="@dimen/aw3" android:textColor="@color/cfa" android:gravity="center" android:id="@id/uy7" android:layout_width="40.0dip" android:layout_height="24.0dip" android:layout_marginRight="@dimen/c8f" android:text="@string/ztu" />
+        </LinearLayout>
+        <com.tencent.mobileqq.qqlive.anchor.beauty.widget.EffectNoSlideViewPager android:id="@id/uxx" android:layout_width="fill_parent" android:layout_height="126.0dip" android:layout_marginTop="4.0dip" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/4fc" android:background="@drawable/l5h" android:paddingBottom="6.0dip" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_above="@id/uxy" android:translationY="6.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/65h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip" />
+        <com.tencent.mobileqq.qqlive.anchor.beauty.widget.StartPointSeekBar android:id="@id/uy0" android:layout_width="fill_parent" android:layout_height="39.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:9z="@drawable/l3k" app:a_n="@drawable/l3j" app:av2="100.0" app:avt="0.0" app:b6g="@drawable/j6l" app:b6i="@drawable/j6l" app:b_c="false" app:bfp="false" app:bfr="@drawable/nmz" app:bfu="@drawable/nn0" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="fraction" name="a">@dimen/din</item>
+    <item type="fraction" name="b">@dimen/dio</item>
+    <item type="fraction" name="c">@dimen/dip</item>
+    <item type="fraction" name="d">@dimen/dir</item>
+    <item type="fraction" name="e">@dimen/dit</item>
+    <item type="fraction" name="f">@dimen/diu</item>
+</resources>

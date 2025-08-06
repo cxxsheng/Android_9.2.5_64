@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/uep" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/sxw" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="wrap_content" app:acn="0.0dip">
+            <include android:layout_width="fill_parent" android:layout_height="220.0dip" app:aq2="ii8|v47" layout="@layout/e9n" />
+        </com.google.android.material.appbar.AppBarLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/492" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao_="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <com.tencent.mobileqq.flock.widget.FlockBlankView android:id="@id/vii" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include layout="@layout/e9o" />
+    <include layout="@layout/e8x" />
+</FrameLayout>

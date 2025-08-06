@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:lta="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/yiz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/n3w" />
+    <com.tencent.mobileqq.widget.RoundImageView android:layout_gravity="center" android:id="@id/yj0" android:layout_width="@dimen/nb" android:layout_height="@dimen/nb" android:scaleType="centerCrop" lta:oi="0.0dip" />
+</FrameLayout>

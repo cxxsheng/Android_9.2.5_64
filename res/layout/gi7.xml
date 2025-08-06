@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.richframework.widget.RoundCornerImageView android:id="@id/11_" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginLeft="17.0dip" android:scaleType="centerCrop" android:layout_marginStart="17.0dip" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+    <ImageView android:gravity="center|left" android:id="@id/ss7" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="16.0dip" android:src="@drawable/qui_video_collection" android:scaleType="centerCrop" android:layout_marginStart="16.0dip" app:ap5="@id/11_" app:ap_="fic" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:id="@id/r3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dip" android:layout_marginStart="6.0dip" app:ap5="@id/ss7" app:ap_="fic" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qvideo_skin_color_text_secondary" android:id="@id/qy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:paddingEnd="5.0dip" app:aoh="fic" app:ap6="@id/ss7" app:ap9="@id/r3" />
+</androidx.constraintlayout.widget.ConstraintLayout>

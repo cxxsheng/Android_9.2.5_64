@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:background="@color/al3" android:layout_width="wrap_content" android:layout_height="wrap_content" app:by="@color/al3" app:bz="6.0dip" app:c0="0.0dip">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.mobileqq.wink.view.WinkRoundedCornerImageView android:id="@id/xo6" android:layout_width="174.0dip" android:layout_height="174.0dip" android:layout_marginLeft="61.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="61.0dip" app:a23="6.0dip" app:a26="6.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic" app:bi5="6.0dip" app:bi7="6.0dip" />
+            <TextView android:textSize="16.0sp" android:textColor="#ff000000" android:gravity="center_horizontal" android:id="@id/xga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="没有合适的内容发布？\n百款道具帮你拍出最个性的你" android:textFontWeight="500" app:aon="@id/xo6" app:ap6="@id/xo6" app:ap9="@id/xo6" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/aew" android:paddingTop="24.0dip" android:paddingBottom="24.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:paddingStart="30.0dip" android:paddingEnd="30.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/xga">
+                <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0sp" android:id="@id/v45" android:layout_width="0.0dip" android:layout_height="45.0dip" android:text="离开" android:layout_weight="1.0" android:contentDescription="离开" app:a3r="ulp" style="@style/a61" />
+                <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0sp" android:id="@id/aoo" android:layout_width="0.0dip" android:layout_height="45.0dip" android:text="去试试" android:layout_weight="1.0" android:contentDescription="去试试" android:layout_marginStart="12.0dip" app:a3r="ulp" style="@style/a5z" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+    <View android:id="@id/az1" android:background="@drawable/npe" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="40.0dip" app:aon="@id/xo6" app:ap6="@id/xo6" app:ap9="@id/aew" />
+</LinearLayout>

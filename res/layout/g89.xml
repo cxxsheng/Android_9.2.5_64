@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/qvideo_skin_color_bg_default" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <ImageView android:id="@id/yfa" android:padding="14.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginLeft="@dimen/cy5" android:src="@drawable/qvideo_skin_icon_nav_arrow_left" android:layout_centerVertical="true" />
+        <TextView android:textSize="18.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/42y" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <TextView android:textSize="18.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:gravity="center_vertical" android:background="@color/qvideo_skin_color_icon_secondary" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="30.0dip" android:text="@string/42u" android:paddingHorizontal="20.0dip" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <TextView android:textSize="16.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/434" android:includeFontPadding="false" />
+        <EditText android:id="@id/18u" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/433" android:layout_marginStart="12.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <TextView android:textSize="16.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/432" android:includeFontPadding="false" />
+        <EditText android:id="@id/18t" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/433" android:layout_marginStart="12.0dip" />
+    </LinearLayout>
+    <TextView android:textSize="18.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:gravity="center_vertical" android:background="@color/qvideo_skin_color_icon_secondary" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_marginTop="16.0dip" android:text="@string/42y" android:paddingHorizontal="20.0dip" />
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/1_j" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/42w" formItem:qi="true" />
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/1_k" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/42x" formItem:qi="true" />
+    <com.tencent.biz.qqcircle.widgets.QFSFormSimpleItem android:id="@id/1_l" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="@string/435" formItem:qi="true" />
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center_horizontal" android:layout_width="86.0dip" android:layout_height="120.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/vvn" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/vw6" android:background="@drawable/lst" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="16.0dip" android:layout_marginTop="8.0dip" android:singleLine="true" app:ap0="fic" app:ap_="fic" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/black" android:ellipsize="none" android:id="@id/vvy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:singleLine="true" app:ap0="fic" app:ap4="fic" app:ap9="@id/vvn" />
+    <TextView android:textSize="10.0sp" android:textColor="#ff999999" android:ellipsize="none" android:id="@id/vw_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:singleLine="true" app:ap0="fic" app:ap4="fic" app:ap9="@id/vvy" />
+</androidx.constraintlayout.widget.ConstraintLayout>

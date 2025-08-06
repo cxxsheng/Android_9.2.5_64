@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.BounceScrollView android:scrollbarThumbVertical="@drawable/b2n" android:background="@drawable/bg_texture" android:focusable="true" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:formItem="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:paddingLeft="@dimen/al3" android:paddingRight="@dimen/al3" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/al0" android:layout_marginBottom="@dimen/al0" android:text="@string/hzk" android:contentDescription="@string/hzk" style="@style/w4" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/jcs" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="true" formItem:sb="@string/hzl" />
+        <com.tencent.mobileqq.widget.QFormSimpleItem android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:ih="@string/hzl" formItem:pl="@string/726" formItem:qi="true" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="evy" formItem:s7="true" formItem:sb="@string/hzb" />
+        <com.tencent.mobileqq.widget.QFormSimpleItem android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="evy" formItem:ih="@string/hzb" formItem:pl="@string/726" formItem:qi="true" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/jco" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="evy" formItem:s7="true" formItem:sb="@string/hza" />
+        <com.tencent.mobileqq.widget.QFormSimpleItem android:id="@id/zuz" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="evy" formItem:ih="@string/hza" formItem:pl="@string/726" formItem:qi="true" />
+        <com.tencent.mobileqq.widget.QFormSimpleItem android:id="@id/zuy" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="evy" formItem:ih="@string/721" formItem:pl="@string/726" formItem:qi="true" />
+        <com.tencent.mobileqq.widget.QFormSimpleItem android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="evy" formItem:ih="@string/724" formItem:qi="true" />
+    </LinearLayout>
+</com.tencent.mobileqq.widget.BounceScrollView>

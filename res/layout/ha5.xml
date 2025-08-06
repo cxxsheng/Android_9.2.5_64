@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ytn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" app:aon="fic" app:ap_="fic">
+        <TextView android:textSize="@dimen/mp" android:textColor="#ff00ff00" android:id="@id/664" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ne" />
+        <TextView android:textSize="@dimen/mp" android:textColor="#ff00ff00" android:id="@id/65l" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n6" app:aon="fic" />
+        <TextView android:textSize="@dimen/mp" android:textColor="#ff00ff00" android:id="@id/663" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n6" app:aon="fic" />
+        <TextView android:textSize="@dimen/mp" android:textColor="#ff00ff00" android:id="@id/65z" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n6" app:aon="fic" />
+        <TextView android:textSize="@dimen/mp" android:textColor="#ff00ff00" android:id="@id/66n" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n6" app:aon="fic" />
+        <TextView android:textSize="@dimen/mp" android:textColor="#ff00ff00" android:id="@id/66o" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n6" app:aon="fic" />
+        <TextView android:textSize="@dimen/mp" android:textColor="#ff00ff00" android:id="@id/66p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n6" app:aon="fic" />
+        <TextView android:textSize="@dimen/mp" android:textColor="#ff00ff00" android:id="@id/665" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n6" app:aon="fic" />
+        <TextView android:textSize="@dimen/mp" android:textColor="#ff00ff00" android:id="@id/669" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n6" app:aon="fic" />
+        <TextView android:textSize="@dimen/mp" android:textColor="#ff00ff00" android:id="@id/66_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n6" app:aon="fic" />
+        <TextView android:textSize="@dimen/mp" android:textColor="#ff00ff00" android:id="@id/65v" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n6" app:aon="fic" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

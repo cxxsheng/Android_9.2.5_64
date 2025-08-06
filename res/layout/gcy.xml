@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.widgets.RoundFrameLayout android:id="@id/1sj" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/1sh" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <ImageView android:id="@id/1si" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <ImageView android:layout_gravity="bottom|center" android:id="@id/1sk" android:layout_width="fill_parent" android:layout_height="150.0dip" android:scaleType="centerCrop" />
+    <ImageView android:layout_gravity="bottom|center" android:id="@id/1sm" android:layout_width="158.0dip" android:layout_height="42.0dip" android:layout_marginBottom="22.0dip" />
+    <TextView android:textSize="18.0dip" android:textStyle="bold" android:textColor="@color/cj0" android:ellipsize="end" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/2n1" android:layout_width="158.0dip" android:layout_height="42.0dip" android:layout_marginBottom="22.0dip" android:singleLine="true" android:fontFamily="PingFangSC-Semibold" />
+    <TextView android:textSize="13.0dip" android:textColor="@color/cjv" android:ellipsize="end" android:layout_gravity="bottom|center" android:id="@id/2n2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="73.0dip" android:lines="1" />
+    <TextView android:textSize="20.0dip" android:textStyle="bold" android:textColor="@color/cju" android:ellipsize="end" android:layout_gravity="bottom|center" android:id="@id/2n3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="93.0dip" android:lines="1" />
+</com.tencent.biz.qqcircle.widgets.RoundFrameLayout>

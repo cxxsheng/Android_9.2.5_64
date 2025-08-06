@@ -1,0 +1,559 @@
+.class public final Lcom/tencent/tavcut/model/Painting$Companion$ADAPTER$1;
+.super Lcom/squareup/wire/ProtoAdapter;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/tavcut/model/Painting;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/squareup/wire/ProtoAdapter<",
+        "Lcom/tencent/tavcut/model/Painting;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    bv = {
+        0x1,
+        0x0,
+        0x3
+    }
+    d1 = {
+        "\u0000-\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010\u0008\n\u0002\u0008\u0002*\u0001\u0000\u0008\n\u0018\u00002\u0008\u0012\u0004\u0012\u00020\u00020\u0001J\u0010\u0010\u0003\u001a\u00020\u00022\u0006\u0010\u0004\u001a\u00020\u0005H\u0016J\u0018\u0010\u0006\u001a\u00020\u00072\u0006\u0010\u0008\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u0002H\u0016J\u0010\u0010\u000b\u001a\u00020\u000c2\u0006\u0010\n\u001a\u00020\u0002H\u0016J\u0010\u0010\r\u001a\u00020\u00022\u0006\u0010\n\u001a\u00020\u0002H\u0016\u00a8\u0006\u000e"
+    }
+    d2 = {
+        "com/tencent/tavcut/model/Painting$Companion$ADAPTER$1",
+        "Lcom/squareup/wire/ProtoAdapter;",
+        "Lcom/tencent/tavcut/model/Painting;",
+        "decode",
+        "reader",
+        "Lcom/squareup/wire/ProtoReader;",
+        "encode",
+        "",
+        "writer",
+        "Lcom/squareup/wire/ProtoWriter;",
+        "value",
+        "encodedSize",
+        "",
+        "redact",
+        "lib_tavcut_model_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x1,
+        0x10
+    }
+.end annotation
+
+
+# direct methods
+.method constructor <init>(Lcom/squareup/wire/FieldEncoding;Lkotlin/reflect/KClass;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3}, Lcom/squareup/wire/ProtoAdapter;-><init>(Lcom/squareup/wire/FieldEncoding;Lkotlin/reflect/KClass;Ljava/lang/String;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public decode(Lcom/squareup/wire/ProtoReader;)Lcom/tencent/tavcut/model/Painting;
+    .locals 13
+    .param p1    # Lcom/squareup/wire/ProtoReader;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    const-string/jumbo v0, "reader"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkParameterIsNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 2
+    invoke-virtual {p1}, Lcom/squareup/wire/ProtoReader;->beginMessage()J
+
+    move-result-wide v0
+
+    const/4 v2, 0x0
+
+    move-object v4, v2
+
+    move-object v5, v4
+
+    move-object v6, v5
+
+    move-object v7, v6
+
+    move-object v8, v7
+
+    move-object v9, v8
+
+    .line 3
+    :goto_0
+    invoke-virtual {p1}, Lcom/squareup/wire/ProtoReader;->nextTag()I
+
+    move-result v2
+
+    const/4 v3, -0x1
+
+    if-ne v2, v3, :cond_0
+
+    .line 4
+    invoke-virtual {p1, v0, v1}, Lcom/squareup/wire/ProtoReader;->endMessageAndGetUnknownFields(J)Lokio/ByteString;
+
+    move-result-object v10
+
+    .line 5
+    new-instance p1, Lcom/tencent/tavcut/model/Painting;
+
+    move-object v3, p1
+
+    invoke-direct/range {v3 .. v10}, Lcom/tencent/tavcut/model/Painting;-><init>(Lcom/tencent/tavcut/composition/model/component/Size;Lcom/tencent/tavcut/composition/model/component/ScreenTransform;Lcom/tencent/tavcut/composition/model/component/BackgroundFillMode;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Float;Lokio/ByteString;)V
+
+    return-object p1
+
+    :cond_0
+    packed-switch v2, :pswitch_data_0
+
+    .line 6
+    invoke-virtual {p1, v2}, Lcom/squareup/wire/ProtoReader;->readUnknownField(I)V
+
+    goto :goto_0
+
+    .line 7
+    :pswitch_0
+    sget-object v2, Lcom/squareup/wire/ProtoAdapter;->FLOAT:Lcom/squareup/wire/ProtoAdapter;
+
+    invoke-virtual {v2, p1}, Lcom/squareup/wire/ProtoAdapter;->decode(Lcom/squareup/wire/ProtoReader;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Float;
+
+    move-object v9, v2
+
+    goto :goto_0
+
+    .line 8
+    :pswitch_1
+    sget-object v2, Lcom/squareup/wire/ProtoAdapter;->STRING:Lcom/squareup/wire/ProtoAdapter;
+
+    invoke-virtual {v2, p1}, Lcom/squareup/wire/ProtoAdapter;->decode(Lcom/squareup/wire/ProtoReader;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/String;
+
+    move-object v8, v2
+
+    goto :goto_0
+
+    .line 9
+    :pswitch_2
+    sget-object v2, Lcom/squareup/wire/ProtoAdapter;->STRING:Lcom/squareup/wire/ProtoAdapter;
+
+    invoke-virtual {v2, p1}, Lcom/squareup/wire/ProtoAdapter;->decode(Lcom/squareup/wire/ProtoReader;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/String;
+
+    move-object v7, v2
+
+    goto :goto_0
+
+    .line 10
+    :pswitch_3
+    :try_start_0
+    sget-object v3, Lcom/tencent/tavcut/composition/model/component/BackgroundFillMode;->ADAPTER:Lcom/squareup/wire/ProtoAdapter;
+
+    invoke-virtual {v3, p1}, Lcom/squareup/wire/ProtoAdapter;->decode(Lcom/squareup/wire/ProtoReader;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Lcom/tencent/tavcut/composition/model/component/BackgroundFillMode;
+    :try_end_0
+    .catch Lcom/squareup/wire/ProtoAdapter$EnumConstantNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+
+    move-object v6, v3
+
+    goto :goto_0
+
+    :catch_0
+    move-exception v3
+
+    .line 11
+    sget-object v10, Lcom/squareup/wire/FieldEncoding;->VARINT:Lcom/squareup/wire/FieldEncoding;
+
+    iget v3, v3, Lcom/squareup/wire/ProtoAdapter$EnumConstantNotFoundException;->value:I
+
+    int-to-long v11, v3
+
+    invoke-static {v11, v12}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v3
+
+    invoke-virtual {p1, v2, v10, v3}, Lcom/squareup/wire/ProtoReader;->addUnknownField(ILcom/squareup/wire/FieldEncoding;Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    .line 12
+    :pswitch_4
+    sget-object v2, Lcom/tencent/tavcut/composition/model/component/ScreenTransform;->ADAPTER:Lcom/squareup/wire/ProtoAdapter;
+
+    invoke-virtual {v2, p1}, Lcom/squareup/wire/ProtoAdapter;->decode(Lcom/squareup/wire/ProtoReader;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lcom/tencent/tavcut/composition/model/component/ScreenTransform;
+
+    move-object v5, v2
+
+    goto :goto_0
+
+    .line 13
+    :pswitch_5
+    sget-object v2, Lcom/tencent/tavcut/composition/model/component/Size;->ADAPTER:Lcom/squareup/wire/ProtoAdapter;
+
+    invoke-virtual {v2, p1}, Lcom/squareup/wire/ProtoAdapter;->decode(Lcom/squareup/wire/ProtoReader;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lcom/tencent/tavcut/composition/model/component/Size;
+
+    move-object v4, v2
+
+    goto :goto_0
+
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public bridge synthetic decode(Lcom/squareup/wire/ProtoReader;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Lcom/tencent/tavcut/model/Painting$Companion$ADAPTER$1;->decode(Lcom/squareup/wire/ProtoReader;)Lcom/tencent/tavcut/model/Painting;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public encode(Lcom/squareup/wire/ProtoWriter;Lcom/tencent/tavcut/model/Painting;)V
+    .locals 3
+    .param p1    # Lcom/squareup/wire/ProtoWriter;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lcom/tencent/tavcut/model/Painting;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    const-string/jumbo v0, "writer"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkParameterIsNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string/jumbo v0, "value"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkParameterIsNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 2
+    sget-object v0, Lcom/tencent/tavcut/composition/model/component/Size;->ADAPTER:Lcom/squareup/wire/ProtoAdapter;
+
+    iget-object v1, p2, Lcom/tencent/tavcut/model/Painting;->renderSize:Lcom/tencent/tavcut/composition/model/component/Size;
+
+    const/4 v2, 0x1
+
+    invoke-virtual {v0, p1, v2, v1}, Lcom/squareup/wire/ProtoAdapter;->encodeWithTag(Lcom/squareup/wire/ProtoWriter;ILjava/lang/Object;)V
+
+    .line 3
+    sget-object v0, Lcom/tencent/tavcut/composition/model/component/ScreenTransform;->ADAPTER:Lcom/squareup/wire/ProtoAdapter;
+
+    const/4 v1, 0x2
+
+    iget-object v2, p2, Lcom/tencent/tavcut/model/Painting;->screenTransform:Lcom/tencent/tavcut/composition/model/component/ScreenTransform;
+
+    invoke-virtual {v0, p1, v1, v2}, Lcom/squareup/wire/ProtoAdapter;->encodeWithTag(Lcom/squareup/wire/ProtoWriter;ILjava/lang/Object;)V
+
+    .line 4
+    sget-object v0, Lcom/tencent/tavcut/composition/model/component/BackgroundFillMode;->ADAPTER:Lcom/squareup/wire/ProtoAdapter;
+
+    const/4 v1, 0x3
+
+    iget-object v2, p2, Lcom/tencent/tavcut/model/Painting;->backgroundFillMode:Lcom/tencent/tavcut/composition/model/component/BackgroundFillMode;
+
+    invoke-virtual {v0, p1, v1, v2}, Lcom/squareup/wire/ProtoAdapter;->encodeWithTag(Lcom/squareup/wire/ProtoWriter;ILjava/lang/Object;)V
+
+    .line 5
+    sget-object v0, Lcom/squareup/wire/ProtoAdapter;->STRING:Lcom/squareup/wire/ProtoAdapter;
+
+    const/4 v1, 0x4
+
+    iget-object v2, p2, Lcom/tencent/tavcut/model/Painting;->pagPath:Ljava/lang/String;
+
+    invoke-virtual {v0, p1, v1, v2}, Lcom/squareup/wire/ProtoAdapter;->encodeWithTag(Lcom/squareup/wire/ProtoWriter;ILjava/lang/Object;)V
+
+    const/4 v1, 0x5
+
+    .line 6
+    iget-object v2, p2, Lcom/tencent/tavcut/model/Painting;->backgroundColor:Ljava/lang/String;
+
+    invoke-virtual {v0, p1, v1, v2}, Lcom/squareup/wire/ProtoAdapter;->encodeWithTag(Lcom/squareup/wire/ProtoWriter;ILjava/lang/Object;)V
+
+    .line 7
+    sget-object v0, Lcom/squareup/wire/ProtoAdapter;->FLOAT:Lcom/squareup/wire/ProtoAdapter;
+
+    const/4 v1, 0x6
+
+    iget-object v2, p2, Lcom/tencent/tavcut/model/Painting;->fillScale:Ljava/lang/Float;
+
+    invoke-virtual {v0, p1, v1, v2}, Lcom/squareup/wire/ProtoAdapter;->encodeWithTag(Lcom/squareup/wire/ProtoWriter;ILjava/lang/Object;)V
+
+    .line 8
+    invoke-virtual {p2}, Lcom/squareup/wire/Message;->unknownFields()Lokio/ByteString;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Lcom/squareup/wire/ProtoWriter;->writeBytes(Lokio/ByteString;)V
+
+    return-void
+.end method
+
+.method public bridge synthetic encode(Lcom/squareup/wire/ProtoWriter;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p2, Lcom/tencent/tavcut/model/Painting;
+
+    invoke-virtual {p0, p1, p2}, Lcom/tencent/tavcut/model/Painting$Companion$ADAPTER$1;->encode(Lcom/squareup/wire/ProtoWriter;Lcom/tencent/tavcut/model/Painting;)V
+
+    return-void
+.end method
+
+.method public encodedSize(Lcom/tencent/tavcut/model/Painting;)I
+    .locals 4
+    .param p1    # Lcom/tencent/tavcut/model/Painting;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    const-string/jumbo v0, "value"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkParameterIsNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 2
+    sget-object v0, Lcom/tencent/tavcut/composition/model/component/Size;->ADAPTER:Lcom/squareup/wire/ProtoAdapter;
+
+    iget-object v1, p1, Lcom/tencent/tavcut/model/Painting;->renderSize:Lcom/tencent/tavcut/composition/model/component/Size;
+
+    const/4 v2, 0x1
+
+    invoke-virtual {v0, v2, v1}, Lcom/squareup/wire/ProtoAdapter;->encodedSizeWithTag(ILjava/lang/Object;)I
+
+    move-result v0
+
+    .line 3
+    sget-object v1, Lcom/tencent/tavcut/composition/model/component/ScreenTransform;->ADAPTER:Lcom/squareup/wire/ProtoAdapter;
+
+    const/4 v2, 0x2
+
+    iget-object v3, p1, Lcom/tencent/tavcut/model/Painting;->screenTransform:Lcom/tencent/tavcut/composition/model/component/ScreenTransform;
+
+    invoke-virtual {v1, v2, v3}, Lcom/squareup/wire/ProtoAdapter;->encodedSizeWithTag(ILjava/lang/Object;)I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    .line 4
+    sget-object v1, Lcom/tencent/tavcut/composition/model/component/BackgroundFillMode;->ADAPTER:Lcom/squareup/wire/ProtoAdapter;
+
+    const/4 v2, 0x3
+
+    iget-object v3, p1, Lcom/tencent/tavcut/model/Painting;->backgroundFillMode:Lcom/tencent/tavcut/composition/model/component/BackgroundFillMode;
+
+    invoke-virtual {v1, v2, v3}, Lcom/squareup/wire/ProtoAdapter;->encodedSizeWithTag(ILjava/lang/Object;)I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    .line 5
+    sget-object v1, Lcom/squareup/wire/ProtoAdapter;->STRING:Lcom/squareup/wire/ProtoAdapter;
+
+    const/4 v2, 0x4
+
+    iget-object v3, p1, Lcom/tencent/tavcut/model/Painting;->pagPath:Ljava/lang/String;
+
+    invoke-virtual {v1, v2, v3}, Lcom/squareup/wire/ProtoAdapter;->encodedSizeWithTag(ILjava/lang/Object;)I
+
+    move-result v2
+
+    add-int/2addr v0, v2
+
+    const/4 v2, 0x5
+
+    .line 6
+    iget-object v3, p1, Lcom/tencent/tavcut/model/Painting;->backgroundColor:Ljava/lang/String;
+
+    invoke-virtual {v1, v2, v3}, Lcom/squareup/wire/ProtoAdapter;->encodedSizeWithTag(ILjava/lang/Object;)I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    .line 7
+    sget-object v1, Lcom/squareup/wire/ProtoAdapter;->FLOAT:Lcom/squareup/wire/ProtoAdapter;
+
+    const/4 v2, 0x6
+
+    iget-object v3, p1, Lcom/tencent/tavcut/model/Painting;->fillScale:Ljava/lang/Float;
+
+    invoke-virtual {v1, v2, v3}, Lcom/squareup/wire/ProtoAdapter;->encodedSizeWithTag(ILjava/lang/Object;)I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    .line 8
+    invoke-virtual {p1}, Lcom/squareup/wire/Message;->unknownFields()Lokio/ByteString;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokio/ByteString;->size()I
+
+    move-result p1
+
+    add-int/2addr v0, p1
+
+    return v0
+.end method
+
+.method public bridge synthetic encodedSize(Ljava/lang/Object;)I
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcom/tencent/tavcut/model/Painting;
+
+    invoke-virtual {p0, p1}, Lcom/tencent/tavcut/model/Painting$Companion$ADAPTER$1;->encodedSize(Lcom/tencent/tavcut/model/Painting;)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public redact(Lcom/tencent/tavcut/model/Painting;)Lcom/tencent/tavcut/model/Painting;
+    .locals 12
+    .param p1    # Lcom/tencent/tavcut/model/Painting;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    const-string/jumbo v0, "value"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkParameterIsNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 2
+    iget-object v0, p1, Lcom/tencent/tavcut/model/Painting;->renderSize:Lcom/tencent/tavcut/composition/model/component/Size;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_0
+
+    sget-object v2, Lcom/tencent/tavcut/composition/model/component/Size;->ADAPTER:Lcom/squareup/wire/ProtoAdapter;
+
+    invoke-virtual {v2, v0}, Lcom/squareup/wire/ProtoAdapter;->redact(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/tencent/tavcut/composition/model/component/Size;
+
+    move-object v3, v0
+
+    goto :goto_0
+
+    :cond_0
+    move-object v3, v1
+
+    .line 3
+    :goto_0
+    iget-object v0, p1, Lcom/tencent/tavcut/model/Painting;->screenTransform:Lcom/tencent/tavcut/composition/model/component/ScreenTransform;
+
+    if-eqz v0, :cond_1
+
+    sget-object v1, Lcom/tencent/tavcut/composition/model/component/ScreenTransform;->ADAPTER:Lcom/squareup/wire/ProtoAdapter;
+
+    invoke-virtual {v1, v0}, Lcom/squareup/wire/ProtoAdapter;->redact(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    move-object v1, v0
+
+    check-cast v1, Lcom/tencent/tavcut/composition/model/component/ScreenTransform;
+
+    :cond_1
+    move-object v4, v1
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    .line 4
+    sget-object v9, Lokio/ByteString;->EMPTY:Lokio/ByteString;
+
+    const/16 v10, 0x3c
+
+    const/4 v11, 0x0
+
+    move-object v2, p1
+
+    .line 5
+    invoke-static/range {v2 .. v11}, Lcom/tencent/tavcut/model/Painting;->copy$default(Lcom/tencent/tavcut/model/Painting;Lcom/tencent/tavcut/composition/model/component/Size;Lcom/tencent/tavcut/composition/model/component/ScreenTransform;Lcom/tencent/tavcut/composition/model/component/BackgroundFillMode;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Float;Lokio/ByteString;ILjava/lang/Object;)Lcom/tencent/tavcut/model/Painting;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public bridge synthetic redact(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcom/tencent/tavcut/model/Painting;
+
+    invoke-virtual {p0, p1}, Lcom/tencent/tavcut/model/Painting$Companion$ADAPTER$1;->redact(Lcom/tencent/tavcut/model/Painting;)Lcom/tencent/tavcut/model/Painting;
+
+    move-result-object p1
+
+    return-object p1
+.end method

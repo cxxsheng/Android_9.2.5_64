@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/vri" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/joy" android:background="@drawable/qui_game" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/mv" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_black" android:layout_gravity="center_vertical" android:id="@id/crc" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="PingFangSC-Regular" />
+    <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:gravity="right" android:layout_gravity="center_vertical" android:id="@id/vpw" android:duplicateParentState="true" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_marginRight="@dimen/mp" android:layout_weight="1.0" android:fontFamily="PingFangSC-Regular" />
+    <ImageView android:id="@id/dcv" android:visibility="visible" style="@style/bv" />
+</LinearLayout>

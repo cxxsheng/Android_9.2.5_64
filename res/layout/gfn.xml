@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.richframework.widget.EllipsizeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/yv2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_brand_standard" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/6g0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+    <ImageView android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_chevron_right_brand_standard" />
+</com.tencent.biz.qqcircle.richframework.widget.EllipsizeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_gravity="center" android:id="@id/5i6" android:clipChildren="true" android:layout_width="30.0dip" android:layout_height="30.0dip" app:fk="4.0dip">
+        <ImageView android:id="@id/5i5" android:layout_width="30.0dip" android:layout_height="30.0dip" android:scaleType="centerCrop" />
+    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+    <TextView android:textSize="16.0dip" android:textColor="#ffe8e9ea" android:id="@id/5i8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:includeFontPadding="false" />
+</LinearLayout>

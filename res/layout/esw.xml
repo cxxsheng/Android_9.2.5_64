@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/b8q" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.RoundImageView android:gravity="center" android:id="@id/e16" android:layout_width="@dimen/c94" android:layout_height="@dimen/c94" app:aoh="fic" app:aom="H,1:1" app:ap0="fic" app:ap4="fic" app:ap_="fic" app:oi="8.299988dip" />
+    <View android:id="@id/kq_" android:background="@drawable/guild_feed_publish_video_cover" android:layout_width="0.0dip" android:layout_height="22.0dip" app:aoh="@id/e16" app:ap0="@id/e16" app:ap4="@id/e16" />
+    <ImageView android:id="@id/icon" android:layout_width="@dimen/mv" android:layout_height="@dimen/mv" android:layout_marginBottom="4.0dip" android:src="@drawable/guild_publish_qcircle_icon" android:scaleType="centerCrop" android:layout_marginStart="6.0dip" app:aoh="fic" app:aom="H,1:1" app:ap0="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

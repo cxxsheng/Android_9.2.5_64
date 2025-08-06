@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/4_q" android:layout_width="fill_parent" android:layout_height="48.0dip" android:src="@drawable/osl" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/vlq" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:id="@id/zne" android:background="#b3000000" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textSize="@dimen/bjx" android:textColor="#b3ffffff" android:id="@id/znf" android:visibility="invisible" android:text="@string/6k1" android:singleLine="false" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="@style/a7x" />
+    <ImageView android:id="@id/4_u" android:padding="@dimen/blb" android:visibility="gone" android:layout_width="@dimen/da6" android:layout_height="@dimen/da6" android:src="@drawable/osm" />
+</merge>

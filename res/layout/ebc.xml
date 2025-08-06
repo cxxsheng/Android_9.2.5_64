@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_vertical" android:id="@id/vxc" android:background="#ffecf5fe" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/vr0" android:focusable="true" android:layout_width="fill_parent" android:layout_height="0.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/yu4" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_weight="1.0" android:layout_alignParentLeft="true">
+            <ImageView android:id="@id/dvn" android:background="@drawable/jpc" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginRight="16.0dip" />
+            <ImageView android:id="@id/y_x" android:background="@drawable/jpc" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+            <ImageView android:id="@id/y_y" android:background="@drawable/jpc" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="4.0dip" />
+            <ImageView android:id="@id/y_z" android:background="@drawable/jpc" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="4.0dip" />
+            <TextView android:textSize="16.0dip" android:textColor="#ff000000" android:ellipsize="end" android:id="@id/6g5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:maxWidth="173.0dip" android:text="8个礼包待领取" android:singleLine="true" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/y5w" android:layout_width="64.0dip" android:layout_height="20.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/mvg" android:layout_alignParentRight="true" />
+    </LinearLayout>
+</FrameLayout>

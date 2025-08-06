@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/1ik" android:layout_width="@dimen/d01" android:layout_height="@dimen/czv"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QFSLikeImageView android:id="@id/1ih" android:layout_width="@dimen/d0_" android:layout_height="@dimen/d0_" android:src="@drawable/opx" app:aql="@dimen/d05" />
+    <TextView android:id="@id/1ij" style="@style/aye" />
+</FrameLayout>

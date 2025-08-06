@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/t3c" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/t3a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ofc" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qqgame_strategy_article_empty_tips_color" android:id="@id/bwt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="17.0dip" android:text="@string/060" android:layout_below="@id/t3a" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:lineHeight="24.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qqgame_strategy_article_empty_tips_color" android:id="@id/v0p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/05z" android:layout_below="@id/bwt" android:layout_centerInParent="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

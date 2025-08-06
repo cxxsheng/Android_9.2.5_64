@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/w5l" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.guild.aio.title.GuildImmersiveTitleBar android:id="@id/xrt" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    <RelativeLayout android:gravity="center_vertical" android:paddingLeft="@dimen/cbo" android:paddingRight="@dimen/cbo" android:layout_width="fill_parent" android:layout_height="49.0dip" android:paddingHorizontal="@dimen/cbo">
+        <ImageView android:id="@id/w9p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/guild_live_back_left_btn_white" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/cbp" android:textColor="@color/boy" android:id="@id/w9q" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0b4" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/w9n" android:layout_width="29.0dip" android:layout_height="29.0dip" android:src="@drawable/guild_live_channel_aio_right_more_icon" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</LinearLayout>

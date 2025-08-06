@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_fill_light_secondary_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/gku" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b6b="3cg" />
+    <View android:background="@drawable/qui_common_transparent_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+</LinearLayout>

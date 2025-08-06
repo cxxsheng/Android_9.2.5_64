@@ -1,0 +1,22 @@
+.class public interface abstract Lcom/qq/e/comm/plugin/router/PublicApi$VideoCacheApi;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/qq/e/comm/plugin/router/ModuleApi;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/qq/e/comm/plugin/router/PublicApi;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "VideoCacheApi"
+.end annotation
+
+
+# virtual methods
+.method public abstract getServer(Landroid/content/Context;Ljava/io/File;Z)Lcom/qq/e/comm/plugin/m/c;
+.end method

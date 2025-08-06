@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="154.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/7f4" android:padding="10.0dip" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:src="@drawable/ous" android:contentDescription="取消音乐" />
+    <android.support.v7.widget.RecyclerView android:layout_gravity="bottom" android:id="@id/7f1" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_toLeftOf="@id/7f_" android:layout_toRightOf="@id/7f4" />
+    <ImageView android:id="@id/7fe" android:background="@drawable/olk" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="20.0dip" android:layout_marginTop="20.0dip" android:layout_toLeftOf="@id/7f_" />
+    <RelativeLayout android:id="@id/7f_" android:background="@color/bb5" android:visibility="visible" android:layout_width="72.0dip" android:layout_height="20.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true">
+        <ImageView android:id="@id/7f2" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/ooo" android:layout_alignParentRight="true" />
+        <ImageView android:id="@id/7f3" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/l6n" android:layout_toLeftOf="@id/7f2" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/7f7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="60.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/7f8" android:background="@drawable/l5t" android:padding="16.5dip" android:layout_width="56.0dip" android:layout_height="56.0dip" android:src="@drawable/m5f" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/cj6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/yno" android:layout_below="@id/7f8" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <android.support.v7.widget.RecyclerView android:id="@id/49g" android:layout_width="fill_parent" android:layout_height="94.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="60.0dip" android:layout_toRightOf="@id/7f7" />
+    <ImageView android:id="@id/7f9" android:background="@drawable/olk" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="94.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="60.0dip" android:layout_toRightOf="@id/7f7" android:rotation="180.0" />
+    <RelativeLayout android:id="@id/7f0" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="40.0dip">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="12.0sp" android:textColor="@color/cj6" android:gravity="center" android:id="@id/7f6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/7pc" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/cj0" android:gravity="center" android:id="@id/7f5" android:background="@drawable/l5t" android:layout_width="88.0dip" android:layout_height="28.0dip" android:layout_marginTop="10.0dip" android:text="@string/7pa" android:layout_below="@id/7f6" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

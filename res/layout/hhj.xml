@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:background="@drawable/lbi" android:paddingTop="32.0dip" android:paddingBottom="30.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/4zy" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/os9" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/500" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" app:ap6="fic" app:ap9="@id/4zy" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/4zx" android:layout_width="0.0dip" android:layout_height="45.0dip" android:layout_marginTop="57.0dip" android:text="@string/6z6" android:layout_marginStart="36.0dip" android:layout_marginEnd="36.0dip" app:aoh="fic" app:aon="fic" app:aox="06p" app:ap6="fic" app:ap9="@id/500" app:ape="270.0dip" style="@style/a66" />
+</androidx.constraintlayout.widget.ConstraintLayout>

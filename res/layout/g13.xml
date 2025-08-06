@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/u8o" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.utils.QCircleAlbumSlidBottomView android:layout_gravity="end|center|top" android:orientation="vertical" android:id="@id/0tt" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" app:b2g="2" app:b2h="@dimen/d0r" app:b2i="100.0dip" app:b2j="56.0dip" app:b2k="true">
+        <RelativeLayout android:id="@id/u8l" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="@dimen/d0r" android:layout_height="fill_parent">
+            <include android:id="@id/b3t" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/u7v" layout="@layout/g7i" />
+            <include android:id="@id/u7v" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/g7h" />
+        </RelativeLayout>
+    </com.tencent.biz.qqcircle.utils.QCircleAlbumSlidBottomView>
+    <ImageView android:id="@id/y9h" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/cz4" />
+    <ImageView android:id="@id/ydq" android:visibility="gone" android:layout_width="66.0dip" android:layout_height="66.0dip" />
+</FrameLayout>

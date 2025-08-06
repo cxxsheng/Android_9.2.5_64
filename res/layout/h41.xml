@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:paddingTop="9.0dip" android:paddingBottom="9.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip" android:paddingVertical="9.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/4gi" android:layout_weight="1.0" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/4dn" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4gh" />
+            <ImageView android:id="@id/4do" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="2.0dip" android:layout_marginTop="2.0dip" android:src="@drawable/qui_refresh_secondary" android:scaleType="centerCrop" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/4d8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="10.0dip" android:overScrollMode="never" android:layout_marginHorizontal="10.0dip" />
+</LinearLayout>

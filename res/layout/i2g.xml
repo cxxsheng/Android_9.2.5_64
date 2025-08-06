@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="88.0dip" android:layout_height="113.0dip" android:layout_marginStart="2.0dip" android:layout_marginEnd="2.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_gravity="center_horizontal" android:id="@id/xoz" android:layout_width="68.0dip" android:layout_height="68.0dip" android:layout_marginTop="20.0dip" android:layout_marginBottom="2.0dip" layout="@layout/i3m" />
+    <TextView android:textSize="12.0sp" android:ellipsize="end" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ni" android:maxLines="1" />
+</FrameLayout>

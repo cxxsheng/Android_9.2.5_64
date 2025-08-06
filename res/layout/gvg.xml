@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/yx6" android:background="@drawable/qui_common_bg_bottom_standard_bg_login" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/tdq" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/tdn" android:focusable="true" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="-1.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="4.0dip" android:lineSpacingExtra="-2.5sp" />
+    <RelativeLayout android:id="@id/ap" android:background="@drawable/qui_common_bg_bottom_standard_bg_login" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginBottom="24.0dip">
+        <androidx.cardview.widget.CardView android:id="@id/tdp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" app:by="@color/qui_common_bg_bottom_standard" app:bz="8.0dip" app:c0="0.0dip">
+            <com.tencent.mobileqq.widget.BounceScrollView android:id="@id/seg" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/tdo" android:background="@drawable/qui_common_bg_top_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:listSelector="#00000000" android:cacheColorHint="#00000000" android:divider="@drawable/kta" android:dividerHeight="0.5dip" />
+            </com.tencent.mobileqq.widget.BounceScrollView>
+        </androidx.cardview.widget.CardView>
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/ukr" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_below="@id/tdp" android:lineSpacingExtra="-2.5sp" android:paddingStart="32.0dip" />
+    </RelativeLayout>
+</LinearLayout>

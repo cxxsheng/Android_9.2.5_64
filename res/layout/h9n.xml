@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/l4q" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="50.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center_vertical" android:id="@id/36f" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:text="推流地址" android:layout_alignParentStart="true" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff7d7db3" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/36d" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="20.0dip" android:lines="1" android:layout_toLeftOf="@id/36e" android:layout_toRightOf="@id/36f" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/36e" android:layout_width="40.0dip" android:layout_height="fill_parent" android:layout_alignParentEnd="true">
+            <ImageView android:layout_gravity="center" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@mipmap/v" />
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="50.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center_vertical" android:id="@id/36k" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:text="推流密钥" android:layout_alignParentStart="true" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff7d7db3" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/36i" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="20.0dip" android:lines="1" android:layout_toLeftOf="@id/36j" android:layout_toRightOf="@id/36k" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/36j" android:layout_width="40.0dip" android:layout_height="fill_parent" android:layout_alignParentEnd="true">
+            <ImageView android:layout_gravity="center" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@mipmap/v" />
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="50.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center_vertical" android:id="@id/36m" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:text="推流状态" android:layout_alignParentStart="true" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff7d7db3" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/36l" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="18.0dip" android:text="ꔷ 未监测到推流" android:lines="1" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="40.0dip">
+        <ImageView android:id="@id/36h" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginLeft="14.0dip" android:src="@mipmap/u" android:layout_alignBottom="@id/36g" android:layout_alignParentStart="true" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff7d7db3" android:id="@id/36g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginTop="8.0dip" android:text="复制推流地址、秘钥内容黏贴到推流工具，可开始推流" android:layout_toRightOf="@id/36h" />
+    </RelativeLayout>
+</LinearLayout>

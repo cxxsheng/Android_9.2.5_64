@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/bpb" android:id="@id/title" android:layout_width="@dimen/bgh" style="@style/a1h" />
+    <com.tencent.mm.ui.base.MMClearEditText android:textSize="@dimen/bpb" android:id="@id/btq" android:layout_width="wrap_content" android:layout_weight="1.0" android:imeOptions="actionDone" style="@style/a1g" />
+    <Button android:textSize="@dimen/bpb" android:id="@id/4j9" style="@style/a2m" />
+    <TextView android:textSize="@dimen/bpf" android:textColor="@color/bt2" android:id="@id/5kx" android:visibility="gone" style="@style/a1h" />
+</merge>

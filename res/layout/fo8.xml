@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/5pv" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aom="342:176" app:aon="fic" app:ap6="fic" app:ap_="fic" app:apg="0.799">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/5ps" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="15.0dip" app:aoh="fic" app:aom="135:42" app:aon="fic" app:ap6="fic" app:ap_="fic" app:apg="0.789">
+            <com.tencent.widget.RoundRectImageView android:id="@id/5pr" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+            <ImageView android:id="@id/a35" android:layout_width="19.0dip" android:layout_height="19.0dip" app:aoh="fic" app:aow="0.064" app:ap0="fic" app:ap4="fic" app:ap_="fic" app:apa="0.183" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/jm8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="@string/7yx" android:includeFontPadding="false" app:aoh="@id/a35" app:ap5="@id/a35" app:ap_="@id/a35" />
+            <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去试试Ta的新穿搭" android:includeFontPadding="false" app:aoh="fic" app:ap6="@id/a35" app:ap9="@id/a35" app:apa="0.21" />
+            <ImageView android:id="@id/t8d" android:layout_width="0.0dip" android:layout_height="0.0dip" android:src="@drawable/n55" app:aoh="fic" app:aom="1:1" app:aon="fic" app:aow="0.92" app:ap6="fic" app:ap_="fic" app:apg="0.259" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

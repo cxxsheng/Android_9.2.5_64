@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/7n2" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:focusable="true" android:focusableInTouchMode="true" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:importantForAccessibility="no"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/gvi" />
+    <com.tencent.widget.ScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/3ru" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include layout="@layout/gw1" />
+            <include layout="@layout/gvy" />
+            <include layout="@layout/gvv" />
+        </LinearLayout>
+    </com.tencent.widget.ScrollView>
+</LinearLayout>

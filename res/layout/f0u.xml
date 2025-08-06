@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/46b" android:layout_width="wrap_content" android:layout_height="28.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginStart="4.0dip">
+        <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/6vy" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:id="@id/t8h" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/eos" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginRight="8.0dip" android:maxWidth="68.0dip" android:singleLine="true" />
+</LinearLayout>

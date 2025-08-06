@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout android:orientation="horizontal" android:id="@id/2vd" android:background="@drawable/lsf" android:paddingTop="@dimen/mp" android:paddingBottom="@dimen/mp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:columnCount="4"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/2v5" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_columnWeight="1.0">
+        <ImageView android:id="@id/2v4" android:padding="4.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nld" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="镜头" android:layout_below="@id/2v4" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/2v3" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_columnWeight="1.0">
+        <ImageView android:id="@id/2v2" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nlb" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="镜像" android:layout_below="@id/2v2" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/2vf" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_columnWeight="1.0">
+        <ImageView android:id="@id/2ve" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nlr" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="@string/zft" android:layout_below="@id/2ve" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/2vk" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_columnWeight="1.0">
+        <ImageView android:id="@id/2vj" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nlq" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="设置" android:layout_below="@id/2vj" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/2v1" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_columnWeight="1.0">
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="伴奏" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/2vm" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_columnWeight="1.0">
+        <ImageView android:id="@id/2vl" android:padding="3.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nle" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="玩法" android:layout_below="@id/2vl" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/2va" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_columnWeight="1.0">
+        <ImageView android:id="@id/2v_" android:padding="3.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nli" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="反馈" android:layout_below="@id/2v_" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/2zs" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_columnWeight="1.0">
+        <ImageView android:id="@id/2zr" android:padding="4.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nlk" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="清晰度" android:layout_below="@id/2zr" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/2v7" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_columnWeight="1.0">
+        <ImageView android:id="@id/2v6" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nm9" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="评论" android:layout_below="@id/2v6" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/2vh" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_columnWeight="1.0">
+        <ImageView android:state_selected="true" android:id="@id/2vg" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/l48" android:scaleType="centerInside" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="麦克风" android:layout_below="@id/2vg" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/30b" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_columnWeight="1.0">
+        <ImageView android:id="@id/30a" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nln" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="@string/5mt" android:layout_below="@id/30a" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/2vc" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_columnWeight="1.0">
+        <ImageView android:id="@id/2vb" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="字体大小" android:layout_below="@id/2vb" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/2v8" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_columnWeight="1.0">
+        <ImageView android:id="@id/2vi" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nls" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="调试" android:layout_below="@id/2vi" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</GridLayout>

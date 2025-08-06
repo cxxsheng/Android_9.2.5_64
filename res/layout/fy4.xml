@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/z5l" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.troop.homework.common.widget.mediaedit.view.HWMediaEditView android:id="@id/z5r" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <View android:layout_gravity="bottom" android:id="@id/z5g" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/n8" android:layout_marginBottom="@dimen/c91" />
+    <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/z5i" android:background="@drawable/qui_common_bg_bottom_light_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/c91">
+        <TextView android:textSize="@dimen/day" android:textColor="@color/qui_common_brand_standard" android:id="@id/z5h" android:paddingTop="@dimen/c8f" android:paddingBottom="@dimen/c8f" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="查看完整内容" android:paddingEnd="@dimen/ni" android:paddingVertical="@dimen/c8f" />
+        <ImageView android:id="@id/z5f" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:src="@drawable/kdh" />
+    </LinearLayout>
+</merge>

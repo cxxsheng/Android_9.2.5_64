@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/1wd" android:layout_width="wrap_content" android:layout_height="20.0dip" android:adjustViewBounds="true" />
+    <com.tencent.biz.qqcircle.widgets.QFSPagAnimView android:id="@id/1wb" android:layout_width="56.0dip" android:layout_height="20.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1r8" android:background="@drawable/kg3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="20.0dip" android:paddingStart="4.0dip" android:paddingEnd="4.0dip">
+        <ImageView android:id="@id/1r6" android:layout_width="12.0dip" android:layout_height="12.0dip" android:scaleType="fitXY" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/ciw" android:ellipsize="end" android:gravity="center" android:id="@id/1r9" android:layout_width="wrap_content" android:layout_height="fill_parent" android:maxLines="1" />
+    </LinearLayout>
+</merge>

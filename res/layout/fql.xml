@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/b_7" android:background="@drawable/k98" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/k9l" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="11.0dip" android:layout_marginBottom="11.0dip" android:text="@string/35f" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_link" android:id="@id/4lc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dip" android:layout_marginRight="48.0dip" android:layout_marginBottom="11.0dip" android:text="@string/09x" android:layout_alignParentRight="true" android:contentDescription="@string/09x" />
+        <ImageView android:id="@id/azb" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/qui_close_icon_secondary" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/2gv" />
+    </RelativeLayout>
+    <View android:background="@drawable/k9l" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+</LinearLayout>

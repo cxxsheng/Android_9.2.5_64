@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/4nm" android:layout_width="wrap_content" android:layout_height="26.0dip" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip">
+        <com.tencent.image.URLImageView android:layout_gravity="center_vertical" android:id="@id/4nn" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="2.0dip" />
+        <TextView android:textSize="13.0dip" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/4no" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:text="班级投票聚餐" android:maxEms="6" android:singleLine="true" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/4nl" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="5.0dip" android:src="@drawable/nim" />
+    </LinearLayout>
+    <View android:layout_width="8.0dip" android:layout_height="26.0dip" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/b9g" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <ImageView android:id="@id/yfa" android:padding="14.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginLeft="-1.0dip" android:src="@drawable/mpc" android:layout_centerVertical="true" android:layout_marginStart="-1.0dip" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/b9h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/zit" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/48w" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

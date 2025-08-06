@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.discoveryv2.content.refresh.DiscoveryV2RefreshHeader android:id="@id/3re" android:layout_width="fill_parent" android:layout_height="80.0dip" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_primary" android:id="@id/x28" android:paddingLeft="@dimen/c8f" android:paddingTop="@dimen/ms" android:paddingRight="@dimen/c8f" android:paddingBottom="@dimen/ng" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/up0" android:paddingLeft="@dimen/cci" android:paddingRight="@dimen/cci" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/cci" />
+    </LinearLayout>
+</com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout>

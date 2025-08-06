@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/1cv" android:background="@drawable/kik" android:layout_width="fill_parent" android:layout_height="32.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <com.tencent.gdtad.views.shake.GdtShakeIconView android:layout_gravity="center_vertical" android:id="@id/1cw" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/jsy" android:scaleType="centerCrop" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" />
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_white" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/1ct" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" />
+    </LinearLayout>
+</FrameLayout>

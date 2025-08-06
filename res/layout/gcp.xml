@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/1l3" android:layout="@layout/gcb" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/1kv" android:layout="@layout/g_n" android:layout_width="fill_parent" android:layout_height="160.0dip" />
+    <ViewStub android:layout_gravity="bottom" android:id="@id/1h5" android:layout="@layout/g9c" android:layout_width="fill_parent" android:layout_height="240.0dip" />
+    <include layout="@layout/gcn" />
+    <include layout="@layout/gcw" />
+    <include layout="@layout/gcx" />
+</merge>

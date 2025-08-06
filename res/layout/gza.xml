@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/t33" android:layout_width="@dimen/dgy" android:layout_height="@dimen/dgw" android:src="@drawable/okv" android:translationY="-1.0px" />
+    <androidx.cardview.widget.CardView android:background="@color/bdo" android:layout_width="wrap_content" android:layout_height="wrap_content" app:by="@color/bdo" app:bz="6.0dip">
+        <LinearLayout android:orientation="horizontal" android:id="@id/z8l" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" />
+    </androidx.cardview.widget.CardView>
+    <ImageView android:id="@id/t2z" android:layout_width="@dimen/dgy" android:layout_height="@dimen/dgw" android:src="@drawable/nt3" android:translationY="-1.0px" />
+</LinearLayout>

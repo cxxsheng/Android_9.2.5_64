@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:id="@id/6wf" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:isScrollContainer="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ton" android:layout_width="84.0dip" android:layout_height="84.0dip" android:src="@drawable/k4n" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.qqnt.base.widget.RoundRectImageView android:id="@id/4wn" android:layout_width="@dimen/c97" android:layout_height="@dimen/c97" android:scaleType="centerCrop" app:aoh="@id/ton" app:aon="@id/ton" app:ap6="@id/ton" app:ap_="@id/ton" />
+    <ImageView android:id="@id/yw" android:layout_width="10.0dip" android:layout_height="5.0dip" android:layout_marginTop="83.5dip" android:src="@drawable/n3d" app:aon="fic" app:ap6="fic" app:ap_="@id/ton" />
+    <ImageView android:id="@id/5ff" android:layout_width="0.0dip" android:layout_height="@dimen/n7" android:src="@drawable/k4_" app:aoh="@id/4wn" app:aon="@id/4wn" app:ap6="@id/4wn" />
+    <TextView android:textSize="9.0sp" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/j2b" android:paddingLeft="3.0dip" android:paddingRight="3.0dip" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginBottom="2.0dip" android:maxLines="2" app:aoh="@id/4wn" app:ap0="@id/4wn" app:ap4="@id/4wn" />
+    <ImageView android:id="@id/01v" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/k40" app:aoh="@id/ton" app:aon="@id/ton" />
+    <ImageView android:id="@id/z32" android:layout_width="@dimen/mr" android:layout_height="4.0dip" android:layout_marginTop="2.0dip" android:src="@drawable/n3y" app:aon="@id/yw" app:ap6="@id/yw" app:ap9="@id/yw" />
+</androidx.constraintlayout.widget.ConstraintLayout>

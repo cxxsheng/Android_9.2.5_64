@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xfh" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageButton android:id="@id/ifu" android:background="@drawable/lj5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/qui_download_icon_white_selector" android:contentDescription="@string/w7w" android:layout_marginEnd="8.0dip" app:aoh="fic" app:ap3="@id/ir0" />
+    <ImageButton android:id="@id/ir0" android:background="@drawable/lj5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/qui_share_icon_white_selector" android:contentDescription="分享" android:layout_marginEnd="16.0dip" app:aoh="fic" app:ap4="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

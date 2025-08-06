@@ -1,0 +1,14 @@
+.class public interface abstract Lcom/tencent/mobileqq/qqexpand/widget/voice/ExpandVoiceView$a;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/mobileqq/qqexpand/widget/voice/ExpandVoiceView;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "a"
+.end annotation

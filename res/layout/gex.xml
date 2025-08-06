@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.tvideo.view.TVideoIntroScrollInterceptFrameLayout android:id="@id/uoo" android:background="#e6000000" android:paddingLeft="37.0dip" android:paddingRight="43.0dip" android:visibility="visible" android:longClickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.tvideo.view.TVideoErrorStatusView android:id="@id/byk" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" />
+    <com.tencent.mobileqq.tvideo.view.TVideoLoadingView android:layout_gravity="center" android:id="@id/efs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_centerInParent="true" />
+    <androidx.core.widget.NestedScrollView android:layout_gravity="center" android:id="@id/zkb" android:focusable="true" android:visibility="visible" android:scrollbars="none" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/72i" android:paddingBottom="62.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="62.0dip">
+            <com.tencent.mobileqq.widget.RoundImageView android:id="@id/0i9" android:padding="1.0dip" android:layout_width="101.0dip" android:layout_height="140.0dip" android:layout_marginLeft="7.0dip" android:scaleType="centerCrop" app:ap6="fic" app:ap_="fic" app:oi="6.0dip" />
+            <TextView android:textSize="20.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/kbs" android:layout_width="168.0dip" android:layout_height="wrap_content" android:layout_marginLeft="17.0dip" android:maxLines="1" android:fontFamily="PingFangSC-Semibold" app:ap5="@id/0i9" app:ap_="@id/0i9" app:apc="1.0" />
+            <LinearLayout android:orientation="vertical" android:id="@id/0i8" android:layout_width="200.0dip" android:layout_height="0.0dip" android:layout_marginTop="2.0dip" android:layout_marginStart="17.0dip" app:aoh="@id/0i9" app:ap5="@id/0i9" app:ap9="@id/kbs">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/4be" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dip">
+                    <ImageView android:id="@id/xl6" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+                    <TextView android:textSize="12.0dip" android:textColor="#ffff650e" android:id="@id/6k8" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <TextView android:textSize="14.0dip" android:textColor="#ff999999" android:id="@id/6cd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" />
+                <TextView android:textSize="14.0dip" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/6kh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:maxLines="1" />
+                <TextView android:textSize="14.0dip" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/6mr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:maxLines="1" />
+            </LinearLayout>
+            <TextView android:textSize="16.0dip" android:textColor="@color/al3" android:id="@id/67g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dip" android:layout_marginTop="18.0dip" app:ap6="fic" app:ap9="@id/0i9" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/48m" android:layout_width="330.0dip" android:layout_height="wrap_content" app:ap6="fic" app:ap9="@id/67g" />
+            <View android:id="@id/vsq" android:layout_width="46.0dip" android:layout_height="1.0dip" app:ap5="@id/0i8" app:ap_="fic" />
+            <TextView android:textSize="16.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/6ej" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:maxLines="1" android:fontFamily="PingFangSC-Medium" app:aoh="@id/kbs" app:aon="fic" app:aoy="1.0" app:ap5="@id/vsq" app:ap_="@id/kbs" />
+            <TextView android:textSize="14.0dip" android:textColor="#ff999999" android:id="@id/6ei" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginRight="2.0dip" android:lineSpacingExtra="4.0dip" app:aon="fic" app:aoy="1.0" app:ap5="@id/vsq" app:ap9="@id/6ej" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+    <ImageView android:layout_gravity="center|right|top" android:id="@id/az7" android:background="@drawable/cns" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+</com.tencent.mobileqq.tvideo.view.TVideoIntroScrollInterceptFrameLayout>

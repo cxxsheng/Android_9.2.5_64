@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.wink.editor.sticker.text.TextMenuBgView android:id="@id/5dj" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:background="#00000000" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoi="@id/z8n" app:ap_="fic">
+        <org.libpag.PAGView android:id="@id/5dm" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="48.0dip" android:layout_marginRight="48.0dip" />
+    </FrameLayout>
+    <TextView android:textSize="17.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/u_j" android:paddingTop="10.0dip" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="完成" app:ap4="fic" app:ap_="fic" />
+    <android.support.v7.widget.RecyclerView android:id="@id/5dw" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="40.0dip" app:aoi="@id/z8n" />
+    <FrameLayout android:id="@id/u78" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="12.0dip" app:aoi="@id/z8n">
+        <android.support.v7.widget.RecyclerView android:id="@id/u79" android:layout_width="fill_parent" android:layout_height="40.0dip" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/z8n" android:background="#00000000" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ed2" android:background="@drawable/l5h" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="72.0dip" android:layout_marginTop="8.0dip">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/5dy" android:layout_width="wrap_content" android:layout_height="56.0dip" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/5dz" android:paddingTop="4.0dip" android:layout_width="96.0dip" android:layout_height="fill_parent">
+                    <ImageView android:gravity="center" android:id="@id/5e0" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nqk" />
+                    <TextView android:textSize="10.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/5e1" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="无衬底" android:shadowColor="#4d000000" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="2.0" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/5d8" android:layout_width="wrap_content" android:layout_height="56.0dip" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/5d9" android:paddingTop="4.0dip" android:layout_width="96.0dip" android:layout_height="fill_parent">
+                    <ImageView android:gravity="center" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nqg" />
+                    <TextView android:textSize="10.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/5d_" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="颜色" android:shadowColor="#4d000000" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="2.0" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/5dd" android:layout_width="wrap_content" android:layout_height="56.0dip" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/5de" android:paddingTop="4.0dip" android:layout_width="96.0dip" android:layout_height="fill_parent">
+                    <ImageView android:gravity="center" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nqh" />
+                    <TextView android:textSize="10.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/5df" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="字体" android:shadowColor="#4d000000" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="2.0" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/5da" android:background="@color/bb5" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap9="@id/z8n">
+            <EditText android:textSize="16.0dip" android:textColor="#fff0f0f4" android:id="@id/5dh" android:background="@drawable/l6g" android:paddingLeft="8.0dip" android:paddingTop="3.5dip" android:paddingRight="8.0dip" android:paddingBottom="3.5dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip" android:minHeight="28.0dip" android:hint="@string/ynq" android:maxLines="2" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout android:background="@color/bb4" android:layout_width="fill_parent" android:layout_height="0.5dip">
+            <View android:background="#33ffffff" android:layout_width="fill_parent" android:layout_height="0.5dip" app:aoi="@id/leb" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/leb" android:background="@color/bb5" android:layout_width="fill_parent" android:layout_height="300.0dip" app:aoh="fic" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

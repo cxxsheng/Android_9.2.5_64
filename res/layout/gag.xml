@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/1p7" android:background="@drawable/qui_common_bg_bottom_standard" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.immersive.views.QFSViewPager android:id="@id/1p9" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/d10" />
+    <FrameLayout android:id="@id/1p8" android:layout_width="fill_parent" android:layout_height="@dimen/d10">
+        <FrameLayout android:id="@id/1og" android:layout_width="44.0dip" android:layout_height="fill_parent" android:paddingStart="10.0dip" android:paddingEnd="10.0dip">
+            <View android:layout_gravity="center" android:background="@drawable/qui_chevron_left" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+        </FrameLayout>
+        <com.tencent.biz.qqcircle.richframework.widget.tab.SlidingTabLayout android:id="@id/1pg" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="3.5dip" android:layout_marginStart="46.0dip" android:layout_marginEnd="46.0dip" app:bhd="0.0dip" app:bhf="true" app:bhg="12.0dip" app:bhk="scm" app:bhm="19.0dip" app:bho="19.0dip" />
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center|right" android:id="@id/1ph" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginRight="16.0dip" />
+    </FrameLayout>
+    <include layout="@layout/gak" />
+    <ViewStub android:id="@id/1p_" android:layout="@layout/gah" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

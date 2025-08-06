@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="#ffe6e6e6" android:layout_width="fill_parent" android:layout_height="0.5px" app:ap0="fic" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayk" android:textColor="#ff7d7db3" android:gravity="center_vertical" android:id="@id/yir" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginLeft="@dimen/c8f" android:text="@string/21k" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayk" android:textStyle="bold" android:textColor="#ff7d7db3" android:gravity="center_vertical" android:id="@id/yil" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginRight="@dimen/c8f" android:text="@string/21j" app:aon="fic" app:ap_="fic" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/3mk" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoi="@id/4in" app:ap0="fic" app:ap9="@id/yir" />
+    <FrameLayout android:id="@id/3mb" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.timi.game.liveroom.impl.room.view.rank.SelfRankInfoView android:id="@id/4in" android:background="@color/al3" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="@dimen/b97" app:aoh="fic" app:ap0="fic" app:ap4="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/tfo" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/w2d" android:focusable="true" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/d7g" formItem:b2="iwf" formItem:s7="true" formItem:sb="@string/4o6" />
+    <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/u3f" android:focusable="true" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/w2d" formItem:b2="evy" formItem:s7="true" formItem:sb="@string/3h3" />
+    <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/z_y" android:focusable="true" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/d7f" android:layout_below="@id/u3f" formItem:b2="abp" formItem:s7="true" formItem:sb="@string/4o8" />
+    <ListView android:id="@id/thj" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/d7g" android:layout_marginBottom="@dimen/d7f" android:divider="@color/gw" android:choiceMode="singleChoice" android:layout_below="@id/w2d" android:headerDividersEnabled="false" android:footerDividersEnabled="false" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/skin_setting_strip_bg_unpressed" android:layout_width="fill_parent" android:layout_height="@dimen/d7f" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/bmt" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/4o3" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/0k4" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </LinearLayout>
+</RelativeLayout>

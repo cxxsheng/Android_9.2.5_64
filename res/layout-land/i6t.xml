@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.button.MaterialButtonToggleGroup android:orientation="horizontal" android:id="@id/z46" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:a4p="@id/z44" app:b70="true" app:b9_="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Button android:id="@id/z44" android:layout_width="0.0dip" android:text="@string/28d" android:layout_weight="1.0" android:insetTop="4.0dip" android:insetBottom="4.0dip" style="?atw" />
+    <Button android:id="@id/z45" android:layout_width="0.0dip" android:text="@string/28h" android:layout_weight="1.0" android:insetTop="4.0dip" android:insetBottom="4.0dip" style="?atw" />
+</com.google.android.material.button.MaterialButtonToggleGroup>

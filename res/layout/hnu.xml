@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/a47" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="12.0dip" android:src="@drawable/qui_chevron_left_icon_primary_selector" android:scaleType="centerCrop" android:layout_centerVertical="true" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="发送给" android:layout_centerInParent="true" android:textFontWeight="500" />
+</RelativeLayout>

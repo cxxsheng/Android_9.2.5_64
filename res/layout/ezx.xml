@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/x6z" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/c8f">
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/mu" android:layout_height="@dimen/mu" android:src="@drawable/guild_audio_timer" />
+        <TextView android:textSize="@dimen/aw3" android:textColor="@color/al3" android:id="@id/x70" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n1" android:text="05:00" android:maxLines="1" android:lineHeight="@dimen/c8f" />
+    </LinearLayout>
+</FrameLayout>

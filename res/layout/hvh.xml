@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="64.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="#ffe6e6e6" android:layout_width="fill_parent" android:layout_height="1.0px" app:ap0="fic" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayt" android:textStyle="bold" android:textColor="@color/btm" android:id="@id/4im" android:layout_width="@dimen/b2l" android:layout_height="@dimen/n4" android:layout_marginLeft="15.0dip" android:minWidth="@dimen/n2" android:text="1" android:maxLines="1" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+    <ImageView android:id="@id/t8i" android:layout_width="@dimen/mw" android:layout_height="@dimen/mw" android:layout_marginTop="5.5dip" app:ap6="@id/4ik" app:ap_="fic" />
+    <ImageView android:id="@id/4il" android:layout_width="43.0dip" android:layout_height="43.0dip" app:aoh="@id/4ik" app:ap0="@id/4ik" app:ap4="@id/4ik" app:ap_="@id/4ik" />
+    <TextView android:textSize="@dimen/aym" android:textStyle="bold" android:textColor="@color/black" android:ellipsize="end" android:id="@id/4io" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="2.0dip" android:maxWidth="140.0dip" android:lines="1" app:ap5="@id/4ik" app:ap_="@id/4ik" />
+    <TextView android:textSize="@dimen/ayi" android:textColor="#99999999" android:id="@id/4iq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginBottom="2.0dip" android:text="--" app:aoh="@id/4ik" app:ap5="@id/4ik" />
+    <TextView android:textSize="@dimen/aym" android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:id="@id/4ip" android:background="@drawable/lt1" android:layout_width="78.0dip" android:layout_height="32.0dip" android:layout_margin="16.0dip" android:text="去送礼" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

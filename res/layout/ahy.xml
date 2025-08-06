@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/bt8" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="0.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.inputview.QUISingleLineInputView android:ellipsize="none" android:id="@id/bsi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_centerHorizontal="true" app:b42="@string/3_f" app:b45="6" app:b49="3ax" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_link" android:gravity="center" android:layout_gravity="right" android:id="@id/i8o" android:background="@drawable/qui_common_fill_light_primary_bg" android:clickable="true" android:layout_width="fill_parent" android:layout_height="@dimen/aep" android:layout_marginTop="23.0dip" android:layout_marginBottom="6.0dip" android:text="@string/dsp" android:layout_below="@id/bsi" android:layout_alignParentRight="true" />
+</RelativeLayout>

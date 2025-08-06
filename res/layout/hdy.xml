@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/laf" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/tdy" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" android:adjustViewBounds="true" android:maxHeight="93.0dip" />
+    <TextView android:textSize="50.0dip" android:textStyle="bold" android:textColor="@color/al3" android:id="@id/te1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="5.0dip" android:includeFontPadding="false" />
+    <TextView android:textSize="18.0dip" android:textColor="@color/al3" android:id="@id/te3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="30.0dip" android:layout_toRightOf="@id/te1" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:id="@id/te2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-5.0dip" android:includeFontPadding="false" android:layout_below="@id/te1" android:layout_alignLeft="@id/te1" />
+    <android.support.v7.widget.RecyclerView android:id="@id/tdz" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="10.0dip" android:layout_below="@id/tdy" android:paddingHorizontal="16.0dip" />
+    <View android:id="@id/upf" android:background="@color/cjy" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_below="@id/tdz" android:paddingHorizontal="16.0dip" />
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/te0" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_below="@id/upf" android:paddingHorizontal="16.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/fl" android:id="@id/4fb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/5p1" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/c8b" android:id="@id/t3_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=">" android:layout_alignParentRight="true" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/c8b" android:id="@id/xbr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="3.0dip" android:layout_toLeftOf="@id/t3_" />
+    </RelativeLayout>
+</RelativeLayout>

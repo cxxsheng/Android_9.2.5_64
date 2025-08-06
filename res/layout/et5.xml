@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:layout_width="28.0dip" android:layout_height="25.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/v5w" android:background="@drawable/guild_feed_top_item_thumb_round_shape" android:visibility="invisible" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <FrameLayout android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_alignParentLeft="true">
+        <com.tencent.widget.RoundRectImageView android:id="@id/3n6" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <ImageView android:layout_gravity="center" android:id="@id/kro" android:visibility="invisible" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/guild_feed_top_item_thumb_video_icon" />
+    </FrameLayout>
+</RelativeLayout>

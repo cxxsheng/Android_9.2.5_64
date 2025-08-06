@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.widgets.QFSSafeFrameLayout android:orientation="vertical" android:id="@id/vn5" android:background="@color/qvideo_skin_color_bg_default" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.immersive.views.QFSViewPager android:id="@id/vn6" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/2bz" android:layout="@layout/gnx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="140.0dip" />
+    <ViewStub android:id="@id/1yk" android:layout="@layout/gf9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="150.0dip" />
+</com.tencent.biz.qqcircle.widgets.QFSSafeFrameLayout>

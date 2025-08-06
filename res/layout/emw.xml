@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.discoveryv2.content.view.DiscoveryV2RootView android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_middle_light_bg" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/wcx" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/wcs" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" />
+            <View android:layout_gravity="bottom" android:id="@id/wcv" android:layout_width="fill_parent" android:layout_height="106.0dip" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="bottom" android:id="@id/wcw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="13.0dip" android:maxEms="8" android:singleLine="true" android:includeFontPadding="false" android:drawableRight="@drawable/guild_discover_robot_icon" android:drawablePadding="4.0dip" android:layout_marginStart="12.0dip" />
+        </FrameLayout>
+        <com.tencent.mobileqq.guild.discoveryv2.widget.GuildAsyncRichTextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/wcu" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:maxLines="2" android:includeFontPadding="false" android:lineSpacingMultiplier="1.2" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_button_text_secondary_default" android:gravity="center" android:id="@id/wct" android:background="@drawable/guild_discovery_v2_recommend_robot_button_bg" android:layout_width="fill_parent" android:layout_height="29.0dip" android:layout_margin="12.0dip" android:singleLine="true" android:includeFontPadding="false" android:fontFamily="PingFangSC-Regular" />
+    </LinearLayout>
+</com.tencent.mobileqq.guild.discoveryv2.content.view.DiscoveryV2RootView>

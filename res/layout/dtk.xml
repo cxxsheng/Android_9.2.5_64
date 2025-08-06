@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:id="@id/twy" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:ap6="fic" app:ap_="fic" app:apa="0.19">
+        <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/klf" android:padding="1.0dip" android:layout_width="24.0dip" android:layout_height="24.0dip" android:scaleType="centerCrop" android:layout_marginStart="10.0dip" app:om="12.0dip" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/km_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="140.0dip" android:text="用户昵称" android:maxLines="1" android:textAlignment="center" android:layout_marginStart="6.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/twx" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" app:aoh="fic" app:ap6="fic" app:ap9="@id/twy">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:id="@id/uh0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/ugy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-" android:includeFontPadding="true" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:fontFamily="DIN-Next-LT-Pro-Bold" />
+                <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/ugz" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:text="" android:includeFontPadding="true" android:layout_toRightOf="@id/ugy" android:layout_alignBottom="@id/ugy" android:layout_centerHorizontal="true" />
+            </LinearLayout>
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="已创作" android:includeFontPadding="true" android:layout_below="@id/uh0" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:id="@id/vm3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/vm1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-" android:includeFontPadding="true" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:fontFamily="DIN-Next-LT-Pro-Bold" />
+                <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/vm2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:text="" android:includeFontPadding="true" android:layout_alignBottom="@id/vm1" android:layout_centerHorizontal="true" android:fontFamily="DIN-Next-LT-Pro-Bold" android:layout_toEndOf="@id/vm1" />
+            </LinearLayout>
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="智能体好友" android:includeFontPadding="true" android:layout_below="@id/vm3" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:id="@id/z_p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/z_n" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-" android:includeFontPadding="true" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:fontFamily="DIN-Next-LT-Pro-Bold" />
+                <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/z_o" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:text="" android:includeFontPadding="true" android:layout_alignBottom="@id/z_n" android:layout_centerHorizontal="true" android:fontFamily="DIN-Next-LT-Pro-Bold" android:layout_toEndOf="@id/z_n" />
+            </LinearLayout>
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="智能体消息" android:includeFontPadding="true" android:layout_below="@id/z_p" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

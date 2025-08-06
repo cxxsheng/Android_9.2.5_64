@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/al3" android:paddingLeft="@dimen/blb" android:paddingRight="@dimen/blb" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minHeight="@dimen/bl4"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:form="http://schemas.android.com/apk/res-auto">
+    <ImageView style="@style/a0e" />
+    <com.tencent.mm.plugin.appbrand.phonenumber.widget.MMFormVerifyCodeInputView android:id="@id/syy" android:focusableInTouchMode="false" android:layout_height="60.0dip" form:agm="@string/z5n" form:agn="@string/z5m" form:ago="@layout/fp4" form:agp="@string/z5o" style="@style/a1i" />
+    <com.tencent.mm.ui.base.MMFormInputView android:id="@id/sz0" android:focusableInTouchMode="false" form:agn="@string/z5u" form:ago="@layout/fp3" form:agp="@string/z5w" style="@style/a1i" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="60.0dip">
+        <TextView android:textSize="@dimen/bpb" android:textColor="@color/c5n" android:gravity="center" android:paddingLeft="8.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/z5a" />
+        <com.tencent.mm.ui.widget.MMSwitchBtn android:id="@id/syz" android:layout_width="@dimen/bpw" android:layout_height="@dimen/bpt" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <ImageView style="@style/a0e" />
+    <Button android:enabled="false" android:layout_gravity="center" android:id="@id/syx" android:layout_marginTop="40.0dip" android:text="@string/z5j" style="@style/a25" />
+</LinearLayout>

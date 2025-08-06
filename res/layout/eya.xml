@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wug" android:background="@drawable/guild_live_sub_top_bar_bg" android:paddingLeft="4.0dip" android:paddingRight="10.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="28.0dip">
+        <ImageView android:id="@id/wun" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/com" android:scaleType="fitXY" android:stateListAnimator="@animator/n" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:id="@id/wuh" android:paddingLeft="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/wui" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="4.0dip" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dip">
+            <com.tencent.mobileqq.guild.component.GuildRoleGroupTagView android:textSize="@dimen/nj" android:textColor="@color/al3" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/w3u" android:paddingLeft="4.0dip" android:paddingTop="2.0dip" android:paddingRight="4.0dip" android:paddingBottom="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1gw" android:maxLines="1" android:includeFontPadding="false" android:paddingHorizontal="4.0dip" android:paddingVertical="2.0dip" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/wtc" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <View android:layout_gravity="center_vertical" android:background="@color/al3" android:layout_width="0.70000005dip" android:layout_height="13.0dip" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/al3" android:id="@id/wul" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

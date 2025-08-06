@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/2zv" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+    <View android:id="@id/2zx" android:layout_width="0.0dip" android:layout_height="0.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <View android:id="@id/2zw" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+    <View android:id="@id/2zt" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" />
+    <androidx.constraintlayout.widget.Group android:id="@id/2zu" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" app:a87="qq_live_screen_portrait_left_guideline,                 qq_live_screen_portrait_top_guideline,                 qq_live_screen_portrait_right_guideline,                 qq_live_screen_portrait_bottom_guideline" />
+</merge>

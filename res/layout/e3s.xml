@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/ur_" android:background="@drawable/nzm" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="110.0dip" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/az_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="17.5dip" android:src="@drawable/qui_close_filled" android:layout_alignParentBottom="true" android:contentDescription="暂停下载" android:layout_marginEnd="23.0dip" android:layout_alignParentEnd="true" />
+    <SeekBar android:id="@id/ilm" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="28.0dip" android:maxHeight="3.0dip" android:progressDrawable="@drawable/aim" android:minHeight="3.0dip" android:thumb="@android:color/transparent" android:layout_alignParentBottom="true" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="2.0dip" android:layout_toStartOf="@id/az_" />
+    <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:id="@id/g27" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:layout_above="@id/ilm" android:layout_centerHorizontal="true" />
+</RelativeLayout>

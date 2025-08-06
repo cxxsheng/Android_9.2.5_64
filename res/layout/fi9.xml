@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/47d" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/a4f" android:background="@color/c1l" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:importantForAccessibility="no" />
+    <LinearLayout android:orientation="vertical" android:id="@id/uo3" android:background="@drawable/m28" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:gravity="center" android:id="@id/07z" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/biy" android:overScrollMode="always" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/tah" android:background="@color/agn" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/lhp" android:paddingLeft="@dimen/bhv" android:paddingTop="@dimen/bj_" android:paddingRight="@dimen/bhv" android:paddingBottom="@dimen/bj_" android:layout_width="fill_parent" android:layout_height="@dimen/bkv" android:paddingHorizontal="@dimen/bhv" android:paddingVertical="@dimen/bj_" />
+        <View android:layout_gravity="bottom" android:id="@id/acz" android:background="@color/ard" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    </LinearLayout>
+</FrameLayout>

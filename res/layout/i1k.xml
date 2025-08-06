@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center" android:orientation="vertical" android:id="@id/tx5" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mm.ui.widget.RoundCornerLinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:background="@color/b0r" android:paddingTop="@dimen/bst" android:paddingBottom="@dimen/bst" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/bsv" android:minHeight="@dimen/bsv" app:dw="@dimen/bsn" app:ape="@dimen/bsu">
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:layout_gravity="center_horizontal" android:id="@id/5pk" android:layout_width="@dimen/bsq" android:layout_height="@dimen/bsp" android:src="@raw/c3" app:aki="@color/b0s" />
+        <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/5pm" android:visibility="gone" android:layout_width="@dimen/bsq" android:layout_height="@dimen/bsp" style="@style/axf" />
+        <TextView android:textSize="@dimen/bdr" android:textColor="@color/b0s" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/jsg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bsr" android:layout_marginTop="@dimen/bso" android:layout_marginRight="@dimen/bsr" />
+    </com.tencent.mm.ui.widget.RoundCornerLinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

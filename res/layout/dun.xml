@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/j4u" android:padding="16.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/5on" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="风格选择" android:layout_alignParentTop="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/i4l" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="6.0dip" android:layout_below="@id/5on" android:layout_marginStart="-3.0dip" />
+</RelativeLayout>

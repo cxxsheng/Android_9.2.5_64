@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="@dimen/n8" android:width="@dimen/n8">
+        <shape android:shape="oval">
+            <solid android:color="@color/qui_common_brand_standard" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/n4" android:width="@dimen/n4" android:drawable="@drawable/guild_icon_stop_chat" />
+</layer-list>

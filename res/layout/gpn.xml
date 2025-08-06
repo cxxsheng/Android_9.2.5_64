@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/idg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.immersive.views.search.widget.QFSSearchStickyContainer android:id="@id/u3o" android:paddingTop="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.biz.richframework.part.block.base.NestScrollRecyclerView android:id="@id/3vo" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/49q" android:background="@drawable/qui_common_bg_bottom_light_bg" android:paddingTop="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" />
+    </com.tencent.biz.qqcircle.immersive.views.search.widget.QFSSearchStickyContainer>
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.FormItemRelativeLayout android:background="@drawable/common_strip_setting_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/j2"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/j1" android:id="@id/title" android:paddingBottom="7.0dip" android:layout_marginTop="15.0dip" android:text="@string/es6" style="@style/k6" />
+    <TextView android:textSize="@dimen/j9" android:id="@id/abv" android:layout_width="fill_parent" android:layout_marginRight="1.0dip" android:layout_marginBottom="15.0dip" android:text="XXXXXXXXXXXXX" android:maxLines="3" android:singleLine="false" android:layout_toLeftOf="@id/j9_" android:layout_below="@id/title" android:layout_alignLeft="@id/title" android:lineSpacingExtra="5.0dip" style="@style/jx" />
+    <com.tencent.widget.Switch android:enabled="false" android:id="@id/j9_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:checked="false" android:layout_marginEnd="17.0dip" android:layout_alignParentEnd="true" />
+</com.tencent.mobileqq.widget.FormItemRelativeLayout>

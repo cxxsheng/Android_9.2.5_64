@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/gamecenter_article_page_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/5p4" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height" android:layout_alignParentTop="true">
+        <ImageView android:id="@id/5ox" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:layout_marginLeft="@dimen/nj" android:src="@drawable/mxm" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/ayq" android:textStyle="bold" android:textColor="@color/gamecenter_article_title_text_color" android:id="@id/5p2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/05y" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/563" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_below="@id/jta">
+        <ImageView android:id="@id/568" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginRight="7.0dip" android:src="@drawable/mvu" android:scaleType="centerInside" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff999999" android:id="@id/569" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="37.0dip" android:layout_alignParentRight="true" android:layout_centerInParent="true" android:layout_centerVertical="true" />
+        <com.google.android.material.tabs.TabLayout android:theme="@style/ad4" android:id="@id/j_o" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_alignParentLeft="true" android:layout_centerVertical="true" app:bco="as_" app:sg="#ff0099ff" app:bcu="false" app:bcy="27.0dip" app:bcz="m7o" app:bd1="@dimen/c8f" app:bd2="@dimen/c8f" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/acy" android:background="@drawable/qqgame_strategy_article_bottom_layout_bg_color" android:layout_width="fill_parent" android:layout_height="63.0dip" android:layout_alignParentBottom="true" android:elevation="10.0dip" android:outlineSpotShadowColor="#06000000">
+        <com.tencent.biz.qui.quibutton.QUIButton android:enabled="true" android:textSize="17.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/u1u" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="12.0dip" android:text="@string/05x" />
+    </RelativeLayout>
+    <View android:id="@id/jta" android:background="@drawable/gamecenter_article_title_divider_color" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_below="@id/5p4" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/56h" android:background="@drawable/qqgame_strategy_article_viewpager_bg_color" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/acy" android:layout_below="@id/563" />
+</RelativeLayout>

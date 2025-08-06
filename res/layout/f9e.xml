@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/b_7" android:layout_width="fill_parent" android:layout_height="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center|left" android:id="@id/f9d" android:layout_width="wrap_content" android:layout_height="20.0dip" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+</RelativeLayout>

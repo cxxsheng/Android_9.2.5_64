@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/x0u" android:background="#ff29292e" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/xoy" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:layout_marginTop="21.0dip" android:layout_marginRight="@dimen/c8f" android:layout_marginBottom="@dimen/mw" android:src="@drawable/guild_play_list_close" android:layout_alignParentRight="true" />
+</RelativeLayout>

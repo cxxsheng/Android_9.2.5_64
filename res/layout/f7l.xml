@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/aw5" android:textColor="@color/guild_robot_list_describe_color" android:ellipsize="end" android:gravity="bottom" android:id="@id/44c" android:background="@drawable/guild_robot_list_gray_tip_bg" android:paddingBottom="@dimen/nh" android:clickable="false" android:layout_width="fill_parent" android:layout_height="@dimen/nb" android:singleLine="true" android:paddingStart="@dimen/c8f"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

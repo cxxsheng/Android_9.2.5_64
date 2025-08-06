@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/0uz" android:visibility="visible" android:layout_width="60.0dip" android:layout_height="60.0dip" android:scaleType="centerCrop" />
+    <TextView android:textSize="24.0dip" android:textColor="@color/black" android:id="@id/1jw" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="6" android:shadowColor="@color/bz" android:shadowDx="0.0" android:shadowDy="5.0" android:shadowRadius="2.0" />
+</merge>

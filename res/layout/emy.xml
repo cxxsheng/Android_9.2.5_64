@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/wau" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/wav" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="end|center|top" android:id="@id/wax" android:background="@drawable/guild_feed_third_video_label_mask" android:padding="@dimen/n6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/nj">
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/waw" android:layout_width="@dimen/ms" android:layout_height="@dimen/ms" android:scaleType="centerCrop" app:om="@dimen/n6" />
+        <TextView android:textSize="@dimen/mp" android:textColor="@color/qui_button_text_primary_default" android:id="@id/way" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" />
+    </LinearLayout>
+</FrameLayout>

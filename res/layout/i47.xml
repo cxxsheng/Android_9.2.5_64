@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" app:ap_="fic"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/z84" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:layout_marginLeft="8.0dip" android:src="@drawable/qui_chevron_left" />
+    <TextView android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="bottom|center" android:id="@id/jq_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" android:text="@string/7r2" />
+    <ImageView android:layout_gravity="end|center" android:id="@id/z8c" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:src="@drawable/qui_setting" android:layout_marginEnd="8.0dip" />
+</FrameLayout>

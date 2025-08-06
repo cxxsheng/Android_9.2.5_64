@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/z28" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/t8l" android:paddingRight="5.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/tok" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/b9s" android:scaleType="centerCrop" app:oi="10.0dip" />
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/tol" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="14.0dip" android:src="@drawable/b9s" android:scaleType="centerCrop" app:oi="10.0dip" />
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/tom" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="28.0dip" android:src="@drawable/b9s" android:scaleType="centerCrop" app:oi="10.0dip" />
+        <ImageView android:id="@id/tou" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/b9s" android:scaleType="centerInside" />
+    </RelativeLayout>
+    <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:id="@id/68y" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

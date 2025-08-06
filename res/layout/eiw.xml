@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="44.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/w8z" android:paddingLeft="16.0dip" android:paddingTop="10.0dip" android:paddingRight="7.0dip" android:paddingBottom="10.0dip" android:layout_width="33.0dip" android:layout_height="37.0dip" android:src="@drawable/guild_channel_detail_left_back_icon" android:contentDescription="左边的三角形返回按钮" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="start|center" android:id="@id/w8p" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginRight="16.0dip" android:singleLine="true" app:aoh="fic" app:aow="0.0" app:ap1="@id/w8z" app:ap3="@id/w8o" app:ap_="fic" app:apd="7ll" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/w8o" android:padding="10.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:text="@string/0yj" android:singleLine="true" app:aoh="fic" app:ap4="fic" app:ap_="fic" app:apa="1.0" />
+    <ImageView android:id="@id/x6r" android:visibility="gone" android:layout_width="7.0dip" android:layout_height="7.0dip" android:layout_marginTop="10.0dip" android:src="@drawable/guild_new_setting_red_dot" app:aon="@id/w8o" app:ap_="@id/w8o" />
+</androidx.constraintlayout.widget.ConstraintLayout>

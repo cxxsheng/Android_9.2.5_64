@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/1hb" android:visibility="gone" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/1jc" android:layout="@layout/g9h" android:layout_width="wrap_content" android:layout_height="48.0dip" android:layout_marginTop="5.0dip" android:layout_marginEnd="-5.0dip" />
+    <FrameLayout android:gravity="center_horizontal" android:id="@id/1hd" android:layout_width="@dimen/d01" android:layout_height="@dimen/czv">
+        <com.tencent.biz.qqcircle.widgets.QFSPressEffectImageView android:id="@id/vg_" android:padding="@dimen/d05" android:layout_width="@dimen/d0_" android:layout_height="@dimen/d0_" android:src="@drawable/opu" />
+        <TextView android:id="@id/vgb" style="@style/aye" />
+        <ViewStub android:id="@id/1h9" android:layout="@layout/g9e" android:layout_width="@dimen/d01" android:layout_height="@dimen/czv" />
+    </FrameLayout>
+</LinearLayout>

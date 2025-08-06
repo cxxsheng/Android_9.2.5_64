@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ab7" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:tipsBar="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <com.tencent.mobileqq.banner.TipsBar android:id="@id/f79" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" tipsBar:b0="i4p" tipsBar:ue="@drawable/c3g" />
+    <com.tencent.mobileqq.banner.TipsBar android:id="@id/jmq" android:layout_width="fill_parent" android:layout_height="wrap_content" tipsBar:b0="l2w" tipsBar:ue="@drawable/fov" />
+</LinearLayout>

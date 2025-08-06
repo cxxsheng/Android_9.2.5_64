@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/v11" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ogf" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/v16" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/v10" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/v12" android:visibility="gone" android:layout_width="wrap_content" android:layout_marginTop="16.0dip" android:minWidth="168.0dip" style="@style/a66" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/v14" android:visibility="gone" android:layout_width="wrap_content" android:layout_marginTop="16.0dip" android:minWidth="88.0dip" android:text="@string/zv3" style="@style/a6f" />
+</LinearLayout>

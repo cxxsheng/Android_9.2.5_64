@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/idz" android:background="@drawable/qui_bg_nav_secondary" android:padding="0.0px" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height">
+        <FrameLayout android:id="@id/y5f" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+            <TextView android:gravity="center" android:id="@id/ivTitleBtnLeft" android:background="@drawable/qui_chevron_left_icon_navigation_01_selector" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:text="@null" android:singleLine="true" android:includeFontPadding="false" style="@style/TitleBtn" />
+        </FrameLayout>
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_nav_primary" android:ellipsize="end" android:gravity="center" android:id="@id/ivTitleName" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="96.0dip" android:layout_marginRight="96.0dip" android:text="@string/hvr" android:singleLine="true" android:layout_centerInParent="true" style="@style/TitleText" />
+        <RadioGroup android:orientation="horizontal" android:id="@id/x" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="48.0dip" android:divider="@null" android:layout_centerInParent="true">
+            <RadioButton android:gravity="center|right" android:id="@id/dx6" android:background="@drawable/lkt" android:paddingRight="10.0dip" android:layout_width="60.0dip" android:layout_height="32.0dip" android:button="@null" android:text="@string/fo" style="@style/j4" />
+            <RadioButton android:gravity="center" android:id="@id/dxb" android:background="@drawable/lkv" android:layout_width="60.0dip" android:layout_height="32.0dip" android:button="@null" android:text="@string/fq" style="@style/j4" />
+            <RadioButton android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/dx7" android:background="@drawable/lku" android:paddingLeft="10.0dip" android:layout_width="60.0dip" android:layout_height="32.0dip" android:button="@null" android:text="@string/fp" style="@style/j4" />
+        </RadioGroup>
+        <ImageView android:id="@id/b9l" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="11.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/content" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/b86" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

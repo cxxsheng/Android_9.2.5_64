@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/v8e" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/v9_" android:background="@drawable/qui_common_bg_nav_secondary_bg" android:layout_width="fill_parent" android:layout_height="10.0dip" app:ap0="fic" app:ap_="fic" />
+    <include android:id="@id/v8l" android:visibility="gone" layout="@layout/eop" />
+    <include android:id="@id/v8i" layout="@layout/eoo" />
+    <include android:id="@id/v82" layout="@layout/eo9" />
+    <include android:id="@id/v7y" layout="@layout/eo3" />
+    <include android:id="@id/v9l" android:visibility="gone" layout="@layout/erd" />
+    <include android:id="@id/wf2" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/eoz" />
+    <include android:id="@id/v9z" android:visibility="gone" layout="@layout/esx" />
+</androidx.constraintlayout.widget.ConstraintLayout>

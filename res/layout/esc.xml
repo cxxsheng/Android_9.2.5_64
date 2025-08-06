@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/4tg" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_8" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.RoundImageView android:gravity="center" android:id="@id/4th" android:layout_width="84.0dip" android:layout_height="84.0dip" android:layout_marginTop="@dimen/ms" android:layout_marginBottom="@dimen/ms" android:layout_marginStart="@dimen/ms" app:aoh="fic" app:aom="H,1:1" app:ap0="fic" app:ap_="fic" app:oi="6.0dip" />
+    <RelativeLayout android:id="@id/jp7" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip" android:layout_marginStart="108.0dip" android:layout_marginEnd="12.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/ar_" android:layout_width="fill_parent" android:layout_height="24.0dip" android:singleLine="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/tu3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:singleLine="true" android:layout_below="@id/ar_" />
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_below="@id/tu3">
+            <ImageView android:id="@id/0fi" android:layout_width="@dimen/ms" android:layout_height="@dimen/ms" android:src="@drawable/guild_feed_source_card_icon" android:layout_centerVertical="true" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary_light" android:ellipsize="end" android:id="@id/0fh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="QQ浏览器" android:singleLine="true" android:layout_toRightOf="@id/0fi" android:layout_centerVertical="true" android:layout_marginStart="5.0dip" />
+        </RelativeLayout>
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,325 @@
+.class public final LWallet/RedInfoSyncReq;
+.super Lcom/qq/taf/jce/JceStruct;
+.source "P"
+
+
+# static fields
+.field public static final PLAT_ANDROID:I = 0x1
+
+.field static cache_vecRedInfo:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "LWallet/RedInfo;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public OSVersion:Ljava/lang/String;
+
+.field public deviceModel:Ljava/lang/String;
+
+.field public platId:I
+
+.field public qVersion:Ljava/lang/String;
+
+.field public vecRedInfo:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "LWallet/RedInfo;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, LWallet/RedInfoSyncReq;->cache_vecRedInfo:Ljava/util/ArrayList;
+
+    .line 7
+    .line 8
+    new-instance v0, LWallet/RedInfo;
+
+    .line 9
+    .line 10
+    invoke-direct {v0}, LWallet/RedInfo;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    sget-object v1, LWallet/RedInfoSyncReq;->cache_vecRedInfo:Ljava/util/ArrayList;
+
+    .line 14
+    .line 15
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Lcom/qq/taf/jce/JceStruct;-><init>()V
+
+    const/4 v0, 0x0
+
+    .line 2
+    iput v0, p0, LWallet/RedInfoSyncReq;->platId:I
+
+    const-string/jumbo v0, ""
+
+    .line 3
+    iput-object v0, p0, LWallet/RedInfoSyncReq;->qVersion:Ljava/lang/String;
+
+    .line 4
+    iput-object v0, p0, LWallet/RedInfoSyncReq;->OSVersion:Ljava/lang/String;
+
+    .line 5
+    iput-object v0, p0, LWallet/RedInfoSyncReq;->deviceModel:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    .line 6
+    iput-object v0, p0, LWallet/RedInfoSyncReq;->vecRedInfo:Ljava/util/ArrayList;
+
+    return-void
+.end method
+
+.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/ArrayList;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/util/ArrayList<",
+            "LWallet/RedInfo;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 7
+    invoke-direct {p0}, Lcom/qq/taf/jce/JceStruct;-><init>()V
+
+    .line 8
+    iput p1, p0, LWallet/RedInfoSyncReq;->platId:I
+
+    .line 9
+    iput-object p2, p0, LWallet/RedInfoSyncReq;->qVersion:Ljava/lang/String;
+
+    .line 10
+    iput-object p3, p0, LWallet/RedInfoSyncReq;->OSVersion:Ljava/lang/String;
+
+    .line 11
+    iput-object p4, p0, LWallet/RedInfoSyncReq;->deviceModel:Ljava/lang/String;
+
+    .line 12
+    iput-object p5, p0, LWallet/RedInfoSyncReq;->vecRedInfo:Ljava/util/ArrayList;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public readFrom(Lcom/qq/taf/jce/JceInputStream;)V
+    .locals 3
+
+    .line 1
+    iget v0, p0, LWallet/RedInfoSyncReq;->platId:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-virtual {p1, v0, v1, v1}, Lcom/qq/taf/jce/JceInputStream;->read(IIZ)I
+
+    .line 5
+    .line 6
+    .line 7
+    move-result v0
+
+    .line 8
+    iput v0, p0, LWallet/RedInfoSyncReq;->platId:I
+
+    .line 9
+    .line 10
+    const/4 v0, 0x1
+
+    .line 11
+    invoke-virtual {p1, v0, v1}, Lcom/qq/taf/jce/JceInputStream;->readString(IZ)Ljava/lang/String;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    iput-object v0, p0, LWallet/RedInfoSyncReq;->qVersion:Ljava/lang/String;
+
+    .line 16
+    .line 17
+    const/4 v0, 0x2
+
+    .line 18
+    invoke-virtual {p1, v0, v1}, Lcom/qq/taf/jce/JceInputStream;->readString(IZ)Ljava/lang/String;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    iput-object v0, p0, LWallet/RedInfoSyncReq;->OSVersion:Ljava/lang/String;
+
+    .line 23
+    .line 24
+    const/4 v0, 0x3
+
+    .line 25
+    invoke-virtual {p1, v0, v1}, Lcom/qq/taf/jce/JceInputStream;->readString(IZ)Ljava/lang/String;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v0
+
+    .line 29
+    iput-object v0, p0, LWallet/RedInfoSyncReq;->deviceModel:Ljava/lang/String;
+
+    .line 30
+    .line 31
+    sget-object v0, LWallet/RedInfoSyncReq;->cache_vecRedInfo:Ljava/util/ArrayList;
+
+    .line 32
+    .line 33
+    const/4 v2, 0x4
+
+    .line 34
+    invoke-virtual {p1, v0, v2, v1}, Lcom/qq/taf/jce/JceInputStream;->read(Ljava/lang/Object;IZ)Ljava/lang/Object;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object p1
+
+    .line 38
+    check-cast p1, Ljava/util/ArrayList;
+
+    .line 39
+    .line 40
+    iput-object p1, p0, LWallet/RedInfoSyncReq;->vecRedInfo:Ljava/util/ArrayList;
+
+    .line 41
+    .line 42
+    return-void
+.end method
+
+.method public writeTo(Lcom/qq/taf/jce/JceOutputStream;)V
+    .locals 2
+
+    .line 1
+    iget v0, p0, LWallet/RedInfoSyncReq;->platId:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-virtual {p1, v0, v1}, Lcom/qq/taf/jce/JceOutputStream;->write(II)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, LWallet/RedInfoSyncReq;->qVersion:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    const/4 v1, 0x1
+
+    .line 12
+    invoke-virtual {p1, v0, v1}, Lcom/qq/taf/jce/JceOutputStream;->write(Ljava/lang/String;I)V
+
+    .line 13
+    .line 14
+    .line 15
+    :cond_0
+    iget-object v0, p0, LWallet/RedInfoSyncReq;->OSVersion:Ljava/lang/String;
+
+    .line 16
+    .line 17
+    if-eqz v0, :cond_1
+
+    .line 18
+    .line 19
+    const/4 v1, 0x2
+
+    .line 20
+    invoke-virtual {p1, v0, v1}, Lcom/qq/taf/jce/JceOutputStream;->write(Ljava/lang/String;I)V
+
+    .line 21
+    .line 22
+    .line 23
+    :cond_1
+    iget-object v0, p0, LWallet/RedInfoSyncReq;->deviceModel:Ljava/lang/String;
+
+    .line 24
+    .line 25
+    if-eqz v0, :cond_2
+
+    .line 26
+    .line 27
+    const/4 v1, 0x3
+
+    .line 28
+    invoke-virtual {p1, v0, v1}, Lcom/qq/taf/jce/JceOutputStream;->write(Ljava/lang/String;I)V
+
+    .line 29
+    .line 30
+    .line 31
+    :cond_2
+    iget-object v0, p0, LWallet/RedInfoSyncReq;->vecRedInfo:Ljava/util/ArrayList;
+
+    .line 32
+    .line 33
+    if-eqz v0, :cond_3
+
+    .line 34
+    .line 35
+    const/4 v1, 0x4
+
+    .line 36
+    invoke-virtual {p1, v0, v1}, Lcom/qq/taf/jce/JceOutputStream;->write(Ljava/util/Collection;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    :cond_3
+    return-void
+.end method

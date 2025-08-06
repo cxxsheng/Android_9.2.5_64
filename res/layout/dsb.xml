@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/4_n" android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center" android:id="@id/4_r" android:background="#b3000000" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/blc" android:textColor="@color/b22" android:id="@id/4_s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/6k2" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="@dimen/bpb" android:textColor="@color/ani" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bpa" android:text="@string/6jx" android:layout_below="@id/4_s" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/5r5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bkp" android:layout_marginTop="36.0dip" android:layout_marginRight="@dimen/bkp">
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/az_" android:padding="@dimen/bdg" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@drawable/ohi" android:layout_alignParentLeft="true" app:aki="@color/ano" />
+        <TextView android:textSize="@dimen/blc" android:textColor="#b3ffffff" android:gravity="center_vertical" android:id="@id/znd" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="36.0dip" android:text="@string/xd" android:includeFontPadding="false" android:layout_alignParentLeft="true" />
+    </RelativeLayout>
+</FrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center" android:paddingTop="@dimen/nd" android:paddingBottom="@dimen/nd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:screenReaderFocusable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/yek" android:focusable="false" android:layout_width="@dimen/nc" android:layout_height="@dimen/nc" android:scaleType="centerCrop" app:aon="fic" app:ap6="fic" app:ap_="fic" app:r_="@color/cco">
+        <com.tencent.mobileqq.widget.imageview.CircleBoarderImageView android:id="@id/yej" android:focusable="false" android:layout_width="@dimen/c8u" android:layout_height="@dimen/c8u" android:layout_margin="@dimen/na" android:scaleType="centerCrop" />
+        <com.tencent.biz.qui.quishimmer.view.QUIShimmerImageView android:id="@id/yem" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/mv" android:textColor="@color/ccp" android:gravity="center" android:id="@id/6lu" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="@id/yek" app:aon="@id/yek" app:ap6="@id/yek" app:ap_="@id/yek" />
+    <View android:id="@id/yel" android:background="@drawable/k6j" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/yek" app:aon="@id/yek" app:ap6="@id/yek" app:ap_="@id/yek" />
+    <TextView android:textSize="@dimen/ms" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/6lt" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ng" android:lines="1" android:paddingStart="@dimen/n1" android:paddingEnd="@dimen/n1" app:aon="fic" app:ap6="fic" app:ap9="@id/yek" />
+</androidx.constraintlayout.widget.ConstraintLayout>

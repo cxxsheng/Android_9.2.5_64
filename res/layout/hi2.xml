@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:id="@id/6za" android:paddingTop="6.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/6z_" android:layout_width="16.0dip" android:layout_height="12.0dip" android:layout_marginRight="4.0dip" android:src="@drawable/fxr" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/6z9" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="开通黄钻  享原图上传" android:singleLine="true" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_toEndOf="@id/6z_" />
+    <ImageView android:id="@id/6z8" android:layout_width="15.0dip" android:layout_height="15.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

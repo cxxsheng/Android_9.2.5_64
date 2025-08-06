@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:focusable="true" android:fitsSystemWindows="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:id="@id/swb" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/ayv" android:textColor="@color/al3" android:id="@id/x8z" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1jw" android:includeFontPadding="false" app:aon="fic" app:ap6="fic" app:ap_="fic" app:apa="0.211" />
+        <TextView android:textSize="16.0sp" android:textColor="#66e8e9ea" android:id="@id/x90" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/1jv" android:includeFontPadding="false" app:aon="fic" app:ap6="fic" app:ap9="@id/x8z" />
+        <FrameLayout android:id="@id/v1k" android:background="@drawable/guild_audio_screen_border_bg_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="47.0dip" app:ap6="@id/x90" app:ap9="@id/x90">
+            <ImageView android:layout_gravity="center" android:id="@id/v1l" android:layout_width="34.0dip" android:layout_height="34.0dip" android:src="@drawable/guild_close_audio_share" />
+        </FrameLayout>
+        <TextView android:textSize="@dimen/aym" android:textColor="#ffe8e9ea" android:id="@id/v1m" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:text="@string/0eh" app:aon="@id/v1k" app:ap6="@id/v1k" app:ap9="@id/v1k" />
+        <FrameLayout android:id="@id/u65" android:background="@drawable/guild_audio_screen_border_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="47.0dip" app:aon="@id/x90" app:ap9="@id/x90">
+            <ImageView android:layout_gravity="center" android:layout_width="34.0dip" android:layout_height="34.0dip" android:src="@drawable/guild_close_screen_share" />
+        </FrameLayout>
+        <TextView android:textSize="@dimen/aym" android:textColor="#ffe8e9ea" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:text="@string/1ju" app:aon="@id/u65" app:ap6="@id/u65" app:ap9="@id/u65" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageView android:layout_gravity="end|bottom|center" android:id="@id/5pe" android:layout_width="@dimen/n7" android:layout_height="@dimen/n7" android:layout_marginBottom="@dimen/c8f" android:src="@drawable/guild_screen_grid" android:layout_marginEnd="@dimen/mw" />
+    <com.tencent.mobileqq.guild.media.widget.GuildMediaCountDownTimerView android:layout_gravity="start|center|top" android:id="@id/wx5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms" android:layout_marginStart="@dimen/ms" />
+</FrameLayout>

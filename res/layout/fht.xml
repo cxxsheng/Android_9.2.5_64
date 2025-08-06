@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center" android:id="@id/zfx" android:visibility="visible" android:layout_width="@dimen/coy" android:layout_height="fill_parent">
+        <ImageView android:id="@id/zfv" android:layout_width="@dimen/cp4" android:layout_height="@dimen/cp3" android:layout_marginTop="@dimen/cox" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:contentDescription="@string/22f" />
+        <ImageView android:id="@id/zfz" android:layout_width="@dimen/cp4" android:layout_height="@dimen/cp3" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_below="@id/zfv" android:layout_centerHorizontal="true" android:contentDescription="@string/22f" />
+        <ImageView android:id="@id/zfw" android:layout_width="@dimen/cp7" android:layout_height="@dimen/cp5" android:layout_marginTop="@dimen/cp6" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_below="@id/zfz" android:layout_centerHorizontal="true" android:contentDescription="@string/22f" />
+        <Button android:id="@id/zfy" android:background="@android:color/transparent" android:layout_width="@dimen/cp9" android:layout_height="@dimen/cp9" android:layout_marginBottom="@dimen/cp8" android:layout_alignBottom="@id/zfw" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/zft" android:layout_width="@dimen/coq" android:layout_height="@dimen/coq" android:layout_marginTop="@dimen/cp_" android:src="@drawable/lhs" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_below="@id/zfw" android:layout_centerHorizontal="true" android:contentDescription="@string/22f" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_gravity="center" android:id="@id/zfr" android:visibility="invisible" android:layout_width="@dimen/coy" android:layout_height="fill_parent">
+        <ImageView android:id="@id/zfq" android:layout_width="@dimen/cp7" android:layout_height="@dimen/cp5" android:layout_marginTop="@dimen/cox" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:contentDescription="@string/22f" />
+        <ImageView android:id="@id/zfu" android:layout_width="@dimen/cos" android:layout_height="@dimen/cor" android:layout_marginTop="@dimen/coz" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_below="@id/zfq" android:layout_centerHorizontal="true" android:contentDescription="@string/22f" />
+        <TextView android:textSize="@dimen/cov" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/zfs" android:layout_width="@dimen/cow" android:layout_height="@dimen/cot" android:layout_marginTop="@dimen/cou" android:text="@string/2by" android:layout_below="@id/zfu" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</FrameLayout>

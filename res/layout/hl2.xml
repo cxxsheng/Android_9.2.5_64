@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/3xn" android:paddingTop="@dimen/bpa" android:paddingRight="@dimen/bl8" android:paddingBottom="@dimen/bpa" android:singleLine="true" style="@style/a1f" />
+    <FrameLayout android:id="@id/3y5" android:background="@null" android:visibility="gone" android:layout_width="@dimen/bf_" android:layout_height="@dimen/bf_">
+        <ImageView android:layout_gravity="center" android:id="@id/xpe" android:visibility="gone" android:layout_width="@dimen/bi_" android:layout_height="@dimen/bi_" android:src="@drawable/og5" android:scaleType="fitCenter" />
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/3y4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bha" android:layout_marginBottom="@dimen/bha" android:src="@drawable/m0w" />
+    </FrameLayout>
+    <ImageView android:gravity="center" android:id="@id/3xk" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bj_" android:src="@drawable/m0w" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/i_m" android:layout_width="12.0dip" android:layout_height="24.0dip" android:layout_marginLeft="@dimen/bj_" android:src="@drawable/jiw" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</merge>

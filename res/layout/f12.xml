@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/y1v" android:background="@drawable/guild_list_item_overlay_light_bg" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="38.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/dv_" android:layout_width="34.0dip" android:layout_height="fill_parent" android:layout_centerVertical="true">
+        <CheckBox android:id="@id/tw2" android:background="@drawable/jk7" android:focusable="false" android:clickable="false" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="5.0dip" android:checked="true" android:button="@null" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/k8i" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="身份组" android:singleLine="true" android:layout_toRightOf="@id/dv_" />
+    <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:id="@id/6e4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

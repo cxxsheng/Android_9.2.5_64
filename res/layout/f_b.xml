@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/3nw" android:background="@drawable/jj_" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_vertical" android:id="@id/jq2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="14.0dip" android:text="频道" android:includeFontPadding="false" android:fontFamily="PingFangSC-Regular" />
+</LinearLayout>

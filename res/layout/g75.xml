@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/16n" android:background="@color/ch4" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/16m" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.viewpager2.widget.ViewPager2 android:orientation="vertical" android:id="@id/17e" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/17s" android:layout_width="fill_parent" android:layout_height="wrap_content" app:a4a="jfo" app:aon="fic" app:ap6="fic" app:ap_="fic" app:aqb="@drawable/qui_chevron_left_icon_white" app:aqe="xoa" app:b58="xoa" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ViewStub android:id="@id/23k" android:visibility="gone" android:layout="@layout/gk9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

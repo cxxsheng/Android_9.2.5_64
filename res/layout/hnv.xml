@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/ll0" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.sharepanel.multiSelect.widget.SharePanelAvatarView android:id="@id/t92" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginStart="16.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="start" android:id="@id/f5e" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip" app:aoh="fic" app:aoo="@id/za" app:ap5="@id/t92" app:ap_="fic" />
+    <ImageView android:id="@id/za" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:scaleType="centerCrop" android:layout_marginEnd="16.0dip" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

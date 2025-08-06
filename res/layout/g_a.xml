@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/1ke" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1kc" android:background="@drawable/kjt" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:layout_width="wrap_content" android:layout_height="20.0dip">
+        <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/cjw" android:ellipsize="end" android:gravity="center" android:id="@id/1ka" android:layout_width="wrap_content" android:layout_height="fill_parent" android:maxWidth="192.0dip" android:singleLine="true" android:includeFontPadding="false" />
+        <TextView android:textSize="8.0dip" android:textStyle="bold" android:textColor="@color/cjx" android:gravity="center" android:id="@id/1k2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/41z" android:includeFontPadding="false" android:layout_marginStart="6.0dip" android:layout_marginEnd="6.0dip" />
+        <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/cjw" android:ellipsize="end" android:gravity="center" android:id="@id/1k1" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/3yu" android:singleLine="true" android:includeFontPadding="false" android:layout_marginEnd="1.0dip" />
+        <ImageView android:id="@id/1kb" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginRight="-3.0dip" android:src="@drawable/or0" android:scaleType="centerCrop" />
+    </LinearLayout>
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarListView android:id="@id/1k5" android:layout_width="wrap_content" android:layout_height="wrap_content" app:9i="@dimen/d31" app:9l="90" app:9m="@dimen/d31" app:b_5="0.6" />
+    <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/cj0" android:ellipsize="end" android:id="@id/1k_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:maxLines="1" android:includeFontPadding="false" />
+    <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/cj0" android:ellipsize="end" android:id="@id/1k8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:maxLines="1" android:maxEms="10" android:includeFontPadding="false" />
+    <ImageView android:id="@id/1k4" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/ooj" android:scaleType="centerCrop" />
+</LinearLayout>

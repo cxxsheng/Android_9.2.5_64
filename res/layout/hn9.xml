@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="11.0dip" android:paddingBottom="11.0dip" android:layout_width="fill_parent" android:layout_height="62.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.widget.RoundRectImageView android:id="@id/du3" android:layout_width="40.0dip" android:layout_height="40.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/skin_gray2_item" android:ellipsize="end" android:gravity="right" android:id="@id/bgt" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:maxWidth="80.0dip" android:text="游戏好友" android:maxLines="1" android:includeFontPadding="false" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/07w" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignTop="@id/du3" android:layout_marginStart="10.0dip" android:layout_toEndOf="@id/du3">
+        <TextView android:textSize="17.0sp" android:textColor="#ff010101" android:ellipsize="end" android:id="@id/6ce" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="150.0dip" android:maxLines="1" app:aow="0.0" app:aox="06p" app:ap0="fic" app:ap3="@id/07o" app:ap_="fic" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/07o" android:layout_width="0.0dip" android:layout_height="wrap_content" app:aod="true" app:ap1="@id/6ce" app:ap4="fic" app:ap_="fic" app:apd="7ll">
+            <TextView android:textSize="16.0sp" android:textColor="#ff010101" android:id="@id/6f0" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="（" app:aoh="fic" app:aow="0.0" app:aox="06p" app:ap0="fic" app:ap3="@id/6ki" app:ap_="fic" />
+            <TextView android:textSize="17.0sp" android:textColor="#ff010101" android:ellipsize="end" android:id="@id/6ki" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxWidth="120.0dip" android:maxLines="1" app:aod="true" app:ap1="@id/6f0" app:ap3="@id/6jv" app:ap_="fic" app:apd="7ll" />
+            <TextView android:textSize="16.0sp" android:textColor="#ff010101" android:id="@id/6jv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="）" app:aoh="fic" app:ap1="@id/6ki" app:ap4="fic" app:ap_="fic" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/07p" android:layout_width="wrap_content" android:layout_height="15.0dip" android:layout_marginTop="2.0dip" android:layout_below="@id/07w" android:layout_alignStart="@id/07w">
+        <ImageView android:id="@id/ya_" android:layout_width="15.0dip" android:layout_height="15.0dip" android:scaleType="fitXY" android:layout_marginStart="1.0dip" />
+        <TextView android:textSize="10.0sp" android:id="@id/6ec" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="1.0dip" android:layout_marginEnd="3.0dip" />
+    </LinearLayout>
+</RelativeLayout>

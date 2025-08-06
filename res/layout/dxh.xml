@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/sr5" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:orientation="vertical" android:id="@id/5rq" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ViewStub android:id="@id/tp1" android:layout="@layout/i1h" android:inflatedId="@id/tp1" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="@id/ssy" app:aon="fic" app:ap6="fic" />
+    <View android:id="@id/ssy" android:layout_width="1.0dip" android:layout_height="1.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" app:apa="1.0" />
+</androidx.constraintlayout.widget.ConstraintLayout>

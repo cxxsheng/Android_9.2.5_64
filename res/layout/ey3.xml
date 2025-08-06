@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/b9t" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/wyw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/zl9" android:layout_alignBottom="@id/zl9" android:layout_alignStart="@id/zl9" android:layout_alignEnd="@id/zl9" />
+    <LinearLayout android:orientation="vertical" android:id="@id/zl9" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</RelativeLayout>

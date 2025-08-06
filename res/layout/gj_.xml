@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/idz" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/41e" android:layout_width="fill_parent" android:layout_height="@dimen/d2f">
+        <View android:id="@id/759" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/yws" android:layout_width="wrap_content" android:layout_height="fill_parent">
+            <com.tencent.biz.qqcircle.widgets.QFSPressEffectImageView android:layout_gravity="center_vertical" android:id="@id/1t4" android:background="@drawable/kkx" android:padding="4.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/qui_chevron_left_icon_tertiary" android:layout_marginStart="16.0dip" />
+        </LinearLayout>
+        <ViewStub android:id="@id/2pq" android:layout="@layout/gja" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:orientation="horizontal" android:id="@id/ywq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true">
+            <FrameLayout android:id="@id/26d" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true">
+                <com.tencent.biz.qqcircle.widgets.QFSPressEffectImageView android:layout_gravity="center|right" android:id="@id/1su" android:background="@drawable/kkx" android:padding="4.0dip" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/qui_more" />
+            </FrameLayout>
+            <FrameLayout android:layout_gravity="center_vertical" android:id="@id/26e" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginEnd="8.0dip" android:layout_toStartOf="@id/26d">
+                <com.tencent.biz.qqcircle.widgets.QFSPressEffectImageView android:layout_gravity="center_vertical" android:id="@id/1sv" android:background="@drawable/kkx" android:padding="4.0dip" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/qui_question_mark_circle" />
+            </FrameLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

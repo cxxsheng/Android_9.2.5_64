@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.mission.beginmission.mainframe.view.MissionProgressView android:id="@id/g2d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" app:b29="@string/0ah" />
+    <com.tencent.mobileqq.guild.mission.beginmission.mainframe.view.MissionListView android:id="@id/zh8" android:layout_width="fill_parent" android:layout_height="70.0dip" android:layout_marginTop="12.0dip" />
+</merge>

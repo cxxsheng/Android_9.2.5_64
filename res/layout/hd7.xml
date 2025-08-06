@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/5pn" android:layout_width="128.0dip" android:layout_height="128.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/5pl" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/qui_status_toast_bg" />
+    <com.tencent.qui.quiblurview.QQBlurViewWrapper android:id="@id/5pj" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <ImageView android:id="@id/toast_icon" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginBottom="16.0dip" android:src="@drawable/qui_info_filled_icon_white" android:scaleType="centerCrop" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_allwhite_primary" android:gravity="center" android:id="@id/toast_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:text="双行文案预设展示情况" android:maxLines="2" />
+    </LinearLayout>
+</RelativeLayout>

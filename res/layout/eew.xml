@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/guild_qui_common_bg_middle_light_bg_cornor_8" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/jq_" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginTop="16.0dip" android:text="本段参考2篇帖子" android:layout_marginStart="16.0dip" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/aze" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="21.0dip" android:src="@drawable/guild_vector_icon_close_primary" android:layout_marginEnd="16.0dip" app:aon="fic" app:ap_="fic" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/wt4" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="54.0dip" app:ap6="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

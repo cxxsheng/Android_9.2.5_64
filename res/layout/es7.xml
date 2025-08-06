@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="428.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center|right|top" android:id="@id/x9e" android:layout_width="212.0dip" android:layout_height="144.0dip" />
+    <LinearLayout android:orientation="vertical" android:id="@id/yp0" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/d4l" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <ScrollView android:id="@id/yoz" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:paddingHorizontal="20.0dip">
+            <LinearLayout android:orientation="vertical" android:id="@id/b9w" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </ScrollView>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ciw" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/4oe" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="20.0dip">
+        <View android:layout_gravity="bottom|center" android:id="@id/wlb" android:background="@drawable/guild_long_feed_content_bottom_shadow_shape" android:layout_width="fill_parent" android:layout_height="81.0dip" android:layout_marginBottom="19.0dip" />
+        <View android:layout_gravity="bottom|center" android:id="@id/wlc" android:background="@drawable/guild_feed_share_picture_white_bg" android:layout_width="fill_parent" android:layout_height="20.0dip" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="bottom|center" android:id="@id/wla" android:layout_width="wrap_content" android:layout_height="30.0dip" android:text="扫码查看剩余内容" />
+    </FrameLayout>
+</merge>

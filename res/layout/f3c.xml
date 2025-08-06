@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/wvu" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/bn4" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="24.0dip" android:src="@drawable/qui_common_border_standard_bg" />
+    <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_secondary" android:id="@id/x_1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="@string/1ad" android:includeFontPadding="false" />
+    <RelativeLayout android:id="@id/x2y" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="74.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="@dimen/nj" android:layout_marginRight="16.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/wmx" android:layout_centerVertical="true">
+            <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/x_2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ms" android:layout_marginRight="@dimen/ms" android:includeFontPadding="false" android:fontFamily="PingFangSC-Medium" />
+            <TextView android:textSize="@dimen/ms" android:textColor="@color/qui_common_text_secondary" android:id="@id/x_0" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ms" android:layout_marginTop="@dimen/ng" android:layout_marginRight="@dimen/ms" android:includeFontPadding="false" android:layout_below="@id/x_2" />
+        </LinearLayout>
+        <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_gravity="center" android:id="@id/wmx" android:layout_width="@dimen/ne" android:layout_height="@dimen/ne" android:layout_marginLeft="@dimen/ms" android:layout_centerVertical="true" app:fk="@dimen/ms">
+            <ImageView android:id="@id/wri" android:visibility="gone" android:layout_width="@dimen/ne" android:layout_height="@dimen/ne" android:scaleType="fitXY" />
+        </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+    </RelativeLayout>
+    <ImageView android:id="@id/bn5" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="24.0dip" android:src="@drawable/qui_common_border_standard_bg" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/wvt" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ms">
+        <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_secondary" android:id="@id/x9x" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="@string/1_j" android:includeFontPadding="false" />
+        <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_secondary_selector" android:gravity="center" android:id="@id/x9y" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:text="@string/0k2" android:includeFontPadding="false" android:drawableRight="@drawable/qui_chevron_right_icon_secondary_01" android:drawablePadding="@dimen/ni" />
+    </LinearLayout>
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/wmu" android:layoutAnimation="@anim/o2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:minHeight="168.0dip" app:fk="@dimen/ni" />
+</LinearLayout>

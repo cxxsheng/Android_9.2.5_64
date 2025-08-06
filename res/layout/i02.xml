@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/6s1" android:background="@color/cv4" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="116.0dip">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/6s0" android:layout_width="wrap_content" android:layout_height="wrap_content" app:b_d="@drawable/lzi" />
+        <TextView android:textSize="24.0sp" android:textColor="@color/cug" android:layout_gravity="center_horizontal" android:id="@id/6s3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="@string/txy_auth_success" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/cv3" android:layout_gravity="center_horizontal" android:id="@id/6s2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/txy_show_auth_result_success" android:singleLine="false" android:textAlignment="center" />
+        <Button android:textSize="16.0sp" android:textColor="@color/cug" android:layout_gravity="center_horizontal" android:id="@id/6rz" android:background="@drawable/m0n" android:layout_width="200.0dip" android:layout_height="48.0dip" android:layout_marginTop="48.0dip" android:text="@string/txy_next" />
+    </LinearLayout>
+</RelativeLayout>

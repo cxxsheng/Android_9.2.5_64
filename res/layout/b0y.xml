@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/0m7" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/0lu" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/dzj" android:visibility="invisible" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="13.0dip" android:src="@drawable/okr" android:layout_below="@id/0n3" android:layout_alignParentRight="true" />
+    <com.tencent.mobileqq.profilecard.base.view.PullToZoomHeaderListView android:id="@id/common_xlistview" android:layout_width="fill_parent" android:layout_height="wrap_content" android:listSelector="@android:color/transparent" android:divider="@null" android:layout_above="@id/0lv" android:layout_alignParentTop="true" />
+    <FrameLayout android:id="@id/0n3" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <FrameLayout android:id="@id/0lv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    <FrameLayout android:id="@id/0md" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/0mg" android:background="@drawable/qui_common_bg_bottom_light_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:background="@drawable/qui_common_fill_standard_primary_bg_corner_4" android:layout_width="fill_parent" android:layout_height="185.0dip" />
+        <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/mp" android:src="@drawable/kvf" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/01t" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

@@ -1,0 +1,813 @@
+.class public Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Ljava/io/Serializable;
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private static final TAG:Ljava/lang/String; = "QFSCommentPicInfo"
+
+.field private static final serialVersionUID:J = 0x1L
+
+
+# instance fields
+.field private commentBytes:[B
+
+.field private expressionSrc:I
+
+.field private transient mCacheImage:Lfeedcloud/FeedCloudMeta$StImage;
+
+.field private mCommentId:Ljava/lang/String;
+
+.field private mFeedId:Ljava/lang/String;
+
+.field private mImageInfo:[B
+
+.field private mIsEmojiPic:Z
+
+.field private mReplyId:Ljava/lang/String;
+
+.field private replyBytes:[B
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo$1;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo$1;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method protected constructor <init>(Landroid/os/Parcel;)V
+    .locals 1
+
+    .line 8
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 9
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mFeedId:Ljava/lang/String;
+
+    .line 10
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mCommentId:Ljava/lang/String;
+
+    .line 11
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mReplyId:Ljava/lang/String;
+
+    .line 12
+    invoke-virtual {p1}, Landroid/os/Parcel;->readByte()B
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    iput-boolean v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mIsEmojiPic:Z
+
+    .line 13
+    invoke-virtual {p1}, Landroid/os/Parcel;->createByteArray()[B
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mImageInfo:[B
+
+    .line 14
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+
+    move-result v0
+
+    iput v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->expressionSrc:I
+
+    .line 15
+    invoke-virtual {p1}, Landroid/os/Parcel;->createByteArray()[B
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->commentBytes:[B
+
+    .line 16
+    invoke-virtual {p1}, Landroid/os/Parcel;->createByteArray()[B
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->replyBytes:[B
+
+    return-void
+.end method
+
+.method public constructor <init>(Lfeedcloud/FeedCloudMeta$StImage;)V
+    .locals 0
+
+    .line 6
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    if-eqz p1, :cond_0
+
+    .line 7
+    invoke-virtual {p1}, Lcom/tencent/mobileqq/pb/MessageMicro;->toByteArray()[B
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mImageInfo:[B
+
+    :cond_0
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lfeedcloud/FeedCloudMeta$StImage;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    iput-object p1, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mFeedId:Ljava/lang/String;
+
+    .line 3
+    iput-object p2, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mCommentId:Ljava/lang/String;
+
+    .line 4
+    iput-object p3, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mReplyId:Ljava/lang/String;
+
+    if-eqz p4, :cond_0
+
+    .line 5
+    invoke-virtual {p4}, Lcom/tencent/mobileqq/pb/MessageMicro;->toByteArray()[B
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mImageInfo:[B
+
+    :cond_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public describeContents()I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return v0
+.end method
+
+.method public evaluateBytesLength()I
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->commentBytes:[B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    .line 6
+    array-length v0, v0
+
+    .line 7
+    add-int/2addr v1, v0
+
+    .line 8
+    :cond_0
+    iget-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->replyBytes:[B
+
+    .line 9
+    .line 10
+    if-eqz v0, :cond_1
+
+    .line 11
+    .line 12
+    array-length v0, v0
+
+    .line 13
+    add-int/2addr v1, v0
+
+    .line 14
+    :cond_1
+    iget-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mImageInfo:[B
+
+    .line 15
+    .line 16
+    if-eqz v0, :cond_2
+
+    .line 17
+    .line 18
+    array-length v0, v0
+
+    .line 19
+    add-int/2addr v1, v0
+
+    .line 20
+    :cond_2
+    return v1
+.end method
+
+.method public getComment()Lfeedcloud/FeedCloudMeta$StComment;
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->commentBytes:[B
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    new-instance v0, Lfeedcloud/FeedCloudMeta$StComment;
+
+    .line 6
+    .line 7
+    invoke-direct {v0}, Lfeedcloud/FeedCloudMeta$StComment;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    :try_start_0
+    iget-object v1, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->commentBytes:[B
+
+    .line 11
+    .line 12
+    invoke-virtual {v0, v1}, Lcom/tencent/mobileqq/pb/MessageMicro;->mergeFrom([B)Lcom/tencent/mobileqq/pb/MessageMicro;
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 13
+    .line 14
+    .line 15
+    return-object v0
+
+    .line 16
+    :catch_0
+    move-exception v0
+
+    .line 17
+    const/4 v1, 0x1
+
+    .line 18
+    const-string/jumbo v2, "[getComment] "
+
+    .line 19
+    .line 20
+    .line 21
+    const-string/jumbo v3, "QFSCommentPicInfo"
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-static {v3, v1, v2, v0}, Lcom/tencent/qphone/base/util/QLog;->e(Ljava/lang/String;ILjava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 25
+    .line 26
+    .line 27
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 28
+    return-object v0
+.end method
+
+.method public getCommentId()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mCommentId:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public getExpressionSrcString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->expressionSrc:I
+
+    .line 2
+    .line 3
+    const/16 v1, 0x2712
+
+    .line 4
+    .line 5
+    if-ne v0, v1, :cond_0
+
+    .line 6
+    .line 7
+    const-string/jumbo v0, "associate_emoji"
+
+    .line 8
+    .line 9
+    .line 10
+    return-object v0
+
+    .line 11
+    :cond_0
+    const/16 v1, 0x2711
+
+    .line 12
+    .line 13
+    if-ne v0, v1, :cond_1
+
+    .line 14
+    .line 15
+    const-string/jumbo v0, "collect_emoji"
+
+    .line 16
+    .line 17
+    .line 18
+    return-object v0
+
+    .line 19
+    :cond_1
+    const-string/jumbo v0, ""
+
+    .line 20
+    .line 21
+    .line 22
+    return-object v0
+.end method
+
+.method public getFavEmojiUrl()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->getImage()Lfeedcloud/FeedCloudMeta$StImage;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    const-string/jumbo v0, ""
+
+    .line 8
+    .line 9
+    .line 10
+    return-object v0
+
+    .line 11
+    :cond_0
+    invoke-static {v0}, Lcom/tencent/biz/qqcircle/utils/bl;->c(Lfeedcloud/FeedCloudMeta$StImage;)Ljava/lang/String;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    return-object v0
+.end method
+
+.method public getFeedId()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mFeedId:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public getImage()Lfeedcloud/FeedCloudMeta$StImage;
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mCacheImage:Lfeedcloud/FeedCloudMeta$StImage;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    return-object v0
+
+    .line 6
+    :cond_0
+    new-instance v0, Lfeedcloud/FeedCloudMeta$StImage;
+
+    .line 7
+    .line 8
+    invoke-direct {v0}, Lfeedcloud/FeedCloudMeta$StImage;-><init>()V
+
+    .line 9
+    .line 10
+    .line 11
+    :try_start_0
+    iget-object v1, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mImageInfo:[B
+
+    .line 12
+    .line 13
+    if-eqz v1, :cond_1
+
+    .line 14
+    .line 15
+    array-length v2, v1
+
+    .line 16
+    if-lez v2, :cond_1
+
+    .line 17
+    .line 18
+    invoke-virtual {v0, v1}, Lcom/tencent/mobileqq/pb/MessageMicro;->mergeFrom([B)Lcom/tencent/mobileqq/pb/MessageMicro;
+
+    .line 19
+    .line 20
+    .line 21
+    iput-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mCacheImage:Lfeedcloud/FeedCloudMeta$StImage;
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 22
+    .line 23
+    goto :goto_0
+
+    .line 24
+    :catch_0
+    move-exception v0
+
+    .line 25
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 28
+    .line 29
+    .line 30
+    const-string/jumbo v2, "[getImage] error:"
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v0
+
+    .line 43
+    const-string/jumbo v1, "QFSCommentPicInfo"
+
+    .line 44
+    .line 45
+    .line 46
+    const/4 v2, 0x1
+
+    .line 47
+    invoke-static {v1, v2, v0}, Lcom/tencent/qphone/base/util/QLog;->e(Ljava/lang/String;ILjava/lang/String;)V
+
+    .line 48
+    .line 49
+    .line 50
+    :cond_1
+    :goto_0
+    iget-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mCacheImage:Lfeedcloud/FeedCloudMeta$StImage;
+
+    .line 51
+    .line 52
+    return-object v0
+.end method
+
+.method public getReply()Lfeedcloud/FeedCloudMeta$StReply;
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->replyBytes:[B
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    new-instance v0, Lfeedcloud/FeedCloudMeta$StReply;
+
+    .line 6
+    .line 7
+    invoke-direct {v0}, Lfeedcloud/FeedCloudMeta$StReply;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    :try_start_0
+    iget-object v1, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->replyBytes:[B
+
+    .line 11
+    .line 12
+    invoke-virtual {v0, v1}, Lcom/tencent/mobileqq/pb/MessageMicro;->mergeFrom([B)Lcom/tencent/mobileqq/pb/MessageMicro;
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 13
+    .line 14
+    .line 15
+    return-object v0
+
+    .line 16
+    :catch_0
+    move-exception v0
+
+    .line 17
+    const/4 v1, 0x1
+
+    .line 18
+    const-string/jumbo v2, "[getReply] "
+
+    .line 19
+    .line 20
+    .line 21
+    const-string/jumbo v3, "QFSCommentPicInfo"
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-static {v3, v1, v2, v0}, Lcom/tencent/qphone/base/util/QLog;->e(Ljava/lang/String;ILjava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 25
+    .line 26
+    .line 27
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 28
+    return-object v0
+.end method
+
+.method public getReplyId()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mReplyId:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public hasMaskPic()Z
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->getImage()Lfeedcloud/FeedCloudMeta$StImage;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 v0, 0x0
+
+    .line 8
+    return v0
+
+    .line 9
+    :cond_0
+    invoke-static {v0}, Lcom/tencent/biz/qqcircle/utils/bl;->a(Lfeedcloud/FeedCloudMeta$StImage;)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    return v0
+.end method
+
+.method public isEmojiPic()Z
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mIsEmojiPic:Z
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public setComment(Lfeedcloud/FeedCloudMeta$StComment;)V
+    .locals 0
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Lcom/tencent/mobileqq/pb/MessageMicro;->toByteArray()[B
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    iput-object p1, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->commentBytes:[B
+
+    .line 8
+    .line 9
+    :cond_0
+    return-void
+.end method
+
+.method public setEmojiPic(Z)V
+    .locals 0
+
+    .line 1
+    iput-boolean p1, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mIsEmojiPic:Z
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setExpressionSrc(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->expressionSrc:I
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setReply(Lfeedcloud/FeedCloudMeta$StReply;)V
+    .locals 0
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Lcom/tencent/mobileqq/pb/MessageMicro;->toByteArray()[B
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    iput-object p1, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->replyBytes:[B
+
+    .line 8
+    .line 9
+    :cond_0
+    return-void
+.end method
+
+.method public writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
+
+    .line 1
+    iget-object p2, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mFeedId:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p2, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mCommentId:Ljava/lang/String;
+
+    .line 7
+    .line 8
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    iget-object p2, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mReplyId:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 14
+    .line 15
+    .line 16
+    iget-boolean p2, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mIsEmojiPic:Z
+
+    .line 17
+    .line 18
+    int-to-byte p2, p2
+
+    .line 19
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByte(B)V
+
+    .line 20
+    .line 21
+    .line 22
+    iget-object p2, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->mImageInfo:[B
+
+    .line 23
+    .line 24
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByteArray([B)V
+
+    .line 25
+    .line 26
+    .line 27
+    iget p2, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->expressionSrc:I
+
+    .line 28
+    .line 29
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 30
+    .line 31
+    .line 32
+    iget-object p2, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->commentBytes:[B
+
+    .line 33
+    .line 34
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByteArray([B)V
+
+    .line 35
+    .line 36
+    .line 37
+    iget-object p2, p0, Lcom/tencent/biz/qqcircle/beans/QFSCommentPicInfo;->replyBytes:[B
+
+    .line 38
+    .line 39
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByteArray([B)V
+
+    .line 40
+    .line 41
+    .line 42
+    return-void
+.end method

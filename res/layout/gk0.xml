@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/1ls" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/1xl" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginStart="16.0dip">
+        <View android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="64.0dip" android:layout_height="64.0dip" />
+        <View android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginTop="16.0dip" />
+        <View android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginTop="16.0dip" />
+        <View android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginTop="16.0dip" />
+        <View android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginTop="16.0dip" />
+        <View android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginTop="16.0dip" />
+        <View android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginTop="16.0dip" />
+        <View android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginTop="16.0dip" />
+        <View android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginTop="16.0dip" />
+    </LinearLayout>
+</FrameLayout>

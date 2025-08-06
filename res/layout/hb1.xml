@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="57.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@id/zvf" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginStart="@dimen/mz" android:layout_marginEnd="@dimen/mz" app:bz="4.0dip" app:c0="0.0dip">
+        <ImageView android:id="@id/zve" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/zvc" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/fzq" style="@style/a5z" />
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@color/ajr" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/e1p" android:background="@drawable/j4y" android:paddingLeft="@dimen/nj" android:paddingRight="@dimen/nj" android:layout_width="wrap_content" android:layout_height="@dimen/b95">
+        <ImageView android:id="@id/yim" android:layout_width="@dimen/ms" android:layout_height="@dimen/ms" android:src="@drawable/lja" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/yis" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="形象" />
+    </LinearLayout>
+</merge>

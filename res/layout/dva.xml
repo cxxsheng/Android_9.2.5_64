@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:theme="@style/ae7" android:layout_width="fill_parent" android:layout_height="fill_parent" app:bz="4.0dip" app:c0="0.0dip" app:rx="@color/qui_common_brand_standard" app:ry="4.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/bat" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <View android:layout_gravity="bottom" android:id="@id/iql" android:layout_width="fill_parent" android:layout_height="33.0dip" />
+    <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_allwhite_primary" android:layout_gravity="start|bottom|center" android:id="@id/50t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="7.0dip" android:layout_marginStart="9.0dip" />
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_audio_speaker_welcome_dialog_bg" android:layout_width="@dimen/c8r" android:layout_height="192.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n4">
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" android:src="@drawable/guild_audio_speaker_ready" />
+        <TextView android:textSize="@dimen/day" android:textColor="@color/al3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n6" android:text="@string/0em" android:lineHeight="@dimen/n2" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/day" android:textColor="@color/bkd" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms" android:layout_marginBottom="@dimen/mp" android:text="@string/0el" android:lineHeight="@dimen/mz" />
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/n7">
+        <TextView android:textSize="27.0sp" android:textColor="@color/bkc" android:gravity="center" android:id="@id/w6q" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:fontFamily="DIN-NextLT-Pro-QQ" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/w6p" android:visibility="gone" android:layout_width="@dimen/ms" android:layout_height="fill_parent" android:src="@drawable/guild_audio_queue_timer_colon" />
+        <TextView android:textSize="27.0sp" android:textColor="@color/bkc" android:gravity="center" android:id="@id/w6r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:fontFamily="DIN-NextLT-Pro-QQ" />
+    </LinearLayout>
+    <View android:background="#ff1a1a1a" android:layout_width="fill_parent" android:layout_height="@dimen/ml" android:layout_marginTop="@dimen/n0" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/n4" android:layout_marginTop="@dimen/mv" android:layout_marginBottom="@dimen/mv">
+        <TextView android:textSize="@dimen/day" android:textColor="@color/al3" android:gravity="center" android:id="@id/w6n" android:layout_width="@dimen/c8c" android:layout_height="wrap_content" android:text="@string/0fy" />
+        <TextView android:textSize="@dimen/day" android:textColor="@color/al3" android:gravity="center" android:id="@id/w6o" android:layout_width="@dimen/c8c" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8l" android:text="@string/0ek" />
+    </LinearLayout>
+</LinearLayout>

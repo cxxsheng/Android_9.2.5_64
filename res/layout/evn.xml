@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.home.views.BetterCoordinatorLayout android:fitsSystemWindows="true" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/wp4" android:background="@drawable/qui_common_bg_bottom_light_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/wr2" android:visibility="gone" android:fitsSystemWindows="true" android:layout="@layout/evq" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/wp3" android:visibility="gone" android:fitsSystemWindows="true" android:layout="@layout/etr" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.mobileqq.guild.homev2.parts.title.view.GuildHomeV2CoverLayout android:id="@id/ug3" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="52.0dip" />
+    <include android:gravity="bottom" android:layout_gravity="center|top" android:id="@id/wzk" android:paddingTop="18.0dip" android:paddingBottom="4.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="54.0dip" layout="@layout/eva" />
+    <Space android:id="@id/55d" android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.mobileqq.guild.homev2.parts.title.view.GuildHomeV2TitleLayout android:id="@id/jp7" android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.mobileqq.guild.homev2.views.GuildHomeV2ContentLayout android:id="@id/b9w" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.mobileqq.guild.home.views.GuildLoadingFrameLayout android:id="@id/loading_layout" android:focusable="false" android:visibility="invisible" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.mobileqq.activity.recent.cur.DragFrameLayout android:id="@id/urm" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/wk8" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/wzy" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.mobileqq.guild.homev2.views.GuildHomeV2VisitorJoinLayout android:layout_gravity="bottom|center" android:id="@id/xao" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.mobileqq.guild.component.animator.ScanningLightView android:id="@id/4a3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:src="@drawable/guild_feeds_home_loading" android:scaleType="fitStart" />
+</com.tencent.mobileqq.guild.home.views.BetterCoordinatorLayout>

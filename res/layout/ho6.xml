@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.springhb.SpringGiftView android:background="#cc000000" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/uc4" android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <ImageView android:id="@id/xrf" android:layout_width="375.0dip" android:layout_height="375.0dip" android:layout_marginTop="78.0dip" android:src="@drawable/o2d" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/xrg" android:layout_width="375.0dip" android:layout_height="450.0dip" android:layout_marginTop="41.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/xre" android:layout_width="@dimen/dbf" android:layout_height="@dimen/dbf" android:layout_marginTop="@dimen/dbe" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <View android:id="@id/764" android:layout_width="155.0dip" android:layout_height="155.0dip" android:layout_marginTop="188.0dip" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:id="@id/b9a" android:background="@drawable/o2h" android:layout_width="341.0dip" android:layout_height="50.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+            <com.tencent.image.URLImageView android:id="@id/xqy" android:layout_width="120.0dip" android:layout_height="30.0dip" android:scaleType="fitXY" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/b9d" android:background="@drawable/o2b" android:layout_width="257.0dip" android:layout_height="52.0dip" android:layout_marginTop="412.0dip" android:layout_centerHorizontal="true">
+            <ProgressBar android:id="@id/eff" android:layout_width="16.0dip" android:layout_height="16.0dip" android:indeterminate="true" android:indeterminateDrawable="@drawable/lo_" android:indeterminateBehavior="repeat" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <TextView android:textSize="15.0sp" android:textColor="#ffc80000" android:gravity="center" android:id="@id/tm_" android:background="@drawable/o2b" android:visibility="invisible" android:clickable="true" android:layout_width="247.0dip" android:layout_height="40.0dip" android:layout_marginTop="412.0dip" android:text="开袋接福" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/xq_" android:layout_width="165.0dip" android:layout_height="24.0dip" android:layout_marginTop="20.0dip" android:src="@drawable/o2e" android:layout_below="@id/b9a" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="15.0sp" android:textColor="#ffffe1a3" android:gravity="center" android:id="@id/aga" android:background="@drawable/o2_" android:clickable="true" android:layout_width="247.0dip" android:layout_height="40.0dip" android:layout_marginTop="20.0dip" android:text="已暂停，返回继续" android:layout_below="@id/tm_" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/tk6" android:background="@drawable/o2f" android:visibility="gone" android:clickable="true" android:layout_width="42.0dip" android:layout_height="42.0dip" android:layout_marginTop="58.0dip" android:layout_below="@id/tm_" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/xpy" android:visibility="invisible" android:layout_width="@dimen/db6" android:layout_height="@dimen/db3" android:layout_centerInParent="true" />
+</com.tencent.mobileqq.springhb.SpringGiftView>

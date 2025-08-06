@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/bb4" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/image" android:layout_width="fill_parent" android:layout_height="0.0dip" android:scaleType="centerInside" app:aoh="fic" app:aoi="@id/z8p" app:ap_="fic" />
+    <LinearLayout android:orientation="vertical" android:id="@id/z8p" android:background="@color/bb7" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic">
+        <RelativeLayout android:id="@id/z1u" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginBottom="-10.0dip">
+            <ImageView android:id="@id/aoo" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="20.0dip" android:src="@drawable/oku" android:layout_alignParentLeft="true" />
+            <include layout="@layout/i5p" />
+            <ImageView android:id="@id/u_g" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="20.0dip" android:src="@drawable/l9j" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="168.0dip" android:layout_height="58.0dip" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

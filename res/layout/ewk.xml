@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/wdc" android:background="@drawable/guild_tips_1a0099ff_radius_bg" android:paddingTop="15.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip" android:paddingVertical="15.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/guild_tips_info_icon" android:layout_marginStart="16.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/guild_skin_gray_text_79798c" android:ellipsize="end" android:id="@id/5lq" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/1mg" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="6.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="#ff0099ff" android:id="@id/wop" android:layout_width="wrap_content" android:layout_height="18.0dip" android:text="@string/1ca" android:drawableRight="@drawable/guild_ic_play_together_arrow" android:drawablePadding="3.0dip" android:paddingStart="2.0dip" android:paddingEnd="16.0dip" />
+</LinearLayout>

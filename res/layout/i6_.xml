@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:focusable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:contentDescription="@string/7yo"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/yjr" android:background="@drawable/m80" android:layout_width="fill_parent" android:layout_height="@dimen/dkc" android:layout_alignParentTop="true" android:contentDescription="@null" android:paddingStart="@dimen/dkd" android:paddingEnd="@dimen/dkd">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/xo_" android:focusable="true" android:clickable="true" android:layout_width="@dimen/dk9" android:layout_height="@dimen/dk9" android:src="@drawable/maj" android:scaleType="fitCenter" android:contentDescription="@string/7y_" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/yjt" android:background="@drawable/m7q" android:layout_width="fill_parent" android:layout_height="@dimen/dk4" android:layout_alignParentBottom="true" android:contentDescription="@null" android:paddingStart="@dimen/dk5" android:paddingEnd="@dimen/dk5">
+        <ImageView android:gravity="center_vertical" android:id="@id/xoh" android:focusable="true" android:clickable="true" android:layout_width="@dimen/dk9" android:layout_height="@dimen/dk9" android:src="@drawable/mam" android:scaleType="fitCenter" android:contentDescription="@string/7yf" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/yjn" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/dk3">
+            <TextView android:textSize="@dimen/dk8" android:textStyle="bold" android:textColor="@color/cyn" android:id="@id/6a7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="monospace" />
+            <FrameLayout android:gravity="center_vertical" android:id="@id/0ga" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:id="@id/0g7" android:background="#33ffffff" style="@style/att" />
+                <ImageView android:id="@id/0g9" android:background="#80ffffff" style="@style/att" />
+                <ImageView android:id="@id/0g8" android:background="@color/cyn" style="@style/att" />
+                <ImageView android:id="@id/0g_" android:paddingLeft="@dimen/djy" android:paddingTop="@dimen/djy" android:paddingRight="@dimen/djy" android:paddingBottom="@dimen/djy" android:focusable="true" android:clickable="true" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@drawable/man" android:contentDescription="@string/7yg" android:layout_marginStart="8.0dip" />
+            </FrameLayout>
+            <TextView android:textSize="@dimen/dk8" android:textStyle="bold" android:textColor="@color/cyn" android:id="@id/6ng" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="monospace" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/xog" android:focusable="true" android:clickable="true" android:layout_width="@dimen/dk9" android:layout_height="@dimen/dk9" android:src="@drawable/m7u" android:scaleType="fitCenter" android:contentDescription="@string/7yd" android:layout_marginStart="@dimen/dk3" />
+        <TextView android:textSize="@dimen/djz" android:textColor="@color/cyr" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/5e5" android:background="@drawable/m7x" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter" android:minWidth="@dimen/dk_" android:minHeight="@dimen/dk9" android:text="@string/7yh" android:contentDescription="@string/7yh" android:paddingStart="@dimen/dk0" android:paddingEnd="@dimen/dk0" android:layout_marginStart="@dimen/dk3" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/xod" android:focusable="true" android:clickable="true" android:layout_width="@dimen/dk9" android:layout_height="@dimen/dk9" android:src="@drawable/mak" android:scaleType="fitCenter" android:contentDescription="@string/7yb" android:layout_marginStart="@dimen/dk3" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/yjl" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/yjt" android:layout_below="@id/yjr" android:contentDescription="@string/7ya">
+        <com.tencent.xweb.extension.video.ClickableFrameLayout android:id="@id/yjk" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.tencent.xweb.extension.video.VideoStatusLayout android:layout_gravity="center" android:id="@id/yjq" android:layout_width="200.0dip" android:layout_height="200.0dip" />
+        </com.tencent.xweb.extension.video.ClickableFrameLayout>
+        <ProgressBar android:layout_gravity="center" android:id="@id/0n_" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" style="@style/atu" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/yjo" android:background="@drawable/m7y" android:paddingTop="@dimen/dkc" android:paddingBottom="@dimen/dk4" android:visibility="gone" android:layout_width="150.0dip" android:layout_height="fill_parent" android:layout_alignParentTop="true" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true">
+        <include android:layout_gravity="end|center" android:layout_width="wrap_content" android:layout_height="fill_parent" layout="@layout/i6b" />
+    </FrameLayout>
+</RelativeLayout>

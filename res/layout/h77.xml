@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/vi_" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/366" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <LinearLayout android:gravity="right" android:orientation="horizontal" android:background="@drawable/l2u" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/vib" android:background="@drawable/nna" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:layout_marginLeft="@dimen/mv" android:layout_marginTop="@dimen/mv" android:layout_marginRight="@dimen/mp" android:layout_marginBottom="@dimen/mv" android:scaleType="centerCrop" />
+        <ImageView android:id="@id/via" android:background="@drawable/nn_" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:layout_marginLeft="@dimen/mp" android:layout_marginTop="@dimen/mv" android:layout_marginRight="@dimen/mv" android:layout_marginBottom="@dimen/mv" android:scaleType="centerCrop" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/35d" android:background="#7a000000" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:background="@drawable/nng" android:layout_width="@dimen/ms" android:layout_height="@dimen/ms" />
+        <TextView android:textSize="@dimen/ayk" android:textColor="@color/al3" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="直播已结束" android:includeFontPadding="false" android:layout_marginStart="3.0dip" />
+    </LinearLayout>
+</FrameLayout>

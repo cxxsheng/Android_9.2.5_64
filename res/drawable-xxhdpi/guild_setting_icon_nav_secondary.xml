@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bitmap android:src="@drawable/guild_title_more_btn_icon_black" android:tint="@color/qui_common_icon_nav_secondary"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.tvideo.player.TVideoQFSVideoView android:id="@id/3wc" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.biz.qqcircle.richframework.widget.SquareImageView android:layout_gravity="center" android:id="@id/vgs" android:background="@color/bu" android:visibility="gone" android:layout_width="60.0dip" android:layout_height="60.0dip" android:src="@drawable/mrq" app:pw="30.0dip" />
+    <ViewStub android:layout_gravity="center" android:id="@id/6p1" android:layout="@layout/gep" android:inflatedId="@id/6p0" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.mobileqq.tvideo.view.TVideoLoadingView android:id="@id/6oz" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/zap" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/zao" android:padding="5.0dip" android:visibility="gone" android:layout_width="38.0dip" android:layout_height="38.0dip" android:layout_marginTop="23.0dip" android:src="@drawable/oq8" android:layout_marginStart="85.0dip" />
+    <FrameLayout android:id="@id/6p5" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

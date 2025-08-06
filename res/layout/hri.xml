@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/vkr" android:background="@drawable/luj" android:paddingBottom="36.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff000000" android:id="@id/vku" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="21.0dip" android:text="@string/73w" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        <ImageView android:id="@id/vkp" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/o5q" app:aoh="@id/vku" app:aon="fic" app:ap_="@id/vku" />
+        <TextView android:id="@id/vkt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:text="禁言期间不可以使用大厅内的任何功能" app:ap6="fic" app:ap9="@id/vku" />
+        <com.tencent.timi.game.profile.impl.view.forbidden.ForbiddenDurationView android:id="@id/vks" android:layout_width="fill_parent" android:layout_height="280.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/vkt" />
+        <TextView android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/vko" android:background="@drawable/ls1" android:layout_width="0.0dip" android:layout_height="48.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:text="@string/cancel" app:aoo="@id/vkq" app:aoy="1.0" app:ap6="fic" app:ap9="@id/vks" />
+        <TextView android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:id="@id/vkq" android:background="@drawable/ls2" android:layout_width="0.0dip" android:layout_height="48.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="16.0dip" android:text="@string/a8j" app:aon="fic" app:aoy="1.0" app:ap5="@id/vko" app:ap_="@id/vko" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.tencent.timi.game.base.ui.TimiGamePageLoadingView android:id="@id/5_v" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

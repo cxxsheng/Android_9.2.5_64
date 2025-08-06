@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.extendfriend.widget.ClickableFrameLayout android:id="@id/tty" android:layout_width="68.0dip" android:layout_height="wrap_content" android:layout_marginTop="2.5dip" android:layout_marginRight="13.5dip" android:layout_marginBottom="18.0dip">
+        <LinearLayout android:orientation="vertical" android:id="@id/u4i" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/icon" android:layout_width="32.0dip" android:layout_height="32.0dip" android:scaleType="fitXY" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/skin_black_theme_version2" android:ellipsize="end" android:layout_gravity="center_horizontal" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:text="兴趣匹配" android:singleLine="true" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/skin_gray2_theme_version2" android:ellipsize="end" android:id="@id/j5r" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:text="精准找到喜欢的人" android:singleLine="true" />
+        </LinearLayout>
+    </com.tencent.mobileqq.extendfriend.widget.ClickableFrameLayout>
+</FrameLayout>

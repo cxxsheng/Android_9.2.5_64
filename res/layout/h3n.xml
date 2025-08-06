@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/5yr" android:paddingLeft="@dimen/c8f" android:paddingTop="@dimen/c8f" android:paddingRight="@dimen/c8f" android:paddingBottom="@dimen/ms" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/c8f">
+        <TextView android:textSize="@dimen/day" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/7b0" />
+        <ImageView android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:src="@drawable/qui_arrow_right" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <com.tencent.mobileqq.troop.troopcard.ui.medal.TroopMedalRecyclerView android:id="@id/z51" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:paddingBottom="@dimen/c8f" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/c8f" />
+</LinearLayout>

@@ -1,0 +1,171 @@
+.class public final Lcom/tencent/kuikly/core/kmp/j$a;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Ljava/util/Map$Entry;
+.implements Lkotlin/jvm/internal/markers/KMutableMap$Entry;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/kuikly/core/kmp/j;->c()Ljava/util/Set;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ljava/util/Map$Entry<",
+        "TK;TV;>;",
+        "Lkotlin/jvm/internal/markers/KMutableMap$Entry;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\r\n\u0000\n\u0002\u0010\'\n\u0002\u0008\t*\u0001\u0000\u0008\n\u0018\u00002\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u00010\u0001J\u0017\u0010\u0003\u001a\u00028\u00012\u0006\u0010\u0002\u001a\u00028\u0001H\u0016\u00a2\u0006\u0004\u0008\u0003\u0010\u0004R\u0014\u0010\u0007\u001a\u00028\u00008VX\u0096\u0004\u00a2\u0006\u0006\u001a\u0004\u0008\u0005\u0010\u0006R\u0014\u0010\t\u001a\u00028\u00018VX\u0096\u0004\u00a2\u0006\u0006\u001a\u0004\u0008\u0008\u0010\u0006\u00a8\u0006\n"
+    }
+    d2 = {
+        "com/tencent/kuikly/core/kmp/j$a",
+        "",
+        "newValue",
+        "setValue",
+        "(Ljava/lang/Object;)Ljava/lang/Object;",
+        "getKey",
+        "()Ljava/lang/Object;",
+        "key",
+        "getValue",
+        "value",
+        "core_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic d:Lcom/tencent/kuikly/core/kmp/c;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/tencent/kuikly/core/kmp/c<",
+            "TK;TV;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method constructor <init>(Lcom/tencent/kuikly/core/kmp/c;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/tencent/kuikly/core/kmp/c<",
+            "TK;TV;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/kuikly/core/kmp/j$a;->d:Lcom/tencent/kuikly/core/kmp/c;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public getKey()Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TK;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/kuikly/core/kmp/j$a;->d:Lcom/tencent/kuikly/core/kmp/c;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/kuikly/core/kmp/c;->a()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public getValue()Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TV;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/kuikly/core/kmp/j$a;->d:Lcom/tencent/kuikly/core/kmp/c;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/kuikly/core/kmp/c;->b()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public setValue(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TV;)TV;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/kuikly/core/kmp/j$a;->d:Lcom/tencent/kuikly/core/kmp/c;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/kuikly/core/kmp/c;->b()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iget-object v1, p0, Lcom/tencent/kuikly/core/kmp/j$a;->d:Lcom/tencent/kuikly/core/kmp/c;
+
+    .line 8
+    .line 9
+    invoke-virtual {v1, p1}, Lcom/tencent/kuikly/core/kmp/c;->c(Ljava/lang/Object;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-object v0
+.end method

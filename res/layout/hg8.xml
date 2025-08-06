@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/4u0" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="1.07" />
+    <ImageView android:id="@id/xd4" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" android:scaleType="fitCenter" app:aoh="@id/4u0" app:aon="fic" app:aov="1.17" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/d1t" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" android:src="@drawable/fpw" android:scaleType="fitStart" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/xhm" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.22" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/d1w" android:layout_width="0.0dip" android:layout_height="0.0dip" android:src="@drawable/fq3" android:layout_centerHorizontal="true" app:aoh="@id/xhm" app:aom="H,1:1" app:aon="fic" app:ap6="fic" app:ap_="@id/xhm" app:apd="0am" app:apg="0.18" />
+    <ImageView android:id="@id/xcu" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" android:src="@drawable/nu7" android:scaleType="fitXY" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="@id/3qq" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/xhk" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.783" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/3qq" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.7" />
+    <ImageView android:id="@id/xcj" android:layout_width="0.0dip" android:layout_height="0.0dip" android:src="@drawable/nui" app:aoh="@id/xhk" app:aom="H,1:1" app:aon="fic" app:ap6="fic" app:ap_="@id/xhk" app:apd="0am" app:apg="0.26" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uo" android:gravity="center" android:id="@id/d1x" android:layout_width="0.0dip" android:layout_height="45.0dip" android:text="@string/e8q" android:maxLines="1" app:96="30.0sp" app:97="5.0sp" app:9_="6t3" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" app:apd="0am" app:apg="0.5" />
+</merge>

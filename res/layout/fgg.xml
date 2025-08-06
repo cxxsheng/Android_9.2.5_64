@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="296.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/zdv" android:background="@drawable/k0z" android:layout_width="fill_parent" android:layout_height="263.0dip" android:layout_alignParentTop="true" />
+    <TextView android:textSize="14.0sp" android:textColor="#ff1a1c1e" android:id="@id/zdy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:text="玩过的小游戏可以在首页下拉找到哦" android:includeFontPadding="false" android:layout_centerHorizontal="true" android:fontFamily="PingFangSC-Semibold" />
+    <ImageView android:id="@id/zdx" android:layout_width="248.0dip" android:layout_height="140.0dip" android:layout_marginTop="52.0dip" android:scaleType="fitXY" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+    <View android:background="#1a000000" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="209.0dip" />
+    <Button android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff1a1c1e" android:id="@id/zdw" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="54.0dip" android:layout_marginTop="209.0dip" android:text="我知道了" />
+</RelativeLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent" android:minHeight="?63"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageButton android:id="@id/sgb" android:background="@null" android:paddingLeft="@dimen/bhv" android:paddingRight="@dimen/bhv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+    <TextView android:id="@id/sg7" android:visibility="gone" style="@style/a3l" />
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/bdr" android:textColor="@color/c5p" android:gravity="center" android:id="@id/sg6" android:paddingLeft="@dimen/bhv" android:paddingRight="@dimen/bhv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="send" android:includeFontPadding="false" />
+        <ImageView android:id="@id/5eo" android:visibility="gone" android:layout_marginTop="@dimen/bha" android:layout_marginRight="@dimen/bj_" android:layout_alignTop="@id/sg6" android:layout_alignRight="@id/sg6" style="@style/aiz" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ssv" android:background="@drawable/lkz" android:paddingLeft="@dimen/bj_" android:paddingRight="@dimen/bj_" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginEnd="@dimen/bj_">
+        <ImageView android:layout_gravity="center" android:layout_width="@dimen/c1_" android:layout_height="@dimen/c1_" android:src="@raw/ap" />
+    </LinearLayout>
+    <include android:layout_gravity="end" android:id="@id/sg5" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" layout="@layout/drf" />
+    <com.tencent.mm.ui.widget.button.WeButton android:id="@id/sg1" android:visibility="gone" android:layout_marginRight="@dimen/bg9" android:text="send" style="@style/9i" />
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/sg2" android:paddingLeft="@dimen/bhv" android:paddingRight="@dimen/bhv" android:visibility="gone" android:layout_width="@dimen/biy" android:layout_height="fill_parent" app:aki="@color/ar6" />
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/sg3" android:paddingLeft="@dimen/bhv" android:paddingRight="@dimen/bj_" android:visibility="gone" android:layout_width="@dimen/bit" android:layout_height="fill_parent" app:aki="@color/ar6" />
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/sg4" android:paddingLeft="@dimen/bj_" android:paddingRight="@dimen/bhv" android:visibility="gone" android:layout_width="@dimen/bit" android:layout_height="fill_parent" app:aki="@color/ar6" />
+        <ImageView android:id="@id/uqq" android:visibility="gone" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:layout_alignTop="@id/sg2" android:layout_alignRight="@id/sg2" style="@style/aiz" />
+        <ImageView android:id="@id/uqr" android:visibility="gone" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:layout_alignTop="@id/sg3" android:layout_alignRight="@id/sg3" style="@style/aiz" />
+        <ImageView android:id="@id/uqs" android:visibility="gone" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:layout_alignTop="@id/sg4" android:layout_alignRight="@id/sg4" style="@style/aiz" />
+    </RelativeLayout>
+</LinearLayout>

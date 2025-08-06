@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/b8q" android:layout_width="58.0dip" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.guild.widget.LeftBarAvatarFrameLayout android:id="@id/t8b" android:layout_width="58.0dip" android:layout_height="58.0dip">
+            <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_gravity="center" android:id="@id/bb0" android:clipChildren="true" android:layout_width="@dimen/nc" android:layout_height="@dimen/nc" app:fk="8.0dip">
+                <ImageView android:id="@id/w_3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+            </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+        </com.tencent.mobileqq.guild.widget.LeftBarAvatarFrameLayout>
+        <ImageView android:id="@id/4w7" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="4.0dip" android:layout_marginBottom="4.0dip" android:layout_alignRight="@id/t8b" android:layout_alignBottom="@id/t8b" />
+        <TextView android:textSize="@dimen/ms" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/wz9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:maxLines="2" android:layout_below="@id/t8b" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</merge>

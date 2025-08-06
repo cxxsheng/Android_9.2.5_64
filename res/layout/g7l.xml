@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.widgets.multitouchimg.QCircleMultiTouchImageView android:layout_gravity="center" android:id="@id/17q" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/17p" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/17o" android:layout_width="240.0dip" android:layout_height="240.0dip" android:scaleType="fitCenter" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_button_text_primary_default" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/17n" android:background="@drawable/qui_button_bg_primary_default_bg_corner_4" android:layout_width="200.0dip" android:layout_height="40.0dip" android:layout_marginTop="40.0dip" android:text="@string/44g" android:fontFamily="PingFangSC" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center" android:id="@id/17r" android:visibility="gone" android:layout_width="25.0dip" android:layout_height="25.0dip" />
+    <LinearLayout android:layout_gravity="bottom|center|right" android:id="@id/17m" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="36.23999dip" android:layout_marginEnd="56.0dip">
+        <FrameLayout android:id="@id/17l" android:background="@drawable/kk2" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginEnd="12.0dip">
+            <ImageView android:layout_gravity="center" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_add_emoji_icon_white" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/17k" android:background="@drawable/kk2" android:layout_width="32.0dip" android:layout_height="32.0dip">
+            <ImageView android:layout_gravity="center" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_download_icon_white" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="fill_parent" android:layout_height="213.0dip" android:src="@drawable/guild_client_empty_image" android:scaleType="centerCrop" />
+    <TextView android:textSize="14.0dip" android:textColor="#ff999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22.0dip" android:layout_marginBottom="20.0dip" android:text="暂无更多第三方应用，敬请期待~" android:fontFamily="PingFangSC-Regular" />
+</LinearLayout>

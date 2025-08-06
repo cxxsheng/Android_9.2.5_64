@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="58.0dip" android:paddingStart="16.0dip" android:paddingEnd="14.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView android:id="@id/se9" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/dxx" android:scaleType="fitXY" app:aoh="fic" app:ap6="fic" app:ap_="fic" app:b7k="@style/9q" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" app:aod="true" app:aoh="@id/se9" app:aow="0.0" app:ap1="@id/se9" app:ap3="@id/set" app:ap_="@id/se9">
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/ba" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="12.0dip" />
+        <TextView android:textSize="10.0sp" android:textColor="#ff0099ff" android:id="@id/sez" android:background="@drawable/lcy" android:paddingLeft="5.0dip" android:paddingTop="3.0dip" android:paddingRight="5.0dip" android:paddingBottom="3.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="QQ好友" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="5.0dip" />
+    </LinearLayout>
+    <Button android:textSize="14.0sp" android:textColor="@color/al3" android:id="@id/set" android:background="@drawable/kc_" android:layout_width="60.0dip" android:layout_height="29.0dip" android:text="@string/65e" android:includeFontPadding="false" app:aoh="@id/se9" app:aon="fic" app:ap_="@id/se9" />
+    <View app:aoh="fic" app:ap0="@id/se9" app:ap4="@id/set" style="@style/ta" />
+</androidx.constraintlayout.widget.ConstraintLayout>

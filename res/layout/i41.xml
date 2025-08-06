@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/0ap" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/ays" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="请在系统" />
+        <TextView android:textSize="@dimen/ays" android:textColor="@color/a3y" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="设置-隐私-照片" />
+        <TextView android:textSize="@dimen/ays" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="选项页" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/ays" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="中开启应用对照片的访问权限" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:textSize="14.0sp" android:gravity="center" android:id="@id/3ud" android:layout_width="74.0dip" android:layout_height="29.0dip" android:layout_marginTop="24.0dip" android:text="@string/7rd" android:contentDescription="@string/7rd" style="@style/a66" />
+</LinearLayout>

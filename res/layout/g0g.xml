@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/qvideo_skin_color_bg_default" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/yfa" android:padding="14.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/qvideo_skin_icon_nav_arrow_left" android:layout_alignParentLeft="true" />
+    <TextView android:textSize="18.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:gravity="center" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_marginRight="52.0dip" android:text="@string/3jo" android:layout_toRightOf="@id/yfa" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@color/al3" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_below="@id/yfa">
+        <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textColor="@android:color/black" android:layout_width="100.0dip" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:text="移动步速:" />
+            <SeekBar android:id="@id/0yp" android:layout_width="200.0dip" android:layout_height="wrap_content" android:maxHeight="10.0dip" android:minHeight="5.0dip" />
+            <EditText android:textColor="@android:color/holo_orange_light" android:id="@id/0yo" android:layout_width="50.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="0" android:inputType="number" />
+        </LinearLayout>
+        <TextView android:textColor="@android:color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="(注: 移动屏幕dpi步速(约小越快))" />
+        <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textColor="@android:color/black" android:layout_width="150.0dip" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:text="动画差值贝塞尔参数:" />
+            <EditText android:textColor="@android:color/holo_orange_light" android:id="@id/0yi" android:layout_width="200.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:inputType="number" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+            <TextView android:textColor="@android:color/black" android:layout_width="100.0dip" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:text="动画时长:" />
+            <SeekBar android:id="@id/0yk" android:layout_width="200.0dip" android:layout_height="wrap_content" android:maxHeight="10.0dip" android:minHeight="10.0dip" />
+            <EditText android:textColor="@android:color/holo_orange_light" android:id="@id/0yl" android:layout_width="50.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="0" android:inputType="number" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+            <TextView android:textColor="@android:color/black" android:layout_width="100.0dip" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:text="滚动因子:" />
+            <SeekBar android:id="@id/0ym" android:layout_width="200.0dip" android:layout_height="wrap_content" android:maxHeight="10.0dip" android:minHeight="10.0dip" />
+            <EditText android:textColor="@android:color/holo_orange_light" android:id="@id/0yn" android:layout_width="50.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="0" android:inputType="number" />
+        </LinearLayout>
+        <TextView android:textColor="@android:color/black" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="(注: 滚动动画插值因子)" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/root" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n9">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minHeight="324.0dip">
+            <TextView android:textSize="@dimen/ayp" android:textColor="@color/qui_common_text_primary" android:gravity="start|center" android:layout_width="fill_parent" android:layout_height="@dimen/c8u" android:text="@string/1gd" android:layout_marginStart="@dimen/c8f" />
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/448" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="51.0dip" android:overScrollMode="never" />
+                <LinearLayout android:orientation="vertical" android:id="@id/44b" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:layout_gravity="center_horizontal" android:layout_width="133.0dip" android:layout_height="143.0dip" android:layout_marginTop="@dimen/n2" android:src="@drawable/guild_robot_no_common_guild" />
+                    <TextView android:textSize="@dimen/aw5" android:textColor="@color/guild_robot_list_label_text_color" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mv" android:text="@string/196" />
+                </LinearLayout>
+            </FrameLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <View android:id="@id/6yd" android:background="@drawable/guild_popup_drag_window_titlebar_bg" android:layout_width="fill_parent" android:layout_height="35.0dip" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/ws0" android:background="@drawable/guild_at_title_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dip" />
+    <com.tencent.mobileqq.guild.robot.components.base.widget.RobotLoadingView android:id="@id/43u" android:background="@drawable/qui_common_bg_middle_light_bg" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="324.0dip" android:layout_marginTop="35.0dip" />
+</FrameLayout>

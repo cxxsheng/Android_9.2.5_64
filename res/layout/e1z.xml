@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:background="@drawable/jm" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/49z"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_vertical" android:background="@drawable/jga" android:layout_width="4.0dip" android:layout_height="4.0dip" android:layout_marginRight="6.0dip" />
+    <TextView android:textAppearance="@style/auj" android:gravity="center" android:layout_gravity="center" android:id="@id/6ap" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="128个在线文档" android:lineSpacingExtra="0.0sp" />
+    <View android:layout_gravity="center_vertical" android:background="@drawable/jga" android:layout_width="4.0dip" android:layout_height="4.0dip" android:layout_marginLeft="6.0dip" />
+</LinearLayout>

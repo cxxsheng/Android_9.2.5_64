@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/2s7" android:background="@drawable/kp8" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/2s6" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/2s1" />
+    <LinearLayout android:orientation="vertical" android:id="@id/2sc" android:background="@drawable/qvideo_skin_qpublish_jurisdiction_panel_part" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="300.0dip" android:layout_alignParentBottom="true" app:a1g="true" app:a1i="300.0dip" app:ao_="com.google.android.material.bottomsheet.BottomSheetBehavior">
+        <RelativeLayout android:id="@id/2s5" android:layout_width="fill_parent" android:layout_height="28.0dip">
+            <View android:background="@drawable/kp3" android:layout_width="34.0dip" android:layout_height="5.0dip" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="22.0dip" android:layout_marginRight="16.0dip" layout="@layout/grm" />
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="22.0dip" android:layout_marginRight="16.0dip" layout="@layout/grp" />
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="22.0dip" android:layout_marginRight="16.0dip" layout="@layout/h_b" />
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="22.0dip" android:layout_marginRight="11.0dip" layout="@layout/gsd" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

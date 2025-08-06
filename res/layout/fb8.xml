@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/xbh" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="16.0dip" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textColor="@color/al3" android:id="@id/xbi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dip" app:aoh="@id/xbh" app:ap5="@id/xbh" app:ap_="@id/xbh" />
+    <ImageView android:id="@id/xbj" android:background="@drawable/lc0" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginTop="14.0dip" app:ap9="@id/xbh" />
+    <View android:id="@id/xb8" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoi="@id/xbj" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="50.0dip" android:layout_marginEnd="50.0dip" app:aoh="@id/xbj" app:aon="@id/xbj" app:ap6="@id/xbj" app:ap_="@id/xbj" />
+    <ImageView android:id="@id/dum" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/lc3" app:aoh="@id/xbj" app:aon="@id/xbj" app:ap_="@id/xbj" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap9="@id/xbj">
+        <FrameLayout android:id="@id/cks" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

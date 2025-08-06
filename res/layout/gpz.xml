@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="33.0dip" android:minWidth="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dip" android:textColor="@color/cjm" android:layout_gravity="center_horizontal" android:id="@android:id/text1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/03f" android:maxLines="1" />
+    <View android:layout_gravity="bottom|center" android:id="@id/13q" android:background="@drawable/l_d" android:layout_width="20.0dip" android:layout_height="3.0dip" />
+</FrameLayout>

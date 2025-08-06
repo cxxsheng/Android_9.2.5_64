@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iqu" android:layout_width="@dimen/jv" android:layout_height="@dimen/jv" android:src="@drawable/n" />
+        <ImageView android:layout_gravity="bottom|center|right" android:id="@id/4lv" android:visibility="gone" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginRight="-4.0dip" android:layout_marginBottom="-2.0dip" android:src="@drawable/joq" android:layout_marginEnd="-4.0dip" android:clipToOutline="false" />
+        <com.tencent.mobileqq.quibadge.QUIBadge android:layout_gravity="center|right|top" android:id="@id/4lw" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:layout_marginRight="9.0dip" />
+    </FrameLayout>
+    <include android:id="@id/iqv" layout="@layout/aot" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/w5l" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.guild.aio.title.GuildImmersiveTitleBar android:id="@id/xrt" android:layout_width="fill_parent" android:layout_height="0.0dip" app:ap_="fic" />
+    <com.tencent.mobileqq.guild.widget.GuildAIOTitleBar android:id="@id/x97" android:layout_width="fill_parent" android:layout_height="44.0dip" app:ap9="@id/xrt" app:bgx="5mu" />
+</androidx.constraintlayout.widget.ConstraintLayout>

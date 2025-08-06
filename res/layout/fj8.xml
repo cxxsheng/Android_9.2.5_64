@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.lyric.widget.LyricViewScroll android:id="@id/l37" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.lyric.widget.LyricViewInternalFeed android:id="@id/l36" android:layout_width="fill_parent" android:layout_height="wrap_content" app:j7="@color/bw0" app:j9="18.0sp" app:j_="@color/bw0" app:jc="18.0dip" app:jd="20.0dip" app:jh="@color/bw2" app:ji="@color/bw2" app:jj="@color/bw2" app:jm="@color/bw2" app:jn="18.0sp" app:jo="@color/bw2" />
+    </FrameLayout>
+</com.tencent.lyric.widget.LyricViewScroll>

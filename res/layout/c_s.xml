@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/eh3" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/title_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginBottom="10.0dip" android:layout_alignParentTop="true">
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="登录确认" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/3xd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/qui_close_selector" android:contentDescription="@string/cancel" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:background="@drawable/l8c" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="16.0dip" android:layout_marginBottom="58.0dip" android:layout_below="@id/title_container">
+        <com.tencent.mobileqq.widget.BounceScrollView android:id="@id/4bt" android:scrollbars="none" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_marginBottom="15.0dip" android:layout_centerInParent="true">
+                    <ImageView android:id="@id/un8" android:layout_width="110.0dip" android:layout_height="83.0dip" android:scaleType="centerInside" />
+                    <TextView android:textSize="23.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/z0a" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="56.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="56.0dip" android:text="登录QQ" android:layout_centerHorizontal="true" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/z08" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="56.0dip" android:layout_marginTop="34.0dip" android:layout_marginRight="56.0dip">
+                        <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                        <LinearLayout android:orientation="horizontal" android:id="@id/z0_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+                            <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="2.0dip" android:text="登录地点" android:layout_alignParentLeft="true" />
+                            <RelativeLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/z09" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" />
+                            </RelativeLayout>
+                        </LinearLayout>
+                        <LinearLayout android:orientation="horizontal" android:id="@id/z06" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+                            <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="设备类型" android:layout_alignParentLeft="true" />
+                            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip">
+                                <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/z05" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" />
+                            </RelativeLayout>
+                        </LinearLayout>
+                        <LinearLayout android:orientation="horizontal" android:id="@id/z04" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+                            <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="设备名称" android:layout_alignParentLeft="true" />
+                            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip">
+                                <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/z03" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" />
+                            </RelativeLayout>
+                        </LinearLayout>
+                        <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="20.0dip" />
+                    </LinearLayout>
+                    <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_feedback_error" android:id="@id/z0k" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="56.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="56.0dip" />
+                    <LinearLayout android:gravity="bottom|center" android:orientation="horizontal" android:id="@id/t79" android:paddingBottom="27.0dip" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="170.0dip">
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/t78" android:checked="false" style="@style/a6y" />
+                            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_link" android:id="@id/t7_" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_marginBottom="6.0dip" android:text="下次登录无需手机确认" android:includeFontPadding="false" android:layout_marginStart="8.0dip" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:id="@id/uls" android:layout_width="168.0dip" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_centerHorizontal="true">
+                        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/u_s" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="39.0dip" android:text="@string/voe" style="@style/a66" />
+                        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/5p7" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="39.0dip" android:layout_marginTop="16.0dip" android:text="@string/g2v" style="@style/a64" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:id="@id/3yd" android:visibility="gone" android:layout_width="168.0dip" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                        <com.tencent.biz.qui.quibutton.QUIButton android:enabled="false" android:id="@id/u_u" android:layout_width="fill_parent" android:layout_height="39.0dip" android:text="@string/voe" style="@style/a64" />
+                        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/3ye" android:layout_width="fill_parent" android:layout_height="39.0dip" android:layout_marginTop="16.0dip" android:text="@string/62q" style="@style/a68" />
+                    </LinearLayout>
+                    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/3s2" android:visibility="gone" android:layout_width="168.0dip" android:layout_height="39.0dip" android:layout_marginTop="30.0dip" android:text="@string/62l" style="@style/a68" />
+                </LinearLayout>
+            </RelativeLayout>
+        </com.tencent.mobileqq.widget.BounceScrollView>
+    </RelativeLayout>
+</RelativeLayout>

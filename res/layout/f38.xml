@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_qui_common_bg_middle_standard_bg_cornor_8" android:paddingBottom="54.0dip" android:clipChildren="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/ws0" android:layout_width="wrap_content" android:layout_height="@dimen/cbz" android:src="@drawable/qui_halfscreen_default_header_drag_icon" android:scaleType="center" />
+    <com.tencent.mobileqq.widget.listitem.QUISettingsRecyclerView android:id="@id/0ax" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aja="false" app:ajc="false" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/bl1" android:layout_gravity="center_horizontal" android:id="@id/v3a" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="非成员主页预览" />
+</LinearLayout>

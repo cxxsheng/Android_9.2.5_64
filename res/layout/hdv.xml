@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <cooperation.vip.qqbanner.widget.SensorLayout android:id="@id/tch" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="center" android:id="@id/4je" android:layout_width="fill_parent" android:layout_height="200.0dip" android:scaleType="centerCrop" />
+    </cooperation.vip.qqbanner.widget.SensorLayout>
+    <cooperation.vip.qqbanner.widget.SensorLayout android:id="@id/udw" android:layout_width="200.0dip" android:layout_height="200.0dip" android:layout_alignParentRight="true" android:layout_alignParentBottom="true">
+        <ImageView android:layout_gravity="bottom|center" android:id="@id/4jf" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </cooperation.vip.qqbanner.widget.SensorLayout>
+</RelativeLayout>

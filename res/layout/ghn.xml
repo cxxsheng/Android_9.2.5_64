@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom" android:id="@id/1j_" android:background="@drawable/kjk" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="left" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:layout_marginRight="77.0dip">
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarListView android:id="@id/1j5" android:layout_width="wrap_content" android:layout_height="wrap_content" app:9i="@dimen/d12" app:9l="90" app:9m="@dimen/d12" app:b_5="0.6" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/cj0" android:ellipsize="end" android:id="@id/1j6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:singleLine="true" android:includeFontPadding="false" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="right" android:id="@id/1j8" android:background="@drawable/kmy" android:layout_width="77.0dip" android:layout_height="fill_parent">
+        <ImageView android:id="@id/1j7" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="8.0dip" />
+        <TextView android:textSize="13.0dip" android:textColor="@color/cj0" android:ellipsize="end" android:id="@id/1j9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:singleLine="true" android:includeFontPadding="false" />
+    </LinearLayout>
+</FrameLayout>

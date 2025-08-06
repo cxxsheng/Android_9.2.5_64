@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.BounceScrollView android:scrollbarThumbVertical="@drawable/b2n" android:id="@id/2sk" android:background="@drawable/bg_texture" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/2t1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+        <TextView android:textSize="17.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/30c" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="16.0dip" android:text="预加载loading广告" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/30d" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="16.0dip" android:text="请求并展示loading广告" />
+    </LinearLayout>
+</com.tencent.mobileqq.widget.BounceScrollView>

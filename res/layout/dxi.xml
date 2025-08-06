@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/sr6" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.qui.quiblurview.QQBlurViewWrapper android:id="@id/tet" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="88.0dip" app:aoh="fic" />
+    <FrameLayout android:orientation="vertical" android:id="@id/5rq" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.mobileqq.aio.reserve1.navigation.view.AioNavAnimView android:id="@id/sqg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c04" app:aon="fic" app:ap9="@id/5rq" />
+    <LinearLayout android:orientation="vertical" android:id="@id/sop" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap_="fic" app:apa="0.17" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/al3" android:gravity="center_horizontal" android:id="@id/6tq" android:paddingTop="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:singleLine="true" android:layout_marginEnd="10.0dip" app:aoh="@id/ssy" app:aon="fic" />
+    <LinearLayout android:orientation="vertical" android:id="@id/mz" android:background="@drawable/skin_aio_speaker_phone_layout_bg" android:visibility="gone" android:layout_width="45.0dip" android:layout_height="45.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip" app:aoh="@id/ssy" app:aon="fic">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/my" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_marginTop="5.0dip" />
+        <TextView android:textSize="8.0sp" android:textColor="#ff03081a" android:layout_gravity="center_horizontal" android:id="@id/n0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:includeFontPadding="false" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/sp1" android:background="@drawable/j81" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip" app:aoh="@id/ssy" app:aon="fic">
+        <TextView android:textSize="@dimen/bzi" android:textColor="@color/b4m" android:layout_gravity="center_horizontal" android:id="@id/v71" android:layout_width="@dimen/bzj" android:layout_height="wrap_content" android:text="@string/ys1" android:singleLine="false" />
+        <ImageView android:id="@id/v70" android:layout_width="@dimen/bzj" android:layout_height="@dimen/bzg" android:layout_marginTop="@dimen/bzh" android:scaleType="centerCrop" />
+    </LinearLayout>
+    <ViewStub android:id="@id/tp1" android:layout="@layout/i1h" android:inflatedId="@id/tp1" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="@id/ssy" app:aon="fic" app:ap6="fic" />
+    <View android:id="@id/ssy" android:layout_width="1.0dip" android:layout_height="1.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" app:apa="1.0" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/soy" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

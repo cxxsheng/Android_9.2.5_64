@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:background="@drawable/kdp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.troop.homework.common.widget.mediaedit.view.HWPlayerSeekBar android:layout_gravity="center_vertical" android:id="@id/y2r" android:layout_width="fill_parent" android:layout_height="@dimen/c91" />
+    <com.tencent.mobileqq.troop.homework.common.widget.mediaedit.view.HWMediaUploadStateView android:id="@id/y2z" android:background="@drawable/kdy" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.widget.RoundRectImageView android:layout_gravity="end|center|top" android:id="@id/xzf" android:background="@drawable/kdx" android:padding="@dimen/n1" android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:src="@drawable/qui_close_icon" />
+</FrameLayout>

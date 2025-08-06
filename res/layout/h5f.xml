@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.account.view.AccountItemView android:id="@id/40g" android:background="@drawable/ll5" android:layout_width="fill_parent" android:layout_height="@dimen/bwr" app:b2="evy"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ed3" android:paddingLeft="@dimen/bws" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_centerVertical="true">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/y8d" android:visibility="gone" android:layout_width="@dimen/bwq" android:layout_height="@dimen/bwq" android:layout_marginRight="@dimen/bws" android:src="@drawable/mgz" android:contentDescription="@string/aa0" />
+        <com.tencent.mobileqq.proavatar.QQProAvatarView android:layout_gravity="center_vertical" android:id="@id/du3" android:focusable="false" android:clickable="false" android:layout_width="@dimen/bwy" android:layout_height="@dimen/bwy" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/f5h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bwu">
+            <com.tencent.mobileqq.account.view.MaxHeightLinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="horizontal" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="48.0dip" app:kb="30.0dip">
+                <TextView android:textSize="@dimen/bwv" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/k9t" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+            </com.tencent.mobileqq.account.view.MaxHeightLinearLayout>
+            <TextView android:textSize="@dimen/bwx" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/67a" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bww" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/check" android:visibility="gone" android:duplicateParentState="true" android:layout_width="@dimen/bwm" android:layout_height="@dimen/bwm" android:layout_marginRight="@dimen/bws" android:src="@drawable/qui_check_brand_standard" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <Button android:textSize="@dimen/bwo" android:textColor="@color/qui_common_text_allwhite_primary" android:id="@id/agp" android:background="@drawable/l1n" android:visibility="gone" android:layout_width="@dimen/bwp" android:layout_height="fill_parent" android:layout_marginRight="@dimen/bwn" android:text="@string/ak3" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</com.tencent.mobileqq.account.view.AccountItemView>

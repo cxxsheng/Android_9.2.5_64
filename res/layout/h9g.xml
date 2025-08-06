@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ff05001f" android:layout_width="fill_parent" android:layout_height="390.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="选择直播内容" />
+    <TextView android:textColor="#80ffffff" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="选择直播内容，可以获得更多兴趣相投的观众和曝光机会" />
+    <com.google.android.material.tabs.TabLayout android:theme="@style/ad4" android:id="@id/55m" android:background="#ff05001f" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="4.0dip" app:bco="caa" app:bcr="@drawable/jvs" app:sg="@color/al3" app:bcu="false" app:sh="1.0dip" app:bcy="56.0dip" app:bcz="m7o" app:bd0="12.0dip" app:bd1="13.0dip" app:bd2="13.0dip" app:bd3="10.0dip" app:bd6="@color/al3" app:bd9="#7affffff" />
+    <View android:background="#1fffffff" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/4fu" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

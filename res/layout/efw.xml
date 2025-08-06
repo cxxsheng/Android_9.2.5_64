@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/vzg" android:layout_width="wrap_content" android:layout_height="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/vz7" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="14.0dip" android:layout_marginRight="17.0dip" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/guild_aio_reply_color" android:ellipsize="end" android:id="@id/vz9" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="16.0dip" android:maxWidth="200.0dip" android:maxLines="1" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/guild_aio_reply_color" android:id="@id/vzd" android:layout_width="wrap_content" android:layout_height="16.0dip" android:text="撤回了" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/guild_aio_reply_color" android:ellipsize="end" android:id="@id/vz_" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="16.0dip" android:maxWidth="180.0dip" android:maxLines="1" android:layout_weight="1.0" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/guild_aio_reply_color" android:id="@id/vzf" android:layout_width="wrap_content" android:layout_height="16.0dip" android:text="@string/16b" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/vz6" android:background="@drawable/guild_aio_reply_close" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+</LinearLayout>

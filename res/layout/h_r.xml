@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/07h" android:background="@drawable/l6c" android:focusable="false" android:clickable="true" android:layout_width="fill_parent" android:layout_height="262.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    <ImageView android:id="@id/yec" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="17.599976dip" android:src="@drawable/l7r" android:layout_marginStart="17.599976dip" app:aow="0.1" app:ap6="@id/07h" app:ap_="@id/07h" app:apa="0.1" />
+    <View android:background="@drawable/l7c" android:layout_width="1.0dip" android:layout_height="13.75dip" android:layout_marginStart="15.399994dip" app:aoh="@id/yec" app:ap5="@id/yec" app:ap_="@id/yec" />
+    <TextView android:textSize="15.399994dip" android:textColor="@color/qui_common_text_allwhite_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.5dip" android:text="@string/7n7" android:layout_marginStart="30.799988dip" app:ap5="@id/yec" app:ap_="@id/07h" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/7h6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginEnd="17.599976dip" app:aon="@id/07h" app:ap_="@id/07h">
+        <ImageView android:id="@id/7nn" android:visibility="gone" android:layout_width="@dimen/mv" android:layout_height="@dimen/mv" android:src="@drawable/osd" android:scaleType="fitCenter" android:layout_marginEnd="@dimen/mo" app:aoh="fic" app:ap6="fic" />
+        <TextView android:textSize="12.099976dip" android:textColor="@color/qui_common_text_allwhite_tertiary" android:id="@id/69g" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/49p" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.599976dip" app:ap9="@id/yec" />
+</androidx.constraintlayout.widget.ConstraintLayout>

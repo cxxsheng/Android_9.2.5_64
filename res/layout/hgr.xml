@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.utils.widget.ImageFilterView android:id="@id/4qd" android:layout_width="0.0dip" android:layout_height="0.0dip" android:scaleType="centerCrop" app:aom="H,728:239" app:aon="fic" app:ap6="fic" app:ap9="@id/4qw" app:ap_="fic" app:b5k="@dimen/cw2" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/4qw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" app:aoh="fic" app:ap6="fic" app:ap9="@id/4qd" />
+</androidx.constraintlayout.widget.ConstraintLayout>

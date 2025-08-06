@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/3tx" android:layout_width="wrap_content" android:layout_height="@dimen/c8l" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/w57" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+    <TextView android:id="@id/w56" android:layout_width="@dimen/cbh" android:layout_height="@dimen/ms" android:layout_marginLeft="@dimen/cbg" app:aoh="fic" app:ap1="@id/w57" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayl" android:ellipsize="end" android:gravity="center" android:id="@id/3u1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/cbg" android:layout_marginRight="@dimen/cbj" android:singleLine="true" app:aod="true" app:aof="@id/w57" app:ap1="@id/w56" app:ap3="@id/w5_" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/w5_" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:ap4="fic" app:ap_="fic">
+        <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/5j0" android:layout_width="@dimen/cbb" android:layout_height="@dimen/cbb" android:layout_marginRight="@dimen/n1" android:scaleType="centerCrop" />
+        <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/5j3" android:layout_width="@dimen/cbb" android:layout_height="@dimen/cbb" android:layout_marginRight="@dimen/n1" android:scaleType="centerCrop" />
+        <RelativeLayout android:id="@id/5ja" android:layout_width="@dimen/cbb" android:layout_height="@dimen/cbb" android:layout_marginRight="@dimen/n1">
+            <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/5j6" android:layout_width="@dimen/cbb" android:layout_height="@dimen/cbb" android:scaleType="centerCrop" />
+            <ImageView android:id="@id/0ft" android:background="@drawable/guild_aio_rich_media_msg_reply_num_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/guild_reply_video_flag" android:scaleType="centerInside" android:layout_centerInParent="true" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/6hq" android:background="@drawable/guild_aio_rich_media_msg_reply_num_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

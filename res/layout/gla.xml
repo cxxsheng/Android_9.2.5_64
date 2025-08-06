@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/2ix" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/2jk" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginTop="6.0dip" android:weightSum="2.0">
+        <LinearLayout android:orientation="vertical" android:id="@id/2jd" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary_selector_brand_standard" android:layout_gravity="center" android:id="@id/2je" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:text="@string/4jg" />
+            <ImageView android:layout_gravity="center" android:id="@id/2jf" android:background="@drawable/qui_common_brand_standard_bg" android:layout_width="28.0dip" android:layout_height="2.0dip" android:layout_marginTop="6.0dip" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/2jh" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary_selector_brand_standard" android:layout_gravity="center" android:id="@id/2ji" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:text="@string/4jh" />
+            <ImageView android:layout_gravity="center" android:id="@id/2jj" android:background="@drawable/qui_common_brand_standard_bg" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="2.0dip" android:layout_marginTop="6.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/2iy" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="50.0dip" />
+</FrameLayout>

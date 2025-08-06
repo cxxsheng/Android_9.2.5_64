@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/a83" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/swp" android:layout_width="16.0dip" android:layout_height="36.0dip">
+        <View android:layout_gravity="center" android:id="@id/sw7" android:background="@drawable/l93" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+        <View android:layout_gravity="center" android:id="@id/svp" android:background="@drawable/l92" android:layout_width="8.0dip" android:layout_height="8.0dip" />
+        <View android:layout_gravity="center_horizontal" android:id="@id/sv9" android:background="@drawable/qvideo_skin_bg_public_account_negative_pop_anchor_arrow_bg" android:layout_width="8.0dip" android:layout_height="8.0dip" android:translationY="33.0dip" android:rotation="45.0" />
+    </FrameLayout>
+    <androidx.cardview.widget.CardView android:id="@id/0hl" android:layout_width="fill_parent" android:layout_height="138.0dip" app:by="@color/qvideo_skin_color_bg_default" app:bz="10.0dip" app:c0="0.0dip">
+        <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/0hm" android:paddingTop="12.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/qvideo_skin_color_text_primary" android:id="@id/jq_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/4db" app:ap_="fic" />
+            <androidx.constraintlayout.helper.widget.Flow android:orientation="horizontal" android:id="@id/y0e" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="12.0dip" app:afp="0.0" app:afq="12.0dip" app:afr="4uv" app:afw="2" app:afz="0.0" app:ag0="12.0dip" app:ag1="4uv" app:ag2="txo" app:aoh="fic" app:ap9="@id/jq_" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

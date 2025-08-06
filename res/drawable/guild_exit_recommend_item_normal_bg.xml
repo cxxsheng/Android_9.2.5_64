@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/n6" />
+    <solid android:color="@color/guild_skin_color_f7f8f9_7f000000" />
+    <stroke android:width="0.39999998dip" android:color="@color/guild_skin_color_80999999_33ffffff" />
+</shape>

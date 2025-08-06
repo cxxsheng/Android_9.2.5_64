@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/x9j" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_centerVertical="true" android:layout_toStartOf="@id/3wy"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.aio.widget.AioTopGuildTab android:id="@id/zm2" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_centerVertical="true" android:contentDescription="@string/yvl" android:layout_marginStart="14.0dip" android:layout_marginEnd="17.0dip" />
+    <com.tencent.mobileqq.aio.widget.AioTopGuildTab android:id="@id/v9y" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_centerVertical="true" android:contentDescription="@string/yvk" android:layout_marginEnd="17.0dip" android:layout_toEndOf="@id/zm2" />
+    <ImageView android:id="@id/5x0" android:paddingBottom="2.0dip" android:layout_width="24.0dip" android:layout_height="4.0dip" android:src="@drawable/j99" android:scaleType="fitXY" android:layout_alignParentBottom="true" android:layout_marginStart="16.5dip" />
+</RelativeLayout>

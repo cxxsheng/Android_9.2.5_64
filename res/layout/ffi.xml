@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/xpw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/qui_common_bg_leba_bg" android:scaleType="centerCrop" />
+    <FrameLayout android:id="@id/xgl" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:id="@id/ef_" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.image.URLImageView android:id="@id/ef9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/yyy" android:layout_width="32.0dip" android:layout_height="73.0dip" android:layout_centerInParent="true" app:ei="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/by9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

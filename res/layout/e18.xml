@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/tt7" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/tsu" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginEnd="8.0dip" />
+        <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/tt3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="广告名称" android:maxLines="1" android:includeFontPadding="false" android:layout_toEndOf="@id/tsu" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/tsr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true">
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary_light" android:layout_gravity="center_vertical" android:id="@id/tst" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="共享广告" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/tss" android:layout_width="10.0dip" android:layout_height="10.0dip" android:src="@drawable/jfj" android:layout_marginStart="4.0dip" />
+        </LinearLayout>
+        <TextView android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/tsq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="广告描述" android:maxLines="5" android:layout_below="@id/tt3" android:layout_alignLeft="@id/tt3" android:lineHeight="26.0dip" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/tt1" android:layout_width="286.0dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_below="@id/tsq" android:layout_alignLeft="@id/tt3">
+            <FrameLayout android:id="@id/tt0" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_alignParentTop="true" app:aoh="fic" app:aom="16:9" app:aon="fic" app:ap6="fic" app:ap_="fic">
+                <ImageView android:id="@id/tsx" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+                <ImageView android:id="@id/tsw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" />
+                <com.tencent.mobileqq.ad.cardad.views.CardAdVideoViewContainer android:id="@id/tts" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <View android:layout_gravity="bottom" android:id="@id/ttr" android:background="@drawable/jfv" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="27.0dip" />
+                <TextView android:textSize="11.0sp" android:textColor="@color/al3" android:layout_gravity="bottom" android:id="@id/tt6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text="00:00" android:layout_marginStart="12.0dip" android:lineHeight="12.0dip" />
+                <ImageView android:layout_gravity="bottom|center|right" android:id="@id/ttv" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginBottom="8.0dip" android:src="@drawable/jfz" android:contentDescription="取消静音" android:layout_marginEnd="12.0dip" />
+                <FrameLayout android:layout_gravity="center" android:id="@id/tt5" android:background="@drawable/jfo" android:layout_width="35.0dip" android:layout_height="35.0dip">
+                    <ImageView android:layout_gravity="center" android:id="@id/tt4" android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@drawable/jfq" />
+                </FrameLayout>
+            </FrameLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </RelativeLayout>
+</FrameLayout>

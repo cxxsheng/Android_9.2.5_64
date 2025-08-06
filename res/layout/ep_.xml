@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.feed.gallery.widget.LinearLayoutCompatClickAndSlide android:id="@id/wfa" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:paddingLeft="@dimen/mw" android:paddingRight="@dimen/mw" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/nd" android:paddingHorizontal="@dimen/mw">
+        <com.tencent.mobileqq.guild.feed.gallery.widget.GuildFeedJoinChannelGuideBar android:id="@id/ws4" android:background="@drawable/guild_feed_detail_banner_bg_1f1f1f_trans80" android:visibility="gone" android:layout_width="240.0dip" android:layout_height="@dimen/c8w" android:layout_marginBottom="10.0dip" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginBottom="@dimen/ms">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wme" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <com.tencent.mobileqq.guild.widget.GuildUserAvatarViewWithPendant android:id="@id/wmd" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@drawable/com" android:scaleType="centerCrop" />
+                <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_allwhite_secondary" android:ellipsize="end" android:id="@id/wmf" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/ni" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/aw4" android:textColor="@color/qui_common_text_allwhite_secondary" android:id="@id/wkf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/ni" />
+        </LinearLayout>
+        <com.tencent.biz.qui.quitagview.QUITagView android:id="@id/wnc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" />
+        <com.tencent.mobileqq.guild.feed.gallery.widget.GuildFeedGalleryEllipsizeTextViewLayout android:id="@id/web" android:paddingBottom="@dimen/ms" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wl8" android:paddingBottom="@dimen/ms" android:layout_width="fill_parent" android:layout_height="@dimen/n_">
+            <ImageView android:id="@id/wl7" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" android:scaleType="centerCrop" />
+            <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_allwhite_primary" android:ellipsize="end" android:id="@id/wl_" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ni" android:layout_marginRight="@dimen/ni" android:singleLine="true" android:layout_weight="1.0" android:textFontWeight="500" />
+            <ImageView android:id="@id/wl6" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" />
+        </LinearLayout>
+    </LinearLayout>
+</com.tencent.mobileqq.guild.feed.gallery.widget.LinearLayoutCompatClickAndSlide>

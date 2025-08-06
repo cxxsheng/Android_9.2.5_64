@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_standard_bg_corner_8" android:paddingLeft="16.0dip" android:paddingTop="8.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/df1" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="start|center" android:id="@id/5x_" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_arrow_left" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center" android:id="@id/5xb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/7af" />
+    <ImageView android:layout_gravity="end|center" android:id="@id/5xa" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_close" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="end|center" android:id="@id/5x9" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/7ad" />
+</FrameLayout>

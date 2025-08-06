@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true">
+        <FrameLayout android:id="@id/wni" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <View android:id="@id/zos" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <RelativeLayout android:id="@id/74c" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <com.tencent.mobileqq.guild.feed.video.GuildFeedVideoView android:id="@id/xac" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+                <ImageView android:layout_gravity="center" android:id="@id/wjw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+                <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:id="@id/vo5" android:padding="12.0dip" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginTop="4.0dip" android:tint="@color/qui_common_icon_allwhite_primary" android:layout_below="@id/xac" android:layout_marginEnd="4.0dip" android:layout_alignParentEnd="true" android:stateListAnimator="@animator/n" app:ahl="@drawable/guild_vector_icon_measurement" app:ahm="1.5" />
+            </RelativeLayout>
+            <com.tencent.mobileqq.widget.SquareImageView android:layout_gravity="center" android:id="@id/wmz" android:background="@color/bu" android:visibility="gone" android:layout_width="60.0dip" android:layout_height="60.0dip" android:src="@drawable/mrq" app:pw="30.0dip" />
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/0hr" android:background="@drawable/guild_feed_gallery_video_top_bar_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:id="@id/v9a" android:layout_width="fill_parent" android:layout_height="50.0dip" />
+            <RelativeLayout android:orientation="horizontal" android:paddingTop="@dimen/mv" android:paddingBottom="@dimen/mv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/na" android:paddingEnd="@dimen/c8f" android:paddingVertical="@dimen/mv">
+                <ImageView android:id="@id/v48" android:padding="1.0dip" android:visibility="gone" android:layout_width="@dimen/c8q" android:layout_height="@dimen/c8q" android:src="@drawable/qui_close_icon_primary" android:stateListAnimator="@animator/n" />
+                <LinearLayout android:id="@id/3uz" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:stateListAnimator="@animator/n">
+                    <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:id="@id/3v0" android:padding="1.0dip" android:layout_width="@dimen/c8q" android:layout_height="@dimen/c8q" android:tint="@color/qui_common_icon_allwhite_primary" app:ahl="@drawable/guild_vector_icon_zoom_out_right" app:ahm="1.37" />
+                    <TextView android:textSize="@dimen/ayo" android:textColor="@color/qui_common_icon_allwhite_primary" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0pu" android:layout_marginStart="4.0dip" />
+                </LinearLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@id/wnh" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/wec" android:background="@drawable/guild_feed_gallery_desc_bg" android:layout_width="fill_parent" android:layout_height="290.0dip" />
+        <include android:id="@id/wfh" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/epd" />
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/wwb" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="76.0dip">
+            <LinearLayout android:orientation="vertical" android:id="@id/wwa" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="4.0dip">
+                <ImageView android:layout_gravity="center_horizontal" android:id="@id/yzn" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="@dimen/mp" android:src="@drawable/guild_vector_icon_lock_filled" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_allwhite_primary" android:layout_gravity="center_horizontal" android:id="@id/yzl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="拖动到此处锁定2倍速" android:includeFontPadding="false" android:fontFamily="PingFangSC" />
+            </LinearLayout>
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/x6j" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginBottom="50.0dip" android:layout_marginStart="-4.0dip" android:layout_marginEnd="-5.0dip">
+            <SeekBar android:layout_gravity="bottom" android:id="@id/x1k" android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="@dimen/ccq" android:minHeight="@dimen/ccq" android:thumbOffset="7.0dip" style="@style/awl" />
+            <FrameLayout android:layout_gravity="bottom" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="2.0dip" android:minHeight="2.0dip" android:paddingHorizontal="10.0dip">
+                <View android:id="@id/xaa" android:background="@color/al9" android:layout_width="0.0dip" android:layout_height="2.0dip" />
+            </FrameLayout>
+        </FrameLayout>
+        <LinearLayout android:layout_gravity="bottom|center" android:orientation="horizontal" android:id="@id/ww1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="108.0dip">
+            <TextView android:textSize="16.0sp" android:textColor="@color/al3" android:id="@id/x9u" android:layout_width="55.0dip" android:layout_height="wrap_content" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/al3" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/" android:layout_marginStart="4.0dip" android:layout_marginEnd="9.0dip" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/al3" android:layout_gravity="center" android:id="@id/x_s" android:layout_width="55.0dip" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </FrameLayout>
+    <ViewStub android:id="@id/yj3" android:visibility="gone" android:layout="@layout/eoj" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:layout_gravity="center_horizontal" android:id="@id/wf5" android:layout="@layout/ep8" android:layout_width="wrap_content" android:layout_height="@dimen/n_" android:layout_marginTop="112.0dip" />
+</merge>

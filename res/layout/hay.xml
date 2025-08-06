@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <android.support.v7.widget.RecyclerView android:id="@id/ud8" android:paddingBottom="8.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="52.0dip" android:overScrollMode="never" />
+    <com.google.android.material.tabs.TabLayout android:theme="@style/ack" android:layout_gravity="bottom" android:id="@id/tvi" android:background="@color/bb5" android:layout_width="fill_parent" android:layout_height="52.0dip" app:bco="as_" app:bcr="@drawable/m6m" app:sg="@color/ale" app:bcu="false" app:bcv="as_" app:sh="28.0dip" app:bcz="m7o" app:bd4="@null" app:bd6="@color/al3" app:bd9="@color/al3" />
+    <View android:layout_gravity="bottom" android:background="@color/al8" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginBottom="52.0dip" />
+</FrameLayout>

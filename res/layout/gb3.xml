@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/vi9" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0dip" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/jq_" android:background="@drawable/kge" android:paddingLeft="8.0dip" android:paddingTop="4.0dip" android:paddingRight="8.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:maxEms="15" app:ap4="fic" app:ap_="fic" />
+    <View android:id="@id/3m9" android:layout_width="0.0dip" android:layout_height="29.0dip" app:aoh="@id/3ma" app:aon="@id/3ma" app:ap6="@id/3ma" app:ap_="@id/3ma" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/3ma" android:background="@drawable/kge" android:layout_width="wrap_content" android:layout_height="21.0dip" android:layout_marginTop="4.0dip" app:ap4="fic" app:ap9="@id/jq_">
+        <LinearLayout android:gravity="center_vertical" android:id="@id/3m8" android:background="@drawable/kgd" android:layout_width="wrap_content" android:layout_height="fill_parent">
+            <TextView android:textSize="12.0dip" android:textColor="#ffffffff" android:gravity="center_vertical" android:id="@id/3mn" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="6.0dip" />
+            <View android:id="@id/iob" android:background="#66ffffff" android:layout_width="1.0dip" android:layout_height="8.0dip" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" />
+        </LinearLayout>
+        <TextView android:textSize="12.0dip" android:textColor="#ffffffff" android:gravity="center_vertical" android:id="@id/bgr" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginStart="3.0dip" />
+        <ImageView android:layout_gravity="center" android:id="@id/za" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/ooj" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

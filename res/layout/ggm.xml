@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/1zb" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="4.0dip" android:layout_marginBottom="8.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_brand_standard" android:gravity="center_vertical" android:id="@id/1za" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="上次发表后有2名粉丝在等你更新" android:layout_weight="1.0" android:layout_marginStart="12.0dip" />
+    <ImageView android:layout_gravity="bottom" android:id="@id/1z_" android:layout_width="@dimen/d1t" android:layout_height="@dimen/d1s" android:layout_marginEnd="9.0dip" />
+</LinearLayout>

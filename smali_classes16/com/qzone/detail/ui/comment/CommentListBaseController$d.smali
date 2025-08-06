@@ -1,0 +1,81 @@
+.class Lcom/qzone/detail/ui/comment/CommentListBaseController$d;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/qzone/widget/util/b$e;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/qzone/detail/ui/comment/CommentListBaseController;->o2(Landroid/view/View;Lcom/qzone/proxy/feedcomponent/model/Comment;Lcom/qzone/proxy/feedcomponent/text/CellTextView$OnTextOperater;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/qzone/proxy/feedcomponent/model/Comment;
+
+.field final synthetic b:Lcom/qzone/detail/ui/comment/CommentListBaseController;
+
+
+# direct methods
+.method constructor <init>(Lcom/qzone/detail/ui/comment/CommentListBaseController;Lcom/qzone/proxy/feedcomponent/model/Comment;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/qzone/detail/ui/comment/CommentListBaseController$d;->b:Lcom/qzone/detail/ui/comment/CommentListBaseController;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/qzone/detail/ui/comment/CommentListBaseController$d;->a:Lcom/qzone/proxy/feedcomponent/model/Comment;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lcom/qzone/detail/ui/comment/CommentListBaseController$d;->b:Lcom/qzone/detail/ui/comment/CommentListBaseController;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcom/qzone/detail/ui/comment/CommentListBaseController$d;->a:Lcom/qzone/proxy/feedcomponent/model/Comment;
+
+    .line 4
+    .line 5
+    const/4 v2, 0x0
+
+    .line 6
+    const/4 v3, 0x0
+
+    .line 7
+    invoke-virtual {v0, v3, v1, v2}, Lcom/qzone/detail/ui/comment/CommentListBaseController;->P(ILcom/qzone/proxy/feedcomponent/model/Comment;Lcom/qzone/proxy/feedcomponent/model/Reply;)Lcom/tencent/widget/ActionSheet;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    invoke-virtual {v0}, Lcom/tencent/widget/ActionSheet;->show()V
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
+.end method

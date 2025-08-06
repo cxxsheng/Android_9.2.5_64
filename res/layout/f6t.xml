@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/bjy" android:background="@drawable/guild_me_modify_nickname_bg" android:paddingBottom="39.0dip" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="516.0dip">
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="56.0dip">
+            <TextView android:textSize="16.0sp" android:textColor="@color/guild_skin_content_text" android:gravity="center" android:layout_gravity="center|left" android:id="@id/x9o" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:text="@string/0fy" android:includeFontPadding="false" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/bry" android:gravity="center" android:layout_gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/1f9" android:includeFontPadding="false" android:layout_weight="1.0" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/bry" android:gravity="center" android:layout_gravity="center|right" android:id="@id/x9w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="18.0dip" android:text="@string/0mp" android:includeFontPadding="false" />
+        </LinearLayout>
+        <RelativeLayout android:gravity="center_vertical" android:paddingTop="10.0dip" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="18.0dip">
+            <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/426" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/bqo" android:layout_alignParentStart="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/guild_api_color_999999_838387" android:gravity="center" android:id="@id/44a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="16.0dip" android:text="@null" android:layout_toRightOf="@id/426" />
+        </RelativeLayout>
+        <FrameLayout android:layout_gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginRight="18.0dip" android:layout_marginHorizontal="18.0dip">
+            <EditText android:textSize="17.0sp" android:textColor="@color/guild_skin_content_text" android:textColorHint="@color/guild_color_cccccc_5d6064" android:gravity="center_vertical" android:id="@id/42y" android:background="@drawable/guild_modify_nickname_background" android:padding="13.0dip" android:layout_width="fill_parent" android:layout_height="54.0dip" android:hint="@string/1f7" android:digits="\ 0123456789" android:lineSpacingExtra="2.0dip" android:inputType="number" android:textCursorDrawable="@drawable/guild_text_cursor_0099ff" />
+            <ImageView android:layout_gravity="center|right" android:id="@id/wre" android:padding="5.0dip" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/jix" />
+        </FrameLayout>
+        <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginTop="7.0dip" android:layout_marginRight="18.0dip" android:layout_marginHorizontal="18.0dip">
+            <ImageView android:id="@id/fbg" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/guild_app_info_detail_icon" android:layout_alignParentStart="true" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/guild_skin_color_a7acb6" android:id="@id/zzq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:text="@string/1et" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

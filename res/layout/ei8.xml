@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="40.0dip" android:layout_height="64.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/w89" android:background="@drawable/guild_share_to_wx_guild_home_join_button" android:layout_width="40.0dip" android:layout_height="40.0dip" android:textFontWeight="600" />
+    <TextView android:textSize="10.0dip" android:textColor="@color/qui_common_feedback_normal" android:gravity="center" android:id="@id/w8a" android:layout_width="40.0dip" android:layout_height="wrap_content" android:text="今天" />
+</LinearLayout>

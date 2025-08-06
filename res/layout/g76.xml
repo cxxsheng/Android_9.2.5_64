@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/ch4" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.multitouchimg.QCircleMultiTouchImageView android:layout_gravity="center" android:id="@id/170" android:background="@color/ch4" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/16y" android:background="@drawable/kk2" android:padding="4.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="32.0dip" android:src="@drawable/qui_download_icon_white" app:aoh="fic" app:aon="fic" />
+    <ImageView android:id="@id/16z" android:background="@drawable/kk2" android:padding="4.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="32.0dip" android:src="@drawable/qui_add_emoji_icon_white" app:aoh="fic" app:aoo="@id/16y" />
+    <LinearLayout android:gravity="center_vertical" android:background="@drawable/kk2" android:layout_width="wrap_content" android:layout_height="32.0dip" android:layout_marginBottom="32.0dip" android:paddingStart="10.0dip" android:paddingEnd="12.0dip" android:layout_marginEnd="12.0dip" app:aoh="fic" app:aoo="@id/16z">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/171" android:layout_width="34.0dip" android:layout_height="34.0dip" android:scaleType="fitXY" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/al3" android:id="@id/172" android:paddingBottom="1.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/175" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <ImageView android:id="@id/176" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/common_loading5_0" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff909094" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vu2" android:layout_marginStart="4.0dip" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

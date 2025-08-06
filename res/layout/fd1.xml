@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="365.0dip" android:layout_height="645.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/40m" android:layout_width="321.0dip" android:layout_height="480.0dip" android:layout_centerHorizontal="true">
+        <ImageView android:id="@id/yd5" android:layout_width="321.0dip" android:layout_height="480.0dip" />
+        <RelativeLayout android:id="@id/41_" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="131.0dip" android:layout_centerHorizontal="true">
+            <ImageView android:id="@id/du3" android:layout_width="23.0dip" android:layout_height="23.0dip" />
+            <TextView android:textSize="17.0sp" android:textColor="#fff3d895" android:ellipsize="end" android:id="@id/6jb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:maxWidth="176.0dip" android:singleLine="true" android:layout_toRightOf="@id/du3" />
+        </RelativeLayout>
+        <TextView android:textSize="29.0sp" android:textColor="#fff3d895" android:id="@id/6c1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_below="@id/41_" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/ybw" android:visibility="gone" android:layout_width="84.0dip" android:layout_height="84.0dip" android:layout_marginBottom="63.0dip" android:src="@drawable/n08" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="17.0sp" android:textColor="#fff8e4bd" android:id="@id/6ok" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:id="@id/3zn" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="30.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <TextView android:textSize="16.0sp" android:textColor="#ffffddb2" android:id="@id/69w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="查看领取详情" android:layout_centerVertical="true" />
+            <ImageView android:layout_width="16.0dip" android:layout_height="wrap_content" android:src="@drawable/n06" android:layout_toRightOf="@id/69w" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <ImageView android:id="@id/dum" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginTop="55.0dip" android:src="@drawable/n07" android:layout_below="@id/40m" android:layout_centerHorizontal="true" />
+</RelativeLayout>

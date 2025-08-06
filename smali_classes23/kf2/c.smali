@@ -1,0 +1,65 @@
+.class public final Lkf2/c;
+.super Lcom/tencent/biz/richframework/part/adapter/AsyncListDifferDelegationAdapter;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/tencent/biz/richframework/part/adapter/AsyncListDifferDelegationAdapter<",
+        "Lcom/tencent/mobileqq/matchfriend/reborn/content/msg/liteaction/l;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0018\u00002\u0008\u0012\u0004\u0012\u00020\u00020\u0001B\u0007\u00a2\u0006\u0004\u0008\u0003\u0010\u0004\u00a8\u0006\u0005"
+    }
+    d2 = {
+        "Lkf2/c;",
+        "Lcom/tencent/biz/richframework/part/adapter/AsyncListDifferDelegationAdapter;",
+        "Lcom/tencent/mobileqq/matchfriend/reborn/content/msg/liteaction/l;",
+        "<init>",
+        "()V",
+        "matchfriend_impl_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lkf2/c$a;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lkf2/c$a;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v1, Lkf2/c$b;
+
+    .line 7
+    .line 8
+    invoke-direct {v1}, Lkf2/c$b;-><init>()V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-direct {p0, v0, v1}, Lcom/tencent/biz/richframework/part/adapter/AsyncListDifferDelegationAdapter;-><init>(Landroidx/recyclerview/widget/DiffUtil$ItemCallback;Lcom/tencent/biz/richframework/part/adapter/delegate/AdapterDelegatesManager;)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
+.end method

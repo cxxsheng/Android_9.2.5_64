@@ -1,0 +1,185 @@
+.class final Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment$e;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    bv = {
+        0x1,
+        0x0,
+        0x3
+    }
+    d1 = {
+        "\u0000\u0010\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u0010\u0000\u001a\u00020\u00012\u000e\u0010\u0002\u001a\n \u0004*\u0004\u0018\u00010\u00030\u0003H\n\u00a2\u0006\u0002\u0008\u0005"
+    }
+    d2 = {
+        "<anonymous>",
+        "",
+        "it",
+        "Landroid/view/View;",
+        "kotlin.jvm.PlatformType",
+        "onClick"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x4,
+        0x1
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic d:Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;
+
+
+# direct methods
+.method constructor <init>(Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment$e;->d:Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 5
+
+    .line 1
+    invoke-static {}, Lcom/tencent/qqlive/module/videoreport/collect/EventCollector;->getInstance()Lcom/tencent/qqlive/module/videoreport/collect/EventCollector;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/tencent/qqlive/module/videoreport/collect/EventCollector;->onViewClickedBefore(Landroid/view/View;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v0, p0, Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment$e;->d:Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;
+
+    .line 9
+    .line 10
+    invoke-static {v0}, Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;->Wg(Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;)I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v1
+
+    .line 14
+    if-lez v1, :cond_0
+
+    .line 15
+    .line 16
+    const-string/jumbo v1, "mqqapi://ecommerce/open?target=19&channel=8&is_master=1&is_trans_activity=1&is_appcompat_style=1&default_tab_id=0"
+
+    .line 17
+    .line 18
+    .line 19
+    goto :goto_0
+
+    .line 20
+    :cond_0
+    const-string/jumbo v1, "mqqapi://ecommerce/open?target=7&channel=8&window_type=3&src_type=internal&version=1"
+
+    .line 21
+    .line 22
+    .line 23
+    :goto_0
+    invoke-static {v0, v1}, Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;->fh(Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    sget-object v0, Lya0/a;->a:Lya0/a;
+
+    .line 27
+    .line 28
+    iget-object v1, p0, Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment$e;->d:Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;
+
+    .line 29
+    .line 30
+    invoke-static {v1}, Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;->bh(Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;)Landroid/widget/FrameLayout;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v1
+
+    .line 34
+    iget-object v2, p0, Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment$e;->d:Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;
+
+    .line 35
+    .line 36
+    invoke-static {v2}, Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;->Yg(Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;)Ljava/lang/String;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object v2
+
+    .line 40
+    iget-object v3, p0, Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment$e;->d:Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;
+
+    .line 41
+    .line 42
+    invoke-static {v3}, Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;->dh(Lcom/tencent/ecommerce/biz/live/ui/ECLiveVideoSelectGoodsTypeFragment;)Ljava/lang/String;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object v3
+
+    .line 46
+    const-string/jumbo v4, "em_qqlive_shopwindow_button"
+
+    .line 47
+    .line 48
+    .line 49
+    invoke-virtual {v0, v1, v4, v2, v3}, Lya0/a;->c(Landroid/view/View;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 50
+    .line 51
+    .line 52
+    invoke-static {}, Lcom/tencent/qqlive/module/videoreport/collect/EventCollector;->getInstance()Lcom/tencent/qqlive/module/videoreport/collect/EventCollector;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object v0
+
+    .line 56
+    invoke-virtual {v0, p1}, Lcom/tencent/qqlive/module/videoreport/collect/EventCollector;->onViewClicked(Landroid/view/View;)V
+
+    .line 57
+    .line 58
+    .line 59
+    return-void
+.end method

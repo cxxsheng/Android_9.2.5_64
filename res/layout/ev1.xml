@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.home.views.BetterCoordinatorLayout android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.home.views.GuildHomeCoverBelowList android:id="@id/ufw" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <Space android:id="@id/55d" android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.mobileqq.guild.widget.RecyclerViewWithHeaderFooter android:id="@id/5oc" android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.mobileqq.guild.home.views.GuildHomeSubFragmentContentLayout android:id="@id/b9w" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/wr2" android:visibility="gone" android:fitsSystemWindows="true" android:layout="@layout/ev7" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/vi9" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <include android:layout_gravity="bottom|center" android:id="@id/xao" android:background="@drawable/lvz" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/evs" />
+    <include android:layout_gravity="bottom|center|right" android:id="@id/wk9" android:visibility="gone" android:layout_width="62.0dip" android:layout_height="62.0dip" android:layout_marginRight="13.0dip" android:layout_marginBottom="37.0dip" layout="@layout/ero" />
+    <include android:id="@id/w_9" android:visibility="gone" android:contentDescription="创建直播" layout="@layout/el6" />
+    <com.tencent.mobileqq.guild.home.views.GuildLoadingFrameLayout android:id="@id/loading_layout" android:focusable="false" android:visibility="invisible" android:clickable="false" android:layout_width="fill_parent" android:layout_height="60.0dip" />
+    <com.tencent.mobileqq.activity.recent.cur.DragFrameLayout android:id="@id/urm" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/wp3" android:visibility="gone" android:fitsSystemWindows="true" android:layout="@layout/evb" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/4a4" android:background="@drawable/qui_common_bg_bottom_light_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="29.0dip" android:layout_marginTop="12.0dip" android:paddingHorizontal="16.0dip">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/yxz" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:layout_width="34.0dip" android:layout_height="28.0dip" android:paddingStart="14.0dip" android:paddingVertical="4.0dip" />
+            <View android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+            <ImageView android:id="@id/yyn" android:padding="3.5dip" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginTop="1.5dip" android:layout_marginBottom="1.5dip" android:scaleType="fitCenter" android:layout_marginEnd="12.0dip" android:layout_marginVertical="1.5dip" />
+            <ImageView android:id="@id/yys" android:padding="3.5dip" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginTop="1.5dip" android:layout_marginBottom="1.5dip" android:scaleType="fitCenter" android:layout_marginEnd="12.0dip" android:layout_marginVertical="1.5dip" />
+        </LinearLayout>
+        <com.tencent.mobileqq.guild.component.animator.ScanningLightView android:id="@id/4a3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="34.0dip" android:src="@drawable/guild_feeds_home_loading" android:scaleType="fitStart" />
+    </LinearLayout>
+</com.tencent.mobileqq.guild.home.views.BetterCoordinatorLayout>

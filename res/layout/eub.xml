@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/b_7" android:background="@drawable/guild_group_show_item_bg_select" android:layout_width="fill_parent" android:layout_height="72.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/w0q" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginStart="@dimen/c8f" />
+    <RelativeLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:layout_weight="1.0" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip">
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/group_name" android:layout_width="fill_parent" android:layout_height="24.0dip" android:maxLines="1" android:layout_alignParentTop="true" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/w07" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="QQ群被封禁，频道成员暂不可见" android:layout_alignParentBottom="true" />
+        <LinearLayout android:id="@id/57f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <com.tencent.biz.qui.quitagview.QUITagView android:id="@id/57k" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.tencent.biz.qui.quitagview.QUITagView android:id="@id/57s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+    <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/d8b" android:id="@id/w1i" android:layout_width="60.0dip" android:layout_height="29.0dip" android:layout_marginEnd="@dimen/c8f" app:a3n="4rp" app:a3u="4f5" />
+</LinearLayout>

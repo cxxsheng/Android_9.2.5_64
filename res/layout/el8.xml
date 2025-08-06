@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_dialog_token_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_gravity="center_horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="23.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip">
+        <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/bkg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0li" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/uno" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_close" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <TextView android:textSize="16.0dip" android:textColor="@color/guild_skin_content_text" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/bjz" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="23.0dip" android:layout_marginRight="16.0dip" android:text="@string/0lk" android:layout_marginHorizontal="16.0dip" />
+    <Button android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/bs1" android:id="@id/unn" android:background="@drawable/guild_background_radius_4dp_blue_token_button" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="42.0dip" android:layout_marginTop="36.0dip" android:layout_marginRight="42.0dip" android:layout_marginBottom="36.0dip" android:text="@string/0lh" android:stateListAnimator="@null" android:layout_marginHorizontal="42.0dip" android:layout_marginVertical="36.0dip" />
+</LinearLayout>

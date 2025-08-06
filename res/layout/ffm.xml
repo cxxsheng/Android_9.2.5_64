@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/d4l" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="23.0dip" android:layout_marginBottom="4.0dip">
+        <com.tencent.widget.FadeIconImageView android:id="@id/bf5" android:layout_width="27.0dip" android:layout_height="27.0dip" android:src="@drawable/k09" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/black" android:gravity="center" android:id="@id/js6" android:background="@drawable/k07" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="33.0dip" android:text="@string/c_s" android:includeFontPadding="false" android:layout_alignParentRight="true" android:paddingHorizontal="8.0dip" />
+    </RelativeLayout>
+    <com.tencent.mobileqq.quibadge.QUIBadgeDragLayout android:orientation="vertical" android:id="@id/evx" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout android:id="@id/3r5" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ba0="false" app:ba7="true">
+            <com.tencent.qqnt.chats.view.SkinnableRecycleView android:id="@id/u13" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" />
+        </com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout>
+    </com.tencent.mobileqq.quibadge.QUIBadgeDragLayout>
+</LinearLayout>

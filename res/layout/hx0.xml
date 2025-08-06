@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/lwx" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="148.0dip" android:layout_marginLeft="@dimen/c8f" android:layout_marginRight="@dimen/c8f" android:layout_marginBottom="@dimen/ms" android:layout_marginHorizontal="@dimen/c8f" android:paddingHorizontal="@dimen/c8f"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/5xp" android:layout_width="@dimen/c8u" android:layout_height="@dimen/c8u" android:importantForAccessibility="no" app:ap6="fic" app:ap_="fic" />
+        <com.tencent.mobileqq.troop.widget.troopmemberlevel.TroopMemberNewLevelView android:id="@id/5xs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n1" android:layout_marginStart="@dimen/ni" app:ap5="@id/5xp" app:ap_="@id/5xp" />
+        <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/5xt" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="@dimen/ng" android:lineHeight="@dimen/c8f" android:textFontWeight="500" app:aoo="@id/5xr" app:aow="0.0" app:aox="06p" app:ap5="@id/5xs" app:ap_="@id/5xp" app:ape="7ll" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/5xr" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aon="@id/0kf" app:ap5="@id/5xt" app:ap_="@id/5xp">
+            <ImageView android:id="@id/5xq" android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:layout_marginStart="@dimen/ng" />
+            <ImageView android:id="@id/5xo" android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:layout_marginStart="@dimen/ng" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/0kf" android:background="@drawable/lwy" android:paddingLeft="@dimen/mp" android:paddingRight="@dimen/mp" android:layout_width="fill_parent" android:layout_height="@dimen/c8u" android:layout_marginTop="@dimen/ni" android:layout_marginStart="@dimen/nc" android:paddingHorizontal="@dimen/mp" app:ap6="fic" app:ap9="@id/5xt">
+            <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_bubble_guest_text_primary" android:ellipsize="end" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="群头衔和标识将显示在群聊中" android:maxLines="1" android:lineHeight="22.0dip" android:textFontWeight="400" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

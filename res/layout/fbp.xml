@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/4ng" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="42.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/jjc" android:focusable="true" android:layout_width="fill_parent" android:layout_height="22.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:text="time" />
+</LinearLayout>

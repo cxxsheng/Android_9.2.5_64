@@ -1,0 +1,621 @@
+.class public Lcom/tencent/turingfd/sdk/xq/const;
+.super Lcom/tencent/turingfd/sdk/xq/Taurus;
+.source "P"
+
+
+# static fields
+.field static $redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+.field public static e:Lcom/tencent/turingfd/sdk/xq/Dew;
+
+.field public static f:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/tencent/turingfd/sdk/xq/Date;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public static g:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/tencent/turingfd/sdk/xq/Fig;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public static h:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/tencent/turingfd/sdk/xq/Durian;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public a:Lcom/tencent/turingfd/sdk/xq/Dew;
+
+.field public b:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/tencent/turingfd/sdk/xq/Date;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public c:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/tencent/turingfd/sdk/xq/Fig;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public d:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/tencent/turingfd/sdk/xq/Durian;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    const/16 v0, 0x3b5e
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lcom/tencent/mobileqq/qfix/redirect/PatchRedirectCenter;->getRedirector(I)Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    sput-object v0, Lcom/tencent/turingfd/sdk/xq/const;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    const/4 v1, 0x2
+
+    .line 12
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v2
+
+    .line 16
+    if-eqz v2, :cond_0
+
+    .line 17
+    .line 18
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(S)Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
+
+    .line 22
+    :cond_0
+    new-instance v0, Lcom/tencent/turingfd/sdk/xq/Dew;
+
+    .line 23
+    .line 24
+    invoke-direct {v0}, Lcom/tencent/turingfd/sdk/xq/Dew;-><init>()V
+
+    .line 25
+    .line 26
+    .line 27
+    sput-object v0, Lcom/tencent/turingfd/sdk/xq/const;->e:Lcom/tencent/turingfd/sdk/xq/Dew;
+
+    .line 28
+    .line 29
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 30
+    .line 31
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 32
+    .line 33
+    .line 34
+    sput-object v0, Lcom/tencent/turingfd/sdk/xq/const;->f:Ljava/util/List;
+
+    .line 35
+    .line 36
+    new-instance v0, Lcom/tencent/turingfd/sdk/xq/Date;
+
+    .line 37
+    .line 38
+    invoke-direct {v0}, Lcom/tencent/turingfd/sdk/xq/Date;-><init>()V
+
+    .line 39
+    .line 40
+    .line 41
+    sget-object v1, Lcom/tencent/turingfd/sdk/xq/const;->f:Ljava/util/List;
+
+    .line 42
+    .line 43
+    invoke-interface {v1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 44
+    .line 45
+    .line 46
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 47
+    .line 48
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 49
+    .line 50
+    .line 51
+    sput-object v0, Lcom/tencent/turingfd/sdk/xq/const;->g:Ljava/util/List;
+
+    .line 52
+    .line 53
+    new-instance v0, Lcom/tencent/turingfd/sdk/xq/Fig;
+
+    .line 54
+    .line 55
+    invoke-direct {v0}, Lcom/tencent/turingfd/sdk/xq/Fig;-><init>()V
+
+    .line 56
+    .line 57
+    .line 58
+    sget-object v1, Lcom/tencent/turingfd/sdk/xq/const;->g:Ljava/util/List;
+
+    .line 59
+    .line 60
+    invoke-interface {v1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 61
+    .line 62
+    .line 63
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 64
+    .line 65
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 66
+    .line 67
+    .line 68
+    sput-object v0, Lcom/tencent/turingfd/sdk/xq/const;->h:Ljava/util/List;
+
+    .line 69
+    .line 70
+    new-instance v0, Lcom/tencent/turingfd/sdk/xq/Durian;
+
+    .line 71
+    .line 72
+    invoke-direct {v0}, Lcom/tencent/turingfd/sdk/xq/Durian;-><init>()V
+
+    .line 73
+    .line 74
+    .line 75
+    sget-object v1, Lcom/tencent/turingfd/sdk/xq/const;->h:Ljava/util/List;
+
+    .line 76
+    .line 77
+    invoke-interface {v1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 78
+    .line 79
+    .line 80
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 3
+
+    .line 1
+    invoke-direct {p0}, Lcom/tencent/turingfd/sdk/xq/Taurus;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Lcom/tencent/turingfd/sdk/xq/const;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_0
+
+    .line 7
+    .line 8
+    const/4 v1, 0x1
+
+    .line 9
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v2
+
+    .line 13
+    if-eqz v2, :cond_0
+
+    .line 14
+    .line 15
+    invoke-interface {v0, v1, p0}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;)Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+
+    .line 19
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 20
+    iput-object v0, p0, Lcom/tencent/turingfd/sdk/xq/const;->a:Lcom/tencent/turingfd/sdk/xq/Dew;
+
+    .line 21
+    .line 22
+    iput-object v0, p0, Lcom/tencent/turingfd/sdk/xq/const;->b:Ljava/util/List;
+
+    .line 23
+    .line 24
+    iput-object v0, p0, Lcom/tencent/turingfd/sdk/xq/const;->c:Ljava/util/List;
+
+    .line 25
+    .line 26
+    iput-object v0, p0, Lcom/tencent/turingfd/sdk/xq/const;->d:Ljava/util/List;
+
+    .line 27
+    .line 28
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/tencent/turingfd/sdk/xq/Serpens;)V
+    .locals 3
+
+    sget-object v0, Lcom/tencent/turingfd/sdk/xq/const;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x4
+
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    invoke-interface {v0, v1, p0, p1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+
+    .line 9
+    :cond_0
+    sget-object v0, Lcom/tencent/turingfd/sdk/xq/const;->e:Lcom/tencent/turingfd/sdk/xq/Dew;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p1, v0, v1, v1}, Lcom/tencent/turingfd/sdk/xq/Serpens;->a(Lcom/tencent/turingfd/sdk/xq/Taurus;IZ)Lcom/tencent/turingfd/sdk/xq/Taurus;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/tencent/turingfd/sdk/xq/Dew;
+
+    iput-object v0, p0, Lcom/tencent/turingfd/sdk/xq/const;->a:Lcom/tencent/turingfd/sdk/xq/Dew;
+
+    .line 10
+    sget-object v0, Lcom/tencent/turingfd/sdk/xq/const;->f:Ljava/util/List;
+
+    const/4 v2, 0x1
+
+    invoke-virtual {p1, v0, v2, v1}, Lcom/tencent/turingfd/sdk/xq/Serpens;->a(Ljava/lang/Object;IZ)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/List;
+
+    iput-object v0, p0, Lcom/tencent/turingfd/sdk/xq/const;->b:Ljava/util/List;
+
+    .line 11
+    sget-object v0, Lcom/tencent/turingfd/sdk/xq/const;->g:Ljava/util/List;
+
+    const/4 v2, 0x2
+
+    invoke-virtual {p1, v0, v2, v1}, Lcom/tencent/turingfd/sdk/xq/Serpens;->a(Ljava/lang/Object;IZ)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/List;
+
+    iput-object v0, p0, Lcom/tencent/turingfd/sdk/xq/const;->c:Ljava/util/List;
+
+    .line 12
+    sget-object v0, Lcom/tencent/turingfd/sdk/xq/const;->h:Ljava/util/List;
+
+    const/4 v2, 0x3
+
+    invoke-virtual {p1, v0, v2, v1}, Lcom/tencent/turingfd/sdk/xq/Serpens;->a(Ljava/lang/Object;IZ)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/util/List;
+
+    iput-object p1, p0, Lcom/tencent/turingfd/sdk/xq/const;->d:Ljava/util/List;
+
+    return-void
+.end method
+
+.method public a(Lcom/tencent/turingfd/sdk/xq/Solar;)V
+    .locals 3
+
+    sget-object v0, Lcom/tencent/turingfd/sdk/xq/const;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    const/4 v1, 0x3
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    invoke-interface {v0, v1, p0, p1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+
+    .line 1
+    :cond_0
+    iget-object v0, p0, Lcom/tencent/turingfd/sdk/xq/const;->a:Lcom/tencent/turingfd/sdk/xq/Dew;
+
+    if-eqz v0, :cond_1
+
+    const/4 v2, 0x0
+
+    .line 2
+    invoke-virtual {p1, v0, v2}, Lcom/tencent/turingfd/sdk/xq/Solar;->a(Lcom/tencent/turingfd/sdk/xq/Taurus;I)V
+
+    .line 3
+    :cond_1
+    iget-object v0, p0, Lcom/tencent/turingfd/sdk/xq/const;->b:Ljava/util/List;
+
+    if-eqz v0, :cond_2
+
+    const/4 v2, 0x1
+
+    .line 4
+    invoke-virtual {p1, v0, v2}, Lcom/tencent/turingfd/sdk/xq/Solar;->a(Ljava/util/Collection;I)V
+
+    .line 5
+    :cond_2
+    iget-object v0, p0, Lcom/tencent/turingfd/sdk/xq/const;->c:Ljava/util/List;
+
+    if-eqz v0, :cond_3
+
+    const/4 v2, 0x2
+
+    .line 6
+    invoke-virtual {p1, v0, v2}, Lcom/tencent/turingfd/sdk/xq/Solar;->a(Ljava/util/Collection;I)V
+
+    .line 7
+    :cond_3
+    iget-object v0, p0, Lcom/tencent/turingfd/sdk/xq/const;->d:Ljava/util/List;
+
+    if-eqz v0, :cond_4
+
+    .line 8
+    invoke-virtual {p1, v0, v1}, Lcom/tencent/turingfd/sdk/xq/Solar;->a(Ljava/util/Collection;I)V
+
+    :cond_4
+    return-void
+.end method
+
+.method public equals(Ljava/lang/Object;)Z
+    .locals 5
+
+    .line 1
+    sget-object v0, Lcom/tencent/turingfd/sdk/xq/const;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x5
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0, p1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    check-cast p1, Ljava/lang/Boolean;
+
+    .line 17
+    .line 18
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p1
+
+    .line 22
+    return p1
+
+    .line 23
+    :cond_0
+    const/4 v0, 0x1
+
+    .line 24
+    if-ne p0, p1, :cond_1
+
+    .line 25
+    .line 26
+    return v0
+
+    .line 27
+    :cond_1
+    const/4 v1, 0x0
+
+    .line 28
+    if-nez p1, :cond_2
+
+    .line 29
+    .line 30
+    return v1
+
+    .line 31
+    :cond_2
+    instance-of v2, p1, Lcom/tencent/turingfd/sdk/xq/const;
+
+    .line 32
+    .line 33
+    if-nez v2, :cond_3
+
+    .line 34
+    .line 35
+    return v1
+
+    .line 36
+    :cond_3
+    check-cast p1, Lcom/tencent/turingfd/sdk/xq/const;
+
+    .line 37
+    .line 38
+    iget-object v2, p0, Lcom/tencent/turingfd/sdk/xq/const;->a:Lcom/tencent/turingfd/sdk/xq/Dew;
+
+    .line 39
+    .line 40
+    iget-object v3, p1, Lcom/tencent/turingfd/sdk/xq/const;->a:Lcom/tencent/turingfd/sdk/xq/Dew;
+
+    .line 41
+    .line 42
+    sget v4, Lcom/tencent/turingfd/sdk/xq/Triangulum;->a:I
+
+    .line 43
+    .line 44
+    invoke-virtual {v2, v3}, Lcom/tencent/turingfd/sdk/xq/Dew;->equals(Ljava/lang/Object;)Z
+
+    .line 45
+    .line 46
+    .line 47
+    move-result v2
+
+    .line 48
+    if-eqz v2, :cond_4
+
+    .line 49
+    .line 50
+    iget-object v2, p0, Lcom/tencent/turingfd/sdk/xq/const;->b:Ljava/util/List;
+
+    .line 51
+    .line 52
+    iget-object v3, p1, Lcom/tencent/turingfd/sdk/xq/const;->b:Ljava/util/List;
+
+    .line 53
+    .line 54
+    invoke-virtual {v2, v3}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 55
+    .line 56
+    .line 57
+    move-result v2
+
+    .line 58
+    if-eqz v2, :cond_4
+
+    .line 59
+    .line 60
+    iget-object v2, p0, Lcom/tencent/turingfd/sdk/xq/const;->c:Ljava/util/List;
+
+    .line 61
+    .line 62
+    iget-object v3, p1, Lcom/tencent/turingfd/sdk/xq/const;->c:Ljava/util/List;
+
+    .line 63
+    .line 64
+    invoke-virtual {v2, v3}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v2
+
+    .line 68
+    if-eqz v2, :cond_4
+
+    .line 69
+    .line 70
+    iget-object v2, p0, Lcom/tencent/turingfd/sdk/xq/const;->d:Ljava/util/List;
+
+    .line 71
+    .line 72
+    iget-object p1, p1, Lcom/tencent/turingfd/sdk/xq/const;->d:Ljava/util/List;
+
+    .line 73
+    .line 74
+    invoke-virtual {v2, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 75
+    .line 76
+    .line 77
+    move-result p1
+
+    .line 78
+    if-eqz p1, :cond_4
+
+    .line 79
+    .line 80
+    goto :goto_0
+
+    .line 81
+    :cond_4
+    move v0, v1
+
+    .line 82
+    :goto_0
+    return v0
+.end method

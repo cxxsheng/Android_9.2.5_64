@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <GridView android:id="@id/udo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:horizontalSpacing="8.0dip" android:verticalSpacing="8.0dip" android:stretchMode="columnWidth" android:numColumns="2" />
+    <RelativeLayout android:id="@id/yyk" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:paddingBottom="60.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="-50.0dip" android:layout_marginBottom="-150.0dip" android:paddingHorizontal="8.0dip">
+        <FrameLayout android:id="@id/yn6" android:background="@color/bqr" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:layout_gravity="center" android:id="@id/yn5" android:background="@drawable/guild_media_loading_place_holder_night_view" android:layout_width="170.0dip" android:layout_height="fill_parent" android:rotation="10.0" />
+        </FrameLayout>
+    </RelativeLayout>
+</FrameLayout>

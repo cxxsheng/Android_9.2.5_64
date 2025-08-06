@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/775" android:layout="@layout/h57" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/76b" android:layout="@layout/h55" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/76k" android:layout="@layout/h4v" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/773" android:layout="@layout/h56" android:layout_width="fill_parent" android:layout_height="84.0dip" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip" />
+    <ViewStub android:id="@id/768" android:layout="@layout/h4m" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="6.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip" />
+    <ViewStub android:id="@id/76p" android:layout="@layout/h4m" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" />
+    <ViewStub android:id="@id/76h" android:layout="@layout/h4r" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/76g" android:layout="@layout/h50" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/769" android:layout="@layout/h4k" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/76c" android:layout="@layout/h4n" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/76x" android:layout="@layout/h51" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

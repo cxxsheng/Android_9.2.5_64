@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bitmap android:src="@drawable/qui_nav_btm_contact_default" android:tint="@color/skin_gray2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

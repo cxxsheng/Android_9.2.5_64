@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@null" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/3_9" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:layout_gravity="start|center|top" android:id="@id/7l1" android:padding="16.799988dip" android:focusable="true" android:clickable="true" android:descendantFocusability="afterDescendants" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:duplicateParentState="true" android:layout_width="@dimen/bhv" android:layout_height="@dimen/bhv" android:src="@raw/dp" android:scaleType="fitCenter" app:aki="@color/aiq" />
+    </FrameLayout>
+</FrameLayout>

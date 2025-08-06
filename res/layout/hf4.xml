@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="49.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/t_i" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_centerVertical="true" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/qwallet_black_fit_night_mode_color" android:id="@id/t_j" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dip" app:aoh="fic" app:ap5="@id/t_i" app:ap_="fic" />
+    <ImageView android:id="@id/t_k" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/qui_check_brand_standard" app:aoh="@id/t_j" app:aon="fic" app:ap_="@id/t_j" />
+    <View android:id="@id/t_h" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="1.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

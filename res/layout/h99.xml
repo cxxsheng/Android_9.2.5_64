@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.qqlive.anchor.beauty.widget.IconTextView android:textSize="@dimen/aw3" android:textColor="@color/bg7" android:gravity="center_vertical" android:layout_gravity="top" android:id="@id/z1g" android:background="@drawable/l4h" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="@dimen/n8" android:layout_marginLeft="@dimen/ms" android:text="@string/266" android:maxLines="1" android:drawableLeft="@drawable/l47" android:drawablePadding="4.0dip" android:textAlignment="viewEnd" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/l4i" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/ms">
+        <com.tencent.mobileqq.qqlive.anchor.beauty.ui.prop.PropHorizontalTitleBar android:id="@id/z1i" android:layout_width="fill_parent" android:layout_height="48.0dip" />
+        <View android:background="#1effffff" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <androidx.viewpager.widget.ViewPager android:id="@id/0nz" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </LinearLayout>
+</LinearLayout>

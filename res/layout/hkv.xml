@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/group_item_layout" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="@dimen/j3"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/dx0" android:visibility="invisible" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="11.5dip" android:indeterminateDrawable="@drawable/jt" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <TextView android:textSize="@dimen/b5y" android:textColor="@color/qui_common_icon_secondary" android:gravity="center_vertical" android:id="@id/vao" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="17.0dip" android:includeFontPadding="false" android:layout_toLeftOf="@id/ka1" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <TextView android:textSize="11.0dip" android:textColor="@color/skin_notification" android:id="@id/ka1" android:background="@drawable/skin_tips_newmessage" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="4.0dip" android:layout_toLeftOf="@id/contact_count" android:layout_centerVertical="true" />
+    <TextView android:textSize="10.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/contact_count" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

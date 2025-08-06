@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:padding="@dimen/c_m" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/cpl" android:textColor="@color/black" android:id="@id/w5k" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c_k" android:text="@string/0b5" app:ap0="fic" app:ap_="fic" />
+    <TextView android:textColor="@color/black" android:id="@id/w4v" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c_k" android:text="@string/0bx" app:ap0="fic" app:ap9="@id/w5k" />
+    <EditText android:textSize="@dimen/c_l" android:id="@id/w4w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0by" app:aof="@id/w4v" app:ap1="@id/w4v" />
+    <TextView android:textColor="@color/black" android:id="@id/w4f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c_k" android:text="@string/0be" app:ap0="fic" app:ap9="@id/w4v" />
+    <EditText android:textSize="@dimen/c_l" android:id="@id/w4e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0bf" app:aof="@id/w4f" app:ap1="@id/w4f" />
+    <Button android:id="@id/spb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c_k" android:text="@string/0bs" app:ap0="fic" app:ap9="@id/w4f" style="@style/aug" />
+    <View android:background="@color/k8" android:layout_width="fill_parent" android:layout_height="@dimen/mo" app:ap9="@id/spb" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/n7" android:layout_marginTop="@dimen/n6" app:ap9="@id/spb">
+        <TextView android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="aio消息信息开关" android:layout_weight="1.0" />
+        <androidx.appcompat.widget.SwitchCompat android:id="@id/sqc" android:layout_width="wrap_content" android:layout_height="@dimen/n7" app:ap0="fic" app:ap9="@id/spb" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.multicard.MultiCardCustomLayout android:id="@id/if5" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/47i" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/vq5" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="400.0dip" android:scaleType="centerCrop" />
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.activity.aio.intimate.flingappbar.FlingAppBarLayout android:theme="@style/ad5" android:background="@android:color/transparent" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="wrap_content" app:acn="0.0dip" app:ao_="com.tencent.mobileqq.activity.aio.intimate.flingappbar.FlingAppBarBehavior">
+            <FrameLayout android:id="@id/xx2" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aq2="ii8" />
+        </com.tencent.mobileqq.activity.aio.intimate.flingappbar.FlingAppBarLayout>
+        <com.tencent.mobileqq.activity.aio.intimate.view.IntimateFragmentFrameLayout android:id="@id/xw1" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ao_="com.tencent.mobileqq.activity.aio.intimate.flingappbar.FlingAppBarLayout$ScrollingViewBehavior" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <include layout="@layout/m1" />
+</com.tencent.mobileqq.multicard.MultiCardCustomLayout>

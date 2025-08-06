@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <size android:height="277.0dip" android:width="277.0dip" />
+            <solid android:color="@color/skin_storage_pb_bottom_big_color" />
+            <corners android:radius="139.0dip" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/storage_loading_pv_bg_bitmap" />
+</layer-list>

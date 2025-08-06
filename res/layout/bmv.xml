@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.BounceScrollView android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/zgr" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="微信小程序拉起" formItem:qi="true" />
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/zgo" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:ih="通过shortLink拉起微信小程序" formItem:qi="false" />
+        <TextView android:textSize="14.0sp" android:id="@id/zgn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="QQ账号与微信小程序授权状态展示" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/zgp" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="true" formItem:sb="使用重构后的小程序下拉桌面" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/exm" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="false" formItem:sb="使用系统WebView组件" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/lvn" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="false" formItem:sb="使用旧版下拉入口" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/zgq" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="false" formItem:sb="强制使用sdk打开小游戏" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/zgc" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="false" formItem:sb="强制使用sdk打开小程序" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/zgb" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="false" formItem:sb="打开JankCanary Brief模式" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/zgh" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="false" formItem:sb="强制打开ipv6模式" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/zgg" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="false" formItem:sb="打开同层video开关" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/zgf" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="false" formItem:sb="打开同层live开关" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/zgi" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="false" formItem:sb="强制闪屏广告使用空预加载列表进行选单" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/zc5" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="false" formItem:sb="容器debug开关" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/zdz" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="false" formItem:sb="双通道下载" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/ze3" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="false" formItem:sb="小游戏:使用本地tritonso" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/ze0" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="false" formItem:sb="小游戏:使用本地JsLib" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <EditText android:id="@id/zga" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="\ 1108617468" android:hint="appid" android:layout_weight="2.0" />
+            <Button android:id="@id/zge" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="启动小游戏" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <EditText android:id="@id/zgj" android:layout_width="0.0dip" android:layout_height="50.0dip" android:hint="scheme" android:layout_weight="2.0" />
+            <Button android:id="@id/zgd" android:layout_width="0.0dip" android:layout_height="50.0dip" android:text="scheme 启动" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</com.tencent.mobileqq.widget.BounceScrollView>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="11.0dip" android:textColor="@color/z7" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/aql" android:focusable="true" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+    <FrameLayout android:id="@id/tui" android:background="@drawable/kra" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="10.0dip">
+        <RelativeLayout android:id="@id/aqh" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/aqi" android:layout_width="136.0dip" android:layout_height="145.0dip" android:layout_centerInParent="true" />
+            <TextView android:textSize="14.0dip" android:textColor="#80000000" android:id="@id/tuk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="17.0dip" android:text="@string/qlc" android:layout_below="@id/aqi" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/aqe" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.tencent.mobileqq.widget.RoundImageView android:id="@id/aqf" android:layout_width="fill_parent" android:layout_height="302.0dip" android:scaleType="centerCrop" android:adjustViewBounds="true" android:layout_alignParentTop="true" />
+            <TextView android:textSize="18.0dip" android:textStyle="bold" android:textColor="#ff000000" android:ellipsize="end" android:gravity="center" android:id="@id/aqm" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="17.0dip" android:layout_marginTop="37.0dip" android:layout_marginRight="17.0dip" android:lines="1" android:includeFontPadding="false" android:layout_below="@id/aqf" />
+            <TextView android:textSize="11.0dip" android:textColor="@color/skin_gray2" android:ellipsize="end" android:gravity="center" android:id="@id/lc9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:lines="1" android:includeFontPadding="false" android:layout_below="@id/aqm" />
+            <TextView android:textSize="14.0dip" android:textColor="#ff03081a" android:ellipsize="end" android:id="@id/aqd" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="17.0dip" android:layout_marginTop="36.0dip" android:layout_marginRight="17.0dip" android:text="asfasdasdasd" android:lines="3" android:layout_below="@id/aqm" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <LinearLayout android:layout_gravity="bottom|center" android:orientation="horizontal" android:id="@id/tuh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="40.0dip">
+            <TextView android:textSize="12.0sp" android:textColor="#ff03081a" android:id="@id/tuj" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/64t" />
+            <TextView android:textColor="#ffd2d4d9" android:gravity="center_horizontal" android:id="@id/tv8" android:visibility="gone" android:layout_width="70.0dip" android:layout_height="wrap_content" android:text="|" />
+            <TextView android:textSize="12.0sp" android:textColor="#ff03081a" android:id="@id/aqb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/64q" />
+        </LinearLayout>
+        <Button android:textSize="17.0dip" android:textStyle="bold" android:textColor="#ffffffff" android:ellipsize="middle" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/aqc" android:background="@drawable/kwd" android:layout_width="236.0dip" android:layout_height="40.0dip" android:layout_marginLeft="17.0dip" android:layout_marginRight="17.0dip" android:layout_marginBottom="68.0dip" android:singleLine="true" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="0.30000007dip" android:top="0.30000007dip" android:right="0.30000007dip" android:bottom="0.30000007dip">
+        <shape android:shape="rectangle">
+            <corners android:radius="12.0dip" />
+            <stroke android:width="2.6999817dip" android:color="@color/qui_common_brand_standard" />
+        </shape>
+    </item>
+</layer-list>

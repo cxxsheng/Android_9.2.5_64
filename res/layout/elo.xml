@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="36.0dip" android:contentDescription="@string/1jy"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.component.banner.DownToUpViewSwitcher android:id="@id/x6i" android:layout_width="fill_parent" android:layout_height="36.0dip" android:importantForAccessibility="no" app:9f="3000" app:ary="true" app:b66="200" />
+</merge>

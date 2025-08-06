@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/wvf" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/wvg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:id="@id/wvb" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/54o" android:background="@drawable/guild_live_fading_edge" android:layout_width="fill_parent" android:layout_height="70.0dip">
+        <ImageView android:layout_gravity="end|bottom|center" android:id="@id/wve" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="12.0dip" android:stateListAnimator="@animator/n" />
+        <ImageView android:textColor="@color/al3" android:gravity="center" android:layout_gravity="end|bottom|center" android:id="@id/wvd" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginRight="49.0dip" android:layout_marginBottom="12.0dip" android:src="@drawable/guild_live_danmu_enable" />
+    </FrameLayout>
+</FrameLayout>

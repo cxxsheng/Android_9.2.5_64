@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/root_layout" android:background="@drawable/guild_popup_drag_window_titlebar_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/vz1" android:background="@drawable/guild_at_notice_header_icon" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginTop="13.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayp" android:textColor="#ff1a1c1e" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginTop="28.0dip" android:text="@string/0d7" android:textFontWeight="500" app:aon="fic" app:ap6="fic" app:ap9="@id/vz1" />
+    <androidx.core.widget.NestedScrollView android:id="@id/46e" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="23.0dip" app:ap6="fic" app:ap9="@id/title">
+        <include layout="@layout/eh3" />
+    </androidx.core.widget.NestedScrollView>
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/send_btn" android:background="@drawable/guild_token_blue_button_bg" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginBottom="28.0dip" android:text="@string/0d6" android:layout_marginStart="21.0dip" android:layout_marginEnd="17.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

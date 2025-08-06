@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="78.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.immersive.views.live.QFSLiveAvatarAnimView android:id="@id/yqm" android:clipChildren="false" android:layout_width="78.0dip" android:layout_height="78.0dip" />
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:background="@drawable/naz" android:layout_width="42.0dip" android:layout_height="15.0dip" android:layout_marginTop="55.0dip">
+        <com.tencent.biz.qqcircle.immersive.views.live.QFSLiveDotWaveView android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/ysb" android:layout_width="7.1999817dip" android:layout_height="7.1999817dip" android:layout_marginLeft="5.0dip" />
+        <TextView android:textSize="8.0dip" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.5dip" android:text="直播中" />
+    </LinearLayout>
+    <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/yql" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="75.0dip" android:singleLine="true" />
+</FrameLayout>

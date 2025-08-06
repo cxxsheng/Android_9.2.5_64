@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/guild_qui_common_bg_middle_light_bg_cornor_8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/cgv"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.profile.profilecard.baseprofile.card.GuildProfileTopBanner android:id="@id/5r0" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <androidx.core.widget.NestedScrollView android:id="@id/iia" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/5r0">
+        <LinearLayout android:orientation="vertical" android:id="@id/wvp" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </androidx.core.widget.NestedScrollView>
+    <com.tencent.mobileqq.guild.component.animator.ScanningLightView android:id="@id/4q5" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="210.0dip" android:layout_marginTop="150.0dip" android:src="@drawable/guild_profile_loading_bg" android:scaleType="fitStart" android:layout_alignTop="@id/iia" />
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clipChildren="false" android:layout_width="108.0dip" android:layout_height="130.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <org.libpag.PAGView android:id="@id/34g" android:layout_width="108.0dip" android:layout_height="108.0dip" android:layout_alignParentBottom="true" />
+    <ImageView android:id="@id/34f" android:layout_width="108.0dip" android:layout_height="108.0dip" android:layout_marginBottom="-42.0dip" android:layout_above="@id/34d" android:layout_centerHorizontal="true" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/34e" android:background="@drawable/l38" android:clipChildren="false" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginBottom="-5.0dip" android:divider="@null" android:layout_above="@id/34f" android:layout_centerHorizontal="true" />
+    <org.libpag.PAGView android:id="@id/34d" android:layout_width="108.0dip" android:layout_height="108.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.onlinestatus.view.ConsumeEventTopGestureLayout android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/vet" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <View android:id="@id/6yo" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/fho" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/5op" android:background="@drawable/j2q" android:padding="1.5dip" android:layout_width="110.0dip" android:layout_height="@dimen/n8" android:layout_marginTop="42.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic">
+            <RelativeLayout android:id="@id/cny" android:background="@drawable/j2r" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/c8f" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="好友" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/4vb" android:background="@drawable/j2r" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/c8f" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="广场" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <ImageView android:id="@id/yen" android:paddingTop="@dimen/ni" android:paddingBottom="@dimen/ni" android:layout_width="@dimen/n8" android:layout_height="@dimen/n8" android:layout_marginTop="@dimen/c8u" android:src="@drawable/qui_chevron_left_icon_nav_secondary" android:scaleType="centerInside" android:contentDescription="@string/4xk" android:paddingStart="@dimen/na" android:paddingEnd="@dimen/ms" android:layout_marginStart="@dimen/n0" app:ap6="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.tencent.mobileqq.onlinestatus.view.ConsumeEventTopGestureLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/bde" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/4q7" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:id="@id/kw9" android:background="@drawable/m6t" android:layout_width="260.0dip" android:layout_height="508.0dip" android:layout_marginTop="46.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        <View android:id="@id/77q" android:background="@drawable/m6t" android:layout_width="92.0dip" android:layout_height="20.0dip" android:layout_marginLeft="27.0dip" android:layout_marginBottom="8.0dip" android:layout_marginStart="27.0dip" app:aoi="@id/756" app:ap6="fic" />
+        <View android:id="@id/756" android:background="@drawable/m6t" android:layout_width="292.0dip" android:layout_height="20.0dip" android:layout_marginBottom="8.0dip" app:aoi="@id/75z" app:ap6="@id/77q" />
+        <View android:id="@id/75z" android:background="@drawable/m6t" android:layout_width="60.0dip" android:layout_height="20.0dip" android:layout_marginBottom="24.0dip" app:aoi="@id/765" app:ap6="@id/77q" />
+        <View android:id="@id/760" android:background="@drawable/m6t" android:layout_width="60.0dip" android:layout_height="20.0dip" android:layout_marginLeft="8.0dip" android:layout_marginBottom="24.0dip" android:layout_marginStart="8.0dip" app:aoi="@id/765" app:ap5="@id/75z" />
+        <View android:id="@id/761" android:background="@drawable/m6t" android:layout_width="60.0dip" android:layout_height="20.0dip" android:layout_marginLeft="8.0dip" android:layout_marginBottom="24.0dip" android:layout_marginStart="8.0dip" app:aoi="@id/765" app:ap5="@id/760" />
+        <View android:id="@id/765" android:background="@drawable/m6t" android:layout_width="367.0dip" android:layout_height="39.0dip" android:layout_marginBottom="32.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/error_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/y95" android:layout_width="200.0dip" android:layout_height="150.0dip" android:layout_marginTop="288.0dip" android:src="@drawable/odn" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="14.0sp" android:textColor="#ffa6a6a6" android:id="@id/6bs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/y95" />
+        <FrameLayout android:id="@id/tmu" android:background="@drawable/qvideo_skin_wink_template_preview_start_make_corner" android:layout_width="188.0dip" android:layout_height="40.0dip" android:layout_marginTop="16.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/6bs">
+            <TextView android:textSize="16.0sp" android:textColor="@android:color/white" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="重新加载" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageView android:layout_gravity="start|center|top" android:id="@id/753" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:src="@drawable/odd" android:layout_marginStart="10.0dip" />
+</FrameLayout>

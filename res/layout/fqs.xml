@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/qui_bg_nav_secondary" android:layout_width="fill_parent" android:layout_height="@dimen/cx8"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/0er" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_centerInParent="true">
+        <com.tencent.qqnt.qbasealbum.view.PressEffectRelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@id/0em" android:background="@drawable/k9c" android:paddingLeft="8.0dip" android:paddingTop="5.0dip" android:paddingRight="8.0dip" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="34.0dip" android:minWidth="117.0dip" android:paddingHorizontal="8.0dip" android:paddingVertical="5.0dip">
+            <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_nav_secondary" android:ellipsize="end" android:id="@id/0es" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="140.0dip" android:text="@string/360" android:singleLine="true" android:includeFontPadding="false" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/0eq" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/k90" android:layout_centerVertical="true" android:layout_marginStart="4.0dip" android:layout_toEndOf="@id/0es" />
+        </com.tencent.qqnt.qbasealbum.view.PressEffectRelativeLayout>
+        <com.tencent.qqnt.qbasealbum.view.PressEffectRelativeLayout android:id="@id/0en" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginStart="32.0dip">
+            <TextView android:textSize="17.0sp" android:textColor="@color/c7n" android:ellipsize="end" android:id="@id/0ef" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="140.0dip" android:text="视频素材" android:singleLine="true" android:includeFontPadding="false" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/0ee" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/n6r" android:layout_centerVertical="true" android:layout_marginStart="4.0dip" android:layout_toEndOf="@id/0ef" />
+        </com.tencent.qqnt.qbasealbum.view.PressEffectRelativeLayout>
+    </LinearLayout>
+    <com.tencent.qqnt.qbasealbum.view.CompoundButton android:id="@id/0et" android:background="@drawable/k8z" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_centerVertical="true" android:contentDescription="@string/353" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" />
+</RelativeLayout>

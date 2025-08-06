@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <HorizontalScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginEnd="16.0dip" app:aod="true" app:aoh="fic" app:aoo="@id/3x9" app:aow="0.0" app:ap6="fic" app:ap_="fic">
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="11.0dip" android:paddingRight="11.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="11.0dip">
+            <include android:id="@id/amr" layout="@layout/f4r" />
+            <include android:id="@id/tpv" layout="@layout/f4r" />
+        </LinearLayout>
+    </HorizontalScrollView>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/3x9" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginEnd="16.0dip" app:aoh="fic" app:ap4="fic" app:ap_="fic">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/3x_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="默认" />
+        <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:layout_width="16.0dip" android:layout_height="16.0dip" android:tint="@color/qui_common_text_primary" android:layout_marginStart="3.0dip" app:ahl="@drawable/guild_vector_icon_transfer_vertical" app:ahm="1.37" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

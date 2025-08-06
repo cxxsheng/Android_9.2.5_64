@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:visibility="gone" android:layout_width="176.0dip" android:layout_height="58.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/vjy" android:background="@drawable/kfa" android:layout_width="58.0dip" android:layout_height="58.0dip" android:layout_alignParentRight="true" />
+    <View android:id="@id/vjx" android:layout_width="58.0dip" android:layout_height="58.0dip" android:layout_alignParentRight="true" />
+    <com.tencent.biz.qqcircle.widgets.QCircleMarqueeTextView android:gravity="center_vertical" android:id="@id/z3e" android:paddingBottom="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginRight="53.0dip" android:layout_alignParentRight="true" app:sw="@color/al3" app:t2="14.0dip" />
+    <com.tencent.biz.qqcircle.widgets.QCircleMarqueeTextView android:gravity="center_vertical" android:id="@id/z3d" android:paddingBottom="3.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" app:sw="@color/al3" app:t2="12.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:id="@id/zr8" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:layout_marginRight="53.0dip" android:includeFontPadding="false" android:layout_alignParentRight="true" android:fontFamily="sans-serif-condensed-medium" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:id="@id/v6g" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:includeFontPadding="false" />
+</RelativeLayout>

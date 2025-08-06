@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="40.0dip">
+        <include android:layout_width="wrap_content" layout="@layout/hdl" />
+        <LinearLayout android:layout_gravity="right" android:id="@id/si8" android:layout_width="wrap_content" android:layout_height="40.0dip" />
+        <View android:layout_gravity="bottom" android:id="@id/vx3" android:background="#19000000" android:paddingLeft="7.299988dip" android:paddingRight="7.299988dip" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    </FrameLayout>
+</LinearLayout>

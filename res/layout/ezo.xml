@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/5ij" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.mobileqq.guild.media.thirdapp.widget.GuildMediaThirdAppFullScreenActionBar android:gravity="center_vertical" android:layout_gravity="bottom" android:id="@id/5hy" android:background="@drawable/guild_full_screen_action_bar_bg" android:paddingBottom="5.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</FrameLayout>

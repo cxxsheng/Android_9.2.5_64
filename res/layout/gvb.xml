@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/7dl" android:background="@drawable/ksz" android:layout_width="fill_parent" android:layout_height="@dimen/c95" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="@dimen/ms" android:layout_marginRight="@dimen/c8f">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/c8f" android:layout_marginRight="@dimen/c8f">
+            <TextView android:textSize="@dimen/day" android:textColor="@color/qui_common_text_primary" android:id="@id/seb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4vs" />
+            <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_secondary" android:id="@id/sea" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/na" android:text="@string/4vz" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginEnd="@dimen/c8f" android:layout_alignParentEnd="true">
+            <TextView android:textSize="@dimen/day" android:textColor="@color/qui_common_text_secondary" android:id="@id/se_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4vv" />
+            <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

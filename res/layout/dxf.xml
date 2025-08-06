@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.qqnt.aio.widget.SelectableLinearLayout android:id="@id/0oa" android:paddingLeft="12.0dip" android:paddingTop="9.5dip" android:paddingRight="12.0dip" android:paddingBottom="9.5dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="12.0dip" android:paddingVertical="9.5dip">
+        <com.tencent.qqnt.aio.widget.SelectableTextView android:textSize="17.0sp" android:id="@id/0ob" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.tencent.qqnt.aio.widget.SelectableLinearLayout>
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <size android:height="1.0dip" android:width="2.0dip" />
+    <corners android:topLeftRadius="6.0dip" android:topRightRadius="6.0dip" android:bottomRightRadius="6.0dip" />
+    <solid android:color="@color/cu1" />
+</shape>

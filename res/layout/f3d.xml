@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.profile.profilecard.widget.GiftLayout android:id="@id/x1_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/x14"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

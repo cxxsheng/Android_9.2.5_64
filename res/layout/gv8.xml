@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/48n" android:background="#cc0a081f" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="48.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/dmh" android:background="#ff0b0820" android:paddingTop="12.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xuv" android:background="@drawable/l42" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="14.0dip" android:layout_marginEnd="12.0dip" app:aoo="@id/bva" app:ap6="fic" app:ap_="fic">
+            <FrameLayout android:id="@id/54k" android:padding="8.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:ap6="fic">
+                <CheckedTextView android:id="@id/54j" android:background="@drawable/jtv" android:visibility="visible" android:layout_width="37.0dip" android:layout_height="20.0dip" />
+            </FrameLayout>
+            <TextView android:textSize="14.0dip" android:textColor="@color/cj6" android:ellipsize="marquee" android:id="@id/xuk" android:background="#00000000" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:clickable="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="36.0dip" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:textIsSelectable="true" android:paddingEnd="16.0dip" app:aoh="@id/dmu" app:aon="@id/dmu" app:ap6="@id/dmu" app:ap_="@id/dmu" />
+            <com.tencent.widget.XEditText android:textSize="14.0dip" android:id="@id/dmu" android:background="@null" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxHeight="120.0dip" android:minHeight="36.0dip" android:includeFontPadding="false" android:imeOptions="actionDone|flagNoExtractUi|flagNoFullscreen" android:paddingEnd="16.0dip" app:aon="fic" app:ap5="@id/54k" app:ap_="fic" app:apr="16.0dip" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView android:textSize="14.0dip" android:gravity="center" android:layout_gravity="bottom" android:id="@id/send_btn" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="3.0dip" android:text="发送" android:includeFontPadding="false" app:aoh="@id/xuv" app:aon="fic" />
+        <ImageView android:id="@id/ulk" android:background="@drawable/o5o" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="5.0dip" app:aoh="@id/xuv" app:aoo="@id/send_btn" />
+        <ImageView android:id="@id/bva" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="5.0dip" app:aoh="@id/xuv" app:aoo="@id/ulk" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/v4y" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="@string/67m" app:ap_="fic" />
+    <ImageView android:id="@id/53n" android:layout_width="44.0dip" android:layout_height="44.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="40.0dip" android:src="@drawable/ojh" app:ap0="fic" app:ap9="@id/v4y" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="身份证" app:ap0="@id/53n" app:ap4="@id/53n" app:ap9="@id/53n" />
+    <ImageView android:id="@id/53m" android:layout_width="44.0dip" android:layout_height="44.0dip" android:src="@drawable/ojg" app:ap0="fic" app:ap4="fic" app:ap9="@id/v4y" app:ap_="@id/53n" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="回乡证" app:ap0="@id/53m" app:ap4="@id/53m" app:ap9="@id/53m" />
+    <ImageView android:id="@id/53o" android:layout_width="44.0dip" android:layout_height="44.0dip" android:layout_marginRight="20.0dip" android:src="@drawable/ojk" app:ap4="fic" app:ap9="@id/v4y" app:ap_="@id/53n" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="台胞证" app:ap4="@id/53o" app:ap9="@id/53o" />
+</androidx.constraintlayout.widget.ConstraintLayout>

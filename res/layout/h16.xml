@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:quisecnavbar="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.setting.widget.SettingOverScrollRecyclerView android:id="@id/i4m" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:accessibilityTraversalAfter="@id/jo9" />
+    <View android:id="@id/5mq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:importantForAccessibility="no" />
+    <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:accessibilityTraversalBefore="@id/i4m" quisecnavbar:a4a="jfo" quisecnavbar:aqe="xoa" quisecnavbar:b58="jfo" />
+</FrameLayout>

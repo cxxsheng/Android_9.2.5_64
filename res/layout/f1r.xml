@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/zlj" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:background="@drawable/guild_aio_msg_notify_setting_icon" android:layout_width="16.0dip" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:layout_marginRight="16.0dip" />
+    <TextView android:textSize="13.0sp" android:textColor="#ffa2a5ac" android:ellipsize="middle" android:layout_gravity="center_vertical" android:id="@id/0im" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="250.0dip" android:text="@string/16z" android:singleLine="true" />
+    <TextView android:textSize="13.0sp" android:textColor="#ff3ab0ff" android:layout_gravity="center_vertical" android:id="@id/u63" android:paddingLeft="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/170" />
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/gmz" android:layout_width="61.0dip" android:layout_height="65.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/dop" android:layout_width="61.0dip" android:layout_height="61.0dip">
+        <ImageView android:id="@id/dq5" android:layout_width="45.0dip" android:layout_height="24.0dip" android:layout_marginTop="12.0dip" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="8.0dip" android:layout_marginBottom="6.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <TextView android:textSize="6.0sp" android:textColor="@color/black" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/f5e" android:layout_width="wrap_content" android:layout_height="8.0dip" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:singleLine="true" android:layout_alignParentLeft="true" />
+            <ImageView android:id="@id/4oz" android:layout_width="12.0dip" android:layout_height="6.0dip" android:layout_marginTop="1.0dip" android:layout_marginBottom="1.0dip" android:scaleType="fitStart" android:layout_toRightOf="@id/f5e" />
+        </RelativeLayout>
+        <ImageView android:id="@id/6xk" android:layout_width="@dimen/c8o" android:layout_height="@dimen/mr" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/4gf" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/f6" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+</RelativeLayout>

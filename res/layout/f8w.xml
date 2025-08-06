@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@drawable/guild_schedule_create_tips_bubble_bg" android:layout_width="208.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/aw5" android:textColor="@color/guild_schedule_create_tip" android:paddingLeft="@dimen/ms" android:paddingTop="@dimen/ms" android:paddingRight="@dimen/ms" android:paddingBottom="@dimen/ms" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="有什么日程、活动安排吗？快来创建日程吧～" android:paddingHorizontal="@dimen/ms" android:paddingVertical="@dimen/ms" />
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/2kq" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:id="@id/1m3" android:layout="@layout/g_x" android:layout_width="fill_parent" android:layout_height="98.0dip" app:ap6="fic" app:ap_="fic" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/1vy" android:layout_width="wrap_content" android:layout_height="fill_parent" app:ap6="fic" app:ap_="fic">
+        <com.tencent.biz.qqcircle.widgets.QFSPressEffectImageView android:id="@id/1yh" android:padding="4.0dip" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginLeft="12.0dip" android:src="@drawable/oju" android:contentDescription="@string/4f4" />
+        <ViewStub android:id="@id/1yj" android:padding="4.0dip" android:layout="@layout/g_w" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginLeft="12.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:layout_width="0.0dip" android:layout_height="fill_parent" app:aoo="@id/2c8" app:ap5="@id/1vy" app:ap_="fic">
+        <com.tencent.biz.qqcircle.richframework.widget.TabLayoutCompat android:id="@id/vnc" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="fill_parent" app:xi="8.0dip" app:xj="20.0dip" app:xo="52.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:id="@id/2c8" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="6.0dip" android:layout_alignParentRight="true" app:aon="fic" app:ap_="fic">
+        <ViewStub android:id="@id/220" android:clipChildren="false" android:clipToPadding="false" android:layout="@layout/ghk" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginRight="4.0dip" />
+        <ViewStub android:id="@id/2kb" android:layout="@layout/gqh" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginRight="4.0dip" />
+        <ViewStub android:id="@id/1yb" android:layout="@layout/go5" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginRight="4.0dip" />
+        <ViewStub android:id="@id/222" android:clipChildren="false" android:clipToPadding="false" android:layout="@layout/ghk" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginRight="4.0dip" />
+    </LinearLayout>
+    <ViewStub android:id="@id/1y_" android:layout="@layout/go4" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginStart="50.0dip" android:layout_marginEnd="16.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

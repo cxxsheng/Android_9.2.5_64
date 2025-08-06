@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/2p1" android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/gac" />
+    <ViewStub android:layout_gravity="top" android:id="@id/1o8" android:layout="@layout/ga_" android:layout_width="fill_parent" android:layout_height="120.0dip" />
+    <ViewStub android:id="@id/0g2" android:layout="@layout/gkw" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:layout_gravity="bottom" android:id="@id/1na" android:layout="@layout/ga6" android:layout_width="fill_parent" android:layout_height="132.0dip" />
+    <ViewStub android:layout_gravity="bottom|center" android:id="@id/25u" android:visibility="gone" android:layout="@layout/gr6" android:layout_width="@dimen/d1d" android:layout_height="@dimen/d1c" android:layout_marginBottom="110.0dip" />
+    <ViewStub android:layout_gravity="end|bottom|center" android:id="@id/10a" android:visibility="gone" android:layout="@layout/gqz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="18.0dip" />
+    <include layout="@layout/ga5" />
+</FrameLayout>

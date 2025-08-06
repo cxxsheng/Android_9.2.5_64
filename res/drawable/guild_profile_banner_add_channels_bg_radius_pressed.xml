@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/guild_profile_banner_add_channels_bg_radius_normal" />
+    <item android:left="0.5dip" android:top="0.5dip" android:right="0.5dip" android:bottom="0.5dip">
+        <shape>
+            <corners android:radius="6.0dip" />
+            <solid android:color="@color/qui_common_overlay_light" />
+        </shape>
+    </item>
+</layer-list>

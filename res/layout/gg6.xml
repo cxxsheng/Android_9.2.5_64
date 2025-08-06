@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:visibility="gone" android:layout_width="wrap_content" android:layout_height="30.0dip" android:paddingEnd="9.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/1if" android:layout_width="wrap_content" android:layout_height="24.0dip" android:paddingStart="12.0dip" android:paddingEnd="12.0dip">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/1t3" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/nsf" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/1t7" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/qui_interact_thanks_flower_text_primary" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_vertical" android:id="@id/6mq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="14.0dip" />
+    </FrameLayout>
+</FrameLayout>

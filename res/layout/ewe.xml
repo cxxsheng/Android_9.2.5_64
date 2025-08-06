@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.activity.recent.cur.DragFrameLayout android:id="@id/urm" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include android:id="@id/wq_" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/eqx" />
+        <include android:id="@id/wq2" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/ewb" />
+    </com.tencent.mobileqq.activity.recent.cur.DragFrameLayout>
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/v7y" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</FrameLayout>

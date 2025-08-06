@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/t_8" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/title" android:layout_width="fill_parent" android:layout_height="54.0dip">
+        <FrameLayout android:id="@id/ufv" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:stateListAnimator="@animator/n">
+            <ImageView android:layout_gravity="center" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_chevron_left" android:stateListAnimator="@animator/n" />
+        </FrameLayout>
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_nav_secondary" android:ellipsize="end" android:id="@id/wzf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="交友频道" android:singleLine="true" android:layout_centerInParent="true" android:textFontWeight="500" />
+    </RelativeLayout>
+    <include android:id="@id/wwi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" layout="@layout/ez2" />
+</RelativeLayout>

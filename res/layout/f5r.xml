@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0sp" android:textColor="@color/guild_skin_color_222222_e8e9ea" android:id="@id/dqd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dip" app:ap6="fic" app:ap_="fic" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/it6" android:layout_width="wrap_content" android:layout_height="18.0dip" android:layout_marginEnd="12.0dip" app:aoh="@id/dqd" app:aon="fic" app:ap_="@id/dqd">
+        <TextView android:textSize="12.0sp" android:textColor="@color/guild_skin_999999_5d6064" android:id="@id/f0q" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/16f" android:includeFontPadding="false" android:layout_marginEnd="4.0dip" />
+        <ImageView android:id="@id/f06" android:layout_width="7.0dip" android:layout_height="11.0dip" android:src="@drawable/skin_more_arrow" android:scaleType="centerCrop" />
+    </LinearLayout>
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/5hn" android:clipChildren="false" android:layout_width="0.0dip" android:layout_height="270.0dip" android:layout_marginTop="7.0dip" app:aon="fic" app:aow="0.0" app:ap6="fic" app:ap9="@id/dqd" app:apg="0.93" />
+    <ImageView android:id="@id/4bu" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="2.0dip" android:src="@drawable/guild_scroll_arrow" app:aoh="@id/5hn" app:ap5="fic" app:ap_="@id/5hn" />
+</androidx.constraintlayout.widget.ConstraintLayout>

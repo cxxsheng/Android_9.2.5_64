@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/37b" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/k_" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/37m" android:background="@drawable/l70" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginBottom="90.0dip" android:drawablePadding="4.0dip" android:drawableStart="@drawable/op6" />
+    <TextView android:textSize="36.0dip" android:textColor="@color/bdm" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/7in" android:background="@drawable/m3p" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="108.0dip" android:layout_marginBottom="10.0dip" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/vf_" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="31.0dip">
+        <SeekBar android:layout_gravity="bottom" android:id="@id/vh1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="14.0dip" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" style="@style/b00" />
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/37l" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="4.0dip" android:layout_marginBottom="14.0dip" />
+        <ImageView android:layout_gravity="bottom" android:id="@id/vh2" android:background="@drawable/l60" android:layout_width="6.0dip" android:layout_height="6.0dip" />
+    </FrameLayout>
+</FrameLayout>

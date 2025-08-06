@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <stroke android:width="0.5dip" android:color="@color/qui_common_border_standard" />
+            <solid android:color="@color/qui_common_bg_bottom_light" />
+        </shape>
+    </item>
+    <item>
+        <bitmap android:gravity="center" android:src="@drawable/esz" android:tint="@color/qui_common_icon_primary" />
+    </item>
+</layer-list>

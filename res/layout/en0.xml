@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.discoveryv2.content.view.DiscoveryV2RootView android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/wcj" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" app:bi5="@dimen/na" app:bi7="@dimen/na" />
+    <ImageView android:id="@id/wcl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="27.0dip" android:scaleType="fitStart" android:layout_marginStart="@dimen/ms" />
+    <LinearLayout android:orientation="vertical" android:id="@id/wck" android:paddingLeft="@dimen/nj" android:paddingTop="@dimen/n6" android:paddingRight="@dimen/nj" android:paddingBottom="@dimen/c8m" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c93" android:paddingHorizontal="@dimen/nj" />
+</com.tencent.mobileqq.guild.discoveryv2.content.view.DiscoveryV2RootView>

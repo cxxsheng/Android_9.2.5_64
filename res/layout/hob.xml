@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent" xmlns:app="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.relation.common.widget.banner.Banner android:id="@id/a58" android:layout_width="fill_parent" android:layout_height="200.0dip" android:layout_margin="10.0dip" app:a0s="@color/al3" app:a0v="@color/bm" />
+    <com.tencent.relation.common.widget.squaredIndicator.SquaredIndicatorView android:orientation="vertical" android:id="@id/4pz" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

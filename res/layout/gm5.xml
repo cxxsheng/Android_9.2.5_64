@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.widgets.QFSPressEffectImageView android:layout_gravity="center|top" android:id="@id/27z" android:layout_width="29.0dip" android:layout_height="29.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/qvideo_skin_icon_tab_publish_experiment3_dark" android:scaleType="fitCenter" />
+    <TextView android:textSize="@dimen/dcd" android:textColor="@color/qui_common_text_white" android:layout_gravity="bottom|center" android:id="@id/280" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6.0dip" android:text="发视频" />
+</FrameLayout>

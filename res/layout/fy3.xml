@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root_layout" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.core.widget.NestedScrollView android:id="@id/iig" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <Space android:layout_width="wrap_content" android:layout_height="@dimen/c8f" />
+                <com.tencent.mobileqq.troop.homework.common.widget.mediaedit.view.HWMediaEditFoldView android:id="@id/z5q" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <include layout="@layout/hxq" />
+                <include layout="@layout/hxn" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_button_text_secondary_default" android:gravity="center" android:id="@id/3sl" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:layout_alignParentBottom="true" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</RelativeLayout>

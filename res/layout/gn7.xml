@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="right" android:clipChildren="false" android:clipToPadding="false" android:layout_width="73.29999dip" android:layout_height="200.0dip" android:layout_marginTop="82.0dip">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/158" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic">
+            <View android:id="@id/152" android:layout_marginTop="0.0dip" style="@style/a5e" />
+            <View android:id="@id/153" style="@style/a5e" />
+            <View android:id="@id/154" style="@style/a5e" />
+            <View android:id="@id/155" style="@style/a5e" />
+            <View android:id="@id/156" style="@style/a5e" />
+            <View android:id="@id/157" style="@style/a5e" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center" android:id="@id/1py" android:visibility="gone" android:layout_width="56.0dip" android:layout_height="52.0dip" app:aoh="@id/158" app:ap0="fic" app:ap4="fic" app:ap_="@id/158" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/151" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ap0="fic" app:ap4="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageView android:id="@id/14z" android:background="@drawable/np8" android:visibility="gone" android:layout_width="29.0dip" android:layout_height="33.0dip" />
+</FrameLayout>

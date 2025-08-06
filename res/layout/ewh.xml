@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.mainframe.view.GuildChannelNameTextView android:textSize="18.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/xsc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:layout_marginBottom="6.0dip" android:text="@string/0wo" android:singleLine="true" android:layout_marginStart="13.0dip" app:aod="true" app:aoi="@id/wzl" app:aoo="@id/xsd" app:aow="0.0" app:aox="06p" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.mobileqq.guild.mainframe.view.GuildDragTextView android:textColor="@color/qui_common_text_allwhite_primary" android:id="@id/xsd" android:background="@drawable/guild_page_strong_unread_bg" android:visibility="gone" android:layout_marginStart="7.0dip" app:aoh="@id/xsc" app:aon="fic" app:aow="0.0" app:ap5="@id/xsc" app:ap_="@id/xsc" style="@style/cg" />
+    <ImageView android:id="@id/wqg" android:layout_width="25.0dip" android:layout_height="25.0dip" android:src="@drawable/guild_token_inbox_setting_icon" android:layout_marginEnd="13.0dip" android:stateListAnimator="@animator/n" app:aoh="@id/xsc" app:aon="fic" app:ap_="@id/xsc" />
+    <com.tencent.mobileqq.banner.TipsBar android:id="@id/wzl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="6.0dip" app:aoh="fic" app:ap6="fic" app:ap9="@id/xsc" />
+</androidx.constraintlayout.widget.ConstraintLayout>

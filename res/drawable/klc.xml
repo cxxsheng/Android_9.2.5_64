@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/qui_common_bg_bottom_standard_bg" />
+    <item android:drawable="@drawable/qui_common_fill_light_primary_bg" />
+</layer-list>

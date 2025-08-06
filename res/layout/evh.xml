@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:id="@id/wp8" android:layout="@layout/evi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="5.0dip" android:layout_marginHorizontal="16.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/x8f" android:layout_width="fill_parent" android:layout_height="39.0dip" android:layout_marginTop="4.0dip">
+        <com.tencent.mobileqq.guild.homev2.views.widget.GuildHomeV2PageTabBar android:id="@id/wp9" android:layout_width="0.0dip" android:layout_height="39.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        <FrameLayout android:id="@id/tvo" android:layout_width="wrap_content" android:layout_height="fill_parent" app:aon="fic" app:ap_="fic" />
+        <View android:id="@id/wwn" android:layout_width="fill_parent" android:layout_height="0.5dip" app:aoh="fic" app:ap0="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/wp_" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/wjv" />
+</merge>

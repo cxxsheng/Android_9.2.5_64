@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/qui_common_feedback_error" android:gravity="center" android:id="@id/um7" android:background="@drawable/qui_cardlist_item_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/6hx" style="@style/l6" />
+</LinearLayout>

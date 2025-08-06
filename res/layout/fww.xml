@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/al3" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true" android:backgroundTint="@color/qwallet_verify_bg_fit_night_mode_color"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include layout="@layout/fvq" />
+            <ImageView android:layout_width="60.0dip" android:layout_height="60.0dip" android:layout_marginTop="140.0dip" android:src="@drawable/kd7" />
+            <TextView android:textSize="@dimen/ayp" android:textStyle="bold" android:textColor="@color/qwallet_verify_text_fit_night_mode_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="@string/e1h" android:includeFontPadding="false" />
+            <TextView android:textSize="@dimen/aym" android:textColor="@color/qwallet_verify_text_fit_night_mode_color" android:id="@id/0sx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/3af" android:includeFontPadding="false" />
+        </LinearLayout>
+    </ScrollView>
+    <Button android:textSize="@dimen/ayp" android:textStyle="bold" android:textColor="@color/qwallet_black_fit_night_mode_color" android:layout_gravity="bottom" android:id="@id/0t4" android:background="@drawable/ld1" android:layout_width="fill_parent" android:layout_height="@dimen/nc" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="50.0dip" android:text="@string/e5o" android:includeFontPadding="false" android:layout_marginHorizontal="16.0dip" />
+</FrameLayout>

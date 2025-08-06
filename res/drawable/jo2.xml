@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rotate android:interpolator="@android:anim/linear_interpolator" android:duration="1000" android:fromDegrees="0.0" android:toDegrees="359.0" android:pivotX="50.0%" android:pivotY="50.0%" android:repeatCount="infinite"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shape android:shape="ring" android:innerRadiusRatio="3.0" android:thicknessRatio="8.0" android:useLevel="false">
+        <gradient android:startColor="#29999999" android:endColor="#ff999999" android:useLevel="false" android:angle="0.0" android:type="sweep" />
+    </shape>
+</rotate>

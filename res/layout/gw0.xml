@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/0cl" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:focusable="true" android:focusableInTouchMode="true" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:importantForAccessibility="no"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/gvi" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/0ck" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <Space android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="22.0" />
+        <TextView android:textSize="24.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/6jg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/53o" android:accessibilityTraversalBefore="@id/ty0" />
+        <Space android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="85.0" />
+        <include layout="@layout/gvt" />
+        <include layout="@layout/gvu" />
+        <Space android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="40.0" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/f8w" android:layout_width="fill_parent" android:text="@string/4tu" android:layout_marginStart="48.0dip" android:layout_marginEnd="48.0dip" style="@style/a5z" />
+        <Space android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="20.0" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/i9" android:id="@id/tmg" android:layout_width="fill_parent" android:text="@string/53x" android:layout_marginStart="48.0dip" android:layout_marginEnd="48.0dip" style="@style/a61" />
+        <Space android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="400.0" />
+        <RelativeLayout android:gravity="center_horizontal" android:id="@id/zjo" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/zjp" android:layout_width="75.0dip" android:layout_height="wrap_content">
+                <ImageView android:id="@id/zja" android:padding="14.0dip" android:focusable="true" android:clickable="true" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/qui_add" android:scaleType="fitXY" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/zjb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/53x" android:singleLine="true" />
+            </LinearLayout>
+        </RelativeLayout>
+        <Space android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="50.0" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/yv6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.vas.ui.VasPagView android:layout_gravity="center" android:id="@id/633" android:visibility="visible" android:layout_width="23.0dip" android:layout_height="23.0dip" android:layout_centerInParent="true" android:translationZ="2.0dip" />
+        <com.tencent.mobileqq.wink.editor.music.lyric.widget.RoundCorneredFrameLayout android:layout_gravity="center" android:id="@id/635" android:layout_width="@dimen/bz3" android:layout_height="@dimen/bz3" app:od="4">
+            <View android:background="@color/bbe" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <FrameLayout android:id="@id/63a" android:background="@color/bbe" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/oql" />
+            </FrameLayout>
+            <ImageView android:id="@id/636" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+            <FrameLayout android:id="@id/637" android:background="@color/ajr" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <ImageView android:layout_gravity="bottom|center|right" android:id="@id/639" android:background="@drawable/od6" android:visibility="invisible" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="4.0dip" android:layout_marginBottom="4.0dip" android:src="@drawable/od7" />
+            </FrameLayout>
+        </com.tencent.mobileqq.wink.editor.music.lyric.widget.RoundCorneredFrameLayout>
+    </RelativeLayout>
+    <TextView android:textSize="11.0sp" android:textColor="@color/cj0" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/638" android:layout_width="56.0dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:maxLines="1" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.shadow.GuildShadowLayout android:id="@id/content" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ap6="fic" app:ap_="fic" app:b9h="@color/ajr" app:b9i="@color/qui_common_border_standard" app:b9j="0.5dip" app:b9l="12.0dip" app:b9o="#16000000" app:b9p="20.0dip" app:b9q="scv|scf|sbr"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.RoundFrameLayout android:id="@id/054" android:layout_width="wrap_content" android:layout_height="wrap_content" android:outlineProvider="bounds">
+        <ListView android:id="@id/ebs" android:layout_width="264.0dip" android:layout_height="wrap_content" android:listSelector="@android:color/transparent" android:divider="@drawable/guild_ai_search_model_list_divider" android:dividerHeight="0.5dip" />
+    </com.tencent.mobileqq.widget.RoundFrameLayout>
+</com.tencent.mobileqq.guild.widget.shadow.GuildShadowLayout>

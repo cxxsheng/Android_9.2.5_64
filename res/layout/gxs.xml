@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/iew" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.widget.BounceScrollView android:id="@id/m78" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/b9w" android:paddingTop="15.0dip" android:paddingBottom="15.0dip" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.mobileqq.profilecard.widget.AvatarContainer android:layout_gravity="center" android:id="@id/a32" android:padding="4.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="98.0dip" android:layout_height="98.0dip" android:contentDescription="@string/318">
+                <ImageView android:layout_gravity="bottom|center|right" android:id="@id/t8f" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginRight="-4.0dip" android:layout_marginBottom="-4.0dip" android:src="@drawable/ngb" android:scaleType="fitXY" />
+            </com.tencent.mobileqq.profilecard.widget.AvatarContainer>
+            <LinearLayout android:orientation="vertical" android:id="@id/xtt" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/f9y" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:paddingLeft="@dimen/aii" android:paddingTop="6.0dip" android:paddingRight="@dimen/aii" android:paddingBottom="6.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="56.0dip" android:minHeight="44.0dip">
+                    <TextView android:textSize="17.0sp" android:id="@id/zwa" android:text="@string/nickname" style="@style/axz" />
+                    <FrameLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aii" android:layout_marginRight="8.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center|right" android:layout_gravity="center_vertical" android:id="@id/zwb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/nickname" android:maxEms="28" android:singleLine="true" />
+                    </FrameLayout>
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+                <View android:id="@id/uwa" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ug3" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:paddingLeft="@dimen/aii" android:paddingTop="6.0dip" android:paddingRight="@dimen/aii" android:paddingBottom="6.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="56.0dip" android:minHeight="44.0dip">
+                    <TextView android:textSize="17.0sp" android:id="@id/ug4" android:text="@string/zp1" style="@style/axz" />
+                    <FrameLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aii" android:layout_marginRight="8.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center|right" android:layout_gravity="center_vertical" android:id="@id/bbb" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/7j1" />
+                        <com.tencent.biz.qqstory.storyHome.discover.RoundCornerImageView android:layout_gravity="center|right" android:id="@id/bb6" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/com" android:scaleType="centerCrop" />
+                    </FrameLayout>
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+                <View android:id="@id/uwb" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ivn" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:layout_height="56.0dip" style="@style/ng">
+                    <TextView android:textSize="17.0sp" android:id="@id/4p0" android:layout_width="wrap_content" android:text="@string/31d" style="@style/axz" />
+                    <FrameLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aii" android:layout_marginRight="8.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center|right" android:layout_gravity="center_vertical" android:id="@id/iw9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/hn3" android:maxEms="28" android:singleLine="true" />
+                    </FrameLayout>
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/xtp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/iqg" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:layout_height="72.0dip" style="@style/ng">
+                    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="17.0sp" android:id="@id/4le" android:text="@string/d32" style="@style/axz" />
+                        <TextView android:id="@id/4lf" android:layout_marginTop="2.0dip" android:text="@string/ywi" style="@style/aui" />
+                    </LinearLayout>
+                    <FrameLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aii" android:layout_marginRight="8.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="14.0sp" android:gravity="center|right" android:layout_gravity="center_vertical" android:id="@id/iqh" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    </FrameLayout>
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+                <View android:id="@id/uwc" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ix" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:layout_height="72.0dip" style="@style/ng">
+                    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="17.0sp" android:id="@id/smc" android:text="@string/d0j" style="@style/axz" />
+                        <TextView android:id="@id/smd" android:layout_marginTop="2.0dip" android:text="@string/ywi" style="@style/aui" />
+                    </LinearLayout>
+                    <FrameLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aii" android:layout_marginRight="8.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="14.0sp" android:gravity="center|right" android:layout_gravity="center_vertical" android:id="@id/sme" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    </FrameLayout>
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+                <View android:id="@id/uwd" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/te8" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:layout_height="72.0dip" style="@style/ng">
+                    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="17.0sp" android:id="@id/te9" android:text="@string/30u" style="@style/axz" />
+                        <TextView android:id="@id/te_" android:layout_marginTop="2.0dip" android:text="@string/ywi" style="@style/aui" />
+                    </LinearLayout>
+                    <FrameLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aii" android:layout_marginRight="8.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="14.0sp" android:gravity="center|right" android:layout_gravity="center_vertical" android:id="@id/tea" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    </FrameLayout>
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+                <View android:id="@id/uwe" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/egi" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:layout_height="72.0dip" style="@style/ng">
+                    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="17.0sp" android:id="@id/yz5" android:text="@string/d28" style="@style/axz" />
+                        <TextView android:id="@id/yz_" android:layout_marginTop="2.0dip" android:text="@string/ywi" style="@style/aui" />
+                    </LinearLayout>
+                    <FrameLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aii" android:layout_marginRight="8.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="14.0sp" android:gravity="center|right" android:layout_gravity="center_vertical" android:id="@id/ego" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    </FrameLayout>
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/xtq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/0c3" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:paddingLeft="@dimen/aii" android:paddingTop="6.0dip" android:paddingRight="@dimen/aii" android:paddingBottom="6.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="56.0dip" android:minHeight="44.0dip">
+                    <TextView android:textSize="17.0sp" android:id="@id/0c4" android:text="@string/321" style="@style/axz" />
+                    <FrameLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aii" android:layout_marginRight="8.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/gb" android:ellipsize="end" android:gravity="center|right" android:layout_gravity="center_vertical" android:id="@id/0c5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/7j1" android:maxEms="28" android:singleLine="true" />
+                    </FrameLayout>
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+                <View android:id="@id/uwf" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/fqu" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:paddingLeft="@dimen/aii" android:paddingTop="6.0dip" android:paddingRight="@dimen/aii" android:paddingBottom="6.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="56.0dip" android:minHeight="44.0dip">
+                    <TextView android:textSize="17.0sp" android:id="@id/0db" android:text="@string/322" style="@style/axz" />
+                    <FrameLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aii" android:layout_marginRight="8.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/gb" android:ellipsize="end" android:gravity="center|right" android:layout_gravity="center_vertical" android:id="@id/0dc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/7j1" android:maxEms="28" android:singleLine="true" />
+                    </FrameLayout>
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/xtr" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/sxe" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:paddingLeft="@dimen/aii" android:paddingTop="6.0dip" android:paddingRight="@dimen/aii" android:paddingBottom="6.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="56.0dip" android:minHeight="44.0dip">
+                    <TextView android:textSize="17.0sp" android:id="@id/sxf" android:text="@string/30s" style="@style/axz" />
+                    <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aii" android:layout_marginRight="8.0dip" android:layout_weight="1.0" />
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+                <View android:id="@id/uwg" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/xts" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/zp_" android:paddingLeft="@dimen/aii" android:paddingTop="6.0dip" android:paddingRight="@dimen/aii" android:paddingBottom="6.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="56.0dip" android:minHeight="44.0dip">
+                    <TextView android:textSize="17.0sp" android:id="@id/zpa" android:layout_width="@dimen/mx" android:text="@string/31x" style="@style/axz" />
+                    <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aii" android:layout_marginRight="8.0dip" android:layout_weight="1.0" />
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/f0b" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:layout_height="56.0dip" android:layout_marginTop="12.0dip" style="@style/ng">
+                <TextView android:textSize="17.0sp" android:id="@id/zk8" android:text="@string/2gy" style="@style/axz" />
+                <FrameLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aii" android:layout_marginRight="@dimen/aii" android:layout_weight="1.0" />
+                <ImageView style="@style/axy" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.tencent.mobileqq.widget.BounceScrollView>
+</LinearLayout>

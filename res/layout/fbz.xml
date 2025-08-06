@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/ju7" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.biz.richframework.widget.RFWRoundImageView android:id="@id/dvu" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginTop="8.0dip" android:layout_marginStart="8.0dip" app:ap0="fic" app:ap_="fic" app:oi="15.0dip" />
+    <TextView android:textSize="@dimen/aw4" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:maxLines="2" android:layout_marginStart="8.0dip" app:aoi="@id/j7y" app:ap0="fic" />
+    <TextView android:textSize="@dimen/aw2" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center" android:id="@id/j7y" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.5dip" android:maxLines="2" android:layout_marginStart="8.0dip" android:lineHeight="14.0dip" app:aoi="@id/af6" app:ap0="fic" />
+    <Button android:textSize="@dimen/aw3" android:textColor="@color/qui_common_brand_standard" android:gravity="center" android:id="@id/af6" android:background="@drawable/jci" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="82.0dip" android:layout_height="30.0dip" android:layout_marginBottom="8.0dip" android:maxLines="1" android:paddingHorizontal="5.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

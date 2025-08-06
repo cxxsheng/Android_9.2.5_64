@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/guild_theme_channel_item_normal_with_border" />
+    <item android:left="0.5dip" android:top="0.5dip" android:right="0.5dip" android:bottom="0.5dip">
+        <shape>
+            <corners android:radius="8.0dip" />
+            <solid android:color="@color/qui_common_overlay_light" />
+        </shape>
+    </item>
+</layer-list>

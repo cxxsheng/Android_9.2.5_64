@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="32.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/2bb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="12.0dip" app:ap6="fic" app:ap_="fic">
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/2ba" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="剧集" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/2b8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4f6" app:aoo="@id/2b9" app:ap_="fic" />
+        <ImageView android:id="@id/2b9" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_arrow_right_icon_secondary_01" app:aoh="@id/2b8" app:aon="fic" app:ap_="@id/2b8" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/2b_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" app:ap6="fic" app:ap9="@id/2bb" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/snd" android:paddingLeft="16.0dip" android:paddingTop="12.0dip" android:paddingRight="16.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="20.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ap6="fic" app:ap_="fic" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/efs" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" app:ap9="@id/title">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/yyv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="正在分析问题" android:maxLines="1" />
+        <ImageView android:id="@id/yyi" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginEnd="12.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:id="@id/byk" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" app:ap9="@id/title">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/v34" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="加载错误" android:maxLines="1" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

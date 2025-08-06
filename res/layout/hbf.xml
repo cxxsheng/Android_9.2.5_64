@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/vem" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_gravity="bottom" android:id="@id/ueo" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/leb" android:background="@drawable/l5r" android:layout_width="fill_parent" android:layout_height="fill_parent" app:a1g="false" app:a1i="0.0dip" app:ao_="com.google.android.material.bottomsheet.BottomSheetBehavior">
+            <android.support.v7.widget.RecyclerView android:layout_gravity="center_vertical" android:id="@id/tvh" android:paddingLeft="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:overScrollMode="never" />
+            <android.support.v7.widget.RecyclerView android:id="@id/ud8" android:paddingLeft="24.0dip" android:paddingRight="24.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+        </LinearLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</FrameLayout>

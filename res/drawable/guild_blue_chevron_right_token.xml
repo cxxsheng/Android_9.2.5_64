@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <bitmap android:src="@drawable/qui_chevron_right" android:tint="@color/qui_common_text_link_pressed"
+          xmlns:android="http://schemas.android.com/apk/res/android" />
+    </item>
+    <item>
+        <bitmap android:src="@drawable/qui_chevron_right" android:tint="@color/qui_common_text_link"
+          xmlns:android="http://schemas.android.com/apk/res/android" />
+    </item>
+</selector>

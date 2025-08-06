@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_margin="4.0dip" app:fk="8.0dip" app:aoh="fic" app:aom="4:3" app:ap0="fic" app:ap4="fic" app:ap_="fic">
+        <ImageView android:id="@id/xrw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/guild_home_inactive_channel_normal_bg" android:scaleType="centerCrop" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/tv_" android:layout_width="0.0dip" android:layout_height="0.0dip" android:src="@drawable/qui_guild_live_room_type_icon" app:aoh="fic" app:aom="1:1" app:ap4="fic" app:apg="0.61" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout android:background="@drawable/guild_home_inactive_icon_bg" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_margin="12.0dip">
+            <ImageView android:layout_gravity="center" android:id="@id/xrx" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/qui_guild_live_room_icon" />
+        </FrameLayout>
+        <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:layout_gravity="start|bottom|center" android:id="@id/yqk" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="12.0dip" android:maxLines="1" />
+    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

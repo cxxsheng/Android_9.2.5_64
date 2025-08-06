@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/m6h" android:background="@color/b4_" android:layout_width="fill_parent" android:layout_height="@dimen/bxk" android:layout_alignParentBottom="true">
+        <com.tencent.aelight.camera.aioeditor.takevideo.doodle.ui.DoodleColorAndModeView android:id="@id/yop" android:layout_width="fill_parent" android:layout_height="37.0dip" android:layout_marginTop="@dimen/bxi" app:axr="false" app:axv="false" app:blk="4ln" />
+    </RelativeLayout>
+    <com.tencent.aelight.camera.aioeditor.takevideo.doodle.ui.panel.AEDoodlePenWidthSeekBar android:id="@id/ilm" android:layout_width="15.5dip" android:layout_height="270.0dip" android:layout_centerVertical="true" />
+    <RelativeLayout android:id="@id/5u7" android:background="@drawable/j9j" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/d3x" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <FrameLayout android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginTop="1.0dip" android:layout_centerHorizontal="true">
+            <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fi2" />
+        </FrameLayout>
+    </RelativeLayout>
+</merge>

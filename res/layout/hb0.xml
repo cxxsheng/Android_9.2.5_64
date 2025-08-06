@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/5qu" android:layout_width="0.0dip" android:layout_height="fill_parent" app:aoo="@id/4c0" app:ap6="fic">
+        <com.google.android.material.tabs.TabLayout android:theme="@style/ack" android:layout_gravity="center_vertical" android:id="@id/5qt" android:background="@color/bb5" android:layout_width="wrap_content" android:layout_height="44.0dip" app:bco="j1f" app:bcr="@drawable/m6n" app:sg="@color/al3" app:bcu="false" app:bcv="abp" app:sh="2.0dip" app:bd1="8.0dip" app:bd2="8.0dip" app:bd4="@null" app:bd6="@color/al3" app:bd8="@style/atn" app:bd9="@color/cxf" />
+    </FrameLayout>
+    <androidx.cardview.widget.CardView android:id="@id/4c0" android:layout_width="190.0dip" android:layout_height="32.0dip" app:by="@color/bhb" app:bz="4.0dip" app:c0="0.0dip" app:aoh="fic" app:aoo="@id/4c2" app:ap5="@id/5qu" app:ap_="fic" />
+    <ImageView android:id="@id/4c_" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/opc" app:aoh="@id/4c0" app:aoo="@id/4ca" app:aox="06p" app:ap6="@id/4c0" app:ap_="@id/4c0" />
+    <EditText android:textSize="14.0sp" android:textColor="@color/al3" android:textColorHint="@color/ala" android:id="@id/4ca" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:hint="@string/7ti" android:lines="1" android:inputType="text" android:imeOptions="actionSearch" android:textCursorDrawable="@drawable/bc" android:layout_marginStart="6.0dip" app:aoh="@id/4c0" app:aoo="@id/4c3" app:ap5="@id/4c_" app:ap_="@id/4c0" />
+    <ImageView android:id="@id/4c3" android:visibility="gone" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/noz" android:layout_marginEnd="13.0dip" app:aoh="@id/4c0" app:aon="@id/4c0" app:ap5="@id/4ca" app:ap_="@id/4c0" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/cxf" android:id="@id/4c2" android:paddingLeft="20.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" app:aoh="fic" app:aon="fic" app:ap5="@id/4c0" app:ap_="fic" />
+    <View android:id="@id/4c4" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/4c0" app:ap0="@id/4c0" app:ap3="@id/4c3" app:ap_="@id/4c0" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <ImageView android:id="@id/jp6" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" android:src="@drawable/guild_setting_receive_all_icon" android:layout_marginStart="12.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/tym" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="4.0dip" />
+        <ImageView android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:rotation="90.0" android:layout_marginStart="12.0dip" android:layout_marginEnd="@dimen/ms" />
+    </LinearLayout>
+    <View android:id="@id/4up" android:background="@drawable/guild_divider_list" android:layout_width="fill_parent" android:layout_height="0.5dip" android:alpha="0.4" android:layout_marginStart="@dimen/c8q" android:layout_marginEnd="@dimen/c8q" />
+</LinearLayout>

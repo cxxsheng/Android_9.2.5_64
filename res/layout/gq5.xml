@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.widgets.RoundFrameLayout android:layout_gravity="center_horizontal" android:id="@id/1lu" android:layout_width="300.0dip" android:layout_height="450.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/klx" android:layout_width="320.0dip" android:layout_height="95.0dip" android:layout_marginTop="-5.0dip" />
+    <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/2n9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="74.0dip" android:layout_marginTop="17.0dip" android:maxLines="1" android:maxEms="9" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/1wh" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="74.0dip" android:layout_marginTop="43.0dip">
+        <com.tencent.biz.qqcircle.richframework.widget.SquareImageView android:id="@id/1rv" android:layout_width="14.199982dip" android:layout_height="14.199982dip" android:layout_marginTop="0.5dip" android:scaleType="fitCenter" />
+        <TextView android:textSize="11.0dip" android:textColor="@color/al3" android:id="@id/2lo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="4.0dip" />
+    </LinearLayout>
+    <TextView android:textSize="11.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/2lz" android:layout_width="198.0dip" android:layout_height="wrap_content" android:layout_marginLeft="74.0dip" android:layout_marginTop="43.0dip" android:text="@string/4i_" android:maxLines="1" android:maxEms="12" />
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/1rw" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" app:9g="@color/cgo" app:9h="1.0dip" />
+</com.tencent.biz.qqcircle.widgets.RoundFrameLayout>

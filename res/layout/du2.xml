@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.robot.adelie.homepage.cards.hot.AdelieHotAndFriendItem android:id="@id/dor" android:layout_width="fill_parent" android:layout_height="83.0dip" />
+    <com.tencent.robot.adelie.homepage.cards.hot.AdelieHotAndFriendItem android:id="@id/doy" android:layout_width="fill_parent" android:layout_height="83.0dip" />
+    <com.tencent.robot.adelie.homepage.cards.hot.AdelieHotAndFriendItem android:id="@id/dp4" android:layout_width="fill_parent" android:layout_height="83.0dip" />
+</LinearLayout>

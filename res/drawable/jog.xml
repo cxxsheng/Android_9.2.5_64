@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="@dimen/c_j" android:right="@dimen/c_j">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/qui_common_fill_light_secondary" />
+            <padding android:left="@dimen/c_j" android:right="@dimen/c_j" />
+            <corners android:topLeftRadius="8.0dip" android:topRightRadius="8.0dip" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="12.0dip" android:textColor="#ffffffff" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/6e3" android:background="@drawable/lz_" android:paddingTop="6.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="17.0dip" android:maxLines="2" android:lineSpacingMultiplier="1.2" android:paddingStart="11.0dip" android:paddingEnd="11.0dip" android:layout_marginStart="11.0dip" android:layout_marginEnd="93.0dip" android:breakStrategy="simple" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/40e" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="11.0dip">
+        <com.tencent.biz.qqcircle.widgets.RoundImageView android:id="@id/ycb" android:layout_width="36.0dip" android:layout_height="50.0dip" app:ap0="fic" app:ap_="fic" app:b2d="4.0dip" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/thr" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" app:ap1="@id/ycb" app:ap4="fic" app:ap_="fic">
+            <TextView android:textSize="19.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/adh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:maxEms="10" android:fontFamily="PingFangSC-Medium" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/3pd" android:paddingLeft="3.0dip" android:paddingRight="5.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip">
+                <ImageView android:id="@id/xl3" android:visibility="gone" android:layout_width="15.0dip" android:layout_height="15.0dip" android:layout_marginRight="2.0dip" />
+                <TextView android:textSize="12.0dip" android:textColor="#ff00c8c8" android:id="@id/5fp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="PingFangSC-Medium" />
+            </LinearLayout>
+            <TextView android:textSize="12.0dip" android:textColor="#ffff6022" android:id="@id/73i" android:background="@drawable/lzd" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:maxLines="1" android:fontFamily="PingFangSC-Medium" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/xid" android:background="@drawable/lzd" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip">
+                <ImageView android:id="@id/xl6" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginRight="3.0dip" />
+                <TextView android:textSize="12.0dip" android:textColor="#ffff6022" android:id="@id/tgd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="PingFangSC-Medium" />
+            </LinearLayout>
+        </LinearLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" app:ap1="@id/ycb" app:ap4="fic" app:ap9="@id/thr">
+            <LinearLayout android:orientation="horizontal" android:id="@id/yst" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ap0="fic" app:ap_="fic" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/yui" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ap1="@id/yst" app:ap_="fic">
+                <TextView android:textSize="14.0dip" android:textColor="#ffcccccc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="简介" android:maxLines="1" />
+                <ImageView android:id="@id/xxl" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginLeft="3.0dip" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

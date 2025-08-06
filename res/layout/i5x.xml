@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:background="@drawable/l85" android:layout_width="fill_parent" android:layout_height="55.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/37q" android:layout_width="23.0dip" android:layout_height="23.0dip" android:layout_marginLeft="18.5dip" android:src="@drawable/l86" android:layout_marginStart="18.5dip" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.5dip" android:layout_marginRight="14.0dip">
+        <TextView android:textSize="16.0dip" android:textColor="@color/black" android:ellipsize="end" android:id="@id/37r" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="参与打卡，发现新鲜事" android:maxLines="1" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/black" android:ellipsize="end" android:id="@id/37p" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:text="我们帮你推荐给更多朋友哦~" android:maxLines="1" android:layout_below="@id/37r" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <ImageView android:layout_gravity="right" android:id="@id/37o" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="2.0dip" />
+        <TextView android:textSize="16.0dip" android:textColor="#ff2d77e5" android:ellipsize="end" android:gravity="center" android:layout_gravity="right" android:id="@id/37n" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:text="发表" android:maxLines="1" />
+    </LinearLayout>
+</LinearLayout>

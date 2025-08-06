@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/17h" android:background="@color/black" android:paddingTop="36.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/17g" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.biz.richframework.animation.transition.TransitionDragLayout android:id="@id/17f" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.tencent.biz.qqcircle.immersive.views.banner.QFSImageBanner android:id="@id/17i" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </com.tencent.biz.richframework.animation.transition.TransitionDragLayout>
+        <ImageView android:id="@id/17d" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="22.0dip" android:src="@drawable/oq8" android:contentDescription="@string/b10" android:layout_marginStart="14.0dip" />
+    </FrameLayout>
+</FrameLayout>

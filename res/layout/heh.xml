@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/4p_" android:background="@drawable/kz1" android:layout_width="fill_parent" android:layout_height="30.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="@color/black" android:ellipsize="end" android:gravity="center|left" android:layout_gravity="center_vertical" android:id="@id/4p4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="同步个签记录生活" android:lines="1" android:singleLine="true" android:layout_weight="1.0" android:layout_marginStart="10.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center|right" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="10.0dip">
+        <CheckBox android:layout_gravity="center_vertical" android:id="@id/4p8" android:layout_width="24.0dip" android:layout_height="24.0dip" android:button="@drawable/j4b" android:scaleX="0.66" android:scaleY="0.66" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/black" android:ellipsize="end" android:gravity="center|left" android:layout_gravity="center_vertical" android:id="@id/4p9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="空间" android:singleLine="true" android:layout_marginStart="4.0dip" />
+        <CheckBox android:layout_gravity="center_vertical" android:id="@id/4p5" android:layout_width="24.0dip" android:layout_height="24.0dip" android:button="@drawable/j4b" android:scaleX="0.66" android:scaleY="0.66" android:layout_marginStart="20.0dip" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/black" android:ellipsize="end" android:gravity="center|left" android:layout_gravity="center_vertical" android:id="@id/4p6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3h3" android:singleLine="true" android:layout_marginStart="4.0dip" />
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/bd5" android:ellipsize="end" android:gravity="center|left" android:id="@id/4p7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/d09" android:singleLine="true" android:layout_marginStart="4.0dip" />
+    </LinearLayout>
+</LinearLayout>

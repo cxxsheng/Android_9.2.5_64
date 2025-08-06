@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/585" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="-4.0dip" android:layout_marginRight="-4.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <TextView android:textColor="@color/qui_common_text_primary" android:id="@id/0zc" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:layout_marginTop="12.0dip" android:text="燃值飙升榜" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/0zb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:text="每天更新" android:layout_marginStart="99.0dip" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="right" android:id="@id/0z7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:text="规则" android:layout_marginEnd="18.0dip" />
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/0z_" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="48.0dip" android:paddingHorizontal="8.0dip" />
+</FrameLayout>

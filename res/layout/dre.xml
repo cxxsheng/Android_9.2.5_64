@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/bk1" android:textColor="@color/bij" android:id="@android:id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bg9" android:layout_marginBottom="@dimen/bl3" android:lineSpacingMultiplier="1.2" android:layout_marginStart="@dimen/bg9" android:layout_marginEnd="@dimen/bg9" />
+</LinearLayout>

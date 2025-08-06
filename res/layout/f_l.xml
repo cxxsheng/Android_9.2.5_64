@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/content" android:paddingTop="31.0dip" android:paddingBottom="31.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="31.0dip" android:paddingEnd="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.ShadowFrameLayout android:id="@id/4lm" android:layout_width="0.0dip" android:layout_height="0.0dip" app:dw="@dimen/ni" app:g0="@color/ajr" app:aoh="@id/054" app:aon="@id/054" app:ap6="@id/054" app:ap_="@id/054" app:qd="#33000000" app:qg="@dimen/na" app:qh="@dimen/n7" />
+    <com.tencent.mobileqq.widget.RoundFrameLayout android:id="@id/054" android:layout_width="fill_parent" android:layout_height="wrap_content" android:outlineProvider="bounds" app:ap0="fic" app:ap_="fic">
+        <ListView android:id="@id/053" android:layout_width="137.0dip" android:layout_height="wrap_content" android:listSelector="@android:color/transparent" android:divider="@drawable/guild_single_option_list_divider" android:dividerHeight="0.5dip" />
+    </com.tencent.mobileqq.widget.RoundFrameLayout>
+    <View android:id="@id/jw1" android:background="@drawable/guild_feed_pop_up_triangle" android:layout_width="@dimen/mv" android:layout_height="@dimen/ni" android:layout_marginEnd="@dimen/c8s" app:aoi="@id/054" app:aon="@id/054" />
+</androidx.constraintlayout.widget.ConstraintLayout>

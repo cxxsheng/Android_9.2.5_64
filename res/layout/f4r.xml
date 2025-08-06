@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:paddingLeft="16.0dip" android:layout_width="wrap_content" android:layout_height="32.0dip" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:paddingEnd="6.0dip" android:layout_marginHorizontal="5.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/67d" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="版块筛选" />
+    <ImageView android:id="@id/dtx" android:padding="6.0dip" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/guild_quick_search_bar_arrow" android:layout_marginStart="2.0dip" />
+    <ImageView android:id="@id/y7q" android:padding="6.0dip" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/guild_quick_search_close_icon" android:layout_marginStart="2.0dip" />
+</LinearLayout>

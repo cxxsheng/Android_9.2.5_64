@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="3k" parent="@style/b0f" />
+    <style name="3r" parent="@style/b0g" />
+    <style name="7q" parent="@style/b0h" />
+    <style name="a1i" parent="@style/a1l">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:focusable">true</item>
+        <item name="android:focusableInTouchMode">true</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/bp_</item>
+        <item name="android:importantForAutofill">noExcludeDescendants</item>
+    </style>
+    <style name="gi" parent="@style/gh">
+        <item name="android:textAppearance">@style/auf</item>
+        <item name="android:buttonStyle">@style/94</item>
+        <item name="android:windowBackground">@null</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:autoCompleteTextViewStyle">@style/n0</item>
+        <item name="android:editTextStyle">@style/n4</item>
+        <item name="android:textViewStyle">@style/ach</item>
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+    <style name="als" parent="@android:style/Widget">
+        <item name="android:background">?a7i</item>
+        <item name="android:stateListAnimator">@animator/d</item>
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
+    <style name="b0f" parent="@style/5y">
+        <item name="a72">?android:colorError</item>
+    </style>
+    <style name="b0g" parent="@style/5z">
+        <item name="a72">?android:colorError</item>
+    </style>
+    <style name="b0h" parent="@style/67">
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/lvz" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.richframework.part.block.BlockContainer android:id="@id/tem" android:background="@drawable/lvz" android:clipToPadding="false" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.mobileqq.guild.discovery.widget.GDiscoveryStatusView android:id="@id/4wx" android:layout_width="fill_parent" android:layout_height="fill_parent" app:arp="@layout/f5l" />
+</FrameLayout>

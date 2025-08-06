@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/7jw" android:paddingTop="88.0dip" android:visibility="gone" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap_="fic" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/7k1" android:paddingLeft="22.0dip" android:paddingTop="15.0dip" android:paddingRight="22.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:paddingHorizontal="22.0dip" app:aoh="fic" app:ap9="@id/7k4">
+        <com.tencent.biz.qui.quishimmer.view.QUIShimmerImageView android:id="@id/7jz" android:background="@drawable/m6h" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aom="H,2:3" app:ap_="fic" />
+        <com.tencent.biz.qui.quishimmer.view.QUIShimmerImageView android:id="@id/7k0" android:background="@drawable/m6h" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="30.0dip" app:aom="H,2:3" app:ap9="@id/7jz" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.tencent.qui.quiblurview.QQBlurViewWrapper android:id="@id/5r4" android:layout_width="fill_parent" android:layout_height="88.0dip" app:ap_="fic" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/7k4" android:layout_width="fill_parent" android:layout_height="88.0dip" app:ap_="fic">
+        <ImageView android:id="@id/7jx" android:layout_width="44.0dip" android:layout_height="44.0dip" android:src="@drawable/qui_chevron_left" android:scaleType="center" app:aoh="fic" app:ap6="fic" />
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/7k3" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="@id/7jx" app:aon="fic" app:ap6="fic" app:ap_="@id/7jx" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:id="@id/0ay" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

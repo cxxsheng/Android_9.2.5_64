@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <rotate android:fromDegrees="45.0" android:pivotX="81.00001%" android:pivotY="130.99976%">
+            <shape android:shape="rectangle">
+                <size android:height="10.0dip" android:width="10.0dip" />
+                <solid android:color="#01000000" />
+            </shape>
+        </rotate>
+    </item>
+    <item>
+        <rotate android:fromDegrees="45.0" android:pivotX="84.0%" android:pivotY="133.99963%">
+            <shape android:shape="rectangle">
+                <size android:height="10.0dip" android:width="10.0dip" />
+                <solid android:color="#02000000" />
+            </shape>
+        </rotate>
+    </item>
+    <item>
+        <rotate android:fromDegrees="45.0" android:pivotX="87.0%" android:pivotY="136.99951%">
+            <shape android:shape="rectangle">
+                <size android:height="10.0dip" android:width="10.0dip" />
+                <solid android:color="#03000000" />
+            </shape>
+        </rotate>
+    </item>
+    <item>
+        <rotate android:fromDegrees="45.0" android:pivotX="90.0%" android:pivotY="139.99939%">
+            <shape android:shape="rectangle">
+                <size android:height="10.0dip" android:width="10.0dip" />
+                <solid android:color="#04000000" />
+            </shape>
+        </rotate>
+    </item>
+    <item>
+        <rotate android:fromDegrees="45.0" android:pivotX="93.00001%" android:pivotY="142.99927%">
+            <shape android:shape="rectangle">
+                <size android:height="10.0dip" android:width="10.0dip" />
+                <solid android:color="@color/qui_common_bg_top_light" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

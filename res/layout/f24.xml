@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.qqnt.widget.SwipeMenuLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="start" android:orientation="horizontal" android:id="@id/ypf" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/w6u" android:layout_width="48.0dip" android:layout_height="48.0dip" android:scaleType="centerCrop" app:om="6.0dip" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center|left" android:id="@id/x96" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" android:layout_weight="1.0" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center|left" android:id="@id/w_j" android:layout_width="fill_parent" android:layout_height="18.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="18.0dip" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_allwhite_primary" android:gravity="center" android:id="@id/3xy" android:background="@drawable/guild_right_set_top_menu_bg" android:layout_width="80.0dip" android:layout_height="@dimen/cg6" android:text="@string/1l5" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_allwhite_primary" android:gravity="center" android:id="@id/3xx" android:background="@drawable/guild_right_cancel_top_menu_bg" android:layout_width="114.0dip" android:layout_height="@dimen/cg6" android:text="@string/0g2" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+</com.tencent.qqnt.widget.SwipeMenuLayout>

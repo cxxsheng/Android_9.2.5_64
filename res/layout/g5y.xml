@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/kjk" android:layout_width="72.0dip" android:layout_height="@dimen/cyn"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarListView android:id="@id/1fy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" app:9i="@dimen/cyl" app:9l="90" app:9m="@dimen/cyl" app:b_5="0.5" />
+    <LinearLayout android:gravity="bottom|center" android:orientation="vertical" android:id="@id/1m4" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <Button android:textSize="10.0dip" android:textColor="@color/cj0" android:gravity="center" android:id="@id/1fz" android:background="@drawable/knk" android:layout_width="60.0dip" android:layout_height="18.0dip" android:layout_marginBottom="10.0dip" android:text="@string/47d" />
+    </LinearLayout>
+</LinearLayout>

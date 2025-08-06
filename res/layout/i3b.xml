@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="@dimen/c92"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.wink.view.RoundCornerImageView android:id="@id/5sk" android:layout_width="@dimen/nc" android:layout_height="@dimen/nc" android:scaleType="centerCrop" android:layout_marginStart="@dimen/n0" app:ap0="fic" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayn" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/juh" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:maxLines="1" android:layout_marginStart="@dimen/mz" android:layout_marginEnd="@dimen/nd" app:aoo="@id/5sg" app:ap5="@id/5sk" app:ap_="@id/5sk" />
+    <TextView android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/5sb" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n6" android:maxLines="1" android:layout_marginStart="@dimen/mz" android:layout_marginEnd="@dimen/nd" app:aoo="@id/5sg" app:ap5="@id/5sk" app:ap9="@id/juh" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/5sg" android:text="去发布" android:layout_marginEnd="@dimen/c8f" app:aoh="@id/5sk" app:ap4="fic" app:ap_="@id/5sk" style="@style/a6f" />
+</androidx.constraintlayout.widget.ConstraintLayout>

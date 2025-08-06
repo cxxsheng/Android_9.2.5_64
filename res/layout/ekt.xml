@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/vov" android:background="@color/ajr" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/vox" android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.richframework.widget.drag.RFWDragLayout android:id="@id/urm" android:background="@color/ajr" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.guild.component.imagebanner.ImageBanner android:id="@id/wpv" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <FrameLayout android:id="@id/x0f" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include layout="@layout/epg" />
+            <include layout="@layout/epe" />
+            <FrameLayout android:layout_gravity="bottom|center|left" android:id="@id/ww3" android:background="@drawable/guild_feed_gallery_load_original" android:paddingLeft="16.0dip" android:paddingTop="8.0dip" android:paddingRight="16.0dip" android:paddingBottom="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="11.0dip" android:layout_marginBottom="40.0dip" android:paddingHorizontal="16.0dip" android:paddingVertical="8.0dip">
+                <TextView android:textSize="12.5sp" android:textColor="#ffffffff" android:layout_gravity="center_vertical" android:id="@id/ww2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="查看原图" />
+            </FrameLayout>
+            <LinearLayout android:gravity="right" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/avb" android:paddingLeft="17.0dip" android:paddingRight="17.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="40.0dip" android:paddingHorizontal="17.0dip">
+                <FrameLayout android:id="@id/x07" android:background="@drawable/guild_feed_gallery_load_original" android:paddingLeft="13.0dip" android:paddingRight="13.0dip" android:layout_width="wrap_content" android:layout_height="34.0dip" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" android:layout_marginHorizontal="6.0dip" android:paddingHorizontal="13.0dip">
+                    <TextView android:textSize="12.0dip" android:textColor="#ffffffff" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="来源" />
+                </FrameLayout>
+                <ImageButton android:id="@id/wrx" android:background="@drawable/guild_feed_icon_background" android:visibility="gone" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/qui_download_icon_white_selector" android:contentDescription="保存" android:layout_marginHorizontal="6.0dip" />
+                <ImageButton android:id="@id/wrr" android:background="@drawable/guild_feed_icon_background" android:visibility="visible" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/guild_vector_icon_share" android:tint="@color/qui_common_icon_allwhite_primary" android:contentDescription="分享" android:layout_marginHorizontal="6.0dip" />
+                <ImageButton android:id="@id/wrb" android:background="@drawable/guild_feed_icon_background" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/guild_feed_close_selector" android:contentDescription="关闭" android:layout_marginHorizontal="6.0dip" />
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/g1y" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="70.0dip">
+                <TextView android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/g27" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="9.0dip" />
+                <RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginRight="18.0dip">
+                    <ProgressBar android:id="@id/g1o" android:layout_width="fill_parent" android:layout_height="3.0dip" android:layout_marginRight="8.0dip" android:max="100" android:progress="50" android:progressDrawable="@drawable/guild_feed_gallery_progress" android:layout_toLeftOf="@id/0ni" android:layout_centerVertical="true" android:min="0" style="@android:style/Widget.ProgressBar.Horizontal" />
+                    <ImageView android:id="@id/0ni" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/guild_feed_close" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+            </LinearLayout>
+        </FrameLayout>
+    </com.tencent.richframework.widget.drag.RFWDragLayout>
+</FrameLayout>

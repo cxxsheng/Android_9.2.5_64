@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:ptf="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.qqexpand.widget.pulltorefresh.extras.PullToRefreshRecyclerView android:id="@id/g5m" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent" ptf:nh="cd6" ptf:nl="@drawable/ci9" ptf:nn="@color/ajr" ptf:nq="#ffffffff" ptf:ns="#ffffffff" ptf:nu="g5i" />
+    <com.tencent.mobileqq.qqexpand.widget.search.ExpandSearchBarView android:id="@id/iir" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.mobileqq.qqexpand.widget.ExtendFriendBottomBarView android:layout_gravity="bottom" android:id="@id/ac1" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</FrameLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/29k" android:background="@color/by" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/29i" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/290" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/28w" android:layout_width="wrap_content" android:layout_height="480.0dip">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/29l" android:layout_width="300.0dip" android:layout_height="456.0dip" android:layout_marginTop="24.0dip" android:scaleType="centerCrop" />
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/29m" android:layout_width="340.0dip" android:layout_height="106.0dip" android:scaleType="centerCrop" />
+            <LinearLayout android:layout_gravity="bottom|center" android:orientation="vertical" android:layout_width="300.0dip" android:layout_height="349.0dip" android:layout_marginBottom="25.0dip">
+                <ViewStub android:layout_gravity="center_horizontal" android:id="@id/28u" android:layout="@layout/gmu" android:layout_width="278.0dip" android:layout_height="120.0dip" android:layout_marginTop="16.0dip" />
+                <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="16.0dip">
+                    <ImageView android:layout_gravity="bottom|center" android:id="@id/299" android:layout_width="276.0dip" android:layout_height="fill_parent" android:layout_marginBottom="17.0dip" android:src="@drawable/kmh" android:scaleType="centerCrop" />
+                    <View android:layout_gravity="center_horizontal" android:background="@drawable/kmg" android:layout_width="276.0dip" android:layout_height="44.0dip" />
+                    <ViewStub android:layout_gravity="bottom|center" android:id="@id/28z" android:layout="@layout/gmr" android:layout_width="276.0dip" android:layout_height="fill_parent" android:layout_marginBottom="17.0dip" />
+                    <ViewStub android:layout_gravity="bottom|center" android:id="@id/28s" android:layout="@layout/gmq" android:layout_width="276.0dip" android:layout_height="fill_parent" android:layout_marginBottom="17.0dip" />
+                    <ImageView android:layout_gravity="bottom" android:id="@id/29_" android:layout_width="26.0dip" android:layout_height="34.0dip" android:scaleType="centerCrop" />
+                </FrameLayout>
+            </LinearLayout>
+            <Button android:layout_gravity="bottom|center" android:id="@id/29j" android:background="@color/ajr" android:layout_width="80.0dip" android:layout_height="24.0dip" android:layout_marginBottom="6.0dip" />
+        </FrameLayout>
+        <ImageView android:id="@id/29b" android:visibility="visible" android:layout_width="250.0dip" android:layout_height="42.0dip" android:layout_marginTop="24.0dip" />
+        <ImageView android:id="@id/29a" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="24.0dip" android:src="@drawable/npe" android:scaleType="centerCrop" />
+    </LinearLayout>
+</FrameLayout>

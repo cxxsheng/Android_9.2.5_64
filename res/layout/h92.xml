@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="#ff1f1f4d" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="horizontal" android:id="@id/2y_" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip">
+        <ImageView android:id="@id/2xp" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/nm5" android:layout_centerVertical="true" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_centerInParent="true">
+            <RelativeLayout android:id="@id/2ya" android:layout_width="80.0dip" android:layout_height="fill_parent">
+                <TextView android:textSize="18.0sp" android:textColor="@color/al3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/5mq" android:layout_centerInParent="true" />
+                <View android:background="#ff6666ff" android:layout_width="42.0dip" android:layout_height="4.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/2zi" android:layout_width="80.0dip" android:layout_height="fill_parent">
+                <TextView android:textSize="18.0sp" android:textColor="@color/cfs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/5mr" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/2zh" android:layout_width="80.0dip" android:layout_height="fill_parent">
+                <TextView android:textSize="18.0sp" android:textColor="@color/cfs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/5ms" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <ImageView android:id="@id/2za" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/nny" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        <View android:id="@id/2zb" android:background="@drawable/l4r" android:visibility="gone" android:layout_width="5.0dip" android:layout_height="5.0dip" android:layout_marginBottom="10.0dip" android:layout_alignTop="@id/2za" android:layout_alignEnd="@id/2za" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/2xq" android:background="@drawable/l3_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/d5k" android:layout_marginRight="@dimen/d5k" android:layout_marginBottom="10.0dip" android:layout_below="@id/364">
+        <RelativeLayout android:id="@id/2xs" android:layout_width="85.0dip" android:layout_height="120.0dip">
+            <com.tencent.image.URLImageView android:id="@id/2xr" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/nma" android:scaleType="centerCrop" />
+            <TextView android:textSize="@dimen/ms" android:textColor="@color/al3" android:background="@drawable/l3b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text="编辑封面" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <ImageView android:id="@id/2ze" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_margin="4.0dip" android:src="@drawable/nmg" android:layout_alignLeft="@id/2y9" android:layout_alignTop="@id/2y9" />
+        <EditText android:textSize="@dimen/mz" android:textColor="@color/al3" android:textColorHint="#ff7d7db3" android:gravity="center|left|top" android:id="@id/2y9" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="10.0dip" android:hint="\u0009\u0009\u0009\u0009输入标题更吸引人哦" android:maxLines="3" android:maxLength="15" android:layout_toRightOf="@id/2xs" android:layout_alignTop="@id/2xs" android:inputType="textMultiLine" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/2xx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginBottom="17.0dip" android:layout_toRightOf="@id/2xs" android:layout_alignBottom="@id/2xs">
+            <ImageView android:id="@id/2xw" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/nnh" />
+            <TextView android:textSize="@dimen/mp" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/2xv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="我的位置" />
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:orientation="horizontal" android:id="@id/2y7" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginLeft="@dimen/d5j" android:layout_marginRight="@dimen/d5j" android:layout_below="@id/2xq">
+        <com.tencent.image.URLImageView android:id="@id/2xt" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/nmc" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/mv" android:textColor="@color/al3" android:id="@id/2y5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="直播内容" android:layout_toRightOf="@id/2xt" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/2y6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/no2" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="@dimen/ms" android:textColor="#ff7d7db3" android:id="@id/ty8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="未选择" android:layout_toLeftOf="@id/2y6" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <View android:background="#338a8aff" android:layout_width="fill_parent" android:layout_height="0.100000024dip" android:layout_marginLeft="@dimen/d5j" android:layout_marginRight="@dimen/d5j" android:layout_below="@id/2y7" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dip" android:layout_above="@id/2xo">
+        <include android:id="@id/2y0" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/h9m" />
+    </ScrollView>
+    <LinearLayout android:orientation="vertical" android:id="@id/2xo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/d5k" android:layout_alignParentBottom="true">
+        <Button android:textColor="@color/cfq" android:id="@id/2y8" android:background="@drawable/l4f" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginBottom="12.0dip" android:text="开始游戏直播" />
+        <LinearLayout android:layout_gravity="center" android:id="@id/2y2" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <CheckBox android:textSize="@dimen/mp" android:textColor="#ff7d7db3" android:id="@id/2y1" android:paddingLeft="6.0dip" android:layout_width="wrap_content" android:layout_height="16.0dip" android:checked="false" android:text="我已阅读" style="@style/ayl" />
+            <TextView android:textSize="10.0dip" android:textColor="#ff6666ff" android:id="@id/2y3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="《腾讯视频直播协议》" />
+        </LinearLayout>
+        <TextView android:textSize="10.0dip" android:textColor="#ff7d7db3" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="腾讯直播中台提供服务支持" />
+    </LinearLayout>
+    <include android:id="@id/364" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/2y_" android:layout_alignRight="@id/2y_" layout="@layout/h6u" />
+</RelativeLayout>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/jlh" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:background="@drawable/kz9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" />
+    <RelativeLayout android:gravity="center|left" android:id="@id/xu6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <ImageView android:id="@id/xu7" android:layout_width="38.0dip" android:layout_height="36.0dip" android:layout_centerVertical="true" />
+        <TextView android:textSize="17.0sp" android:textColor="#ff878b99" android:ellipsize="end" android:gravity="center" android:id="@id/xua" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="@string/7jj" android:maxLines="1" android:maxEms="6" android:layout_toRightOf="@id/xu7" android:layout_centerVertical="true" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/xu8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/6o5">
+            <ImageView android:id="@id/xu9" android:background="@drawable/ni6" android:layout_width="16.0dip" android:layout_height="16.0dip" android:contentDescription="@string/6o5" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/xu_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/6o5" android:layout_marginStart="2.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/7nv" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="132.0dip" android:layout_marginTop="16.0dip" />
+    <RelativeLayout android:background="@drawable/jjj" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="132.0dip" android:layout_marginTop="16.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <include layout="@layout/fom" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <LinearLayout android:gravity="center" android:id="@id/7o5" android:background="@drawable/k6h" android:layout_width="0.0dip" android:layout_height="44.0dip" android:layout_marginBottom="53.0dip" android:layout_weight="56.0">
+            <ImageView android:id="@id/7o1" android:background="@drawable/n5v" android:layout_width="24.0dip" android:layout_height="24.0dip" android:contentDescription="@string/71j" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/7nw" android:background="@drawable/k6h" android:layout_width="0.0dip" android:layout_height="44.0dip" android:layout_weight="56.0" android:layout_marginStart="10.0dip">
+            <ImageView android:id="@id/7o2" android:background="@drawable/n5m" android:layout_width="24.0dip" android:layout_height="24.0dip" android:contentDescription="@string/71k" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/7o3" android:background="@drawable/k6h" android:layout_width="0.0dip" android:layout_height="44.0dip" android:layout_weight="56.0" android:layout_marginStart="10.0dip">
+            <ImageView android:id="@id/7nz" android:background="@drawable/n5r" android:layout_width="24.0dip" android:layout_height="24.0dip" android:contentDescription="@string/71_" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/7o4" android:background="@drawable/k6h" android:layout_width="0.0dip" android:layout_height="44.0dip" android:layout_weight="56.0" android:layout_marginStart="10.0dip">
+            <ImageView android:id="@id/7o0" android:background="@drawable/n5u" android:layout_width="24.0dip" android:layout_height="24.0dip" android:contentDescription="@string/71i" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/7nx" android:background="@drawable/k6h" android:layout_width="0.0dip" android:layout_height="44.0dip" android:layout_weight="56.0" android:layout_marginStart="11.0dip">
+            <ImageView android:id="@id/7ny" android:background="@drawable/n5o" android:layout_width="24.0dip" android:layout_height="24.0dip" android:contentDescription="@string/719" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

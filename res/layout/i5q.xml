@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qvideo_skin_wink_template_topic_item_bg" android:layout_width="160.0dip" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:layout_marginTop="2.0dip">
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/7kc" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aop="12.0dip" app:ap_="fic" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/7k8" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aop="12.0dip" app:ap0="fic" />
+        <com.tencent.image.URLImageView android:id="@id/7k5" android:layout_width="44.0dip" android:layout_height="44.0dip" app:ap1="@id/7k8" app:ap9="@id/7kc" />
+        <com.tencent.image.URLImageView android:id="@id/7k6" android:layout_width="44.0dip" android:layout_height="44.0dip" android:layout_marginLeft="2.0dip" app:ap1="@id/7k5" app:ap9="@id/7kc" />
+        <com.tencent.image.URLImageView android:id="@id/7k7" android:layout_width="44.0dip" android:layout_height="44.0dip" android:layout_marginLeft="2.0dip" app:ap1="@id/7k6" app:ap9="@id/7kc" />
+        <ImageView android:id="@id/7kb" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="10.0dip" android:src="@drawable/l6l" app:ap0="@id/7k8" app:ap9="@id/7k5" />
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/qvideo_skin_color_text_primary" android:ellipsize="end" android:id="@id/7k9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:layout_marginTop="10.0dip" android:fontFamily="PingFangSC-Medium" app:ap1="@id/7kb" app:ap9="@id/7k5" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/qvideo_skin_color_text_secondary" android:id="@id/7k_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" app:ap0="@id/7k8" app:ap9="@id/7k9" />
+        <View android:layout_width="fill_parent" android:layout_height="9.0dip" app:ap0="fic" app:ap9="@id/7k_" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageView android:id="@id/7ka" android:layout_width="25.0dip" android:layout_height="20.0dip" android:scaleType="fitXY" />
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:id="@id/2kw" android:background="@drawable/ko0" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="68.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.richframework.widget.RoundCornerImageView android:id="@id/2ky" android:background="@drawable/ko3" android:layout_width="36.0dip" android:layout_height="48.0dip" android:layout_marginLeft="10.0dip" android:scaleType="centerCrop" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/2kz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:text="继续编辑未完成的作品吗？" android:maxLines="1" android:layout_weight="1.0" android:lineSpacingExtra="2.0dip" />
+    <Button android:textSize="14.0dip" android:textColor="@color/qui_button_text_primary_default" android:id="@id/2l0" android:background="@drawable/ko2" android:layout_width="60.0dip" android:layout_height="29.0dip" android:layout_marginRight="16.0dip" android:text="继续" />
+</LinearLayout>

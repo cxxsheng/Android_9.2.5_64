@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom|center|right" android:id="@id/1i9" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:minWidth="180.0dip" android:minHeight="500.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:layout_gravity="end|bottom|center" android:id="@id/1ez" android:layout="@layout/g91" android:layout_width="176.0dip" android:layout_height="58.0dip" android:layout_marginLeft="5.0dip" android:layout_marginRight="2.0dip" />
+    <LinearLayout android:gravity="end|bottom|center" android:layout_gravity="end|bottom|center" android:orientation="vertical" android:id="@id/100" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingStart="12.0dip" android:paddingEnd="4.0dip">
+        <include android:id="@id/1f5" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/g92" />
+        <ViewStub android:id="@id/10c" android:layout="@layout/g52" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <include android:id="@id/1ik" android:layout_width="@dimen/d01" android:layout_height="@dimen/czv" android:layout_marginTop="8.0dip" android:layout_marginEnd="@dimen/czx" layout="@layout/g9v" />
+        <include android:id="@id/1he" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/czz" android:layout_marginEnd="@dimen/czx" layout="@layout/g9g" />
+        <include android:id="@id/1i_" android:layout_width="@dimen/d01" android:layout_height="@dimen/czv" android:layout_marginTop="@dimen/czz" android:layout_marginEnd="@dimen/czx" layout="@layout/g9u" />
+        <include android:id="@id/1ki" android:layout_width="@dimen/d01" android:layout_height="@dimen/czv" android:layout_marginTop="@dimen/czz" android:layout_marginEnd="@dimen/czx" layout="@layout/g_c" />
+        <include android:id="@id/1ko" android:clipChildren="false" android:clipToPadding="false" android:layout_width="@dimen/d01" android:layout_height="@dimen/czv" android:layout_marginTop="@dimen/czz" android:layout_marginEnd="@dimen/czx" layout="@layout/g_g" />
+        <include android:id="@id/1kg" android:layout_width="@dimen/d01" android:layout_height="@dimen/czv" android:layout_marginTop="@dimen/czz" android:layout_marginEnd="@dimen/czx" layout="@layout/g_b" />
+        <include android:id="@id/1kj" android:layout_width="@dimen/d01" android:layout_height="48.0dip" android:layout_marginTop="@dimen/czz" android:layout_marginEnd="@dimen/czx" layout="@layout/g_d" />
+        <ViewStub android:layout_gravity="end|bottom|center" android:id="@id/1pw" android:layout="@layout/gar" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="7.0dip" />
+    </LinearLayout>
+    <ViewStub android:layout_gravity="bottom|center|right" android:id="@id/1jr" android:layout="@layout/g_1" android:layout_width="100.0dip" android:layout_height="314.0dip" android:layout_marginBottom="145.0dip" />
+    <ViewStub android:layout_gravity="bottom|center|right" android:id="@id/1jv" android:layout="@layout/g_3" android:layout_width="100.0dip" android:layout_height="314.0dip" android:layout_marginRight="4.0dip" android:layout_marginBottom="100.0dip" />
+</FrameLayout>

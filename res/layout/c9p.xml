@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/root" android:background="@drawable/qui_common_fill_light_primary_overlay_light_bg" android:layout_width="fill_parent" android:layout_height="55.0dip" android:baselineAligned="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/mdj" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/cancel" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/lyx" android:layout_width="60.0dip" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="center" android:id="@id/lyw" android:background="@drawable/qui_copy" android:duplicateParentState="true" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/lz1" android:layout_width="60.0dip" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="center" android:id="@id/lz0" android:background="@drawable/qui_share" android:duplicateParentState="true" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/lyz" android:layout_width="60.0dip" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="center" android:id="@id/lyy" android:background="@drawable/qui_collection" android:duplicateParentState="true" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/lz3" android:layout_width="60.0dip" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="center" android:id="@id/lz2" android:background="@drawable/huz" android:duplicateParentState="true" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+    </FrameLayout>
+</LinearLayout>

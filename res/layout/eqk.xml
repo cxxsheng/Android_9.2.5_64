@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/wqn" android:background="@drawable/lvz" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.discover.widget.GuildRoundBoardImageView android:id="@id/w6u" android:layout_width="@dimen/c8q" android:layout_height="@dimen/c8q" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <Space android:id="@id/iz9" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginBottom="14.0dip" android:layout_marginEnd="14.0dip" app:aoh="@id/w6u" app:aon="@id/w6u" />
+    <ImageView android:id="@id/w72" android:visibility="gone" android:layout_width="@dimen/mz" android:layout_height="@dimen/mz" android:src="@drawable/mto" app:ap5="@id/iz9" app:ap9="@id/iz9" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/wqp" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginStart="@dimen/mp" app:aoh="@id/w6u" app:aoo="@id/x2t" app:ap5="@id/w6u" app:ap_="@id/w6u">
+        <TextView android:textSize="@dimen/ayl" android:textColor="#bfffffff" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/wz9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="频道" android:maxLines="1" android:includeFontPadding="false" android:textFontWeight="500" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/guild_skin_color_a7acb6" android:gravity="center_vertical" android:id="@id/01p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="350成员" android:includeFontPadding="false" app:aoh="fic" app:ap6="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:id="@id/x2t" android:layout_width="wrap_content" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap5="@id/wqp" app:ap_="fic">
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/aw3" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/ws2" android:layout_width="@dimen/c96" android:layout_height="@dimen/b95" android:text="@string/0cd" android:layout_marginStart="@dimen/nd" android:textFontWeight="400" style="@style/a5y" />
+        <ImageView android:textSize="@dimen/aw3" android:layout_gravity="center_vertical" android:id="@id/ydi" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right" android:layout_marginStart="@dimen/ms" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/0wi" android:layout_width="fill_parent" android:layout_height="76.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/0wf" android:layout_width="@dimen/cyj" android:layout_height="@dimen/cyj" android:layout_marginLeft="16.0dip" android:layout_centerVertical="true" app:8u="false" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/yvd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_button_text_secondary_default" android:gravity="center" android:id="@id/6mq" android:background="@drawable/qui_button_bg_secondary_default_bg_corner_4_border_1" android:layout_width="@dimen/d1r" android:layout_height="@dimen/d1q" />
+        <com.tencent.biz.qqcircle.widgets.QFSFollowView android:textSize="14.0dip" android:textStyle="bold" android:gravity="center" android:id="@id/0wh" android:layout_width="@dimen/d1r" android:layout_height="@dimen/d1q" android:layout_marginStart="8.0dip" app:b30="@drawable/qui_button_bg_secondary_disable_bg_corner_4_border_1" app:b31="@drawable/qui_button_bg_secondary_disable_bg_corner_4_border_1" app:b32="@drawable/qui_button_bg_secondary_default_bg_corner_4_border_1" app:b33="@color/qui_button_text_secondary_default" app:b3k="@drawable/qui_button_bg_primary_default_bg_corner_4" app:b3l="@color/qui_button_text_primary_default" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/0wj" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/yvd" android:layout_toRightOf="@id/0wf" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_marginEnd="8.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/0wl" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/0wk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="180.0dip" android:text="xxxxxxx" android:singleLine="true" android:includeFontPadding="true" />
+            <ImageView android:id="@id/0wm" android:background="@drawable/qcircle_skin_feed_comment_tag_author" android:layout_width="28.0dip" android:layout_height="14.0dip" android:layout_marginLeft="4.0dip" />
+        </LinearLayout>
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/6fv" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:includeFontPadding="false" />
+        <com.tencent.biz.qqcircle.polylike.flowlayout.QCircleTagFlowLayout android:id="@id/0z2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+    </LinearLayout>
+</RelativeLayout>

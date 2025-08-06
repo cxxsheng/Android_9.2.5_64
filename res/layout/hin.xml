@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/3j8" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_caution_filled_feedback_error" android:layout_marginStart="10.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0sp" android:id="@id/3j7" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" app:aoh="fic" app:aoo="@id/3j5" app:ap5="@id/3j8" app:ap_="fic" />
+    <ImageView android:id="@id/3j6" android:padding="14.0dip" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/qui_close" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0sp" android:id="@id/3j5" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="10.0dip" app:aoh="fic" app:aoo="@id/3j6" app:ap_="fic" />
+    <View android:background="#ffffea7d" android:layout_width="fill_parent" android:layout_height="1.0px" app:ap_="fic" />
+    <View android:background="#ffffea7d" android:layout_width="fill_parent" android:layout_height="1.0px" app:aoh="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

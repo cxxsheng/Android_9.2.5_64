@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/udn" android:background="@drawable/guild_me_modify_nickname_bg" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/ws0" android:background="@drawable/guild_drag_popup_top_gray_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+    <TextView android:textSize="18.0dip" android:textStyle="bold" android:textColor="@color/guild_skin_content_text2" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28.0dip" android:layout_marginBottom="16.0dip" android:text="@string/16l" android:lineSpacingExtra="4.0dip" />
+    <TextView android:textSize="@dimen/mv" android:textColor="@color/guild_skin_999999_5d6064" android:gravity="center" android:id="@id/w_g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ni" android:text="@string/16k" android:includeFontPadding="false" android:lineHeight="@dimen/n2" />
+    <ImageView android:id="@id/w_h" android:layout_width="388.0dip" android:layout_height="318.6953dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:adjustViewBounds="true" android:layout_marginHorizontal="20.0dip" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="44.0dip" android:layout_marginHorizontal="20.0dip">
+        <Button android:textSize="17.0sp" android:textColor="@color/guild_feed_text_black" android:id="@id/afr" android:background="@drawable/guild_white_button_bg" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/c8f" android:text="@string/0lv" android:layout_weight="1.0" />
+        <Button android:textSize="17.0dip" android:textColor="#ffffffff" android:id="@id/agp" android:background="@drawable/guild_blue_button_bg" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/0lu" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

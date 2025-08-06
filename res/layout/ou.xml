@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.BounceScrollView android:background="@drawable/qui_common_bg_bottom_light_bg" android:focusable="true" android:focusableInTouchMode="true" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:layout_gravity="center_horizontal" android:layout_width="260.0dip" android:layout_height="260.0dip" android:layout_marginTop="120.0dip">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="260.0dip" android:layout_height="260.0dip" android:src="@drawable/krx" />
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="260.0dip" android:layout_height="260.0dip" android:src="@drawable/krw" />
+        </RelativeLayout>
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="left" android:id="@id/ctf" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="48.0dip" android:layout_marginTop="60.0dip" android:layout_marginRight="48.0dip" android:text="@string/bi0" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/cte" android:layout_width="fill_parent" android:layout_marginLeft="48.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="48.0dip" android:text="@string/bhz" style="@style/a5z" />
+    </LinearLayout>
+</com.tencent.mobileqq.widget.BounceScrollView>

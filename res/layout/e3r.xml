@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/0f5" android:layout_width="fill_parent" android:layout_height="110.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/avb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="42.0dip" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true">
+        <ImageButton android:id="@id/002" android:background="@drawable/liv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/qui_download_icon_white_selector" android:contentDescription="@string/w7w" android:layout_marginEnd="16.0dip" />
+        <ImageButton android:id="@id/zzz" android:background="@drawable/liv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/qui_share_icon_white_selector" android:contentDescription="@string/ipr" android:layout_marginEnd="16.0dip" />
+        <ImageButton android:id="@id/zzx" android:background="@drawable/liv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/qui_close_icon_selector" android:contentDescription="@string/close" android:layout_marginEnd="16.0dip" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/001" android:layout_width="wrap_content" android:layout_height="32.0dip" android:layout_marginBottom="42.0dip" android:layout_alignParentBottom="true" android:layout_marginStart="16.0dip" android:layout_alignParentStart="true">
+        <TextView android:textSize="14.0sp" android:textColor="@color/cm3" android:id="@id/000" android:background="@drawable/liy" android:paddingLeft="16.0dip" android:paddingTop="5.0dip" android:paddingRight="16.0dip" android:paddingBottom="5.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="32.0dip" android:text="查看原图" android:contentDescription="查看原图" />
+    </FrameLayout>
+</RelativeLayout>

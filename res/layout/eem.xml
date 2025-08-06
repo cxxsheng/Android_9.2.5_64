@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/guild_qui_common_bg_middle_light_bg_cornor_8" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/jq_" android:layout_width="wrap_content" android:layout_height="56.0dip" android:text="反馈" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/aze" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="18.0dip" android:src="@drawable/guild_vector_icon_close_primary" android:layout_marginEnd="18.0dip" app:aon="fic" app:ap_="fic" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/wt4" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="8.0dip" android:layout_marginHorizontal="20.0dip" app:aoi="@id/j6p" app:ap6="fic" app:ap9="@id/jq_" />
+    <View android:id="@id/wwv" android:layout_width="fill_parent" android:layout_height="16.0dip" app:aoh="@id/wt4" app:ap6="fic" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:enabled="false" android:id="@id/j6p" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="46.0dip" android:text="提交" android:layout_marginHorizontal="20.0dip" app:a3n="z66" app:a3u="0kp" app:aoh="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

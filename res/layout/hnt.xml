@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="64.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.sharepanel.multiSelect.widget.SharePanelAvatarView android:id="@id/a2o" android:layout_width="52.0dip" android:layout_height="52.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/axa" android:layout_width="20.0dip" android:layout_height="20.0dip" app:aon="@id/a2o" app:ap_="@id/a2o" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center|top" android:id="@id/tv_name" android:layout_width="56.0dip" android:layout_height="28.0dip" android:layout_marginTop="6.0dip" android:maxLines="2" android:lineSpacingMultiplier="1.0" android:alpha="0.6" app:aon="fic" app:ap6="fic" app:ap9="@id/a2o" />
+</androidx.constraintlayout.widget.ConstraintLayout>

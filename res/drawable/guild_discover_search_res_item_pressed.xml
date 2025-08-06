@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <padding android:left="8.0dip" android:top="3.0dip" android:right="8.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="@color/guild_skin_color_f7f8f9" />
+            <corners android:radius="4.0dip" />
+        </shape>
+    </item>
+</layer-list>

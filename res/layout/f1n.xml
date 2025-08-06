@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/xmc" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/u4h" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/xlf" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/xlf" android:background="@drawable/guild_bottom_dialog_background" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <View android:layout_gravity="center_horizontal" android:background="@drawable/guild_dialog_center_gray_bar" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginTop="10.0dip" />
+        <androidx.viewpager2.widget.ViewPager2 android:layout_gravity="center" android:id="@id/zha" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.google.android.material.tabs.TabLayout android:theme="@style/ad4" android:layout_gravity="center_horizontal" android:id="@id/j_o" android:layout_width="wrap_content" android:layout_height="7.0dip" android:layout_marginTop="21.0dip" app:bcm="@drawable/guild_mission_present_selector" app:bco="as_" app:sh="0.0dip" app:bcx="13.0dip" app:bcy="13.0dip" />
+        <TextView android:textSize="17.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/j6n" android:background="@drawable/guild_blue_button_bg" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="48.0dip" android:includeFontPadding="false" android:fontFamily="PingFangSC-Medium" android:layout_marginHorizontal="20.0dip" />
+    </LinearLayout>
+</RelativeLayout>

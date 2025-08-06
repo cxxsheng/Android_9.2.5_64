@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/2xq" android:background="@drawable/l3_" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/2xs" android:layout_width="85.0dip" android:layout_height="120.0dip">
+        <com.tencent.image.URLImageView android:id="@id/2xr" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/nma" android:scaleType="centerCrop" />
+        <TextView android:textSize="@dimen/ms" android:textColor="@color/al3" android:background="@drawable/l3b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text="编辑封面" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/2ze" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_margin="4.0dip" android:src="@drawable/nmg" android:layout_alignLeft="@id/2y9" android:layout_alignTop="@id/2y9" />
+    <EditText android:textSize="@dimen/mz" android:textColor="@color/al3" android:textColorHint="#ff7d7db3" android:gravity="center|left|top" android:id="@id/2y9" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="10.0dip" android:hint="\u0009\u0009\u0009\u0009输入标题更吸引人哦" android:lines="3" android:layout_toRightOf="@id/2xs" android:layout_alignTop="@id/2xs" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/2xx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginBottom="17.0dip" android:layout_toRightOf="@id/2xs" android:layout_alignBottom="@id/2xs">
+        <ImageView android:id="@id/2xw" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/nnh" />
+        <TextView android:textSize="@dimen/mp" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/2xv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="我的位置" />
+    </LinearLayout>
+</RelativeLayout>

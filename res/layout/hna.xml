@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/4d_" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/dpr" android:background="@drawable/jm" android:layout_width="fill_parent" android:layout_height="@dimen/d79">
+        <FrameLayout android:id="@id/wpw" android:background="@color/cn7" android:focusable="false" android:clickable="false" android:layout_width="@dimen/d7_" android:layout_height="@dimen/d7_" android:layout_marginLeft="@dimen/d77" android:layout_marginRight="@dimen/d71" android:layout_centerVertical="true" android:contentDescription="@null">
+            <com.tencent.mobileqq.search.business.guild.GuildSearchHeaderLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" app:a62="53.0dip" app:a63="53.0dip" app:a64="11.0dip">
+                <com.tencent.widget.ThemeURLImageView android:layout_gravity="center" android:id="@id/image" android:layout_width="@dimen/d78" android:layout_height="@dimen/d78" android:layout_margin="@dimen/d74" android:scaleType="centerCrop" />
+                <ImageView android:layout_gravity="center" android:id="@id/x88" android:visibility="gone" android:layout_width="@dimen/d76" android:layout_height="@dimen/d76" android:src="@drawable/n8q" />
+            </com.tencent.mobileqq.search.business.guild.GuildSearchHeaderLayout>
+            <ImageView android:layout_gravity="bottom|center|right" android:id="@id/x87" android:layout_width="@dimen/d7a" android:layout_height="@dimen/d7a" />
+        </FrameLayout>
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/dzc" android:focusable="false" android:duplicateParentState="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:text="@string/5un" android:lines="1" android:includeFontPadding="false" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/a6h" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="@dimen/ajk" android:layout_toLeftOf="@id/dzc" android:layout_toRightOf="@id/wpw" android:layout_centerVertical="true">
+            <LinearLayout android:orientation="horizontal" android:id="@id/title_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+                <TextView android:textSize="@dimen/alu" android:textColor="@color/skin_black_theme_version2" android:ellipsize="end" android:id="@id/title" android:duplicateParentState="true" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/w8k" android:visibility="gone" android:layout_width="@dimen/d6v" android:layout_height="@dimen/d6w" android:layout_marginLeft="@dimen/d6u" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/w8i" android:visibility="gone" android:layout_width="@dimen/d6w" android:layout_height="@dimen/d6w" android:layout_marginLeft="@dimen/d6u" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/w8j" android:visibility="gone" android:layout_width="@dimen/d6w" android:layout_height="@dimen/d6w" android:layout_marginLeft="@dimen/d6u" />
+                <TextView android:textSize="@dimen/alu" android:textColor="@color/skin_black_theme_version2" android:layout_gravity="center_vertical" android:id="@id/j64" android:visibility="gone" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/alp" android:textColor="@color/skin_gray2_theme_version2" android:ellipsize="end" android:gravity="center|left" android:id="@id/bgt" android:paddingRight="6.0dip" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ajw" android:maxLines="2" android:layout_below="@id/title_container" />
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

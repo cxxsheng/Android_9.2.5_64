@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:formItem="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <com.tencent.mobileqq.widget.BounceScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+                <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/sga" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:ih="@string/1w9" formItem:qi="true" />
+            </FrameLayout>
+            <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/c_" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="evy" formItem:ih="@string/bu0" formItem:qi="true" />
+            <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/cl" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="evy" formItem:ih="@string/bu2" formItem:qi="true" />
+            <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/c7" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="abp" formItem:ih="@string/bty" formItem:qi="true" />
+            <View android:layout_width="fill_parent" android:layout_height="@dimen/n2" />
+            <android.support.v7.widget.RecyclerView android:id="@id/i4m" android:background="@drawable/ll6" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </LinearLayout>
+    </com.tencent.mobileqq.widget.BounceScrollView>
+</LinearLayout>

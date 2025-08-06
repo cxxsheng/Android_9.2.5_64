@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/vir" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="公开给更多人看见" android:textFontWeight="400" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="公开后可被推荐给更多人" android:layout_marginEnd="12.0dip" android:textFontWeight="400" app:aod="true" app:aoo="@id/viq" app:aow="0.0" app:ap6="fic" app:ap9="@id/vir" />
+    <com.tencent.widget.Switch android:id="@id/viq" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap_="fic" style="@style/vg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="17.0dip" android:text="@string/0pb" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="11.0dip">
+        <ImageView android:id="@id/yep" android:background="@drawable/guild_feed_publish_font_left_bg_selector" android:layout_width="wrap_content" android:layout_height="60.0dip" android:src="@drawable/guild_feed_publish_style_bold_selector" android:scaleType="center" android:layout_weight="1.0" android:layout_marginEnd="3.0dip" />
+        <ImageView android:id="@id/yeq" android:background="@drawable/guild_feed_publish_font_middle_bg_selector" android:layout_width="wrap_content" android:layout_height="60.0dip" android:src="@drawable/guild_feed_publish_style_italic_selector" android:scaleType="center" android:layout_weight="1.0" android:layout_marginEnd="3.0dip" />
+        <ImageView android:id="@id/yer" android:background="@drawable/guild_feed_publish_font_right_bg_selector" android:layout_width="wrap_content" android:layout_height="60.0dip" android:src="@drawable/guild_feed_publish_style_underline_selector" android:scaleType="center" android:layout_weight="1.0" />
+    </LinearLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="26.0dip" android:text="@string/0pa" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="11.0dip">
+        <ImageView android:id="@id/y67" android:background="@drawable/guild_feed_publish_font_left_bg_selector" android:layout_width="wrap_content" android:layout_height="60.0dip" android:src="@drawable/guild_feed_publish_align_left_selector" android:scaleType="center" android:layout_weight="1.0" android:layout_marginEnd="3.0dip" />
+        <ImageView android:id="@id/y68" android:background="@drawable/guild_feed_publish_font_middle_bg_selector" android:layout_width="wrap_content" android:layout_height="60.0dip" android:src="@drawable/guild_feed_publish_align_middle_selector" android:scaleType="center" android:layout_weight="1.0" android:layout_marginEnd="3.0dip" />
+        <ImageView android:id="@id/y69" android:background="@drawable/guild_feed_publish_font_right_bg_selector" android:layout_width="wrap_content" android:layout_height="60.0dip" android:src="@drawable/guild_feed_publish_align_right_selector" android:scaleType="center" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

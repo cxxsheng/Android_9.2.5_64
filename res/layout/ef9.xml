@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/zl9" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/zlb" android:background="@drawable/guild_aio_friend_bubble_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="17.0dip" android:textColor="@color/guild_aio_text_color" android:ellipsize="end" android:id="@id/kbs" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/mv" android:layout_marginTop="@dimen/ms" android:maxLines="2" android:includeFontPadding="true" android:layout_toLeftOf="@id/y9g" android:lineSpacingExtra="0.0dip" android:lineSpacingMultiplier="1.0" />
+        <ImageView android:id="@id/y9g" android:layout_width="60.0dip" android:layout_height="60.0dip" android:layout_marginTop="@dimen/mv" android:layout_marginRight="@dimen/mv" android:layout_marginBottom="@dimen/c8u" android:scaleType="centerCrop" android:layout_alignParentRight="true" />
+        <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/mu" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/mv" android:layout_marginRight="@dimen/mv" android:layout_alignParentBottom="true">
+            <TextView android:textSize="14.0dip" android:textColor="@color/guild_aio_file_desc_color" android:id="@id/k73" android:layout_width="wrap_content" android:layout_height="@dimen/n0" android:singleLine="true" />
+            <ProgressBar android:id="@id/lz7" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_marginTop="@dimen/ni" android:max="100" android:indeterminateDrawable="@drawable/guild_file_progress_layerlist" style="?android:progressBarStyleHorizontal" />
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/zm7" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</RelativeLayout>

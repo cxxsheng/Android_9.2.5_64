@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/if5" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/vj2" layout="@layout/e99" />
+    <androidx.core.widget.NestedScrollView android:background="@drawable/qui_common_bg_bottom_standard_bg" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginBottom="16.0dip" android:paddingHorizontal="16.0dip" app:aoi="@id/vis" app:aon="fic" app:ap6="fic" app:ap9="@id/vj2">
+        <LinearLayout android:orientation="vertical" android:paddingTop="12.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="12.0dip">
+            <LinearLayout android:orientation="vertical" android:background="@drawable/jnv" android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip" android:paddingVertical="16.0dip">
+                <include android:id="@id/vj3" layout="@layout/e9h" />
+                <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="12.0dip" />
+                <include android:id="@id/viu" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" layout="@layout/e98" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/xp3" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:overScrollMode="never" />
+                <include android:id="@id/vj5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" layout="@layout/e9i" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@drawable/jnv" android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:paddingHorizontal="16.0dip" android:paddingVertical="16.0dip">
+                <include android:id="@id/vj1" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/e9g" />
+                <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="16.0dip" />
+                <include android:id="@id/vj0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" layout="@layout/e9e" />
+                <include android:id="@id/viy" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" layout="@layout/e9c" />
+                <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="16.0dip" />
+                <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" layout="@layout/e9d" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <TextView android:id="@id/vis" android:layout_width="0.0dip" android:layout_marginBottom="20.0dip" android:text="发布并建群" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:aoi="@id/yw8" app:aon="fic" app:ap6="fic" style="@style/a0w" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/yw8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic">
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="发起或参与找搭子前，请阅读并同意" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_link" android:id="@id/vit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="《找搭子规则》" />
+    </LinearLayout>
+    <include android:id="@id/viw" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:ap6="fic" layout="@layout/e9b" />
+</androidx.constraintlayout.widget.ConstraintLayout>

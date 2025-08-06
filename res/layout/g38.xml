@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/qvideo_skin_color_bg_default" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/yfa" android:padding="14.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/qvideo_skin_icon_nav_arrow_left" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="18.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="52.0dip" android:text="@string/3pu" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap9="@id/yfa">
+        <LinearLayout android:orientation="vertical" android:id="@id/ed2" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

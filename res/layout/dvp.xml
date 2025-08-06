@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="32.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/icon" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/qui_assisted_chat_bottom_bar_icon_secondary" android:layout_marginStart="10.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/3p2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="聊聊｜" android:layout_marginStart="2.0dip" app:aoh="fic" app:ap5="@id/icon" app:ap_="fic" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/3pg" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:ap5="@id/3p2" app:ap_="fic" />
+    <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/it6" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_16" android:layout_width="44.0dip" android:layout_height="24.0dip" android:text="更多" android:layout_marginStart="8.0dip" android:layout_marginEnd="10.0dip" app:aoh="fic" app:aon="fic" app:ap5="@id/3pg" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/tg9" android:paddingLeft="11.0dip" android:paddingRight="11.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/u3n" android:background="@drawable/lz_" android:layout_width="0.0dip" android:layout_height="34.0dip" android:layout_marginRight="11.0dip" app:ap0="fic" app:ap3="@id/zvk" app:ap_="fic">
+        <ImageView android:id="@id/uip" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginLeft="11.0dip" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+        <TextView android:textSize="14.0dip" android:textColor="#ffcccccc" android:ellipsize="end" android:id="@id/uio" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:lines="1" app:aoh="fic" app:ap1="@id/uip" app:ap3="@id/v2k" app:ap_="fic" />
+        <TextView android:textSize="14.0dip" android:textColor="#ff6d6d6d" android:id="@id/v2k" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="2.0dip" app:aoh="fic" app:ap3="@id/v2m" app:ap_="fic" />
+        <ImageView android:id="@id/v2m" android:layout_width="7.0dip" android:layout_height="8.0dip" android:layout_marginRight="13.0dip" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView android:textSize="14.0dip" android:textColor="#ffcccccc" android:gravity="center" android:id="@id/zvk" android:background="@drawable/lz_" android:layout_width="71.0dip" android:layout_height="34.0dip" android:text="下一集" app:ap1="@id/u3n" app:ap4="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="70.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/du3" android:layout_width="@dimen/cyj" android:layout_height="@dimen/cyj" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip">
+        <TextView android:textSize="@dimen/c5h" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/mdg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4h7" android:lines="1" android:includeFontPadding="false" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="20.0dip" android:layout_marginTop="4.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/6fs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4h8" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_button_text_primary_default" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/6kk" android:background="@drawable/qui_button_bg_primary_default_bg_corner_4" android:layout_width="@dimen/d1r" android:layout_height="@dimen/d1q" android:text="@string/3o2" />
+    <ImageView android:id="@id/6l8" android:visibility="visible" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="4.0dip" android:src="@drawable/qui_close_icon_secondary" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</LinearLayout>

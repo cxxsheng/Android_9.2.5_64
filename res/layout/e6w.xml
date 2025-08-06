@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:id="@id/uxf" android:layout_width="fill_parent" android:layout_height="@dimen/dgg"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:gravity="center" android:layout_width="0.0dip" android:layout_height="@dimen/dgg" android:layout_weight="1.0">
+            <TextView android:textSize="22.0sp" android:gravity="center" android:id="@id/u6i" android:background="@drawable/jau" android:layout_width="@dimen/dgg" android:layout_height="@dimen/dgg" android:maxLines="1" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:layout_width="0.0dip" android:layout_height="@dimen/dgg" android:layout_weight="1.0">
+            <TextView android:textSize="22.0sp" android:gravity="center" android:id="@id/u6j" android:background="@drawable/jau" android:layout_width="@dimen/dgg" android:layout_height="@dimen/dgg" android:maxLines="1" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:layout_width="0.0dip" android:layout_height="@dimen/dgg" android:layout_weight="1.0">
+            <TextView android:textSize="22.0sp" android:gravity="center" android:id="@id/u6k" android:background="@drawable/jau" android:layout_width="@dimen/dgg" android:layout_height="@dimen/dgg" android:maxLines="1" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:layout_width="0.0dip" android:layout_height="@dimen/dgg" android:layout_weight="1.0">
+            <TextView android:textSize="22.0sp" android:gravity="center" android:id="@id/u6l" android:background="@drawable/jau" android:layout_width="@dimen/dgg" android:layout_height="@dimen/dgg" android:maxLines="1" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:layout_width="0.0dip" android:layout_height="@dimen/dgg" android:layout_weight="1.0">
+            <TextView android:textSize="22.0sp" android:gravity="center" android:id="@id/u6m" android:background="@drawable/jau" android:layout_width="@dimen/dgg" android:layout_height="@dimen/dgg" android:maxLines="1" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:layout_width="0.0dip" android:layout_height="@dimen/dgg" android:layout_weight="1.0">
+            <TextView android:textSize="22.0sp" android:gravity="center" android:id="@id/u6n" android:background="@drawable/jau" android:layout_width="@dimen/dgg" android:layout_height="@dimen/dgg" android:maxLines="1" />
+        </RelativeLayout>
+    </LinearLayout>
+    <EditText android:textColor="@color/ajr" android:id="@id/6zj" android:background="@null" android:layout_width="fill_parent" android:layout_height="@dimen/dgg" android:cursorVisible="false" android:maxLines="1" android:maxLength="6" android:digits="\ 1234567890" android:layout_alignParentBottom="true" android:inputType="number" />
+</RelativeLayout>

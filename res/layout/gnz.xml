@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:id="@id/2ch" android:background="@color/ch4" android:layout_width="fill_parent" android:layout_height="@dimen/cyr" android:paddingStart="12.0dip" android:paddingEnd="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center_vertical" android:background="@drawable/kmz" android:layout_width="60.0dip" android:layout_height="40.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/2cf" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/qui_close_icon_white" android:paddingStart="18.0dip" android:paddingEnd="18.0dip" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="end|center" android:background="@drawable/kmz" android:layout_width="114.0dip" android:layout_height="40.0dip">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/2ci" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="57.0dip" android:layout_height="fill_parent" android:src="@drawable/qui_play_filled_icon_white" android:paddingStart="16.5dip" android:paddingEnd="16.5dip" />
+        <View android:layout_gravity="center" android:background="@color/chf" android:layout_width="0.5dip" android:layout_height="24.0dip" />
+        <TextView android:textSize="18.0dip" android:textColor="@color/cj0" android:gravity="center" android:layout_gravity="end|center" android:id="@id/2cj" android:layout_width="57.0dip" android:layout_height="fill_parent" android:text="1x" />
+    </FrameLayout>
+</FrameLayout>

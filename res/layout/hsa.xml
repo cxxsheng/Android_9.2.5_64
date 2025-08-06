@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="#ff313138" android:layout_width="fill_parent" android:layout_height="54.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/t9w" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <ImageView android:id="@id/xvb" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginLeft="16.0dip" android:src="@drawable/o6w" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_centerVertical="true">
+        <com.tencent.timi.game.liveroom.impl.room.gameinfo.LiveGameInfoTextView android:textSize="13.0dip" android:textColor="@color/al3" android:id="@id/v2_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_toRightOf="@id/xvb" android:layout_centerVertical="true" />
+        <TextView android:textSize="13.0dip" android:textColor="#ffffa551" android:id="@id/v6e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:includeFontPadding="false" android:layout_toRightOf="@id/xvb" android:layout_centerVertical="true" />
+    </LinearLayout>
+    <ImageView android:id="@id/xv9" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/o59" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/xva" android:layout_width="wrap_content" android:layout_height="22.0dip" android:layout_marginLeft="6.0dip" android:layout_marginRight="2.0dip" android:layout_toLeftOf="@id/xv9" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/xv_" android:layout_width="wrap_content" android:layout_height="22.0dip" android:layout_marginLeft="6.0dip" android:layout_marginRight="2.0dip" android:layout_toLeftOf="@id/xv9" android:layout_centerVertical="true" />
+    <TextView android:textSize="12.0dip" android:textColor="#66ffffff" android:id="@id/v29" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/xva" android:layout_centerVertical="true" />
+</merge>

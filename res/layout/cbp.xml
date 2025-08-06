@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/qui_common_fill_light_secondary_pressed_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/skn" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:layout_marginBottom="3.0dip" android:src="@drawable/qui_add_brand_standard" android:scaleType="centerInside" />
+        <TextView android:textSize="@dimen/mp" android:textColor="@color/qui_common_brand_standard" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/r1d" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingBottom="9.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="50.0dip" android:text="@string/3b3" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/black" android:layout_gravity="center_horizontal" android:id="@id/jed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/3bp" />
+        <LinearLayout android:orientation="vertical" android:paddingLeft="27.0dip" android:paddingRight="27.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="94.0dip">
+            <com.tenpay.sdk.view.ClearableEditText android:textSize="16.0sp" android:textColor="@color/wq" android:textColorHint="@color/wr" android:id="@id/z0z" android:background="@drawable/dw1" android:paddingLeft="15.0dip" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="42.0dip" android:hint="@string/ec5" android:singleLine="true" android:maxLength="16" android:inputType="textPassword" />
+            <com.tenpay.password.PasswordEditText android:id="@id/iwz" android:background="@null" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:maxLength="6" android:inputType="number" />
+        </LinearLayout>
+    </LinearLayout>
+    <Button android:enabled="false" android:id="@id/6zm" android:layout_marginBottom="50.0dip" android:text="@string/e2k" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" style="@style/ay3" />
+</LinearLayout>

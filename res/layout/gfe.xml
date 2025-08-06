@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/cjp" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/y72" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ed2" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include layout="@layout/gfg" />
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/vee" android:layout_width="260.0dip" android:layout_height="358.0dip" android:layout_marginTop="4.0dip">
+            <TextView android:textSize="12.0sp" android:textColor="@color/cj0" android:layout_gravity="center_horizontal" android:id="@id/6jl" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/yc_" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginTop="127.0dip" />
+            <TextView android:textSize="14.0sp" android:textColor="#fff8e4bd" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="175.0dip" android:text="@string/488" />
+        </FrameLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="22.0dip">
+            <ImageView android:id="@id/yf1" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginStart="13.0dip" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/cjw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/48e" android:layout_marginStart="2.0dip" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/qvideo_skin_color_btn_money" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/48d" android:layout_marginStart="6.0dip" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/49r" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:paddingStart="16.0dip" />
+    </LinearLayout>
+</FrameLayout>

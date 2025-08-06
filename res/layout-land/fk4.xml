@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="start" android:orientation="vertical" android:id="@id/zmn" android:paddingLeft="@dimen/cr5" android:paddingRight="@dimen/cr5" android:paddingBottom="@dimen/cr5" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingStart="@dimen/cr5" android:paddingEnd="@dimen/cr5" style="?au5">
+        <FrameLayout android:id="@id/zmp" android:paddingLeft="@dimen/cra" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="@dimen/crd" android:layout_height="0.0dip" android:layout_weight="1.0" android:paddingStart="@dimen/cra">
+            <include layout="@layout/fk7" />
+            <include layout="@layout/fk6" />
+        </FrameLayout>
+        <include layout="@layout/fk8" />
+    </LinearLayout>
+    <View android:layout_gravity="end" android:layout_width="@dimen/cr7" android:layout_height="fill_parent" style="?au4" />
+</merge>

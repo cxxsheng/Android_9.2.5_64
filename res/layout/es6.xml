@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" app:fk="6.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.RoundImageView android:id="@id/kuw" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="fitStart" android:adjustViewBounds="true" app:oi="6.0dip" />
+    <ImageView android:layout_gravity="center" android:id="@id/72v" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/guild_feed_share_item_image_btn_play" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/71g" android:background="@drawable/guild_feed_video_bottom_shadow_shape" android:layout_width="fill_parent" android:layout_height="27.0dip">
+        <TextView android:textSize="11.0dip" android:textColor="#ffffffff" android:layout_gravity="bottom|center|left" android:id="@id/kqr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginBottom="10.0dip" android:textFontWeight="400" />
+    </FrameLayout>
+</com.tencent.mobileqq.guild.widget.RadiusFrameLayout>

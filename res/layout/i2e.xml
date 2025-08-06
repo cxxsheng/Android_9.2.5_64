@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:id="@id/root" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quicheckbox.QUICheckBox android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/u1_" android:checked="true" style="@style/a6y" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/cj6" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/jfb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="测试" android:fontFamily="PingFangSC-Regular" />
+</merge>

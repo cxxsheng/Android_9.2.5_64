@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/sk6" android:paddingBottom="2.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <ImageView android:id="@id/sk4" android:layout_width="fill_parent" android:layout_height="@dimen/ca6" android:src="@drawable/lbl" app:ap_="fic" />
+        <ImageView android:id="@id/sk5" android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/nuq" android:scaleType="fitCenter" android:layout_marginEnd="2.5dip" app:aoh="@id/sk4" app:aoo="@id/sk7" app:aox="06p" app:ap6="@id/sk4" app:ap_="@id/sk4" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="?ak_" android:id="@id/sk7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去添加" android:layout_marginStart="2.5dip" app:aoh="@id/sk4" app:aon="@id/sk4" app:ap5="@id/sk5" app:ap_="@id/sk4" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:id="@id/vc5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="0.0dip" android:layout_marginStart="24.0dip" android:layout_marginEnd="24.0dip" app:ap6="fic" app:ap9="@id/sk6" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/vc6" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="144.0dip" android:layout_marginTop="0.0dip" android:paddingStart="12.0dip" android:paddingEnd="12.0dip" app:ap9="@id/vc5" />
+    <com.google.android.material.tabs.TabLayout android:id="@id/vc4" android:layout_width="fill_parent" android:layout_height="10.0dip" android:layout_marginTop="14.0dip" android:minWidth="10.0dip" app:ap9="@id/vc6" app:bcm="@drawable/lco" app:bco="as_" app:sh="0.0dip" app:bcx="10.0dip" app:bcz="lhu" />
+    <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:id="@id/yo5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginStart="24.0dip" app:ap6="fic" app:ap9="@id/vc4" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/yo6" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="144.0dip" android:paddingStart="12.0dip" android:paddingEnd="12.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/yo5" />
+    <com.google.android.material.tabs.TabLayout android:id="@id/yo4" android:layout_width="fill_parent" android:layout_height="10.0dip" android:layout_marginTop="14.0dip" android:minWidth="10.0dip" app:ap9="@id/yo6" app:bcm="@drawable/lco" app:bco="as_" app:sh="0.0dip" app:bcx="10.0dip" app:bcz="lhu" />
+</merge>

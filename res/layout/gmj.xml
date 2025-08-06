@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="82.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.immersive.part.publishprogress.QFSRectBoxBubbleView android:id="@id/27i" android:visibility="invisible" android:layout_width="190.0dip" android:layout_height="82.0dip" app:ap0="fic" app:ap_="fic" />
+    <com.tencent.biz.qqcircle.immersive.part.publishprogress.QFSRectBoxProgressBar android:id="@id/27k" android:visibility="gone" android:layout_width="@dimen/c8x" android:layout_height="@dimen/b96" android:layout_marginTop="@dimen/c8f" android:layout_marginStart="7.0dip" app:ap0="fic" app:ap_="fic" app:b4l="4.0dip" app:b4m="2.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/289" android:layout_width="@dimen/c8v" android:layout_height="@dimen/c90" android:layout_marginTop="@dimen/n0" android:layout_marginStart="9.0dip" app:ap0="fic" app:ap_="fic">
+        <com.tencent.biz.qqcircle.richframework.widget.RoundCornerImageView android:id="@id/27n" android:layout_width="@dimen/c8v" android:layout_height="@dimen/c90" android:scaleType="centerCrop" app:ap0="fic" app:ap_="fic" />
+        <View android:background="@drawable/kmd" android:layout_width="@dimen/c8v" android:layout_height="@dimen/c90" app:aoh="@id/27n" app:ap0="@id/27n" app:ap4="@id/27n" app:ap_="@id/27n" />
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:id="@id/27m" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/nh" android:text="0" app:aoh="@id/27l" app:aoo="@id/27l" app:aox="06p" app:ap6="fic" />
+        <TextView android:textSize="10.0sp" android:textColor="#ffffffff" android:id="@id/27l" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/nh" android:text="%" android:layout_marginStart="1.0px" app:aon="fic" app:ap5="@id/27m" app:ap_="fic" />
+        <TextView android:textSize="9.0sp" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n3" android:text="请勿退出\n  或锁屏" android:includeFontPadding="false" app:aon="@id/27n" app:ap6="@id/27n" app:ap_="@id/27n" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageView android:id="@id/27j" android:visibility="gone" android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_marginBottom="52.0dip" android:src="@drawable/qui_close_circle" android:scaleType="fitXY" android:layout_marginStart="40.0dip" app:aoh="@id/289" app:ap0="@id/289" />
+</androidx.constraintlayout.widget.ConstraintLayout>

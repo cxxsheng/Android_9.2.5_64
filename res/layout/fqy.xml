@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/jt2" android:background="@color/alx" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="start|center" android:id="@id/0jg" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_alignParentTop="true" android:contentDescription="@string/353" android:layout_alignParentStart="true">
+        <ImageView android:layout_gravity="center" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_arrow_left_icon_white" />
+    </FrameLayout>
+    <TextView android:textSize="17.0sp" android:textColor="#ffffffff" android:id="@id/0kg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/0kc" android:layout_centerVertical="true" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" style="@style/a6x" />
+</RelativeLayout>

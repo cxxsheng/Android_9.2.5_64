@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/v83" android:clipChildren="false" android:clipToPadding="false" android:layout="@layout/eod" android:layout_width="fill_parent" android:layout_height="308.0dip" />
+    <View android:background="@drawable/qui_common_fill_standard_primary_bg" android:layout_width="fill_parent" android:layout_height="@dimen/nh" android:layout_marginTop="@dimen/c8f" />
+</LinearLayout>

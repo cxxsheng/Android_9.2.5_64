@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_layout" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.search.searchdetail.searchbox.views.OverScrollRecyclerViewWithHeaderFooter android:id="@id/eap" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="0.0dip" android:overScrollMode="never" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/ztz" />
+    <ViewStub android:id="@id/3sc" android:background="@drawable/qui_common_bg_bottom_standard" android:visibility="gone" android:layout="@layout/h02" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/ztz" />
+    <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/ztz" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginTop="44.0dip" app:a7x="l2w" app:aon="fic" app:ap_="fic" app:b6b="3ch" />
+</androidx.constraintlayout.widget.ConstraintLayout>

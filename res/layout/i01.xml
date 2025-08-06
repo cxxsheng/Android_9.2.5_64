@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/cug" android:id="@id/6ro" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dfx" android:text="@string/txy_show_dialog_notice_title" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <Button android:textColor="@color/cv4" android:id="@id/6rb" android:background="@color/cuj" android:layout_width="180.0dip" android:layout_height="40.0dip" android:layout_marginTop="30.0dip" android:layout_marginBottom="@dimen/dfx" android:text="@string/txy_dialog_ok" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/cug" android:gravity="center" android:id="@id/6rl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dip" android:layout_marginBottom="36.0dip" app:aoi="@id/6rb" app:ap9="@id/6ro" />
+</androidx.constraintlayout.widget.ConstraintLayout>

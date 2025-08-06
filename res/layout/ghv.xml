@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_middle_light_top_r8" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/idz" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="6.0dip" android:paddingEnd="6.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/k60" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:includeFontPadding="false" android:layout_centerVertical="true" />
+        <TextView android:textSize="15.0dip" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3yi" android:includeFontPadding="false" android:layout_centerInParent="true" />
+        <TextView android:enabled="false" android:textSize="14.0dip" android:textColor="@color/c_v" android:id="@id/6bo" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/a8j" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/li0" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.biz.qqcircle.fragments.QCircleBlockContainer android:id="@id/135" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <include layout="@layout/gj2" />
+    </FrameLayout>
+</LinearLayout>

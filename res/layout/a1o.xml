@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/gds" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:id="@id/ta6" android:layout="@layout/g4a" android:layout_width="fill_parent" android:layout_height="30.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/jwb" android:background="@drawable/cin" android:focusable="false" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:contentDescription="">
+        <TextView android:ellipsize="middle" android:gravity="center_vertical" android:id="@id/jwc" android:focusable="true" android:clickable="true" android:layout_width="0.0dip" android:layout_height="44.0dip" android:layout_marginLeft="10.0dip" android:text="@string/elf" android:singleLine="true" android:layout_weight="1.0" style="@style/my" />
+        <ImageView android:id="@id/jwa" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/b9m" android:contentDescription="@string/cancel" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/jyf" android:background="@drawable/qui_common_bg_bottom_light_bg" android:focusable="true" android:focusableInTouchMode="true" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="60.0dip" android:importantForAccessibility="no">
+        <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/search_box" android:layout_width="fill_parent" android:layout_height="@dimen/c92" app:a7x="l2w" app:b6b="3cg" app:b6c="4q9" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/j88" android:background="@drawable/qui_common_bg_bottom_light_bg" android:focusable="true" android:focusableInTouchMode="true" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/j8e" android:paddingLeft="@dimen/it" android:paddingTop="@dimen/mr" android:paddingBottom="@dimen/mr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="共10个文件（已使用10GB/20GB）" />
+    </LinearLayout>
+</LinearLayout>

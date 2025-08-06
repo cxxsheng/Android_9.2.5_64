@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_vertical" android:layout_gravity="center|left|top" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="15.0dip" android:textStyle="bold" android:textColor="@color/qvideo_skin_color_text_warning" android:id="@id/6j2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+</FrameLayout>

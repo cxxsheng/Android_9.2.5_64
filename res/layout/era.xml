@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/content" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/wox" android:background="@drawable/guild_popup_drag_window_card_bg2" android:padding="0.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/cdu" android:layout_margin="0.0dip">
+        <ImageView android:layout_width="wrap_content" android:layout_height="36.0dip" android:src="@drawable/qui_halfscreen_default_header_drag_icon" android:scaleType="center" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:id="@id/x0i" android:paddingTop="9.0dip" android:paddingBottom="9.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/cgp" android:paddingStart="16.0dip" android:paddingVertical="9.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/08g" android:paddingRight="@dimen/ni" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0rm" android:lineHeight="20.0dip" android:textFontWeight="400" />
+        <com.tencent.mobileqq.widget.RoundImageView android:layout_gravity="center_vertical" android:id="@id/wpj" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_halfscreen_default_header_drag_icon" app:oi="4.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/wz9" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/0st" android:layout_marginStart="3.0dip" android:lineHeight="20.0dip" android:textFontWeight="400" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/08h" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/0rg" android:layout_marginStart="3.0dip" android:lineHeight="20.0dip" android:textFontWeight="400" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/eaz" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <ListView android:id="@id/08f" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@null" android:dividerHeight="0.0px" android:layout_alignParentStart="true" />
+        <ViewStub android:id="@id/vi8" android:layout="@layout/ern" android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_alignParentTop="true" />
+    </RelativeLayout>
+    <View android:id="@id/wow" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="@dimen/cdv" />
+</LinearLayout>

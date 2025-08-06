@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/1k7" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/13k" android:layout_width="fill_parent" android:layout_height="@dimen/cyq">
+        <View android:id="@id/13f" android:background="#33ffffff" android:layout_width="wrap_content" android:layout_height="0.5dip" android:layout_marginLeft="12.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:id="@id/13h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="作者热门" android:layout_alignParentBottom="true" />
+        <TextView android:textSize="12.0dip" android:textColor="#8cffffff" android:id="@id/13g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:text="@string/3lk" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+        <ImageView android:id="@id/13b" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/ooh" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_centerVertical="true" />
+        <View android:id="@id/101" android:layout_width="70.0dip" android:layout_height="29.0dip" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <com.tencent.biz.qqcircle.richframework.widget.RoundCorneredFrameLayout android:id="@id/13l" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/cyp">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/13i" android:layout_width="fill_parent" android:layout_height="@dimen/cyn" />
+            <View android:layout_gravity="right" android:id="@id/13j" android:background="@drawable/kev" android:layout_width="42.0dip" android:layout_height="@dimen/cyn" />
+        </FrameLayout>
+    </com.tencent.biz.qqcircle.richframework.widget.RoundCorneredFrameLayout>
+</FrameLayout>

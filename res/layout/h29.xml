@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/321" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.mobileqq.qqshop.publicaccount.title.QQShopTitleLayout android:id="@id/324" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.mobileqq.qqshop.publicaccount.menu.QQShopMenuLayout android:layout_gravity="bottom" android:id="@id/322" android:layout_width="fill_parent" android:layout_height="@dimen/d7h" android:divider="@drawable/kyn" android:showDividers="middle" />
+</FrameLayout>

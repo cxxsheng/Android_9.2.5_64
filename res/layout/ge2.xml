@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/5rw" android:background="@drawable/knt" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/5rx" android:paddingLeft="@dimen/dff" android:paddingTop="@dimen/dfh" android:paddingRight="@dimen/dff" android:layout_width="fill_parent" android:layout_height="@dimen/dfi" app:aon="fic" app:ap6="fic" app:ap_="fic">
+            <ImageView android:id="@id/d_9" android:visibility="gone" android:layout_width="@dimen/dfc" android:layout_height="@dimen/dfc" android:src="@drawable/oq8" app:aoh="@id/z2g" app:ap6="fic" app:ap_="@id/z2g" />
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/al3" android:id="@id/z2g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="PingFangSC-Semibold" app:ap5="@id/d_9" app:ap_="fic" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/xxo" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="@id/z2g" app:ap1="@id/z2g" app:ap_="@id/z2g">
+                <TextView android:textSize="18.0sp" android:textColor="#ffe1e3e0" android:id="@id/6eh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="简介" android:fontFamily="PingFangSC-Medium" />
+                <ImageView android:id="@id/xko" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="3.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/j64" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginRight="100.0dip" android:maxLines="1" android:fontFamily="PingFangSC-Medium" app:ap0="@id/z2g" app:ap4="fic" app:ap9="@id/z2g" />
+            <ViewStub android:id="@id/1ig" android:layout="@layout/gqt" android:inflatedId="@id/1ig" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="@id/j64" app:ap4="fic" />
+            <ViewStub android:id="@id/1ff" android:layout="@layout/gqr" android:inflatedId="@id/1ff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/dfd" app:aoh="@id/1ig" app:aoo="@id/1ig" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <include android:id="@id/tg3" android:layout_width="fill_parent" android:layout_height="@dimen/dfb" app:aoh="fic" app:aon="fic" app:ap6="fic" layout="@layout/gef" />
+    <ViewStub android:id="@id/1vq" android:layout="@layout/gex" android:inflatedId="@id/1vq" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:ap_="fic" />
+    <ViewStub android:id="@id/1vh" android:layout="@layout/gdx" android:inflatedId="@id/1vh" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:ap_="fic" />
+    <ViewStub android:layout_gravity="center" android:id="@id/6p3" android:focusable="true" android:clickable="true" android:longClickable="true" android:layout="@layout/geq" android:inflatedId="@id/6p2" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

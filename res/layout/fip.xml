@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:paddingLeft="@dimen/bhv" android:paddingRight="@dimen/bhv" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/bij" android:gravity="bottom|center|left" android:id="@android:id/title" android:paddingTop="@dimen/bhv" android:paddingBottom="@dimen/bj_" style="@style/a1z" />
+</LinearLayout>

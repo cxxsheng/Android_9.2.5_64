@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.tvideo.view.TVideoIntroScrollInterceptFrameLayout android:background="@color/alx" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/4l4" android:focusable="true" android:scrollbars="none" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/4l3" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.mobileqq.tvideo.view.TVideoSettingSkipHeadTailView android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/4r3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="38.0dip" android:layout_marginStart="68.0dip" app:ap0="fic" app:ap_="fic" app:apc="1.0" />
+            <com.tencent.mobileqq.tvideo.view.TVideoSettingDefinitionView android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ulw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="52.0dip" app:ap0="@id/4r3" app:ap9="@id/4r3" app:apc="1.0" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/4fi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="62.0dip" android:layout_marginStart="68.0dip" android:layout_marginEnd="68.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/ulw">
+                <com.tencent.mobileqq.tvideo.view.morepanel.TVideoBrightnessBarView android:id="@id/ti7" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                <com.tencent.mobileqq.tvideo.view.morepanel.TVideoVolumeBarView android:id="@id/79e" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="56.0dip" />
+            </LinearLayout>
+            <com.tencent.mobileqq.tvideo.view.TVideoSettingSpeedChooseView android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/4u7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="52.0dip" app:ap0="@id/4r3" app:ap9="@id/4fi" app:apc="1.0" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+    <ImageView android:layout_gravity="end" android:id="@id/az7" android:background="@drawable/cns" android:layout_width="15.0dip" android:layout_height="15.0dip" android:layout_marginTop="29.0dip" android:layout_marginEnd="54.0dip" />
+</com.tencent.mobileqq.tvideo.view.TVideoIntroScrollInterceptFrameLayout>

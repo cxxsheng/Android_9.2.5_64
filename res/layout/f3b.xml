@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/bn3" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="24.0dip" android:src="@drawable/qui_common_border_standard_bg" />
+    <RelativeLayout android:id="@id/x1h" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="@dimen/mw">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/x9v" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1ac" android:includeFontPadding="false" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_secondary" android:id="@id/wzz" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="26.0dip" android:layout_alignParentEnd="true" />
+        <ImageView android:id="@id/ezw" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:layout_centerVertical="true" android:layout_marginStart="5.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/x4f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" />
+</LinearLayout>

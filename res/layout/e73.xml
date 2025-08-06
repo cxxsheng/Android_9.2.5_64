@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:background="@drawable/ke0" android:layout_width="24.0dip" android:layout_height="80.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="9.0dip" android:textColor="#fff97801" android:gravity="center" android:id="@id/4qz" android:layout_width="9.0dip" android:layout_height="wrap_content" android:text="@string/1x8" android:lineSpacingExtra="-1.0dip" android:fontFamily="PingFangSC-Regular" />
+</RelativeLayout>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ubh" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/bim" android:background="@drawable/ltv" android:paddingBottom="35.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="16.0dip" android:textColor="@color/al3" android:layout_gravity="center_horizontal" android:id="@id/5mk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:text="一起玩" android:includeFontPadding="false" />
+            <ImageView android:layout_gravity="end|center" android:id="@id/try" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/o3s" android:scaleType="center" />
+            <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/trw" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dip">
+                <TextView android:textSize="16.0dip" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="暂不可加入主播队伍" android:includeFontPadding="false" android:drawablePadding="6.0dip" />
+                <TextView android:textSize="12.0dip" android:textColor="#ff878b99" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="仅组队阶段可加入" />
+            </LinearLayout>
+        </FrameLayout>
+        <TextView android:textSize="12.0dip" android:textColor="#ff878b99" android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:id="@id/58l" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_marginTop="12.0dip" android:text="五人排位 | 永恒钻石-至尊星耀 组队中" android:includeFontPadding="false" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/z6g" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/z6e" android:layout_width="wrap_content" android:layout_height="48.0dip" android:layout_marginTop="27.0dip">
+                    <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:id="@id/z69" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginRight="16.0dip" />
+                    <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:id="@id/z6_" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginRight="16.0dip" />
+                    <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:id="@id/z6a" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginRight="16.0dip" />
+                    <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:id="@id/z6b" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginRight="16.0dip" />
+                    <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:id="@id/z6c" android:layout_width="48.0dip" android:layout_height="48.0dip" />
+                </LinearLayout>
+                <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/062" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="48.0dip" android:layout_marginTop="27.0dip">
+                    <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:id="@id/05x" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginRight="16.0dip" />
+                    <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:id="@id/05y" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginRight="16.0dip" />
+                    <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:id="@id/05z" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginRight="16.0dip" />
+                    <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:id="@id/060" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginRight="16.0dip" />
+                    <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:id="@id/061" android:layout_width="48.0dip" android:layout_height="48.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+            <FrameLayout android:id="@id/sux" android:background="@drawable/ltu" android:layout_width="fill_parent" android:layout_height="78.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="18.0dip" android:layout_marginRight="16.0dip">
+                <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <com.tencent.mobileqq.widget.RoundImageView android:id="@id/suy" android:layout_width="36.0dip" android:layout_height="36.0dip" app:oi="18.0dip" />
+                    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_centerVertical="true">
+                        <com.tencent.timi.game.liveroom.impl.room.gameinfo.LiveGameInfoTextView android:textSize="12.0dip" android:textColor="@color/al3" android:id="@id/v2_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_toRightOf="@id/xvb" android:layout_centerVertical="true" />
+                        <TextView android:textSize="12.0dip" android:textColor="#ffffa551" android:id="@id/v6e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:includeFontPadding="false" android:layout_toRightOf="@id/xvb" android:layout_centerVertical="true" />
+                    </LinearLayout>
+                </LinearLayout>
+            </FrameLayout>
+        </FrameLayout>
+        <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="17.0dip" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/yg4" android:background="@drawable/lqz" android:layout_width="343.0dip" android:layout_height="48.0dip" android:layout_marginTop="25.0dip" android:text="关注后加入" android:includeFontPadding="false" />
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_marginTop="18.0dip">
+            <TextView android:textSize="12.0dip" android:textColor="#ff878b99" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="仅限QQ账号参与" android:includeFontPadding="false" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/se7" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginLeft="20.0dip" android:src="@drawable/otp" />
+            <TextView android:textSize="12.0dip" android:textColor="#ff8a8aff" android:layout_gravity="center_vertical" android:id="@id/se4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="需绑定王者账号" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

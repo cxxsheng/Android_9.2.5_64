@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="@color/qui_common_feedback_normal" />
+            <corners android:radius="@dimen/na" />
+            <padding android:left="@dimen/mp" android:top="@dimen/mp" android:right="@dimen/mp" android:bottom="@dimen/mp" />
+        </shape>
+    </item>
+    <item>
+        <bitmap android:gravity="center" android:src="@drawable/qui_link" android:antialias="true" android:tint="@color/qui_common_icon_allwhite_primary" />
+    </item>
+</layer-list>

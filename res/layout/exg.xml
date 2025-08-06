@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/guild_setting_form_list_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="51.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="14.0dip" android:textColor="@color/guild_skin_form_text_gray" android:id="@id/wsw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="12.0dip" android:text="@string/0yn" android:fontFamily="PingFangSC-Regular" android:layout_marginHorizontal="16.0dip" />
+    </RelativeLayout>
+</RelativeLayout>

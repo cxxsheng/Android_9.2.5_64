@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/a2o" android:clickable="false" android:duplicateParentState="false" android:layout_width="52.0dip" android:layout_height="52.0dip" android:scaleType="centerCrop" android:layout_alignParentTop="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/5ej" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="12.0dip" android:layout_toStartOf="@id/415" android:layout_toEndOf="@id/a2o">
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/nickname" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="true" android:layout_marginEnd="12.0dip" />
+        <com.tencent.mobileqq.troop.widget.TroopLabelLayout android:gravity="start|center" android:id="@id/jzj" android:layout_width="fill_parent" android:layout_height="18.0dip" android:layout_marginTop="4.0dip" />
+    </LinearLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/ls0" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:singleLine="true" android:layout_below="@id/5ej" android:layout_alignStart="@id/5ej" />
+    <RelativeLayout android:id="@id/415" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/a2o" android:layout_alignBottom="@id/a2o" android:layout_alignParentEnd="true">
+        <com.tencent.biz.qui.quibutton.QUIButton android:gravity="center" android:id="@id/i8s" android:visibility="visible" android:layout_width="wrap_content" android:text="@string/fpd" android:lines="1" android:layout_centerVertical="true" style="@style/a6h" />
+        <TextView android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/i92" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="56.0dip" android:includeFontPadding="false" android:layout_centerVertical="true" style="@style/vp" />
+    </RelativeLayout>
+</RelativeLayout>

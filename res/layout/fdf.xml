@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/if5" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip">
+        <TextView android:textSize="20.0dip" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="minDampingFactor:" />
+        <EditText android:textSize="20.0dip" android:textColor="@android:color/holo_red_dark" android:gravity="center_horizontal" android:id="@id/v3s" android:layout_width="fill_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip">
+        <TextView android:textSize="20.0dip" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="maxDampingFactor:" />
+        <EditText android:textSize="20.0dip" android:textColor="@android:color/holo_red_dark" android:gravity="center_horizontal" android:id="@id/v3q" android:layout_width="fill_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip">
+        <TextView android:textSize="20.0dip" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="minSpringDuration:" />
+        <EditText android:textSize="20.0dip" android:textColor="@android:color/holo_red_dark" android:gravity="center_horizontal" android:id="@id/v3t" android:layout_width="fill_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip">
+        <TextView android:textSize="20.0dip" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="maxSpringDuration:" />
+        <EditText android:textSize="20.0dip" android:textColor="@android:color/holo_red_dark" android:gravity="center_horizontal" android:id="@id/v3r" android:layout_width="fill_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip">
+        <TextView android:textSize="20.0dip" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="decelerateRatio:" />
+        <EditText android:textSize="20.0dip" android:textColor="@android:color/holo_red_dark" android:gravity="center_horizontal" android:id="@id/v3i" android:layout_width="fill_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip">
+        <Button android:id="@id/055" android:layout_marginRight="36.0dip" android:text="mode" style="@style/a2b" />
+        <TextView android:textSize="@dimen/blc" android:textColor="@color/b7c" android:id="@id/059" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="default" />
+    </LinearLayout>
+    <Button android:textSize="20.0dip" android:id="@id/aip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="ok" />
+</LinearLayout>

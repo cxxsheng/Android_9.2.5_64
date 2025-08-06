@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/wdl" android:paddingTop="@dimen/mw" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/wdu" android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="@dimen/c8b" android:layout_marginStart="@dimen/c8v" />
+</LinearLayout>

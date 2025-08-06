@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.qqnt.widget.SwipeMenuLayout android:id="@id/wjl" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/wj8" android:background="@drawable/guild_notice_feed_item_bg_selector" android:paddingLeft="@dimen/c8f" android:paddingTop="@dimen/mw" android:paddingBottom="@dimen/mw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingVertical="@dimen/mw" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <FrameLayout android:id="@id/wj_" android:layout_width="@dimen/c9t" android:layout_height="@dimen/c9t" app:ap0="fic" app:ap_="fic">
+            <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/wj6" android:layout_width="@dimen/c9t" android:layout_height="@dimen/c9t" />
+            <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/wjn" android:visibility="gone" android:layout_width="@dimen/c9t" android:layout_height="@dimen/c9t" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/wja" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/c8f" app:ap4="fic" app:ap_="fic">
+            <com.tencent.mobileqq.guild.widget.qqui.RoundRectImageView android:id="@id/wfl" android:layout_width="@dimen/c8w" android:layout_height="@dimen/c8w" android:scaleType="center" />
+            <ImageView android:layout_gravity="center" android:id="@id/wfm" android:visibility="gone" android:layout_width="@dimen/c8l" android:layout_height="@dimen/c8l" android:src="@drawable/guild_feed_video_btn_play" />
+        </FrameLayout>
+        <com.google.android.flexbox.FlexboxLayout android:gravity="center_vertical" android:id="@id/wjg" android:layout_width="0.0dip" android:layout_height="@dimen/n2" android:layout_marginLeft="@dimen/ms" android:layout_marginRight="@dimen/ms" app:7v="as_" app:af9="47w" app:ap1="@id/wj_" app:ap3="@id/wja" app:ap_="fic" app:apq="@dimen/c8f">
+            <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/wjh" android:layout_width="wrap_content" android:layout_height="@dimen/n2" android:singleLine="true" android:includeFontPadding="false" android:lineSpacingExtra="5.0dip" app:apm="1.0" />
+            <ImageView android:gravity="center" android:id="@id/wj5" android:layout_width="wrap_content" android:layout_height="14.0dip" android:adjustViewBounds="true" android:layout_marginStart="@dimen/na" />
+            <TextView android:textSize="@dimen/mp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/wjk" android:paddingLeft="@dimen/ng" android:paddingTop="@dimen/n6" android:paddingRight="@dimen/ng" android:paddingBottom="@dimen/n6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/nd" android:includeFontPadding="false" app:apm="0.0" />
+            <TextView android:textSize="@dimen/ms" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/wjm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ni" android:includeFontPadding="false" app:apm="0.0" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <TextView android:textSize="@dimen/c8f" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/wje" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/na" android:maxLines="5" android:lineSpacingExtra="6.0dip" app:ap0="@id/wjg" app:ap4="@id/wjg" app:ap9="@id/wjg" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/wjd" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ng" android:layout_marginRight="@dimen/ms" app:ap0="@id/wjg" app:ap3="@id/wja" app:ap9="@id/wje" app:apq="@dimen/c95">
+            <View android:gravity="center_vertical" android:id="@id/wlg" android:background="@drawable/guild_feed_notice_summary_bg" android:layout_width="1.5dip" android:layout_height="0.0dip" android:layout_marginTop="4.0dip" android:layout_marginBottom="1.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+            <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/wjf" android:paddingTop="@dimen/n1" android:paddingRight="@dimen/ni" android:paddingBottom="@dimen/n1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:lineSpacingExtra="5.0dip" android:layout_marginStart="@dimen/ng" app:ap5="@id/wlg" app:ap_="fic" />
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/wj9" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" app:ap6="@id/wjf" app:ap9="@id/wjf">
+                <com.tencent.biz.richframework.widget.RFWRoundImageView android:gravity="center_vertical" android:id="@id/wpj" android:layout_width="14.0dip" android:layout_height="14.0dip" app:a5u="2.0dip" app:a5v="2.0dip" app:a5w="2.0dip" app:a5x="2.0dip" app:a5y="false" app:ap6="fic" app:ap_="fic" />
+                <TextView android:textSize="@dimen/ms" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/wz9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="4.0dip" app:aoh="@id/wpj" app:ap5="@id/wpj" app:ap_="@id/wpj" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <View android:id="@id/wep" android:layout_width="wrap_content" android:layout_height="1.0px" app:ap0="@id/wjg" app:ap4="fic" app:ap9="@id/wjd" />
+        <LinearLayout android:gravity="center" android:id="@id/wjc" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="80.0dip" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:paddingVertical="5.0dip" app:ap0="@id/wjg" app:ap9="@id/wep">
+            <FrameLayout android:gravity="center_vertical" android:layout_width="20.0dip" android:layout_height="20.0dip">
+                <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:id="@id/wjb" android:layout_width="20.0dip" android:layout_height="20.0dip" android:tint="@color/qui_common_text_primary" app:ahl="@drawable/guild_vector_icon_like" app:ahm="1.37" />
+                <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/wjo" android:layout_width="20.0dip" android:layout_height="20.0dip" />
+                <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/wj7" android:layout_width="20.0dip" android:layout_height="20.0dip" />
+            </FrameLayout>
+            <TextView android:textSize="@dimen/mu" android:textColor="@color/qui_common_icon_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="赞" android:layout_marginStart="4.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/wji" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="80.0dip" android:layout_height="wrap_content" android:layout_marginStart="12.0dip" android:paddingVertical="5.0dip" app:ap1="@id/wjc" app:ap_="@id/wjc">
+            <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:id="@id/wjj" android:layout_width="20.0dip" android:layout_height="20.0dip" android:tint="@color/qui_common_text_primary" app:ahl="@drawable/guild_vector_icon_comment" app:ahm="1.37" />
+            <TextView android:textSize="@dimen/mu" android:textColor="@color/qui_common_icon_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="回复" android:layout_marginStart="4.0dip" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.tencent.qqnt.widget.SwipeMenuLayout>

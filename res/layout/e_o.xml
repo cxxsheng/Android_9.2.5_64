@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.activity.recent.cur.DragFrameLayout android:id="@id/evx" android:background="@drawable/qui_common_bg_leba_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout android:id="@id/3r5" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ba0="false" app:ba7="true">
+        <com.tencent.qqnt.chats.view.SkinnableRecycleView android:id="@id/u13" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" />
+    </com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout>
+</com.tencent.mobileqq.activity.recent.cur.DragFrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ywm" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary_light" android:id="@id/6mf" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="40.5dip" android:text="好奇 邀请 salshi 、lulu、小繁昵称超出省略...加入了频道" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary_light" android:id="@id/kbp" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginLeft="40.5dip" android:layout_marginTop="2.0dip" android:text="22分钟前" />
+</LinearLayout>

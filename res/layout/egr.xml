@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/guild_application_subchannel_link_examining_bg" android:layout_width="70.0dip" android:layout_height="21.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="2.0dip" android:src="@drawable/guild_ic_exmining" />
+    <TextView android:textSize="@dimen/ms" android:textColor="#ff0099ff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0yr" />
+</LinearLayout>

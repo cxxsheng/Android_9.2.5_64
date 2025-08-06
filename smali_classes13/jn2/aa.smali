@@ -1,0 +1,235 @@
+.class public final Ljn2/aa;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u000c\n\u0002\u0010\u0011\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u001a\u0015\u0010\u0002\u001a\u00020\u0001*\u0006\u0012\u0002\u0008\u00030\u0000\u00a2\u0006\u0004\u0008\u0002\u0010\u0003\u00a8\u0006\u0004"
+    }
+    d2 = {
+        "",
+        "Lcom/tencent/qqnt/kernel/nativeinterface/CustomStatus;",
+        "a",
+        "([Ljava/lang/Object;)Lcom/tencent/qqnt/kernel/nativeinterface/CustomStatus;",
+        "qqecommerce_impl_release"
+    }
+    k = 0x2
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+.end annotation
+
+
+# direct methods
+.method public static final a([Ljava/lang/Object;)Lcom/tencent/qqnt/kernel/nativeinterface/CustomStatus;
+    .locals 4
+    .param p0    # [Ljava/lang/Object;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    const-string/jumbo v0, "<this>"
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-static {p0}, Lkotlin/jvm/internal/ArrayIteratorKt;->iterator([Ljava/lang/Object;)Ljava/util/Iterator;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    new-instance v0, Lcom/tencent/qqnt/kernel/nativeinterface/CustomStatus;
+
+    .line 12
+    .line 13
+    invoke-direct {v0}, Lcom/tencent/qqnt/kernel/nativeinterface/CustomStatus;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    :cond_0
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v1
+
+    .line 20
+    if-eqz v1, :cond_3
+
+    .line 21
+    .line 22
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v1
+
+    .line 26
+    const-string/jumbo v2, "faceId"
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v2
+
+    .line 33
+    const-string/jumbo v3, "null cannot be cast to non-null type kotlin.String"
+
+    .line 34
+    .line 35
+    .line 36
+    if-eqz v2, :cond_1
+
+    .line 37
+    .line 38
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object v1
+
+    .line 42
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 43
+    .line 44
+    .line 45
+    check-cast v1, Ljava/lang/String;
+
+    .line 46
+    .line 47
+    invoke-static {v1}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-wide v1
+
+    .line 51
+    iput-wide v1, v0, Lcom/tencent/qqnt/kernel/nativeinterface/CustomStatus;->faceId:J
+
+    .line 52
+    .line 53
+    goto :goto_0
+
+    .line 54
+    :cond_1
+    const-string/jumbo v2, "faceType"
+
+    .line 55
+    .line 56
+    .line 57
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 58
+    .line 59
+    .line 60
+    move-result v2
+
+    .line 61
+    if-eqz v2, :cond_2
+
+    .line 62
+    .line 63
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object v1
+
+    .line 67
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 68
+    .line 69
+    .line 70
+    check-cast v1, Ljava/lang/String;
+
+    .line 71
+    .line 72
+    invoke-static {v1}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-wide v1
+
+    .line 76
+    iput-wide v1, v0, Lcom/tencent/qqnt/kernel/nativeinterface/CustomStatus;->faceType:J
+
+    .line 77
+    .line 78
+    goto :goto_0
+
+    .line 79
+    :cond_2
+    const-string/jumbo v2, "wording"
+
+    .line 80
+    .line 81
+    .line 82
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 83
+    .line 84
+    .line 85
+    move-result v1
+
+    .line 86
+    if-eqz v1, :cond_0
+
+    .line 87
+    .line 88
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 89
+    .line 90
+    .line 91
+    move-result-object v1
+
+    .line 92
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 93
+    .line 94
+    .line 95
+    check-cast v1, Ljava/lang/String;
+
+    .line 96
+    .line 97
+    iput-object v1, v0, Lcom/tencent/qqnt/kernel/nativeinterface/CustomStatus;->wording:Ljava/lang/String;
+
+    .line 98
+    .line 99
+    goto :goto_0
+
+    .line 100
+    :cond_3
+    return-object v0
+.end method

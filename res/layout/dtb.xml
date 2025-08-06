@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao_="@string/z3n">
+        <com.tencent.robot.adelie.homepage.category.part.tab.AdelieHomeCategoryTabBar android:id="@id/tvp" android:layout_width="fill_parent" android:layout_height="56.0dip" />
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/tvu" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <com.tencent.mobileqq.guild.component.animator.ScanningLightView android:id="@id/efs" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="15.5dip" android:src="@drawable/j5m" android:scaleType="matrix" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <RelativeLayout android:gravity="center" android:id="@id/v31" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/y96" android:layout_width="86.0dip" android:layout_height="86.0dip" android:src="@drawable/mik" android:scaleType="fitCenter" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="@dimen/day" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/6bt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="@string/1to" android:maxLines="1" android:includeFontPadding="false" android:layout_below="@id/y96" android:layout_centerHorizontal="true" />
+        <Button android:textSize="@dimen/day" android:textColor="@color/qui_button_text_primary_default" android:ellipsize="end" android:id="@id/by7" android:background="@drawable/j5d" android:layout_width="160.0dip" android:layout_height="45.0dip" android:layout_marginTop="16.0dip" android:text="@string/1tn" android:maxLines="1" android:layout_below="@id/6bt" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

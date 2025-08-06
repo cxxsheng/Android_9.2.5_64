@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioGroup android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/3lw" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/vnt" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@id/vns" android:background="@drawable/k93" android:layout_width="83.0dip" android:layout_height="156.0dip" android:checked="true" android:button="@null" android:contentDescription="@string/03g" />
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/vnu" android:paddingLeft="18.0dip" android:paddingTop="7.0dip" android:paddingRight="18.0dip" android:paddingBottom="7.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+                <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/vnv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/03g" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/vnw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/03h" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/xb_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip">
+            <RadioButton android:id="@id/xb9" android:background="@drawable/k96" android:layout_width="83.0dip" android:layout_height="156.0dip" android:button="@null" android:contentDescription="@string/1sq" />
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/xba" android:paddingLeft="18.0dip" android:paddingTop="7.0dip" android:paddingRight="18.0dip" android:paddingBottom="7.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+                <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/xbb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1sq" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/xbc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/1sr" />
+            </LinearLayout>
+        </LinearLayout>
+    </RadioGroup>
+</merge>

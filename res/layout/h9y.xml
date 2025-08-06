@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/yl2" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <com.tencent.mobileqq.widget.QQMapView android:enabled="true" android:id="@id/emb" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ImageView android:id="@id/fwd" android:background="@drawable/dgj" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="10.0dip" android:src="@drawable/x0" android:scaleType="center" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+            <RelativeLayout android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/4ka" android:layout_width="55.0dip" android:layout_height="55.0dip" android:layout_marginRight="17.0dip" android:layout_marginBottom="20.0dip" android:src="@drawable/ktg" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+        </FrameLayout>
+        <include android:layout_gravity="bottom" android:id="@id/ifk" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="124.0dip" layout="@layout/h_1" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/c3p" android:background="#00000000" android:paddingLeft="20.0dip" android:paddingTop="30.0dip" android:paddingRight="20.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="120.0dip">
+        <LinearLayout android:gravity="center" android:id="@id/cau" android:background="@drawable/llu" android:focusable="true" android:clickable="true" android:layout_width="29.0dip" android:layout_height="29.0dip">
+            <TextView android:gravity="center" android:background="@drawable/qui_chevron_left" android:focusable="true" android:clickable="true" android:layout_width="22.0dip" android:layout_height="22.0dip" />
+        </LinearLayout>
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:id="@id/cay" android:focusable="true" android:clickable="true" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="" android:layout_weight="1.0" />
+        <LinearLayout android:gravity="center" android:id="@id/0gv" android:background="@drawable/llu" android:focusable="true" android:clickable="true" android:layout_width="29.0dip" android:layout_height="29.0dip">
+            <TextView android:gravity="center" android:background="@drawable/qui_more_icon_navigation_01" android:focusable="true" android:clickable="true" android:layout_width="22.0dip" android:layout_height="22.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:id="@id/t9n" android:layout_width="75.0dip" android:layout_height="75.0dip" android:layout_marginTop="20.0dip" />
+    <View android:layout_gravity="right" android:id="@id/zjs" android:layout_width="75.0dip" android:layout_height="75.0dip" android:layout_marginTop="20.0dip" />
+</FrameLayout>

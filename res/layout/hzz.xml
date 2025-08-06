@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.tvideo.view.ToucheInterceptLinearLayout android:id="@id/root_layout" android:background="@color/ch4" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/1vr" android:visibility="gone" layout="@layout/gek" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/1vw" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ap6="fic" app:ap9="fic" />
+        <include android:id="@id/1vt" layout="@layout/geo" />
+        <include android:id="@id/1vs" android:visibility="gone" layout="@layout/gem" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.tencent.mobileqq.tvideo.view.ToucheInterceptLinearLayout>

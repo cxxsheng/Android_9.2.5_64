@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/c8z" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/adk" />
+    <FrameLayout android:id="@id/h17" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="5.0dip" android:layout_below="@id/if4">
+        <ScrollView android:id="@id/h1r" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/cwa" android:layout_marginRight="@dimen/cwa">
+                <FrameLayout android:id="@id/0_q" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="@dimen/cw_">
+                    <include android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/fwo" />
+                    <include layout="@layout/fwi" />
+                </FrameLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/39w" android:background="@color/baw" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="@dimen/cwa" />
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+    <include android:id="@id/h18" android:visibility="gone" layout="@layout/afy" />
+    <include android:id="@id/h1n" android:visibility="gone" layout="@layout/ag2" />
+    <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/adi" />
+</RelativeLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:focusable="true" android:clickable="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/zt4" android:background="@drawable/k3v" android:layout_width="fill_parent" android:layout_height="120.0dip" app:ap_="fic" />
+    <FrameLayout android:id="@id/zsu" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" />
+    <ImageView android:id="@id/ztg" android:layout_width="200.0dip" android:layout_height="129.0dip" android:src="@drawable/n43" app:aoi="@id/zsu" app:aon="fic" app:ap6="fic" />
+    <FrameLayout android:id="@id/zt2" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoi="@id/zsu" app:ap_="fic" />
+    <FrameLayout android:id="@id/zst" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/cux" app:aoi="@id/zsu" app:aon="fic" app:ap6="fic">
+        <com.tencent.mobileqq.nearbypro.avatar.NearbyAvatarView android:id="@id/zss" android:layout_width="@dimen/cuy" android:layout_height="@dimen/cuy" />
+    </FrameLayout>
+    <View android:id="@id/zt1" android:background="#80000000" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <Space android:id="@id/zsv" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aon="fic" app:ap6="fic" app:ap_="@id/zst" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/zsw" android:background="@drawable/k3f" android:paddingLeft="12.0dip" android:paddingTop="8.0dip" android:paddingRight="12.0dip" android:paddingBottom="8.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:maxHeight="@dimen/cuz" android:minWidth="130.0dip" android:minHeight="@dimen/cv0" android:elevation="10.0dip" app:aoh="@id/zsv" app:aon="fic" app:ap6="fic">
+        <ImageView android:id="@id/zsx" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/k3b" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        <View android:id="@id/zt0" android:background="#17000000" android:layout_width="0.0dip" android:layout_height="0.5dip" android:layout_marginTop="10.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/zsx" />
+        <androidx.appcompat.widget.AppCompatEditText android:textSize="@dimen/aym" android:textColor="@color/black" android:textColorHint="#59000000" android:id="@id/zsz" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:maxWidth="188.0dip" android:minWidth="100.0dip" android:maxLines="2" android:singleLine="false" android:maxLength="23" android:inputType="textMultiLine" app:ap6="fic" app:ap_="@id/zt0" />
+        <ImageView android:id="@id/zsy" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" app:ap6="@id/zsz" app:ap_="@id/zsz" />
+        <View android:background="@drawable/k4d" android:layout_width="10.0dip" android:layout_height="10.0dip" android:translationY="8.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/zsw" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/zt3" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap9="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

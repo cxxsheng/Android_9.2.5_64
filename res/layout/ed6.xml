@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/myj" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/ybk" android:layout_width="100.0dip" android:layout_height="100.0dip" android:layout_marginTop="25.0dip" android:src="@drawable/myi" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:layout_gravity="center_horizontal" android:id="@id/6gi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip" android:text="暂时没有更多游戏了" android:singleLine="true" android:includeFontPadding="false" android:fontFamily="PingFangSC-Semibold" android:layout_marginStart="32.0dip" android:layout_marginEnd="32.0dip" />
+</LinearLayout>

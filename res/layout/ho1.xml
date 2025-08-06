@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/4sg" style="@style/a9m"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/4so" style="@style/a9l" />
+    <TextView android:id="@id/4sm" style="@style/a9j" />
+</LinearLayout>

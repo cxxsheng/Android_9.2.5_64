@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout android:background="@color/bub" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <Switch android:id="@id/54d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/zzw" />
+        <EditText android:id="@id/uw1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ems="10" android:inputType="numberDecimal" />
+        <SeekBar android:id="@id/sct" android:layout_width="wrap_content" android:layout_height="wrap_content" android:max="255" />
+    </TableRow>
+    <TableRow android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <Switch android:id="@id/54g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/6jf" android:layout_weight="1.0" />
+        <Spinner android:id="@id/4u9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <Spinner android:id="@id/4u_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    </TableRow>
+</TableLayout>

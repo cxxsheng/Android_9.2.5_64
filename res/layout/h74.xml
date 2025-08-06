@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#80000000" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="right" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/b2l">
+        <Button android:textColor="#ffff0000" android:id="@id/ul5" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="复制" />
+        <Button android:textColor="#ffff0000" android:id="@id/ul4" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="关闭" />
+    </LinearLayout>
+    <TextView android:textColor="#ffffff00" android:id="@id/46v" android:layout_width="wrap_content" android:layout_height="@dimen/b2l" />
+    <TextView android:textColor="#ffffff00" android:id="@id/73j" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textColor="#ffffff00" android:id="@id/71s" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textColor="#ffffff00" android:id="@id/0g4" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textColor="#ffffff00" android:id="@id/0o1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textColor="#ffffff00" android:id="@id/7_f" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

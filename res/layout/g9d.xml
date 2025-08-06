@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/1ha" android:clipChildren="false" android:clipToPadding="false" android:layout_width="@dimen/d00" android:layout_height="@dimen/czu"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/1h8" android:padding="@dimen/d04" android:layout_width="@dimen/d09" android:layout_height="@dimen/d09" app:8u="false" app:9h="0.0dip" app:9l="90" />
+    <TextView android:textSize="8.0dip" android:textColor="@color/cj0" android:ellipsize="end" android:gravity="center" android:layout_gravity="right" android:id="@id/1h_" android:background="@drawable/kis" android:layout_width="24.0dip" android:layout_height="12.0dip" android:layout_marginTop="9.0dip" android:text="@string/40y" android:singleLine="true" android:includeFontPadding="false" android:layout_marginEnd="3.0dip" />
+</FrameLayout>

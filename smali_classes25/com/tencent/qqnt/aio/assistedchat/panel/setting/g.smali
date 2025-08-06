@@ -1,0 +1,46 @@
+.class public final synthetic Lcom/tencent/qqnt/aio/assistedchat/panel/setting/g;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/mobileqq/widget/listitem/g;
+
+
+# instance fields
+.field public final synthetic d:Z
+
+
+# direct methods
+.method public synthetic constructor <init>(Z)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-boolean p1, p0, Lcom/tencent/qqnt/aio/assistedchat/panel/setting/g;->d:Z
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final R(Landroid/view/View;)V
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lcom/tencent/qqnt/aio/assistedchat/panel/setting/g;->d:Z
+
+    .line 2
+    .line 3
+    invoke-static {v0, p1}, Lcom/tencent/qqnt/aio/assistedchat/panel/setting/AssistedChatPanelSettingVB;->g1(ZLandroid/view/View;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/lhw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" />
+    <View android:id="@id/bnd" android:background="@drawable/qui_common_text_secondary_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_below="@id/lhw" android:alpha="0.3" />
+</RelativeLayout>

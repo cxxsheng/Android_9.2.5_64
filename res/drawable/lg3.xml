@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="200" android:drawable="@drawable/nxm" />
+    <item android:duration="200" android:drawable="@drawable/nxn" />
+    <item android:duration="200" android:drawable="@drawable/nxo" />
+    <item android:duration="200" android:drawable="@drawable/nxp" />
+    <item android:duration="200" android:drawable="@drawable/nxq" />
+    <item android:duration="200" android:drawable="@drawable/nxr" />
+    <item android:duration="200" android:drawable="@drawable/nxr" />
+</animation-list>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:insetLeft="@dimen/bup" android:insetRight="@dimen/bup" android:insetTop="@dimen/buq" android:insetBottom="@dimen/buq"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shape android:shape="rectangle">
+        <corners android:radius="@dimen/buv" />
+        <solid android:color="@android:color/white" />
+        <padding android:left="@dimen/bur" android:top="@dimen/bus" android:right="@dimen/bur" android:bottom="@dimen/bus" />
+    </shape>
+</inset>

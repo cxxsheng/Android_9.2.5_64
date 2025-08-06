@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center" android:id="@id/fie" android:layout_width="128.0dip" android:layout_height="168.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.qqlive.anchor.beauty.widget.QQLiveLoadingView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tbu" android:layout_width="128.0dip" android:layout_height="128.0dip" android:layout_alignParentTop="true" />
+    <TextView android:textSize="16.0sp" android:textColor="#ffffffff" android:id="@id/6al" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/yxc" android:layout_below="@id/tbu" android:layout_centerHorizontal="true" />
+</RelativeLayout>

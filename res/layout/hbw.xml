@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:background="@drawable/l5r" android:paddingLeft="20.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="204.0dip">
+        <RelativeLayout android:visibility="visible" android:layout_width="wrap_content" android:layout_height="68.0dip" android:layout_marginRight="10.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="请选择配音员" android:layout_centerVertical="true" />
+            <com.tencent.mobileqq.wink.view.StartPointSeekBar android:id="@id/63b" android:layout_width="100.0dip" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:9z="@drawable/npn" app:a_n="@drawable/npo" app:av2="100.0" app:avt="0.0" app:b25="3" app:b6g="@drawable/m2y" app:b6h="false" app:b6i="@drawable/m2z" app:b_c="false" app:bfp="false" app:bfr="@drawable/oma" app:bfu="@drawable/oma" />
+            <ImageView android:id="@id/63d" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="-5.0dip" android:src="@drawable/ope" android:layout_toLeftOf="@id/63b" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/79d" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="-2.0dip" android:src="@drawable/opd" android:layout_toLeftOf="@id/63b" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center_vertical" android:id="@id/630" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" />
+    </LinearLayout>
+</FrameLayout>

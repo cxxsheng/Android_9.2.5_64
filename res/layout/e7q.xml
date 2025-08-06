@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="72.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/dvu" android:background="@drawable/krd" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/qui_online_printing" android:scaleType="center" android:layout_marginStart="16.0dip" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="41.0dip" android:layout_marginStart="12.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/title_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+            <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/2zv" android:layout_marginEnd="8.0dip" />
+        </LinearLayout>
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/k73" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/2zw" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</LinearLayout>

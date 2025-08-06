@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/zze" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/zyq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="好友生日" android:layout_marginStart="8.0dip" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/zyp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="为好友生日应援" android:layout_marginStart="4.0dip" app:aoh="@id/zyq" app:ap5="@id/zyq" app:ap_="@id/zyq" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/zz1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:layout_marginStart="14.0dip" android:layout_marginEnd="14.0dip" app:aoi="@id/zyr" app:aon="fic" app:ap6="fic" />
+    <com.tencent.mobileqq.reminder.chats.notifycard.view.ButtonFrameLayout android:id="@id/zyr" android:background="@drawable/k5i" android:clickable="true" android:layout_width="172.0dip" android:layout_height="36.0dip" android:layout_marginBottom="8.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:b1u="@drawable/k5j">
+        <ImageView android:id="@id/zys" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center" android:id="@id/zyt" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.tencent.mobileqq.reminder.chats.notifycard.view.ButtonFrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

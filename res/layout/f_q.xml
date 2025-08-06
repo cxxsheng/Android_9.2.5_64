@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.richframework.widget.RoundCorneredRelativeLayout android:id="@id/ic2" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/duw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <View android:background="@drawable/guild_small_world_gradient_top_mask" android:layout_width="fill_parent" android:layout_height="30.0dip" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/yx8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="7.0dip" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+        <ImageView android:id="@id/dvu" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/guild_small_world_white" />
+        <TextView android:textSize="10.0dip" android:textColor="#ffffffff" android:id="@id/6ht" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="QQ短视频" android:maxLines="1" />
+    </LinearLayout>
+    <ImageView android:id="@id/yc5" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/guild_btn_play" android:layout_centerInParent="true" />
+    <View android:background="@drawable/guild_small_world_gradient_bottom_mask" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_alignParentBottom="true" />
+</com.tencent.biz.qqcircle.richframework.widget.RoundCorneredRelativeLayout>

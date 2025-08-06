@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/c7l" android:layout_width="fill_parent" android:layout_height="@dimen/cx4" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/c7m" android:gravity="center_horizontal" android:background="@color/c7l" android:paddingTop="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="试试近期热门玩法，燃值飙升~" />
+</LinearLayout>

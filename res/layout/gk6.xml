@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-4.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <LinearLayout android:orientation="vertical" android:id="@id/tb5" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1x8" android:paddingTop="12.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/kkm" />
+                <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/2n6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="5.0dip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1wh" android:paddingTop="12.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="6.0dip">
+                    <com.tencent.biz.qqcircle.richframework.widget.SquareImageView android:id="@id/1rv" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="0.5dip" android:scaleType="fitCenter" />
+                    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary_selector" android:id="@id/2lo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="5.0dip" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1ww" android:paddingTop="12.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <com.tencent.biz.qqcircle.richframework.widget.SquareImageView android:id="@id/1s_" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="0.5dip" android:scaleType="fitCenter" />
+                    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary_selector" android:id="@id/2mj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="5.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <ViewStub android:id="@id/0zu" android:layout="@layout/gke" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1wm" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.tencent.biz.qqcircle.widgets.textview.QCircleTailExpandText android:textSize="13.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/2lz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" app:7w="true" app:a69="@string/3ll" app:a6_="@color/qui_common_text_secondary" app:adc="false" app:aqn="2" app:azh="@string/3lk" app:azi="@color/qui_common_text_secondary" />
+            <ImageView android:id="@id/1s3" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_edit_text_primary" android:layout_marginStart="2.0dip" />
+        </LinearLayout>
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/2ml" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1wx" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+            <HorizontalScrollView android:paddingTop="2.0dip" android:paddingBottom="2.0dip" android:scrollbars="none" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/1t0" android:background="@drawable/kla" android:layout_width="12.0dip" android:layout_height="12.0dip" android:scaleType="fitXY" />
+                    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/2mk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+                    <ImageView android:id="@id/1sa" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_chevron_right_icon_tertiary" />
+                    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/2nc" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+                </LinearLayout>
+            </HorizontalScrollView>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

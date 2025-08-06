@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.comment.sticker.QFSStickersOverScrollLinearLayout android:orientation="horizontal" android:background="@color/aju" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.comment.sticker.QFSCommentRecommendStickersView android:layout_gravity="center" android:id="@id/17x" android:background="@drawable/qui_common_bg_middle_light_bg" android:paddingLeft="10.0dip" android:paddingTop="9.0dip" android:paddingRight="8.0dip" android:paddingBottom="5.0dip" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="93.0dip" android:overScrollMode="never" />
+</com.tencent.biz.qqcircle.comment.sticker.QFSStickersOverScrollLinearLayout>

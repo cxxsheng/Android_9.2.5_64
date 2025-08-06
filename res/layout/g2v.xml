@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="13.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/0wp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginStart="16.0dip" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/0wo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8u" />
+</merge>

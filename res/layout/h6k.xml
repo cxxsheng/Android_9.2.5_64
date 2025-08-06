@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ytt" android:layout_width="fill_parent" android:layout_height="268.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/y91" android:background="@drawable/nkm" android:layout_width="63.0dip" android:layout_height="67.5dip" />
+    <ImageView android:id="@id/ycp" android:background="@drawable/of_" android:visibility="gone" android:layout_width="176.0dip" android:layout_height="132.0dip" />
+    <TextView android:textSize="13.0dip" android:textColor="#4dffffff" android:id="@id/6bm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dip" android:text="@string/5k0" />
+    <TextView android:textSize="13.0sp" android:textColor="#ff000000" android:id="@id/6bi" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dip" android:text="@string/5jq" android:drawableRight="@drawable/nke" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/6im" android:background="@drawable/l4b" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dip" android:minWidth="78.0dip" android:minHeight="32.0dip" android:text="@string/5js" />
+</LinearLayout>

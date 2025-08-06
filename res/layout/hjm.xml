@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/3l2" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="52.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" layout="@layout/bhr" />
+    <ImageView android:id="@id/3kw" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/lh3" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/3l7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/6aj" android:singleLine="true" android:layout_centerVertical="true" app:aoh="fic" app:ap1="@id/3kw" app:ap_="fic" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/3l0" android:background="@drawable/lgi" android:paddingLeft="11.0dip" android:paddingTop="6.0dip" android:paddingRight="6.5dip" android:paddingBottom="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" app:aoh="fic" app:ap1="@id/3l7" app:ap_="fic">
+        <TextView android:textSize="12.0dip" android:textColor="@color/qzone_publish_mood_text_color" android:ellipsize="end" android:id="@id/3l1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/6ah" android:maxEms="10" android:singleLine="true" />
+        <ImageView android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginLeft="2.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/3l4" android:background="@drawable/lgi" android:paddingLeft="14.0dip" android:paddingTop="6.0dip" android:paddingRight="6.5dip" android:paddingBottom="6.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" app:aoh="fic" app:aow="0.0" app:ap1="@id/3l7" app:ap3="@id/3l3" app:ap_="fic">
+        <TextView android:textSize="12.0dip" android:textColor="@color/cl8" android:ellipsize="end" android:id="@id/3l5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/6ah" android:maxEms="10" android:singleLine="true" />
+        <ImageView android:id="@id/3ky" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginLeft="3.5dip" android:src="@drawable/nxs" />
+    </LinearLayout>
+    <com.tencent.widget.Switch android:id="@id/3l3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:contentDescription="@string/6bk" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/i0x" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="72.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/y53" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip">
+        <com.tencent.qqnt.base.widget.RoundRectImageView android:id="@id/c_5" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/bqc" android:scaleType="centerCrop" android:importantForAccessibility="no" app:dw="@dimen/qp" />
+        <ImageView android:layout_gravity="center" android:id="@id/dws" android:visibility="gone" android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/mq5" />
+        <com.tencent.qqnt.base.widget.RoundRectImageView android:id="@id/vb7" android:layout_width="52.0dip" android:layout_height="52.0dip" android:scaleType="centerCrop" />
+        <com.tencent.qqnt.chathistory.ui.widget.CircleFileStateView android:layout_gravity="center" android:id="@id/c1" android:visibility="visible" android:layout_width="26.0dip" android:layout_height="26.0dip" app:cn="80" app:cp="3" app:f0="@drawable/nce" app:m3="@drawable/ncf" app:mz="@color/bgq" app:n3="@color/bgr" app:pp="1.0dip" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="18.0dip" android:layout_marginBottom="12.0dip" android:layout_toRightOf="@id/y53">
+        <com.tencent.qqnt.chathistory.ui.widget.EllipsizingTextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="middle" android:gravity="bottom" android:id="@id/c_g" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:text="fileName" android:maxLines="2" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/zl0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/4ja" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:maxLines="2" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/4iv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/6bx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:maxLines="1" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:id="@id/c_j" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:maxLines="1" />
+        </LinearLayout>
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/65x" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/zjv" android:maxLines="2" />
+    </LinearLayout>
+</RelativeLayout>

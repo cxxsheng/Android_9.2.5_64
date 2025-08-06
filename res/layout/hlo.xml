@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_bg_nav_bottom_aio_bg_robot" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/5lp" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginTop="15.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/422" android:layout_width="19.299988dip" android:layout_height="19.299988dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary_light" android:layout_gravity="center_vertical" android:id="@id/5lv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="11.699982dip" android:text="Hi，你也许需要" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/z9f" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap9="@id/5lp" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/z91" android:paddingBottom="60.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic">
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/z92" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:text="这里还没有指令" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

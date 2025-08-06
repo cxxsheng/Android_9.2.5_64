@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xhb" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.widget.LoadingView android:id="@id/efs" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="5.0dip" app:9b="true" app:aoh="@id/z2g" app:ap3="@id/z2g" app:ap_="@id/z2g" app:ars="l2w" />
+        <TextView android:textSize="18.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/z2g" android:layout_width="wrap_content" android:layout_height="@dimen/cxu" android:text="@string/68o" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        <Button android:id="@id/t9j" android:background="@drawable/nuy" android:layout_width="32.0dip" android:layout_height="32.0dip" android:contentDescription="@string/e18" android:layout_marginStart="10.0dip" app:aoh="@id/z2g" app:ap6="fic" app:ap_="@id/z2g" />
+        <ImageView android:id="@id/4ko" android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/nv0" android:contentDescription="@string/e2z" android:layout_marginEnd="16.0dip" app:aoh="@id/z2g" app:aon="fic" app:ap_="@id/z2g" />
+        <ImageView android:id="@id/4l0" android:visibility="gone" android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/nv5" app:aon="@id/4ko" app:ap_="@id/4ko" />
+        <ImageView android:id="@id/096" android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/nuz" android:contentDescription="收付款" android:layout_marginEnd="12.0dip" app:aoh="@id/z2g" app:aoo="@id/4ko" app:ap_="@id/z2g" />
+        <com.tencent.mobileqq.qwallet.home.TopAppsLayout android:gravity="center" android:id="@id/4rt" android:clipChildren="false" android:layout_width="0.0dip" android:layout_height="0.0dip" android:alpha="0.0" android:layout_marginStart="40.0dip" android:layout_marginEnd="10.0dip" app:amg="true" app:aoh="@id/z2g" app:aoo="@id/096" app:ap5="@id/t9j" app:ap_="@id/z2g" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

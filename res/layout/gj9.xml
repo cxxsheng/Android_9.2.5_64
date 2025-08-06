@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.immersive.QFSBlockContainer android:id="@id/vng" android:background="@drawable/qui_common_bg_bottom_light_bg" android:paddingTop="34.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:id="@id/767" android:background="@drawable/kly" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    <ViewStub android:id="@id/79r" android:layout="@layout/fzm" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/black" android:layout_gravity="bottom|center|right" android:id="@id/0qt" android:background="@drawable/nct" android:paddingLeft="32.0dip" android:paddingTop="12.0dip" android:paddingBottom="14.0dip" android:visibility="gone" android:layout_width="164.0dip" android:layout_height="67.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="138.5dip" android:lineSpacingExtra="3.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/black" android:layout_gravity="bottom|center" android:id="@id/0qu" android:background="@drawable/nt6" android:paddingLeft="32.0dip" android:paddingTop="12.0dip" android:paddingBottom="14.0dip" android:visibility="gone" android:layout_width="164.0dip" android:layout_height="67.0dip" android:layout_marginBottom="1.0dip" android:lineSpacingExtra="3.0dip" />
+    <ViewStub android:layout_gravity="bottom|center|right" android:id="@id/27u" android:layout="@layout/gm_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="23.0dip" android:layout_marginBottom="60.0dip" />
+    <include layout="@layout/gj7" />
+    <include layout="@layout/gj5" />
+    <include layout="@layout/gjc" />
+    <com.tencent.biz.qqcircle.widgets.QFSPressEffectImageView android:layout_gravity="end|bottom|center" android:id="@id/0qk" android:visibility="gone" android:clickable="false" android:layout_width="54.0dip" android:layout_height="54.0dip" android:layout_marginRight="25.0dip" android:layout_marginBottom="51.5dip" android:alpha="0.0" android:layout_marginEnd="25.0dip" />
+    <ViewStub android:layout_gravity="end|bottom|center" android:id="@id/0ug" android:layout="@layout/g0w" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="28.0dip" />
+    <ViewStub android:id="@id/79s" android:layout="@layout/g00" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/b8q" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/47e" android:paddingTop="@dimen/ms" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/ms" android:layout_above="@id/acy" android:overScrollMode="never" />
+    <FrameLayout android:id="@id/acy" android:background="@drawable/qui_common_fill_light_primary_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tft" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="@dimen/c8f" android:layout_marginRight="@dimen/c8f" android:layout_marginBottom="@dimen/n5" android:layout_marginHorizontal="@dimen/c8f" />
+    </FrameLayout>
+</RelativeLayout>

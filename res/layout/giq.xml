@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.biz.qqcircle.immersive.QFSBlockContainer android:id="@id/vn3" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="60.0dip" android:layout_weight="1.0" />
+        <Button android:textSize="16.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/11a" android:background="@drawable/qui_button_bg_primary_default_bg_corner_4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginBottom="52.0dip" android:text="@string/3gs" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+    </LinearLayout>
+    <include layout="@layout/g5j" />
+    <include layout="@layout/g2p" />
+</FrameLayout>

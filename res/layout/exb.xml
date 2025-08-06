@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.android.androidbypass.MarkdownTextView android:id="@id/wwt" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="abcdeft" app:ap_="fic" app:b61="guid_aio_markdown" />
+    <TextView android:id="@id/wwu" android:background="#9900ff00" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap_="fic" />
+</merge>

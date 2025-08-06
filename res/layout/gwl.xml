@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:clipChildren="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/co4" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:id="@id/co1" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="20.0dip">
+            <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_vertical" android:id="@id/co0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1z9" android:includeFontPadding="false" />
+            <com.tencent.mobileqq.widget.annimation.invertview.QUIInvertViewLayout android:layout_gravity="center_vertical" android:id="@id/vmi" android:layout_width="wrap_content" android:layout_height="@dimen/c8f" android:includeFontPadding="false" android:layout_weight="1.0">
+                <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/vmh" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:includeFontPadding="false" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_feedback_error" android:id="@id/vmj" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:includeFontPadding="false" />
+            </com.tencent.mobileqq.widget.annimation.invertview.QUIInvertViewLayout>
+            <com.tencent.mobileqq.widget.annimation.invertview.QUIInvertViewLayout android:layout_gravity="center_vertical" android:id="@id/vmm" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginRight="4.0dip">
+                <LinearLayout android:id="@id/vmk" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="24.0dip" android:paddingStart="8.0dip" android:paddingEnd="8.0dip">
+                    <ImageView android:layout_gravity="center_vertical" android:id="@id/vml" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+                    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/liw" android:paddingLeft="5.0dip" android:layout_width="wrap_content" android:layout_height="24.0dip" android:includeFontPadding="false" />
+                </LinearLayout>
+            </com.tencent.mobileqq.widget.annimation.invertview.QUIInvertViewLayout>
+            <ImageView android:layout_gravity="center" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right" android:layout_alignTop="@id/co1" android:layout_alignParentRight="true" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/zv_" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:layout_marginBottom="1.0dip" android:layout_below="@id/co1" android:layout_alignLeft="@id/co1">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/zvb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="fitXY" />
+            <ImageView android:id="@id/zva" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="@dimen/ng" android:layout_marginRight="@dimen/ng" android:src="@drawable/qui_close_icon_secondary_01" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <com.tencent.mobileqq.activity.aio.intimate.view.NtMutualMarkListView android:id="@id/vmn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:layout_below="@id/zv_" android:layout_alignLeft="@id/co1">
+            <com.tencent.relation.common.widget.squaredIndicator.SquaredIndicatorView android:id="@id/co5" android:layout_width="fill_parent" android:layout_height="wrap_content" app:azp="com.tencent.qqnt.aio.SplashAIOFragment" />
+        </com.tencent.mobileqq.activity.aio.intimate.view.NtMutualMarkListView>
+        <com.tencent.relation.common.widget.banner.Banner android:id="@id/zqi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="@dimen/n2" android:layout_marginBottom="20.0dip" android:layout_below="@id/vmn" android:layout_alignLeft="@id/vmn" android:layout_centerHorizontal="true" android:layout_marginEnd="20.0dip" app:a0o="8.0dip" app:a0r="7.0dip" app:a0s="@color/qui_common_icon_tertiary" app:a0t="4.0dip" app:a0u="4.0dip" app:a0v="@color/qui_common_icon_secondary" app:a0w="4.0dip" app:a11="@dimen/na" />
+    </RelativeLayout>
+</merge>

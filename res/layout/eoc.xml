@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center|right|top" android:id="@id/zit" android:background="@drawable/guild_feed_detail_debug_bg" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="left" android:orientation="vertical" android:id="@id/ysj" android:layout_width="200.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="12.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="@android:color/white" android:id="@id/ez2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="耗时信息: " android:includeFontPadding="false" />
+        <View android:background="#96ffffff" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" />
+        <ListView android:id="@id/eap" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@null" />
+    </LinearLayout>
+</FrameLayout>

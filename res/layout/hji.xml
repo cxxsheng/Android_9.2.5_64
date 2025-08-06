@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="104.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.qzone.widget.cardview.CardView android:orientation="vertical" android:id="@id/3hj" android:layout_width="fill_parent" android:layout_height="90.0dip" android:layout_marginLeft="8.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/3hk" android:visibility="gone" android:layout_width="58.0dip" android:layout_height="58.0dip" android:layout_marginLeft="16.0dip" android:scaleType="fitXY" />
+        <TextView android:textSize="15.0dip" android:textColor="@color/qzone_skin_common_black2white_color" android:layout_gravity="center_vertical" android:id="@id/3hl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="94.0dip" android:layout_marginRight="94.0dip" android:lineSpacingExtra="5.0dip" android:textFontWeight="500" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qzone_skin_common_black2white_color" android:gravity="center" android:layout_gravity="center|right" android:id="@id/3hi" android:background="@drawable/lek" android:layout_width="74.0dip" android:layout_height="29.0dip" android:layout_marginRight="14.0dip" android:text="@string/i1w" />
+        <ImageView android:layout_gravity="right" android:id="@id/3hm" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/nw0" />
+    </com.qzone.widget.cardview.CardView>
+</FrameLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/j4v" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:paddingBottom="@dimen/n4" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/ays" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/0ep" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:text="智能生成头像" />
+    <RelativeLayout android:id="@id/0e0" android:layout_width="fill_parent" android:layout_height="@dimen/c91" android:layout_marginTop="@dimen/n0">
+        <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/0dy" android:layout_width="@dimen/c91" android:layout_height="@dimen/c91" android:layout_alignParentRight="true" app:fk="8.0dip">
+            <com.tencent.biz.qui.quibutton.QUIButton android:enabled="false" android:textSize="17.0sp" android:id="@id/0dx" android:layout_width="@dimen/c91" android:layout_height="@dimen/c91" android:text="生成" style="@style/a66" />
+        </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+        <com.tencent.mobileqq.widget.inputview.QUISingleLineInputView android:id="@id/0e1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginRight="8.0dip" android:layout_toLeftOf="@id/0dy" app:b3z="3as" app:b42="示例：一只背着书包的企鹅" app:b47="false" app:b48="false" app:b49="3ay" />
+    </RelativeLayout>
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/0eg" android:background="@drawable/qui_common_fill_standard_primary_bg" android:layout_width="fill_parent" android:layout_height="343.0dip" android:layout_marginTop="@dimen/c8f" app:fk="8.0dip">
+        <FrameLayout android:id="@id/0dw" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:id="@id/0du" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+    <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0sp" android:id="@id/0dv" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="@dimen/c8w" android:layout_marginTop="@dimen/c8f" android:text="确认使用" style="@style/a5z" />
+</LinearLayout>

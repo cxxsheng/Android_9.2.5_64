@@ -1,0 +1,76 @@
+.class public final synthetic Lcom/tencent/mobileqq/zplan/debug/ac;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic d:Lcom/tencent/mobileqq/zplan/debug/ZPlanResourceFragment;
+
+.field public final synthetic e:Landroid/widget/Button;
+
+.field public final synthetic f:Lcom/tencent/mobileqq/zplan/debug/ZPlanResourceFragment$ResourceType;
+
+.field public final synthetic h:Landroid/widget/EditText;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/tencent/mobileqq/zplan/debug/ZPlanResourceFragment;Landroid/widget/Button;Lcom/tencent/mobileqq/zplan/debug/ZPlanResourceFragment$ResourceType;Landroid/widget/EditText;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/tencent/mobileqq/zplan/debug/ac;->d:Lcom/tencent/mobileqq/zplan/debug/ZPlanResourceFragment;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lcom/tencent/mobileqq/zplan/debug/ac;->e:Landroid/widget/Button;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lcom/tencent/mobileqq/zplan/debug/ac;->f:Lcom/tencent/mobileqq/zplan/debug/ZPlanResourceFragment$ResourceType;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lcom/tencent/mobileqq/zplan/debug/ac;->h:Landroid/widget/EditText;
+
+    .line 11
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mobileqq/zplan/debug/ac;->d:Lcom/tencent/mobileqq/zplan/debug/ZPlanResourceFragment;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcom/tencent/mobileqq/zplan/debug/ac;->e:Landroid/widget/Button;
+
+    .line 4
+    .line 5
+    iget-object v2, p0, Lcom/tencent/mobileqq/zplan/debug/ac;->f:Lcom/tencent/mobileqq/zplan/debug/ZPlanResourceFragment$ResourceType;
+
+    .line 6
+    .line 7
+    iget-object v3, p0, Lcom/tencent/mobileqq/zplan/debug/ac;->h:Landroid/widget/EditText;
+
+    .line 8
+    .line 9
+    invoke-static {v0, v1, v2, v3, p1}, Lcom/tencent/mobileqq/zplan/debug/ZPlanResourceFragment;->zg(Lcom/tencent/mobileqq/zplan/debug/ZPlanResourceFragment;Landroid/widget/Button;Lcom/tencent/mobileqq/zplan/debug/ZPlanResourceFragment$ResourceType;Landroid/widget/EditText;Landroid/view/View;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method

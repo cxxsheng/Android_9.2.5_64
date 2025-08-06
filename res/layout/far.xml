@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/guild_troop_join_guild_tips_bg" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.widget.qqui.RoundRectImageView android:id="@id/5y3" android:layout_width="39.0dip" android:layout_height="39.0dip" android:src="@drawable/msr" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/guild_skin_content_text" android:gravity="center_vertical" android:id="@id/5y4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_toLeftOf="@id/5y2" android:layout_toRightOf="@id/5y3" android:layout_alignTop="@id/5y3" android:layout_centerVertical="true" android:layout_marginStart="8.0dip" android:layout_marginEnd="16.0dip" />
+    <ImageView android:gravity="center_vertical" android:id="@id/5y2" android:paddingLeft="@dimen/n2" android:paddingTop="@dimen/n3" android:paddingRight="@dimen/n2" android:paddingBottom="@dimen/n3" android:layout_width="@dimen/c91" android:layout_height="@dimen/c91" android:src="@drawable/guild_common_tips_close" android:scaleType="fitCenter" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="287.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/59j" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:layout_marginBottom="12.0dip" android:layout_alignParentTop="true">
+        <TextView android:textSize="12.0sp" android:textColor="#ff7a7a7a" android:id="@id/59k" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="更多推荐车队" android:layout_centerHorizontal="true" />
+        <View android:background="#ffd8d8d8" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="13.0dip" android:layout_marginRight="6.5dip" android:layout_toLeftOf="@id/59k" android:layout_centerVertical="true" />
+        <View android:background="#ffd8d8d8" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="6.5dip" android:layout_marginRight="13.0dip" android:layout_toRightOf="@id/59k" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="108.0dip" android:layout_below="@id/59j">
+        <com.tencent.timi.game.ui.widget.rc.RCImageView android:id="@id/59h" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@color/k8" android:scaleType="fitXY" />
+        <com.tencent.timi.game.teamlist.view.TeamListGiftImageView android:id="@id/59s" android:layout_width="77.0dip" android:layout_height="20.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="0.0dip" android:layout_alignParentRight="true" />
+        <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="16.0sp" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/59x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="14.0dip" android:layout_marginRight="0.0dip" android:text="来个小姐姐带飞" android:maxLines="1" android:layout_toLeftOf="@id/59s" />
+        <TextView android:textSize="10.0sp" android:textColor="#ffffffff" android:id="@id/59v" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="4.0dip" android:text="缺打野/发育路" android:layout_below="@id/59x" />
+        <RelativeLayout android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="0.0dip" android:layout_alignParentBottom="true">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="41.0dip">
+                <TextView android:textSize="10.0sp" android:textColor="#ccffffff" android:id="@id/59w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="初级模式" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="48.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                <com.tencent.timi.game.teamlist.view.TeamListAvatarStorkRoundImageView android:id="@id/59l" android:layout_width="31.0dip" android:layout_height="48.0dip" />
+                <com.tencent.timi.game.teamlist.view.TeamListAvatarStorkRoundImageView android:id="@id/59m" android:layout_width="31.0dip" android:layout_height="48.0dip" android:layout_marginLeft="5.0dip" />
+                <com.tencent.timi.game.teamlist.view.TeamListAvatarStorkRoundImageView android:id="@id/59n" android:layout_width="31.0dip" android:layout_height="48.0dip" android:layout_marginLeft="5.0dip" />
+                <com.tencent.timi.game.teamlist.view.TeamListAvatarStorkRoundImageView android:id="@id/59o" android:layout_width="31.0dip" android:layout_height="48.0dip" android:layout_marginLeft="5.0dip" />
+                <com.tencent.timi.game.teamlist.view.TeamListAvatarStorkRoundImageView android:id="@id/59p" android:layout_width="31.0dip" android:layout_height="48.0dip" android:layout_marginLeft="5.0dip" />
+                <com.tencent.timi.game.teamlist.view.TeamListAvatarStorkRoundImageView android:id="@id/59q" android:layout_width="31.0dip" android:layout_height="48.0dip" android:layout_marginLeft="5.0dip" />
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

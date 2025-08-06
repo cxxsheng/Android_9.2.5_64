@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/qui_common_fill_light_secondary_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginTop="44.0dip" android:layout_marginRight="32.0dip" android:layout_marginBottom="30.0dip" android:layout_marginHorizontal="32.0dip">
+        <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_gravity="center" android:layout_width="61.0dip" android:layout_height="61.0dip" app:fk="@dimen/ng">
+            <ImageView android:layout_gravity="center" android:id="@id/x74" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+        <RelativeLayout android:gravity="center_vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="61.0dip" android:layout_weight="1.0" android:layout_marginStart="13.0dip">
+            <TextView android:textSize="20.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/x7a" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" android:fontFamily="PingFangSC-Medium" android:layout_alignParentStart="true" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center" android:id="@id/x7g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_below="@id/x7a" />
+        </RelativeLayout>
+    </LinearLayout>
+    <com.tencent.mobileqq.component.qrcode.QUIColorfulQRCodeView android:layout_gravity="center_horizontal" android:id="@id/x7e" android:layout_width="258.0dip" android:layout_height="258.0dip" android:layout_marginLeft="29.0dip" android:layout_marginRight="29.0dip" android:layout_marginBottom="39.0dip" android:layout_marginHorizontal="29.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="18.0dip" android:text="扫一扫二维码，加入频道" />
+    <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginTop="7.0dip" android:layout_marginBottom="25.0dip" android:src="@drawable/guild_setting_share_qrcode_icon" android:scaleType="fitXY" android:adjustViewBounds="true" />
+</LinearLayout>

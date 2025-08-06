@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/7de" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/v62" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="@dimen/dfm" app:aom="h,16:9" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <TextView android:textSize="12.0dip" android:textColor="#ffffffff" android:id="@id/0al" android:background="@drawable/lz4" android:paddingLeft="6.0dip" android:paddingTop="4.0dip" android:paddingRight="6.0dip" android:paddingBottom="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dip" app:aoh="@id/3yb" app:ap3="@id/5po" app:ap_="@id/3yb" />
+    <ImageView android:id="@id/5po" android:visibility="gone" android:layout_width="6.0dip" android:layout_height="10.0dip" android:layout_marginRight="2.0dip" app:aoh="@id/0al" app:ap3="@id/3yb" app:ap_="@id/0al" />
+    <com.tencent.mobileqq.tvideo.webview.TVideoPublicWebView android:id="@id/3yb" android:layout_width="66.0dip" android:layout_height="86.0dip" android:layout_marginTop="32.0dip" app:ap4="fic" app:ap9="@id/v62" />
+</androidx.constraintlayout.widget.ConstraintLayout>

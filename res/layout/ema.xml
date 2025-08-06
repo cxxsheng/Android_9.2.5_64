@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/wr9" android:layout_width="60.0dip" android:layout_height="72.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.ShadowFrameLayout android:id="@id/wps" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_centerHorizontal="true" app:dw="8.0dip" app:qd="#0d000000" app:qg="3.0dip" app:qh="10.0dip">
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/wpj" android:layout_width="48.0dip" android:layout_height="48.0dip" android:scaleType="centerCrop" app:om="8.0dip" />
+    </com.tencent.mobileqq.guild.widget.ShadowFrameLayout>
+    <TextView android:textSize="9.0dip" android:textColor="@color/qui_common_text_allwhite_primary" android:ellipsize="end" android:gravity="center" android:id="@id/x27" android:background="@drawable/guild_group_item_recent_tag_bg" android:layout_width="48.0dip" android:layout_height="wrap_content" android:text="最近浏览" android:maxLines="1" android:includeFontPadding="false" android:layout_alignBottom="@id/wps" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/wz9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" android:layout_alignParentBottom="true" />
+</merge>

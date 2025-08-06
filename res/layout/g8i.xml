@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/1_9" android:background="@color/cgv" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="end" android:id="@id/1_e" android:background="@drawable/kjo" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="6.0dip" />
+    <ImageView android:id="@id/1__" android:padding="@dimen/d05" android:layout_width="@dimen/d0_" android:layout_height="@dimen/d0_" android:src="@drawable/opu" />
+</FrameLayout>

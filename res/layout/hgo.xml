@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/dyj" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="60.0dip" android:divider="@drawable/lpc" android:layout_alignParentBottom="true" android:showDividers="middle"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

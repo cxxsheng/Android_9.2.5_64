@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/6sd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="类型" android:layout_marginStart="16.0dip" />
+            <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/6sb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/6sd" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/3ut" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="要求" android:layout_below="@id/6sb" android:layout_marginStart="16.0dip" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/3us" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:layout_below="@id/3ut" />
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

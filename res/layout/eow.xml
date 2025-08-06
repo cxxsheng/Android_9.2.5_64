@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="top" android:id="@id/1ni" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/1nh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="7.0dip" android:maxLines="2" android:layout_toLeftOf="@id/1nb" android:layout_alignParentLeft="true" />
+    <ImageView android:id="@id/1nb" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="12.0dip" android:src="@drawable/mrt" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1n8" android:background="@drawable/guild_feed_full_screen_round_rect_bg" android:layout_width="wrap_content" android:layout_height="34.0dip" android:layout_below="@id/1nh">
+        <FrameLayout android:background="@drawable/guild_feed_full_screen_avatar_border_bg" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginLeft="4.0dip" android:layout_marginRight="8.0dip" android:layout_below="@id/1nh">
+            <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/1ng" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="1.0dip" android:layout_marginTop="1.0dip" android:layout_below="@id/1nh" app:9l="90" />
+        </FrameLayout>
+        <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/1n9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:maxWidth="180.0dip" android:singleLine="true" />
+    </LinearLayout>
+</RelativeLayout>

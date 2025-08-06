@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/vdu" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/vdv" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/y72" android:background="#ff404040" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <TextView android:textSize="10.0dip" android:textColor="#ff999999" android:id="@id/6i3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="38.0dip" android:layout_marginTop="4.0dip" android:layout_marginBottom="34.5dip" android:layout_alignParentBottom="true" />
+        <ProgressBar android:id="@id/lz7" android:background="@null" android:focusable="false" android:focusableInTouchMode="false" android:visibility="invisible" android:clickable="false" android:layout_width="fill_parent" android:layout_height="4.0dip" android:layout_marginLeft="38.0dip" android:layout_marginRight="38.0dip" android:max="100" android:layout_above="@id/6i3" style="@android:style/Widget.ProgressBar.Horizontal" />
+        <ImageView android:id="@id/yce" android:layout_width="fill_parent" android:layout_height="25.0dip" android:layout_marginLeft="38.0dip" android:layout_marginTop="-14.5dip" android:layout_marginRight="38.0dip" android:layout_below="@id/lz7" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/cx6" android:id="@id/k8b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="24.0dip" android:layout_above="@id/lz7" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/y9w" android:layout_width="42.0dip" android:layout_height="42.0dip" android:layout_marginBottom="8.0dip" android:scaleType="fitCenter" android:layout_above="@id/k8b" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</FrameLayout>

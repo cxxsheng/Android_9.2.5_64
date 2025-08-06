@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/w8f" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="106.0dip" android:layout_marginLeft="13.0dip" android:layout_marginRight="13.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/w8g" android:layout_width="wrap_content" android:layout_height="24.0dip" android:includeFontPadding="false" />
+    <com.tencent.mobileqq.guild.discoveryv2.content.navigation.view.GuildNavUserGuildsLinearLayout android:id="@id/w8e" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+</LinearLayout>

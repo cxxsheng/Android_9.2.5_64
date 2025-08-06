@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:layout_gravity="center_horizontal" android:id="@id/47n" android:layout_width="66.0dip" android:layout_height="66.0dip" android:layout_marginBottom="10.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.timi.game.userinfo.api.view.AvatarTextView android:textSize="16.0dip" android:textColor="@color/black" android:ellipsize="end" android:id="@id/t7w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="300.0dip" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" app:bgd="true" />
+        <com.tencent.timi.game.userinfo.api.view.AvatarSexImageView android:id="@id/4ld" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="2.0dip" android:scaleType="fitXY" />
+    </LinearLayout>
+</merge>

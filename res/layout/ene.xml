@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/b9w" android:background="@drawable/guild_list_item_overlay_light_bg" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:layout_gravity="center_vertical" android:id="@id/icon" android:layout_width="36.0dip" android:layout_height="36.0dip" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/nickname" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:maxLines="1" />
+</LinearLayout>

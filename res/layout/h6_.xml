@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/543" android:layout_width="fill_parent" android:layout_height="46.0dip" android:paddingStart="15.0dip" android:paddingEnd="15.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.RoundImageView android:id="@id/541" android:layout_width="fill_parent" android:layout_height="48.0dip" android:scaleType="fitXY" android:layout_centerInParent="true" app:oi="8.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="#ff8f5600" android:id="@id/ah1" android:background="#00000000" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_marginRight="15.0dip" android:text="立即续费" android:includeFontPadding="false" android:drawableRight="@drawable/o2y" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    <TextView android:textSize="@dimen/b3x" android:textColor="#8e000000" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tkx" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="15.0dip" android:text="续费SVIP, 使用全部收藏的表情" android:singleLine="true" android:drawableLeft="@drawable/n97" android:drawablePadding="10.0dip" android:layout_toLeftOf="@id/ah1" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+</RelativeLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/a0s" android:layout_width="@dimen/cvv" android:layout_height="@dimen/cvv" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" android:src="@drawable/com" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_marginVertical="12.0dip" />
+    <RelativeLayout android:id="@id/ap" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:layout_weight="1.0" android:layout_marginVertical="16.0dip">
+        <RelativeLayout android:id="@id/sef" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="17.0sp" android:textColor="#ff03081a" android:id="@id/a0t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:layout_alignParentStart="true" />
+            <TextView android:textSize="14.0sp" android:textColor="#ff878b99" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/f9t" android:layout_below="@id/a0t" />
+        </RelativeLayout>
+        <TextView android:textSize="17.0sp" android:textColor="#ff03081a" android:ellipsize="end" android:id="@id/78s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dip" android:singleLine="true" android:layout_toLeftOf="@id/txx" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_marginEnd="4.0dip" android:layout_toStartOf="@id/txx" android:layout_alignParentStart="true" />
+        <ImageView android:id="@id/im7" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="18.0dip" android:src="@drawable/mrx" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <TextView android:textColor="#ff2d77e5" android:id="@id/txx" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/n0" android:text="@string/4nt" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</LinearLayout>

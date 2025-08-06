@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/jyd" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:id="@id/btq" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:editable="false" android:importantForAccessibility="no" />
+    <com.tencent.mobileqq.troop.file.widget.TroopFileListView android:id="@id/jzq" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:transcriptMode="disabled" android:cacheColorHint="@null" android:divider="@null" android:dividerHeight="0.0dip" />
+    <ImageView android:id="@id/gie" android:background="@drawable/din" android:visibility="gone" android:layout_width="90.0dip" android:layout_height="110.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="25.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <RelativeLayout android:id="@id/gif" android:background="@android:color/transparent" android:paddingBottom="100.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/a1v" />
+    <ViewStub android:visibility="gone" android:layout="@layout/ai1" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nine-patch android:src="@drawable/aio_emoticon_preview_bg" android:dither="true" android:tint="@color/qui_common_bg_bottom_light" android:tintMode="multiply"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

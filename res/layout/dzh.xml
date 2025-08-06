@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mm.ui.widget.ThreeDotsLoadingView android:id="@id/efs" android:padding="@dimen/bj_" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/vkl" android:paddingTop="@dimen/bin" android:paddingBottom="@dimen/bin" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:background="@color/ard" android:layout_width="@dimen/bi_" android:layout_height="@dimen/bga" />
+        <TextView android:textSize="@dimen/bpb" android:textColor="@color/ar_" android:gravity="center" android:id="@id/vkk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/bj_" android:paddingEnd="@dimen/bj_" />
+        <View android:background="@color/ard" android:layout_width="@dimen/bi_" android:layout_height="@dimen/bga" />
+    </LinearLayout>
+</FrameLayout>

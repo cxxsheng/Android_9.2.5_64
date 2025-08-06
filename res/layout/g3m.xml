@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="horizontal" android:id="@id/yul" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="11.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/yis" android:background="@drawable/qui_common_fill_standard_primary_right_corner_12" android:layout_width="wrap_content" android:layout_height="16.0dip" android:includeFontPadding="false" android:paddingStart="13.0dip" android:paddingEnd="8.0dip" android:layout_marginStart="8.0dip" />
+    <com.tencent.biz.qqcircle.richframework.widget.SquareImageView android:id="@id/yim" android:layout_width="16.0dip" android:layout_height="16.0dip" android:scaleType="fitCenter" />
+</FrameLayout>

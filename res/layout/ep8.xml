@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_gravity="top" android:background="#b2282727" android:layout_width="wrap_content" android:layout_height="@dimen/n_" app:a2_="8.0dip" app:a2b="8.0dip" app:bi9="8.0dip" app:bia="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="bottom|center" android:orientation="horizontal" android:id="@id/yvx" android:paddingTop="@dimen/ng" android:paddingBottom="@dimen/ng" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="36.0dip">
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/d_b" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/vd2" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/nsl" android:alpha="0.8" android:layout_marginStart="@dimen/ms" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/4f3" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginLeft="-3.0dip" android:src="@drawable/nsl" android:alpha="0.2" />
+        </LinearLayout>
+        <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/3mr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="@dimen/ms" android:text="2倍速播放中" android:includeFontPadding="false" android:fontFamily="PingFangSC" />
+    </LinearLayout>
+</com.tencent.mobileqq.guild.widget.RadiusFrameLayout>

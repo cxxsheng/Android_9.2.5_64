@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/jod" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/jpz" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/d9b" android:scaleType="fitXY" />
+        <LinearLayout android:orientation="vertical" android:id="@id/jpy" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.widget.immersive.ImmersiveTitleBar2 android:id="@id/jq6" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/jp7" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height">
+                <RelativeLayout android:id="@id/a47" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:contentDescription="@string/ppd">
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:src="@drawable/k9q" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary_selector" android:gravity="center" android:id="@id/aou" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:text="@string/cancel" android:includeFontPadding="false" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/ppl" />
+            </RelativeLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <RelativeLayout android:id="@id/vr" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="48.0dip" android:layout_below="@id/jod">
+        <com.tencent.mobileqq.widget.RoundImageView android:layout_gravity="center" android:id="@id/vs" android:clickable="false" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginLeft="32.0dip" android:src="@drawable/qb_opensdk_app" android:scaleType="fitXY" android:layout_alignParentLeft="true" android:contentDescription="@null" app:oi="6.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/vu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="APPNAME 申请使用" android:maxLines="2" android:layout_toRightOf="@id/vs" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/4h3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginTop="7.0dip" android:layout_marginRight="32.0dip" android:text="@string/2u4" android:layout_below="@id/vr" />
+    <ListView android:id="@id/fle" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="32.0dip" android:layout_marginTop="46.0dip" android:layout_marginRight="32.0dip" android:layout_marginBottom="16.0dip" android:layout_above="@id/agk" android:layout_below="@id/4h3" android:layout_marginStart="32.0dip" android:layout_marginEnd="32.0dip" />
+    <LinearLayout android:orientation="vertical" android:id="@id/agk" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0sp" android:layout_gravity="center_horizontal" android:id="@id/b7p" android:layout_width="168.0dip" android:layout_height="45.0dip" android:layout_marginBottom="116.0dip" android:text="@string/2u2" style="@style/a66" />
+    </LinearLayout>
+</RelativeLayout>

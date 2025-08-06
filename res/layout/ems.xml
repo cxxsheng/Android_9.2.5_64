@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.discoveryv2.content.view.DiscoveryV2RootView android:layout_width="fill_parent" android:layout_height="288.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/emr" />
+    <FrameLayout android:id="@id/wbm" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.guild.discoveryv2.content.view.GradientImageView android:id="@id/wbo" android:layout_width="fill_parent" android:layout_height="130.0dip" android:scaleType="centerCrop" />
+        <RelativeLayout android:gravity="center" android:layout_width="fill_parent" android:layout_height="221.0dip" android:layout_marginTop="14.0dip">
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/wbp" android:paddingLeft="@dimen/mv" android:paddingRight="@dimen/mv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" android:paddingHorizontal="@dimen/mv">
+                <RelativeLayout android:layout_gravity="center_horizontal" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <com.tencent.mobileqq.guild.discoveryv2.content.view.BorderRoundImageView android:id="@id/wbn" android:layout_width="68.0dip" android:layout_height="68.0dip" app:a2q="#ffffffff" app:a2r="2.0dip" app:a2s="14.0dip" />
+                </RelativeLayout>
+                <TextView android:textSize="@dimen/aw8" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/wbr" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mv" android:maxLines="2" android:includeFontPadding="false" />
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/wch" android:layout_width="wrap_content" android:layout_height="@dimen/n0" android:layout_marginTop="@dimen/nh" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/x2h" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mv" android:maxLines="3" />
+            </LinearLayout>
+        </RelativeLayout>
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="14.0sp" android:gravity="center" android:layout_gravity="bottom" android:id="@id/wbq" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="@dimen/b95" android:layout_marginLeft="@dimen/mv" android:layout_marginRight="@dimen/mv" android:layout_marginBottom="@dimen/mv" android:text="@string/0nn" android:layout_marginHorizontal="@dimen/mv" app:a3n="z66" app:a3u="4f5" />
+    </FrameLayout>
+</com.tencent.mobileqq.guild.discoveryv2.content.view.DiscoveryV2RootView>

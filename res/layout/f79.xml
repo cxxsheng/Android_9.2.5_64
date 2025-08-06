@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/wet" android:layout_width="136.0dip" android:layout_height="183.0dip" android:scaleType="centerCrop" />
+    <TextView android:textSize="18.0sp" android:textColor="@color/guild_feed_hot_comment_text_color" android:id="@id/x2q" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginTop="20.0dip" android:text="@string/1g0" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/guild_robot_list_describe_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1fz" />
+    <TextView android:textSize="@dimen/aw7" android:textColor="#ffffffff" android:gravity="center" android:id="@id/4ma" android:background="@drawable/guild_blue_btn_selector" android:layout_width="wrap_content" android:layout_height="45.0dip" android:layout_marginTop="@dimen/n7" android:text="@string/1nh" android:paddingStart="59.0dip" android:paddingEnd="59.0dip" />
+</LinearLayout>

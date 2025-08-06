@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="55.0dip" android:layout_height="75.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/dum" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/n20" android:layout_alignParentRight="true" />
+    <RelativeLayout android:id="@id/ic2" android:layout_width="55.0dip" android:layout_height="59.0dip" android:layout_below="@id/dum">
+        <ImageView android:layout_width="55.0dip" android:layout_height="25.0dip" android:layout_marginBottom="5.0dip" android:src="@drawable/n1w" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <com.tencent.qqmini.minigame.widget.RoundedImageView android:id="@id/y9w" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/n22" android:layout_centerHorizontal="true" />
+        <ImageView android:layout_width="34.0dip" android:layout_height="34.0dip" android:src="@drawable/n21" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="8.0sp" android:textColor="#ff792513" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/k8b" android:layout_width="48.0dip" android:layout_height="10.0dip" android:layout_marginBottom="10.0dip" android:text="欢乐斗地主" android:maxLines="1" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

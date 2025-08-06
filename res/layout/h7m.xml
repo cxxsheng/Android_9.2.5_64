@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="#ff05001f" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ucg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.qqlive.room.multichat.view.entrance.ChooseSeatItemView android:id="@id/4eg" android:padding="1.0dip" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_weight="1.0" />
+        <com.tencent.mobileqq.qqlive.room.multichat.view.entrance.ChooseSeatItemView android:id="@id/4eh" android:padding="1.0dip" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_weight="1.0" />
+        <com.tencent.mobileqq.qqlive.room.multichat.view.entrance.ChooseSeatItemView android:id="@id/4ei" android:padding="1.0dip" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ucv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/ucg">
+        <com.tencent.mobileqq.qqlive.room.multichat.view.entrance.ChooseSeatItemView android:id="@id/4ej" android:padding="1.0dip" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_weight="1.0" />
+        <com.tencent.mobileqq.qqlive.room.multichat.view.entrance.ChooseSeatItemView android:id="@id/4ek" android:padding="1.0dip" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_weight="1.0" />
+        <com.tencent.mobileqq.qqlive.room.multichat.view.entrance.ChooseSeatItemView android:id="@id/4el" android:padding="1.0dip" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ucq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/ucv">
+        <com.tencent.mobileqq.qqlive.room.multichat.view.entrance.ChooseSeatItemView android:id="@id/4em" android:padding="1.0dip" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_weight="1.0" />
+        <com.tencent.mobileqq.qqlive.room.multichat.view.entrance.ChooseSeatItemView android:id="@id/4en" android:padding="1.0dip" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_weight="1.0" />
+        <com.tencent.mobileqq.qqlive.room.multichat.view.entrance.ChooseSeatItemView android:id="@id/4eo" android:padding="1.0dip" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_weight="1.0" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/08s" android:background="#ff0099ff" android:layout_width="203.0dip" android:layout_height="@dimen/cgq" app:fk="4.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textSize="@dimen/ms" android:textColor="@color/al3" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:text="@string/1_f" android:maxLines="2" android:lineSpacingExtra="3.0dip" android:layout_marginHorizontal="8.0dip" />
+            <TextView android:textSize="@dimen/ms" android:textColor="@color/al3" android:gravity="center_vertical" android:id="@id/08r" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:singleLine="true" android:lineSpacingExtra="3.0dip" android:layout_marginHorizontal="8.0dip" />
+        </LinearLayout>
+        <View android:layout_gravity="right" android:background="@drawable/guild_paste_hint_mask" android:layout_width="20.0dip" android:layout_height="fill_parent" android:layout_marginRight="8.0dip" />
+    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+    <ImageView android:layout_width="wrap_content" android:layout_height="3.3299866dip" android:src="@drawable/guild_paste_hint_arrow" />
+</LinearLayout>

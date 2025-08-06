@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:background="@drawable/ker" android:layout_width="wrap_content" android:layout_height="50.0dip" android:minWidth="148.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/4vw" android:layout_width="30.0dip" android:layout_height="wrap_content" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+    <ImageView android:id="@id/tq5" android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/on0" android:layout_marginEnd="2.0dip" app:aoh="fic" app:ap1="@id/4vw" app:ap3="@id/tqs" app:ap_="fic" />
+    <FrameLayout android:id="@id/tqs" android:layout_width="wrap_content" android:layout_height="fill_parent" app:aoh="fic" app:ap1="@id/tq5" app:ap3="@id/v1u" app:ap_="fic">
+        <TextView android:textSize="@dimen/c8f" android:textStyle="bold" android:textColor="#ff0099ff" android:layout_gravity="center_vertical" android:id="@id/tqt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="拍同款" android:lines="1" android:includeFontPadding="false" android:fontFamily="PingFangSC-Semibold" android:layout_marginStart="2.0dip" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/tqu" android:background="@color/al3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="2.0dip" />
+    </FrameLayout>
+    <View android:id="@id/v1u" android:layout_width="30.0dip" android:layout_height="wrap_content" app:aoh="fic" app:ap1="@id/tqs" app:ap4="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

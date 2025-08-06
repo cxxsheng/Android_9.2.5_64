@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.window.RectRevealView android:background="@android:color/transparent" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.live.widget.GuildLiveSwipeBackLayout android:id="@id/wu8" android:background="@android:color/transparent" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.guild.live.widget.GuildLiveFixVideoTransView android:id="@id/53q" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <View android:id="@id/wtd" android:background="@color/bod" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <FrameLayout android:id="@id/wvc" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <View android:id="@id/wv7" android:background="@drawable/guild_live_top_gradient_foreground" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="150.0dip" android:layout_alignParentTop="true" />
+        <FrameLayout android:id="@id/wuw" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/wv8" />
+        <FrameLayout android:id="@id/wu5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/wvc" />
+        <FrameLayout android:id="@id/wte" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignTop="@id/wuw" android:layout_alignParentBottom="true" />
+        <FrameLayout android:id="@id/wu_" android:layout_width="fill_parent" android:layout_height="230.0dip" android:layout_marginTop="67.0dip" android:layout_below="@id/wuw" />
+        <FrameLayout android:id="@id/wv8" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" />
+        <FrameLayout android:id="@id/wtu" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentEnd="true" />
+        <FrameLayout android:id="@id/wum" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="-43.0dip" android:layout_below="@id/wvc" />
+        <FrameLayout android:id="@id/wv_" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="20.0dip" android:layout_below="@id/wv8" />
+        <FrameLayout android:id="@id/wtq" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.tencent.mobileqq.guild.widget.operationbanner.GuildOperationBanner android:id="@id/04f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:layout_marginBottom="110.0dip" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" app:a7y="ujn" />
+        <FrameLayout android:id="@id/wti" android:background="@color/ajr" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="230.0dip" android:layout_below="@id/wv8" />
+    </com.tencent.mobileqq.guild.live.widget.GuildLiveSwipeBackLayout>
+</com.tencent.mobileqq.guild.window.RectRevealView>

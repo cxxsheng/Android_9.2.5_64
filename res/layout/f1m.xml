@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:background="@drawable/guild_mission_bubble_popup_window_bg" android:paddingTop="@dimen/mw" android:paddingBottom="@dimen/mw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/ms" android:paddingEnd="@dimen/ms" android:layout_marginEnd="@dimen/mp"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <TextView android:textSize="@dimen/c8f" android:textColor="@color/bqe" android:id="@id/6dj" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:clipChildren="true" android:clipToPadding="true" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoi="@id/v7y" app:ap9="@id/v8i"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/v81" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.mobileqq.guild.feed.nativedetail.refresh.NativeDetailRefreshFooter android:id="@id/3rc" android:layout_width="fill_parent" android:layout_height="60.0dip" />
+</com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout>

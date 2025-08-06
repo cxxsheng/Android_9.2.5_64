@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/bt" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/tcb" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/z3u" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@color/cgx" android:scaleType="centerCrop" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <RelativeLayout android:orientation="vertical" android:id="@id/z8b" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <ImageView android:id="@id/z87" android:layout_width="54.0dip" android:layout_height="20.0dip" android:src="@drawable/nt2" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/qui_common_text_white" android:id="@id/z8h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="开启推荐回忆影集" android:layout_below="@id/z87" />
+        <ImageView android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginTop="1.0dip" android:src="@drawable/qui_chevron_right_icon_white" android:layout_alignTop="@id/z8h" android:layout_alignBottom="@id/z8h" android:layout_marginStart="1.0dip" android:layout_toEndOf="@id/z8h" />
+    </RelativeLayout>
+    <RelativeLayout android:orientation="vertical" android:id="@id/5jr" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <TextView android:textSize="11.0dip" android:textColor="@color/black" android:gravity="center" android:layout_gravity="center" android:id="@id/5jp" android:background="@drawable/nt1" android:layout_width="54.0dip" android:layout_height="20.0dip" android:text="一键大片" android:singleLine="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_white" android:id="@id/5js" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="梦幻秘密花园" android:layout_below="@id/5jp" android:layout_centerHorizontal="true" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_below="@id/5js" android:layout_centerHorizontal="true">
+            <TextView android:textSize="11.0dip" android:textColor="@color/qui_common_text_white" android:layout_gravity="center_vertical" android:id="@id/5jq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100亿人使用" />
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/qui_chevron_right_icon_white" android:layout_marginStart="1.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

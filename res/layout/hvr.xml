@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/b8q" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/5_1" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="20.0dip" android:layout_marginLeft="17.0dip" android:layout_marginRight="17.0dip" android:layout_marginBottom="10.0dip">
+            <ImageView android:id="@id/ynf" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/o_r" android:scaleType="fitXY" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="12.0sp" android:textColor="#ff999999" android:id="@id/59y" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/3xb" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/o_c" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="14.0sp" android:textColor="#ff000000" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="开黑组队" android:layout_toRightOf="@id/ynf" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <FrameLayout android:id="@id/5_0" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="109.0dip" android:layout_below="@id/5_1">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/59z" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="99.0dip" android:overScrollMode="never" />
+            <RelativeLayout android:id="@id/59e" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="99.0dip" android:layout_marginLeft="17.0dip" android:layout_marginRight="17.0dip">
+                <com.tencent.timi.game.ui.widget.rc.RCImageView android:id="@id/59f" android:layout_width="fill_parent" android:layout_height="99.0dip" android:scaleType="fitXY" />
+                <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:gravity="start" android:id="@id/uh_" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="25.0dip" android:text="现在的车都发走了哟，\n现在创建车队，发车超快" />
+                <TextView android:textSize="12.0sp" android:textColor="#ffbe6027" android:gravity="center" android:id="@id/59d" android:background="@drawable/o5v" android:visibility="gone" android:layout_width="84.0dip" android:layout_height="30.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="8.0dip" android:text="创建车队" android:layout_below="@id/uh_" />
+            </RelativeLayout>
+        </FrameLayout>
+    </LinearLayout>
+    <RelativeLayout android:id="@id/59g" android:background="@color/ajr" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-10.0dip" android:layout_below="@id/b8q">
+        <View android:background="@drawable/o6g" android:layout_width="fill_parent" android:layout_height="10.0dip" android:layout_marginTop="10.0dip" />
+        <View android:id="@id/5l0" android:layout_width="fill_parent" android:layout_height="34.0dip" />
+    </RelativeLayout>
+</RelativeLayout>

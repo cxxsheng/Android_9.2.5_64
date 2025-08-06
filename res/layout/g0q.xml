@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/duw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:background="@drawable/kf_" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="54.0" />
+        <View android:background="@drawable/kf9" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="112.0" />
+    </LinearLayout>
+    <com.tencent.mobileqq.vas.ui.VasPagView android:layout_gravity="bottom|center" android:id="@id/06w" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="18.0dip" android:layout_marginHorizontal="12.0dip" />
+</merge>

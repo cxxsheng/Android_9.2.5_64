@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.main.view.GuildUnreadBubbleLayout android:id="@id/6tj" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:elevation="2.0dip" app:fk="@dimen/n2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/6zw" android:background="@drawable/qui_common_border_light_bg" android:layout_width="@dimen/mo" android:layout_height="77.0dip" android:layout_marginLeft="@dimen/ni" android:layout_marginTop="@dimen/na" android:layout_marginRight="@dimen/ni" android:layout_marginBottom="@dimen/na" android:layout_marginHorizontal="@dimen/ni" android:layout_marginVertical="@dimen/na" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/z4z" android:layout_width="@dimen/c95" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/5yo" android:layout_width="@dimen/c91" android:layout_height="@dimen/c91" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/5yq" android:layout_width="wrap_content" android:layout_height="@dimen/mz" android:layout_marginTop="@dimen/n1" android:maxLines="1" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/qui_common_text_secondary_light" android:ellipsize="end" android:id="@id/5yp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n1" android:maxLines="1" android:textFontWeight="500" />
+    </LinearLayout>
+</LinearLayout>

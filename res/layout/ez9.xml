@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/wvs" android:background="@drawable/guild_qui_common_bg_middle_light_bg_cornor_8" android:layout_width="fill_parent" android:layout_height="451.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+        <TextView android:textSize="@dimen/c8f" android:textColor="@color/qui_common_text_primary" android:id="@id/x9q" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="@string/0fy" />
+        <TextView android:textSize="@dimen/mz" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/13g" android:layout_weight="1.0" />
+        <TextView android:enabled="false" android:textSize="@dimen/c8f" android:textColor="@color/qui_common_text_primary" android:id="@id/x9w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:text="@string/0mp" />
+    </LinearLayout>
+    <FrameLayout android:layout_gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n0" android:layout_marginTop="@dimen/mp" android:layout_marginRight="@dimen/n0">
+        <com.tencent.mobileqq.widget.inputview.QUISingleLineInputView android:id="@id/wr1" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b3z="3as" app:b47="false" app:b49="3ay" />
+    </FrameLayout>
+</LinearLayout>

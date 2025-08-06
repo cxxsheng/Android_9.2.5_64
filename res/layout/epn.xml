@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.richframework.widget.RFWRoundImageView android:id="@id/xhz" android:layout_width="@dimen/n_" android:layout_height="@dimen/n_" android:src="@drawable/qui_avatar" app:a5u="@dimen/ng" app:a5v="@dimen/ng" app:a5w="@dimen/ng" app:a5x="@dimen/ng" app:a5y="false" />
+</FrameLayout>

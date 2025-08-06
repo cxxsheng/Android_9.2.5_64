@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.inputview.QUISingleLineInputView android:textSize="17.0sp" android:id="@id/5yc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:maxLines="1" android:singleLine="true" android:layout_marginHorizontal="16.0dip" app:b3z="3as" app:b42="请输入问题" app:b45="10" app:b47="false" app:b48="true" app:b49="3ay" app:b4a="问题" />
+    <com.tencent.mobileqq.widget.inputview.QUISingleLineInputView android:textSize="17.0sp" android:id="@id/5yb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" android:maxLines="1" android:singleLine="true" android:layout_marginHorizontal="16.0dip" app:b3z="3as" app:b42="请输入答案" app:b45="10" app:b47="false" app:b48="true" app:b49="3ay" app:b4a="答案" />
+</LinearLayout>

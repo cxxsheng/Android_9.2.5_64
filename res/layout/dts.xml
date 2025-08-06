@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.RadiusConstraintLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" app:fk="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/si5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginStart="16.0dip" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary_light" android:id="@id/shx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="19.5dip" android:layout_marginEnd="16.0dip" app:aon="fic" app:ap_="fic" />
+    <ImageView android:id="@id/si1" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="@dimen/ms" android:scaleType="centerCrop" app:aom="343:110" app:aon="fic" app:ap6="fic" app:ap9="@id/si5" />
+</com.tencent.mobileqq.guild.widget.RadiusConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/1rl" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="470.0dip" android:minHeight="242.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.immersive.views.banner.QFSImageBanner android:id="@id/1rk" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textColor="@color/cj0" android:layout_gravity="center|right|top" android:id="@id/2nb" android:background="@drawable/kny" android:paddingTop="2.0dip" android:paddingBottom="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginRight="12.0dip" android:text="1/1" android:paddingStart="6.0dip" android:paddingEnd="6.0dip" />
+    <include android:layout_gravity="end|bottom|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="24.0dip" android:layout_marginEnd="8.0dip" layout="@layout/gae" />
+    <include android:layout_gravity="bottom" android:id="@id/1je" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" layout="@layout/gcj" />
+    <View android:background="@color/qvideo_skin_color_avatar_frame" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <View android:layout_gravity="bottom" android:background="@color/qvideo_skin_color_avatar_frame" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+</FrameLayout>

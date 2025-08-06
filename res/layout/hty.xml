@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="bottom|center|right" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:background="@drawable/lu7" android:layout_width="238.0dip" android:layout_height="32.0dip">
+        <TextView android:textSize="@dimen/ayk" android:textColor="#ff000000" android:layout_gravity="center|left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:text="网络不佳，建议切换清晰度" />
+        <TextView android:textSize="@dimen/ayk" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center|right" android:id="@id/54c" android:background="@drawable/lu8" android:layout_width="64.0dip" android:layout_height="24.0dip" android:layout_marginRight="4.0dip" android:text="去切换" />
+    </FrameLayout>
+    <View android:layout_gravity="right" android:background="@drawable/lu6" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="26.0dip" />
+</LinearLayout>

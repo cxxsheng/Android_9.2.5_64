@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/0p8" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto"
+  xmlns:tencent="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:layout_toLeftOf="@id/3fi" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/tc1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/697" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/3fh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/698" android:singleLine="true" android:layout_marginStart="12.0dip" />
+    </LinearLayout>
+    <com.tencent.widget.Switch android:id="@id/3fi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

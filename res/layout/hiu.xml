@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/3ic" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="46.0dip">
+        <HorizontalScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginRight="@dimen/cwz" android:layout_toStartOf="@id/0p7">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/3ij" android:focusable="false" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                <com.qzone.widget.MoodPicLabel android:id="@id/zkt" android:paddingLeft="3.0dip" android:paddingTop="10.0dip" android:paddingRight="3.0dip" android:paddingBottom="10.0dip" android:focusable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="11.0dip" android:paddingHorizontal="3.0dip" android:paddingVertical="10.0dip" app:aa3="\@好友" app:h_="@drawable/lg8" app:i6="@string/6_o" app:b5h="@layout/hiv" app:beo="@color/qui_common_text_secondary" />
+                <com.qzone.widget.MoodPicLabel android:id="@id/f0x" android:paddingLeft="3.0dip" android:paddingTop="10.0dip" android:paddingRight="3.0dip" android:paddingBottom="10.0dip" android:focusable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingHorizontal="3.0dip" android:paddingVertical="10.0dip" app:h_="@drawable/qzone_publish_icon_label_normal" app:i6="添加标签" app:b5h="@layout/hiv" app:beo="@color/qui_common_text_secondary" />
+                <com.qzone.widget.MoodPicLabel android:id="@id/f0z" android:paddingLeft="3.0dip" android:paddingTop="10.0dip" android:paddingRight="3.0dip" android:paddingBottom="10.0dip" android:focusable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingHorizontal="3.0dip" android:paddingVertical="10.0dip" app:h_="@drawable/qui_position" app:i6="@string/gk2" app:b5h="@layout/hiv" app:beo="@color/qui_common_text_secondary" />
+            </LinearLayout>
+        </HorizontalScrollView>
+        <View android:id="@id/0p6" android:background="@drawable/lgr" android:focusable="false" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="fill_parent" android:layout_marginRight="@dimen/cwz" android:layout_toLeftOf="@id/0p7" />
+        <com.qzone.widget.MoodPicLabel android:id="@id/0p7" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:focusable="false" android:visibility="gone" android:layout_width="82.0dip" android:layout_height="fill_parent" android:layout_marginRight="@dimen/cwz" android:layout_alignParentRight="true" android:paddingVertical="10.0dip" app:h_="@drawable/qzone_publish_icon_label_normal" app:i6="@string/6ae" app:b5h="@layout/hiv" app:beo="@color/qui_common_text_secondary" />
+    </RelativeLayout>
+    <include layout="@layout/hiw" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/zl7" android:layout_width="@dimen/cyj" android:layout_height="@dimen/cyj"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarListView android:id="@id/t8q" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:9i="@dimen/cyj" app:9l="90" app:9m="@dimen/cyj" app:b51="true" app:b_5="0.25" />
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarListView android:id="@id/t8p" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:9i="@dimen/cyj" app:9l="90" app:9m="@dimen/cyj" app:b51="true" app:b_5="0.125" />
+</FrameLayout>

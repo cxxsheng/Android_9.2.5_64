@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/w4j" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/w4i" android:background="@drawable/guild_aio_input_bar_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/sr4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/cb0" app:ap0="fic" app:ap_="fic">
+            <include layout="@layout/efu" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/w5o" android:layout_width="@dimen/cav" android:layout_height="@dimen/cav" android:layout_marginLeft="@dimen/cao" android:layout_marginTop="@dimen/cay" android:layout_marginBottom="@dimen/cay" app:aoh="fic" app:ap0="fic">
+            <include layout="@layout/eg4" />
+        </LinearLayout>
+        <com.tencent.guild.aio.input.widget.GuildAIOInputEditText android:textSize="@dimen/ayp" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_tertiary" android:gravity="center_vertical" android:id="@id/w4k" android:background="@null" android:focusableInTouchMode="true" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/caq" android:layout_marginTop="@dimen/cat" android:layout_marginRight="@dimen/cas" android:layout_marginBottom="@dimen/cat" android:minHeight="@dimen/cap" android:maxLines="4" android:textCursorDrawable="@drawable/guild_aio_input_cursor" app:aoh="fic" app:ap1="@id/w5o" app:ap3="@id/w4c" app:ap9="@id/sr4" />
+        <LinearLayout android:id="@id/w4c" android:layout_width="@dimen/cav" android:layout_height="@dimen/cav" android:layout_marginTop="@dimen/cay" android:layout_marginRight="@dimen/caz" android:layout_marginBottom="@dimen/cay" app:aoh="fic" app:ap3="@id/w5g">
+            <include layout="@layout/ef6" />
+        </LinearLayout>
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/cb3" android:textColor="@color/qui_button_text_primary" android:gravity="center" android:id="@id/w5g" android:visibility="gone" android:layout_width="@dimen/cb4" android:layout_height="@dimen/cb1" android:layout_marginTop="@dimen/cay" android:layout_marginRight="@dimen/cb2" android:layout_marginBottom="@dimen/cay" android:text="@string/0bi" app:aoh="fic" app:ap4="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <RelativeLayout android:orientation="vertical" android:id="@id/w4q" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="92.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_brand_standard" android:gravity="center" android:id="@id/w5f" android:background="@drawable/j_2" android:layout_width="wrap_content" android:layout_height="24.0dip" android:text="@string/0bo" android:layout_alignParentTop="true" android:layout_centerInParent="true" />
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/guild_aio_input_bar_bg" android:layout_width="fill_parent" android:layout_height="63.0dip" android:layout_alignParentBottom="true">
+            <TextView android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/w5d" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/0bn" android:layout_weight="1.0" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/w5e" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/0bq" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

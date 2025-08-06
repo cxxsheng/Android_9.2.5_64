@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ztd" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="24.0dip" android:layout_marginBottom="15.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qui.quibutton.QUIButton android:gravity="center" android:id="@id/zte" android:layout_width="0.0dip" android:layout_height="44.0dip" android:layout_marginRight="10.0dip" android:text="@string/dx4" android:layout_weight="1.0" style="@style/a61" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:gravity="center" android:id="@id/ztc" android:layout_width="0.0dip" android:layout_height="44.0dip" android:layout_marginRight="15.0dip" android:text="@string/dx" android:layout_weight="1.0" style="@style/a5z" />
+</LinearLayout>

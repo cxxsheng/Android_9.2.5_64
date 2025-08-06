@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/3qq" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.71428" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/03b" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.695" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/03_" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.8667" />
+    <ImageView android:id="@id/xc_" android:layout_width="0.0dip" android:layout_height="0.0dip" android:src="@drawable/fpw" android:scaleType="centerCrop" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/xcc" android:layout_width="0.0dip" android:layout_height="0.0dip" android:src="@drawable/nu7" android:scaleType="fitXY" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="@id/3qq" />
+    <ImageView android:id="@id/xcb" android:layout_width="0.0dip" android:layout_height="0.0dip" android:src="@drawable/nui" app:aoh="@id/03_" app:aom="W,1:1" app:aon="fic" app:ap6="fic" app:ap_="@id/03b" />
+    <TextView android:textSize="14.0sp" android:textColor="#9affffff" android:id="@id/xcd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dip" android:maxLines="1" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="@id/03_" />
+    <View android:id="@id/xca" android:background="@drawable/aoi" android:visibility="gone" android:clickable="false" android:layout_width="0.0dip" android:layout_height="0.0dip" android:elevation="10.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+</merge>

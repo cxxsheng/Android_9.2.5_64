@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.activity.contacts.pullrefresh.CommonRefreshLayout android:id="@id/j8z" android:background="@drawable/qui_common_bg_primary_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include android:id="@id/j8x" layout="@layout/ib" />
+        <FrameLayout android:id="@id/j8y" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/b8c" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/qui_common_bg_primary_bg" android:scaleType="centerCrop" />
+            <com.tencent.mobileqq.activity.contacts.base.HeaderScrollView android:orientation="vertical" android:id="@id/b8a" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:orientation="vertical" android:id="@id/u70" android:background="@drawable/qui_common_fill_light_primary_bg" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/duk" android:layout_width="fill_parent" android:layout_height="@dimen/c92" app:b6b="3cg" />
+                    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/t_o" android:background="@color/ab3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="10.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="0.39999998dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip" app:fk="4.0dip">
+                        <com.tencent.mobileqq.guild.component.banner.BannerLayout android:id="@id/t_n" android:background="@drawable/guild_recommend_banner_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:importantForAccessibility="no" app:9d="true" />
+                        <View android:layout_gravity="bottom" android:background="@drawable/kdf" android:layout_width="fill_parent" android:layout_height="40.0dip" />
+                        <com.tencent.mobileqq.guild.component.banner.indicator.SimpleBannerIndicator android:layout_gravity="bottom|center" android:id="@id/djp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:importantForAccessibility="no" app:al_="@drawable/guild_banner_indicator_oval" app:ala="6.0dip" app:alb="6.0dip" app:ald="6.0dip" app:ale="6.0dip" app:alf="6.0dip" />
+                    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+                </LinearLayout>
+                <FrameLayout android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <com.tencent.biz.qui.quipagetabbar.QUIPageTabBar android:id="@id/072" android:layout_width="fill_parent" android:layout_height="56.0dip" />
+                </FrameLayout>
+                <com.tencent.mobileqq.activity.contacts.base.tabs.ContactsViewPager android:id="@id/b8d" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </com.tencent.mobileqq.activity.contacts.base.HeaderScrollView>
+            <FrameLayout android:id="@id/bwi" android:background="@drawable/qui_common_bg_primary_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </com.tencent.mobileqq.activity.contacts.pullrefresh.CommonRefreshLayout>
+    <ProgressBar android:layout_gravity="center" android:id="@id/efn" android:visibility="invisible" android:layout_width="23.0dip" android:layout_height="23.0dip" android:layout_marginTop="-25.0dip" android:indeterminate="true" android:indeterminateDrawable="@drawable/jt" android:indeterminateBehavior="repeat" />
+</merge>

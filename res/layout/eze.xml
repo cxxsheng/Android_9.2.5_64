@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/w4j" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/w4i" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/sr4" android:background="@drawable/guild_live_input_reply_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="51.0dip">
+            <TextView android:textSize="16.0sp" android:textColor="@color/bp5" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/3tu" android:layout_width="wrap_content" android:layout_height="fill_parent" android:maxWidth="172.6dip" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="12.0dip" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/bp5" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/3u2" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:layout_marginRight="9.299988dip" android:singleLine="true" android:includeFontPadding="false" android:layout_weight="1.0" />
+            <ImageView android:id="@id/3te" android:background="@drawable/guild_live_reply_del_btn" android:padding="4.0dip" android:layout_width="@dimen/c8q" android:layout_height="@dimen/c8q" android:layout_marginEnd="14.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:id="@id/wqx" android:background="#ff29292e" android:paddingTop="14.0dip" android:paddingBottom="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+            <com.tencent.guild.aio.input.widget.GuildAIOInputEditText android:textSize="14.0sp" android:textColor="@color/bnn" android:textColorHint="@color/bnm" android:gravity="center_vertical" android:id="@id/w4k" android:background="@null" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="38.0dip" android:hint="@string/0z4" android:maxLines="6" android:includeFontPadding="false" android:maxLength="@integer/o" android:layout_weight="1.0" android:textCursorDrawable="@drawable/guild_aio_input_cursor" android:layout_marginStart="12.0dip" />
+            <FrameLayout android:id="@id/wtt" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wqz" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dip" android:layout_marginStart="@dimen/cao">
+                    <ImageView android:id="@id/w4a" android:layout_width="@dimen/cav" android:layout_height="@dimen/cav" android:src="@drawable/guild_live_emoji_icon_selector" android:layout_marginEnd="14.0dip" />
+                    <TextView android:textSize="@dimen/cb3" android:textColor="#ffffffff" android:gravity="center" android:id="@id/w5g" android:background="@drawable/guild_media_aio_input_send_shape" android:visibility="gone" android:layout_width="@dimen/cb4" android:layout_height="@dimen/cb1" android:text="@string/0bi" android:layout_marginStart="2.0dip" android:layout_marginEnd="12.0dip" />
+                </LinearLayout>
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <ViewStub android:id="@id/7_2" android:layout="@layout/ezh" android:inflatedId="@id/w4q" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</FrameLayout>

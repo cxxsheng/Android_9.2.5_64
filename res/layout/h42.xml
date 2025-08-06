@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/4db" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="16.0dip" android:src="@drawable/kxi" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+    <TextView android:textSize="15.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/4dc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginBottom="1.0dip" android:maxWidth="300.0dip" android:maxLines="1" app:aod="true" app:aoh="fic" app:aow="0.0" app:aox="06p" app:ap1="@id/4db" app:ap3="@id/4da" app:ap_="fic" />
+    <com.tencent.mobileqq.widget.presseffect.PressEffectImageView android:id="@id/4da" android:paddingLeft="5.0dip" android:paddingTop="5.0dip" android:paddingRight="16.0dip" android:paddingBottom="5.0dip" android:layout_width="37.0dip" android:layout_height="26.0dip" android:src="@drawable/qui_close_icon_secondary_01" android:contentDescription="@string/prr" android:paddingVertical="5.0dip" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

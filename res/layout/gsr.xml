@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.activity.contact.addcontact.addcontactv2.view.swipe.AddContactSwipeMenuLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/b9w" android:background="@drawable/qui_common_fill_light_secondary_bg_selector" android:padding="12.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="92.0dip">
+        <FrameLayout android:id="@id/a39" android:layout_width="61.0dip" android:layout_height="61.0dip" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+            <com.tencent.mobileqq.troop.utils.TroopHeaderLayout android:id="@id/ddm" android:focusable="false" android:clickable="false" android:layout_width="63.0dip" android:layout_height="63.0dip" android:contentDescription="@null">
+                <com.tencent.widget.ThemeImageView android:id="@id/du3" android:layout_width="58.0dip" android:layout_height="58.0dip" android:scaleType="fitXY" />
+                <com.tencent.mobileqq.widget.RoundImageView android:id="@id/yds" android:layout_width="58.0dip" android:layout_height="58.0dip" android:scaleType="fitXY" app:oi="4.0dip" />
+                <ImageView android:id="@id/4w4" android:visibility="gone" android:layout_width="59.0dip" android:layout_height="59.0dip" android:src="@drawable/l11" />
+            </com.tencent.mobileqq.troop.utils.TroopHeaderLayout>
+            <ImageView android:layout_gravity="end|bottom|center" android:id="@id/4w7" android:visibility="gone" android:layout_width="25.0dip" android:layout_height="25.0dip" android:src="@drawable/n90" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/fex" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="4.0dip" android:layout_alignParentEnd="true">
+            <com.tencent.biz.qui.quibutton.QUIButton android:gravity="center" android:id="@id/03z" android:visibility="visible" android:layout_width="wrap_content" android:text="@string/fvi" android:lines="1" style="@style/a6h" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/041" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/asm" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignTop="@id/a39" android:layout_marginStart="14.0dip" android:layout_marginEnd="12.0dip" android:layout_toStartOf="@id/fex" android:layout_toEndOf="@id/a39">
+            <com.tencent.mobileqq.troop.adapter.TroopEllipsizeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.tencent.widget.SingleLineTextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/loi" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+                <ImageView android:layout_gravity="center" android:id="@id/txc" android:visibility="gone" android:layout_width="29.699982dip" android:layout_height="16.0dip" android:layout_marginStart="3.0dip" />
+                <ImageView android:layout_gravity="center" android:id="@id/tx8" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginStart="3.0dip" />
+                <ImageView android:layout_gravity="center" android:id="@id/tx9" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginStart="3.0dip" />
+            </com.tencent.mobileqq.troop.adapter.TroopEllipsizeLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/e1p" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+                <com.tencent.mobileqq.troop.widget.labelv2.TroopLabelLayoutV2 android:id="@id/e1r" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/v59" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/3na" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+                <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/6j0" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/v57" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/ayp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/6fo" android:background="#fff04e4e" android:layout_width="110.0dip" android:layout_height="fill_parent" android:text="不再推荐" />
+</com.tencent.mobileqq.activity.contact.addcontact.addcontactv2.view.swipe.AddContactSwipeMenuLayout>

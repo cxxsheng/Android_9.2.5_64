@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.widgets.QCircleRoundCorneredRelativeLayout android:id="@id/w2h" android:layout_width="113.0dip" android:layout_height="150.0dip" android:layout_margin="1.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/lnn" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <View android:background="@drawable/kfm" android:layout_width="fill_parent" android:layout_height="32.0dip" />
+    <View android:background="@drawable/kfl" android:layout_width="fill_parent" android:layout_height="49.0dip" android:layout_alignParentBottom="true" />
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/du1" android:layout_width="@dimen/d1k" android:layout_height="@dimen/d1k" android:layout_marginLeft="8.0dip" android:layout_marginTop="5.0dip" app:8v="16.0dip" app:8y="16.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:id="@id/k5h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:scaleType="centerCrop" android:maxEms="6" android:layout_toRightOf="@id/du1" android:layout_alignTop="@id/du1" android:layout_alignBottom="@id/du1" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:id="@id/k98" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginBottom="4.0dip" android:scaleType="centerCrop" android:maxEms="8" android:layout_alignParentBottom="true" />
+</com.tencent.biz.qqcircle.widgets.QCircleRoundCorneredRelativeLayout>

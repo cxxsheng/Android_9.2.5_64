@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="2.0dip" android:layout_height="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/74j" android:background="@color/al3" android:layout_width="1.7999878dip" android:layout_height="1.7999878dip" />
+    <View android:id="@id/74k" android:background="@color/al3" android:layout_width="1.7999878dip" android:layout_height="1.7999878dip" android:layout_marginTop="0.9dip" android:layout_marginBottom="0.9dip" />
+    <View android:id="@id/74l" android:background="@color/al3" android:layout_width="1.7999878dip" android:layout_height="1.7999878dip" />
+</merge>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/u8o" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.guild.feed.gallery.widget.FeedHalfScreenFloatingView android:id="@id/vos" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/xup" />
+        <FrameLayout android:id="@id/xup" android:background="@drawable/qui_common_bg_middle_light_bg" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <include layout="@layout/ep2" />
+        </FrameLayout>
+    </RelativeLayout>
+</FrameLayout>

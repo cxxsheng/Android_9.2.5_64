@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.richframework.widget.drag.RFWDragLayout android:id="@id/urm" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout android:id="@id/3rh" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.tencent.mobileqq.guild.feed.gallery.widget.GuildFeedGalleryRefreshFooter android:id="@id/3re" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <com.tencent.mobileqq.guild.feed.gallery.widget.GuildFeedGalleryPageContentView android:id="@id/wf4" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <com.tencent.mobileqq.guild.feed.gallery.widget.GuildFeedGalleryLoadingFooter android:id="@id/3rc" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout>
+    </com.tencent.richframework.widget.drag.RFWDragLayout>
+    <include android:id="@id/wj4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/c9t" android:layout_below="@id/wma" android:layout_alignParentStart="true" layout="@layout/er8" />
+    <include android:id="@id/wf2" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/eoz" />
+    <FrameLayout android:id="@id/w9u" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

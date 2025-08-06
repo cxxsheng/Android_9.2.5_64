@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0sp" android:textColor="@color/guild_robot_list_tag_color" android:id="@id/06m" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/0ac" android:layout_marginStart="16.0dip" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8f" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/6x5" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/n8" android:overScrollMode="never" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/guild_robot_list_empty_msg_color" android:gravity="center" android:layout_gravity="center" android:id="@id/v0x" android:visibility="gone" android:layout_width="180.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8u" android:layout_marginBottom="@dimen/c8u" android:text="@string/1g3" />
+    </FrameLayout>
+    <View android:id="@id/x3s" android:background="@drawable/guild_robot_list_gray_tip_bg" android:layout_width="fill_parent" android:layout_height="12.0dip" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/guild_robot_list_tag_color" android:id="@id/6sn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n4" android:text="@string/1g1" android:layout_marginStart="16.0dip" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/3ps" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/guild_robot_list_empty_msg_color" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/v0q" android:visibility="gone" android:layout_width="180.0dip" android:layout_height="wrap_content" android:layout_marginTop="40.0dip" android:text="@string/1g2" />
+    </FrameLayout>
+</LinearLayout>

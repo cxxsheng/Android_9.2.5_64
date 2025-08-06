@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/la6" android:background="#80000000" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/j_o" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.widget.SimpleSlidingIndicator android:textSize="16.0sp" android:id="@id/ixv" android:layout_width="fill_parent" android:layout_height="@dimen/b9j" app:ca="#ffffffff" app:hg="25" app:hh="#19ffffff" app:hk="0.0dip" app:hl="@dimen/b9l" app:hm="@dimen/b9m" app:hn="@dimen/b9m" app:se="0.0dip" app:sf="@dimen/b9k" app:sk="0.0dip" app:so="16.0sp" app:xy="@dimen/b9n" app:v0="#80ffffff" />
+    </FrameLayout>
+    <com.tencent.av.ui.beauty.PanelViewPage android:id="@id/fi0" android:layout_width="fill_parent" android:layout_height="@dimen/b9p" android:layout_below="@id/j_o" />
+</merge>

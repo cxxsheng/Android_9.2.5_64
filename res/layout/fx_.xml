@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_texture" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:formItem="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <include layout="@layout/b4b" />
+    <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/v9x" android:focusable="true" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="iwf" formItem:s7="true" formItem:sb="@string/3df" />
+    <TextView android:textSize="@dimen/aym" android:textColor="@color/skin_gray2" android:id="@id/0bi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dip" android:layout_marginBottom="6.0dip" android:text="@string/3de" android:layout_marginStart="16.0dip" />
+    <com.tencent.mobileqq.widget.QFormSimpleItem android:id="@id/0as" android:layout_width="fill_parent" android:layout_height="56.0dip" formItem:b2="jsv" formItem:ih="@string/3d9" formItem:pi="@drawable/qq_account_select_icon" formItem:pj="16.0dip" formItem:pk="16.0dip" formItem:pl="" formItem:qi="false" />
+    <com.tencent.mobileqq.widget.QFormSimpleItem android:id="@id/0ar" android:layout_width="fill_parent" android:layout_height="56.0dip" formItem:b2="abp" formItem:ih="@string/3d7" formItem:pi="@drawable/qq_account_select_icon" formItem:pj="16.0dip" formItem:pk="16.0dip" formItem:pl="" formItem:qi="false" />
+    <TextView android:textSize="@dimen/aym" android:textColor="@color/skin_gray2" android:id="@id/0bj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="@string/3dd" android:layout_marginStart="16.0dip" />
+</LinearLayout>

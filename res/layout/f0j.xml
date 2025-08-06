@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:paddingTop="9.0dip" android:paddingBottom="9.0dip" android:layout_width="fill_parent" android:layout_height="188.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="11.0dip" android:paddingVertical="9.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" app:fk="10.0dip">
+        <ImageView android:id="@id/a7v" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <RelativeLayout android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <FrameLayout android:id="@id/vbr" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <View android:background="@drawable/guild_mine_card_top_mask_bg_000000" android:layout_width="fill_parent" android:layout_height="50.0dip" />
+            <view android:id="@id/dx1" android:visibility="visible" android:layout_width="57.0dip" android:layout_height="17.5dip" android:layout_marginTop="12.0dip" android:layout_alignParentTop="true" android:layout_marginStart="12.0dip" android:layout_alignParentStart="true" app:ec="true" app:ei="true" class="com.tencent.mobileqq.guild.main.adapterdelegates.LottieAnimationViewEx" />
+            <FrameLayout android:id="@id/tgh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+            <com.tencent.mobileqq.guild.discovery.widget.voiceavatar.MineVoiceAvatarLayout android:id="@id/6ww" android:visibility="gone" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="23.0dip" android:layout_above="@id/ato" android:layout_marginStart="12.0dip" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/ato" android:paddingRight="72.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_above="@id/dzc" android:layout_marginStart="12.0dip" />
+            <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/wqp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:layout_above="@id/adk" android:layout_marginStart="12.0dip" android:layout_marginEnd="78.0dip" android:layout_alignParentStart="true">
+                <FrameLayout android:id="@id/wpp" android:background="@drawable/guild_icon_stroke" android:layout_width="18.0dip" android:layout_height="18.0dip" app:aoh="fic" app:ap0="fic" app:ap_="fic">
+                    <com.tencent.mobileqq.widget.RoundImageView android:layout_gravity="center" android:id="@id/wpj" android:layout_width="17.0dip" android:layout_height="17.0dip" app:oi="4.0dip" />
+                </FrameLayout>
+                <TextView android:textSize="12.0dip" android:textColor="#bfffffff" android:ellipsize="end" android:id="@id/wz9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="5.0dip" app:aod="true" app:aoh="fic" app:ap1="@id/wpp" app:ap3="@id/x8h" app:ap_="fic" />
+                <TextView android:textSize="@dimen/ayi" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/x8h" android:background="@drawable/guild_media_item_tag_shape" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginStart="4.0dip" android:paddingHorizontal="5.0dip" app:aoh="fic" app:ap1="@id/wz9" app:ap4="fic" app:ap_="fic" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <TextView android:textSize="13.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/dzc" android:background="@drawable/guild_mine_media_item_join_btn_bg" android:layout_width="54.0dip" android:layout_height="28.0dip" android:layout_marginBottom="12.0dip" android:text="加入" android:layout_above="@id/adk" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+            <View android:id="@id/adk" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+</FrameLayout>

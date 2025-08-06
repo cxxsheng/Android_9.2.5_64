@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/tvc" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="25.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/75k" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="32.0sp" android:textColor="@color/qui_common_text_allwhite_primary" android:id="@id/6ji" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:includeFontPadding="false" android:layout_marginStart="28.0dip" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/qui_common_text_allwhite_primary" android:gravity="center" android:id="@id/6f2" android:background="@drawable/jv8" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginTop="8.0dip" android:includeFontPadding="false" android:layout_marginStart="3.0dip" app:ap5="@id/6ji" app:ap_="@id/6ji" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_allwhite_primary" android:id="@id/6jh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" app:ap6="@id/6ji" app:ap9="@id/6ji" />
+        <com.tencent.mobileqq.activity.aio.intimate.header.QZoneIntimateSpaceEntranceView android:id="@id/xx3" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" app:ap6="@id/6ji" app:ap9="@id/6jh" />
+        <LinearLayout android:gravity="center" android:id="@id/4ii" android:background="@drawable/juz" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="24.0dip" app:ap6="@id/6ji" app:ap9="@id/xx3" app:aps="44.0dip">
+            <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/cnr" android:layout_width="22.0dip" android:layout_height="22.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/vmb" android:background="@drawable/juz" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="16.0dip" app:ap6="@id/6ji" app:ap_="@id/4ii">
+            <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/imu" android:layout_width="22.0dip" android:layout_height="22.0dip" />
+        </LinearLayout>
+        <com.tencent.mobileqq.guild.component.banner.DownToUpViewSwitcher android:gravity="center" android:id="@id/6aq" android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_marginTop="8.0dip" app:ap6="@id/6ji" app:ap9="@id/4ii" app:ary="true" />
+        <com.tencent.mobileqq.activity.aio.intimate.headerv2.HeaderProgressBar android:id="@id/xed" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginStart="18.0dip" android:layout_marginEnd="18.0dip" app:aoi="@id/48v" app:aon="fic" app:ap6="fic" app:ap9="@id/6aq" />
+        <com.tencent.mobileqq.intimate.EdgeTransparentView android:id="@id/48v" android:layout_width="fill_parent" android:layout_height="180.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/xed" app:aps="17.0dip">
+            <com.tencent.mobileqq.activity.aio.intimate.headerv2.HeaderCardRecyclerView android:id="@id/48p" android:paddingTop="16.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="0.0dip" />
+        </com.tencent.mobileqq.intimate.EdgeTransparentView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.tencent.biz.qui.quishimmer.view.QUIShimmerImageView android:layout_gravity="end|center|top" android:id="@id/yaa" android:layout_width="150.0dip" android:layout_height="150.0dip" android:layout_marginTop="20.0dip" android:rotation="10.0" android:importantForAccessibility="no" android:layout_marginEnd="20.0dip" />
+</FrameLayout>

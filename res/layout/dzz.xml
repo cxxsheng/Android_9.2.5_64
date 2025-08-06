@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/bfx" android:textColor="@color/ben" android:gravity="center|left" android:id="@id/t0l" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/z0e" />
+    <EditText android:id="@id/t0k" android:layout_width="fill_parent" android:hint="@string/yzz" android:singleLine="true" android:maxLength="6" android:digits="\ 1234567890" android:inputType="phone" style="@style/9t" />
+    <TextView android:textSize="@dimen/bfx" android:textColor="@color/ben" android:gravity="center|left" android:id="@id/szx" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/z02" />
+</LinearLayout>

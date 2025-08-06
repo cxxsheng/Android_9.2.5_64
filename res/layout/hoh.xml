@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/4vi" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.storage.view.pv.StorageSizeView android:layout_gravity="center_horizontal" android:id="@id/4xe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.0" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/z1d" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.storage.view.pv.LoadingPercentProgressView android:layout_gravity="center_horizontal" android:id="@id/z1c" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="center_horizontal" android:id="@id/4xc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.0">
+        <TextView android:id="@id/6il" android:text="@string/6xg" android:drawableLeft="@drawable/lom" android:layout_marginStart="0.0dip" style="@style/a9p" />
+        <TextView android:id="@id/6hn" android:text="@string/6xa" android:drawableLeft="@drawable/lol" style="@style/a9p" />
+        <TextView android:id="@id/6hl" android:text="@string/6x_" android:drawableLeft="@drawable/lok" style="@style/a9p" />
+    </LinearLayout>
+    <com.tencent.storage.view.card.StorageCardView android:id="@id/tur" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="26.0dip" android:layout_marginStart="23.0dip" android:layout_marginEnd="23.0dip" app:by="@color/qui_common_fill_light_secondary" app:bz="16.0dip" app:c0="0.0dip" app:aa1="@string/6wl" app:aa2="@color/rp" app:azj="@drawable/loh" app:azk="@string/c7a" app:azl="@color/skin_storage_size_text_color" app:azm="true" app:title="@string/6wk" />
+    <com.tencent.storage.view.card.StorageCardView android:id="@id/ttx" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginStart="23.0dip" android:layout_marginEnd="23.0dip" app:by="@color/qui_common_fill_light_secondary" app:bz="16.0dip" app:c0="0.0dip" app:aa1="@string/6wj" app:aa2="@color/rp" app:azj="@drawable/log" app:azk="@string/6wq" app:azl="#ffffffff" app:azm="true" app:title="@string/6wi" />
+    <com.tencent.storage.view.card.StorageCardView android:id="@id/tuv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" android:layout_marginStart="23.0dip" android:layout_marginEnd="23.0dip" app:by="@color/qui_common_fill_light_secondary" app:bz="16.0dip" app:c0="0.0dip" app:aa1="@string/6x8" app:aa2="@color/rp" app:azj="@drawable/loh" app:azk="@string/2us" app:azl="@color/skin_storage_size_text_color" app:azm="true" app:title="@string/6x7" />
+</LinearLayout>

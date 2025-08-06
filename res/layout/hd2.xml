@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/3au" android:background="@drawable/qui_common_bg_top_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <LinearLayout android:id="@id/v02" android:layout_width="fill_parent" android:layout_height="44.0dip">
+        <ImageButton android:id="@id/tye" android:background="@drawable/qui_emoticon" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="10.0dip" android:layout_marginStart="12.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/bvc" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_below="@id/v02" />
+</RelativeLayout>

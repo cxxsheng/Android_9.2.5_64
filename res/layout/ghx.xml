@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="52.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <ImageView android:id="@id/du6" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="@dimen/cy5" android:src="@drawable/qui_chevron_left" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/yeb" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="@dimen/cy6" android:src="@drawable/qui_share" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/y8x" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="@dimen/cy6" android:src="@drawable/qui_remark" android:layout_centerVertical="true" android:layout_marginEnd="16.0dip" android:layout_toStartOf="@id/yeb" />
+    </RelativeLayout>
+    <com.tencent.biz.qqcircle.immersive.QFSBlockContainer android:id="@id/vn7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/jo9" />
+    <com.tencent.biz.qqcircle.immersive.QFSBlockContainer android:id="@id/vn3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="20.0dip" android:layout_above="@id/yt9" android:layout_below="@id/vn7" />
+    <include android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/jo9" layout="@layout/gj2" />
+    <FrameLayout android:id="@id/1_g" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="70.0dip" android:layout_marginBottom="30.0dip" android:layout_below="@id/vn7" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/67j" android:focusable="true" android:visibility="gone" android:layout_width="168.0dip" android:text="@string/3yi" android:layout_below="@id/1_g" android:layout_centerHorizontal="true" style="@style/a66" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/yt9" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:layout_alignParentBottom="true" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <com.tencent.biz.qui.quibutton.QUIButton android:enabled="false" android:id="@id/6g4" android:focusable="true" android:layout_width="fill_parent" android:text="@string/49b" android:layout_weight="1.0" style="@style/a61" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:enabled="false" android:id="@id/6g3" android:focusable="true" android:layout_width="fill_parent" android:text="@string/498" android:layout_weight="1.0" android:layout_marginStart="16.0dip" style="@style/a5z" />
+    </LinearLayout>
+</RelativeLayout>

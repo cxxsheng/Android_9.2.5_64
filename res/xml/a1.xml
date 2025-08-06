@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ConstraintSet android:id="@id/1rg">
+        <Constraint android:id="@id/2cr" android:background="@drawable/l_c" android:layout_width="0.0dip" android:layout_height="0.0dip" android:alpha="0.0" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+        <Constraint android:id="@id/2i0" android:paddingLeft="10.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:alpha="0.0" app:aoh="fic" app:ap5="fic" app:ap_="fic" />
+    </ConstraintSet>
+    <ConstraintSet android:id="@id/1rf">
+        <Constraint android:id="@id/2cr" android:background="@drawable/l_c" android:layout_width="0.0dip" android:layout_height="0.0dip" android:alpha="0.9" app:aoh="fic" app:aon="@id/2i0" app:ap6="@id/2i0" app:ap_="fic" />
+        <Constraint android:id="@id/2i0" android:paddingLeft="10.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:alpha="1.0" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    </ConstraintSet>
+    <Transition app:a85="@id/1rf" app:a86="@id/1rg" app:ace="500" />
+</MotionScene>

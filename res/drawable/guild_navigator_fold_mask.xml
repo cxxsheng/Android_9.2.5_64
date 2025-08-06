@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="24.0dip">
+        <shape android:shape="rectangle">
+            <size android:height="32.0dip" android:width="40.0dip" />
+            <solid android:color="@color/qui_common_bg_bottom_light" />
+        </shape>
+    </item>
+    <item android:right="40.0dip">
+        <shape
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <size android:height="32.0dip" android:width="24.0dip" />
+            <gradient android:startColor="@color/ajr" android:endColor="@color/qui_common_bg_bottom_light" android:angle="0.0" android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

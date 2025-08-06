@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/5ba" android:background="@drawable/guild_tencent_doc_item_bg" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="64.0dip" android:clipToOutline="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/uqc" android:background="@drawable/guild_fill_standard_extra_bg" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_margin="0.5dip" app:aoh="fic" app:ap6="fic" app:ap_="fic">
+        <ImageView android:layout_gravity="center" android:id="@id/e16" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/o3f" android:scaleType="centerInside" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="0.0dip" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap5="@id/uqc" app:ap_="fic">
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/uqe" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="" android:maxLines="1" android:layout_marginStart="12.0dip" android:lineHeight="24.0sp" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        <LinearLayout android:gravity="start|center" android:orientation="horizontal" android:id="@id/kq_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginStart="12.0dip" app:ap6="fic" app:ap9="@id/uqe">
+            <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/0fi" android:layout_width="11.0dip" android:layout_height="11.0dip" android:src="@drawable/o3e" android:scaleType="centerInside" app:om="2.0dip" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/uqb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="5.0dip" android:lineHeight="18.0sp" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

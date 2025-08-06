@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/205" android:layout_width="12.0dip" android:layout_height="12.0dip" android:scaleType="fitXY" />
+    <TextView android:textSize="10.0dip" android:textColor="@color/cis" android:ellipsize="end" android:id="@id/206" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:layout_marginStart="2.0dip" />
+</merge>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="bottom" android:id="@id/1co" android:background="@drawable/kje" android:padding="12.0dip" android:visibility="gone" android:layout_width="268.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/1cl" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.biz.qqcircle.widgets.RoundImageView android:id="@id/1cn" android:layout_width="56.0dip" android:layout_height="56.0dip" android:scaleType="fitXY" android:layout_alignParentLeft="true" />
+        <LinearLayout android:orientation="vertical" android:id="@id/1cp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_toRightOf="@id/1cn" android:layout_centerVertical="true">
+            <TextView android:textSize="15.0dip" android:textStyle="bold" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/1cq" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:maxEms="10" android:includeFontPadding="false" android:fontFamily="PingFangSC-Semibold" />
+            <com.tencent.biz.qqcircle.widgets.QCircleAsyncTextView android:textSize="12.0dip" android:textColor="@color/cxf" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/1cm" android:paddingTop="1.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:maxLines="2" android:maxEms="14" android:includeFontPadding="false" android:lineSpacingExtra="2.0dip" />
+        </LinearLayout>
+        <ImageView android:id="@id/1ck" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/ncm" android:scaleType="fitXY" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <Button android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:id="@id/1cj" android:background="@drawable/kjf" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="12.0dip" android:maxEms="4" android:layout_below="@id/1cl" android:fontFamily="PingFangSC-Semibold" />
+</RelativeLayout>

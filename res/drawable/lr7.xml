@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="false">
+        <shape>
+            <solid android:color="#ff101016" />
+            <corners android:topRightRadius="18.0dip" android:bottomRightRadius="18.0dip" />
+        </shape>
+    </item>
+</selector>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.tvideo.view.TVideoIntroScrollInterceptFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xxm" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:id="@id/xxq" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="@dimen/dfm" app:aom="h,16:9" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+        <FrameLayout android:id="@id/uoo" android:background="#ff121212" android:paddingLeft="16.0dip" android:visibility="visible" android:longClickable="true" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap9="@id/xxq">
+            <com.tencent.mobileqq.tvideo.view.TVideoErrorStatusView android:id="@id/byk" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" />
+            <com.tencent.mobileqq.tvideo.view.TVideoLoadingView android:layout_gravity="center" android:id="@id/efs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_centerInParent="true" />
+            <androidx.core.widget.NestedScrollView android:id="@id/zkb" android:focusable="true" android:visibility="visible" android:scrollbars="none" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/72i" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="15.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:maxLines="1" android:fontFamily="PingFangSC-Medium" app:ap6="fic" app:ap_="fic" app:apc="1.0" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/0i8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="13.0dip" app:ap6="fic" app:ap9="@id/kbs">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/4be" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <ImageView android:id="@id/xl6" android:layout_width="14.0dip" android:layout_height="14.0dip" android:scaleType="centerInside" />
+                            <TextView android:textSize="13.0dip" android:textColor="#ffa6a6a6" android:id="@id/6k8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="PingFangSC-Regular" />
+                        </LinearLayout>
+                        <TextView android:textSize="13.0dip" android:textColor="#ffa6a6a6" android:id="@id/6cd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:fontFamily="PingFangSC-Regular" />
+                    </LinearLayout>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/48m" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="11.0dip" app:ap6="fic" app:ap9="@id/0i8" />
+                    <View android:id="@id/vsq" android:background="#ff3c3c3c" android:layout_width="fill_parent" android:layout_height="0.5px" android:layout_marginTop="16.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/48m" />
+                    <TextView android:textSize="15.0dip" android:textColor="#ffcccccc" android:ellipsize="end" android:id="@id/6ej" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.5dip" android:maxLines="1" android:fontFamily="PingFangSC-Medium" app:aon="fic" app:ap6="fic" app:ap9="@id/vsq" app:aps="0.0dip" />
+                    <TextView android:textSize="13.0dip" android:textColor="#ffcccccc" android:id="@id/6ei" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginRight="24.0dip" android:layout_marginBottom="16.0dip" android:lineSpacingExtra="4.0dip" android:fontFamily="PingFangSC-Regular" app:aon="fic" app:ap6="fic" app:ap9="@id/6ej" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.core.widget.NestedScrollView>
+            <ImageView android:layout_gravity="center|right|top" android:id="@id/az7" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="13.0dip" android:layout_marginRight="13.0dip" android:scaleType="fitXY" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.tencent.mobileqq.tvideo.view.TVideoIntroScrollInterceptFrameLayout>

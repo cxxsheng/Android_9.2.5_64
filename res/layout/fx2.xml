@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/5ug" android:background="@drawable/kdb" android:paddingLeft="4.0dip" android:paddingTop="12.0dip" android:paddingRight="4.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_marginEnd="6.0dip" android:paddingHorizontal="4.0dip" android:paddingVertical="12.0dip">
+        <FrameLayout android:id="@id/d35" android:layout_width="28.0dip" android:layout_height="28.0dip">
+            <com.tencent.mobileqq.troop.appscenter.view.TroopAppIconView android:id="@id/5ud" android:clickable="false" android:layout_width="28.0dip" android:layout_height="28.0dip">
+                <ImageView android:layout_gravity="center" android:id="@id/5uk" android:layout_width="28.0dip" android:layout_height="28.0dip" />
+            </com.tencent.mobileqq.troop.appscenter.view.TroopAppIconView>
+            <ImageView android:layout_gravity="bottom|center|right" android:id="@id/5uw" android:visibility="gone" android:layout_width="10.0dip" android:layout_height="10.0dip" />
+        </FrameLayout>
+        <TextView android:textSize="15.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center|top" android:id="@id/5ul" android:paddingLeft="2.0dip" android:paddingRight="2.0dip" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:singleLine="true" android:lineSpacingMultiplier="1.0" android:fontFamily="PingFangSC-Medium" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center|top" android:id="@id/5uj" android:paddingLeft="2.0dip" android:paddingRight="2.0dip" android:visibility="gone" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:singleLine="true" android:lineSpacingMultiplier="1.0" android:fontFamily="PingFangSC-Medium" />
+    </LinearLayout>
+    <FrameLayout android:layout_gravity="end|center|top" android:id="@id/5ui" android:layout_width="45.0dip" android:layout_height="45.0dip">
+        <ImageView android:layout_gravity="end|center|top" android:id="@id/5uh" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/n_5" android:contentDescription="@string/3gu" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="end|center|top" android:id="@id/5uf" android:visibility="gone" android:layout_width="45.0dip" android:layout_height="45.0dip">
+        <ImageView android:layout_gravity="end|center|top" android:id="@id/5ue" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/n_4" android:contentDescription="@string/42q" />
+    </FrameLayout>
+</FrameLayout>

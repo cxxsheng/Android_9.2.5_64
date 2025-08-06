@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qzone.widget.SafeLinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/h9k" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/hlw" android:layout="@layout/bnz" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/hun" android:layout="@layout/bnz" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/h_9" android:layout="@layout/brk" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/h__" android:layout="@layout/brl" android:layout_width="fill_parent" android:layout_height="@dimen/apz" />
+    <ViewStub android:id="@id/h9d" android:layout="@layout/brl" android:layout_width="fill_parent" android:layout_height="119.0dip" />
+    <ViewStub android:id="@id/3fk" android:layout="@layout/hjh" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/3fn" android:layout="@layout/hji" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/3fp" android:layout="@layout/hjj" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/ha5" android:layout="@layout/bu2" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/hsc" android:layout="@layout/brr" android:layout_width="fill_parent" android:layout_height="129.0dip" />
+    <ViewStub android:id="@id/d2o" android:layout="@layout/bn1" android:layout_width="fill_parent" android:layout_height="76.0dip" />
+    <ViewStub android:id="@id/vuv" android:layout="@layout/edr" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</com.qzone.widget.SafeLinearLayout>

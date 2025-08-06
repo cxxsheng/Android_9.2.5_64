@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qui.profileskin.widget.QUILinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qui.profileskin.widget.QUITextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/647" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.tuxmeterqui.view.ExpandableGridView android:id="@id/646" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:listSelector="@android:color/transparent" android:horizontalSpacing="10.0dip" android:numColumns="3" />
+</com.tencent.biz.qui.profileskin.widget.QUILinearLayout>

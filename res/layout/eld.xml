@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/guild_dialog_role_group_label_item_bg" android:paddingLeft="6.0dip" android:paddingTop="4.0dip" android:paddingRight="6.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="6.0dip" android:paddingVertical="4.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.component.GuildRoleGroupTagView android:textSize="9.0dip" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/w0h" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:text="主" android:includeFontPadding="false" />
+    <ImageView android:id="@id/w0f" android:layout_width="5.0dip" android:layout_height="5.0dip" android:src="@drawable/guild_role_group_color_icon" android:scaleType="centerCrop" android:tint="@color/lw" android:tintMode="multiply" />
+    <ImageView android:id="@id/w0r" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/guild_role_group_label_add" android:scaleType="centerCrop" />
+    <TextView android:textSize="7.0dip" android:textColor="@color/guild_skin_drag_window_tag_text" android:ellipsize="end" android:id="@id/w15" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:singleLine="true" android:includeFontPadding="false" android:fontFamily="PingFangSC-Regular" />
+</LinearLayout>

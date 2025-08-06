@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/0vt" android:background="@drawable/qui_common_bg_bottom_brand_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="48.0dip" android:paddingStart="16.0dip" android:paddingEnd="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="13.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/56z" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="13.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/56x" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_marginStart="4.0dip" android:layout_marginEnd="40.0dip" android:textFontWeight="500" app:aoh="fic" app:aoo="@id/6un" app:ap5="@id/56z" app:ap_="fic" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:textSize="12.0sp" android:id="@id/6un" android:layout_width="52.0dip" android:layout_height="24.0dip" android:text="参与" android:contentDescription="参与" android:layout_marginEnd="12.0dip" android:textFontWeight="500" app:aoh="fic" app:aoo="@id/az1" app:ap_="fic" style="@style/a61" />
+    <View android:id="@id/az1" android:background="@drawable/qui_close_icon_secondary" android:layout_width="14.0dip" android:layout_height="14.0dip" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

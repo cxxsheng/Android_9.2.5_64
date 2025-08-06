@@ -1,0 +1,832 @@
+.class public final Lrx/subjects/ReplaySubject;
+.super Lrx/subjects/Subject;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lrx/subjects/ReplaySubject$ReplayProducer;,
+        Lrx/subjects/ReplaySubject$ReplaySizeAndTimeBoundBuffer;,
+        Lrx/subjects/ReplaySubject$ReplaySizeBoundBuffer;,
+        Lrx/subjects/ReplaySubject$ReplayUnboundedBuffer;,
+        Lrx/subjects/ReplaySubject$ReplayBuffer;,
+        Lrx/subjects/ReplaySubject$ReplayState;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lrx/subjects/Subject<",
+        "TT;TT;>;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final EMPTY_ARRAY:[Ljava/lang/Object;
+
+
+# instance fields
+.field final state:Lrx/subjects/ReplaySubject$ReplayState;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lrx/subjects/ReplaySubject$ReplayState<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    new-array v0, v0, [Ljava/lang/Object;
+
+    .line 3
+    .line 4
+    sput-object v0, Lrx/subjects/ReplaySubject;->EMPTY_ARRAY:[Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method constructor <init>(Lrx/subjects/ReplaySubject$ReplayState;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lrx/subjects/ReplaySubject$ReplayState<",
+            "TT;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0, p1}, Lrx/subjects/Subject;-><init>(Lrx/Observable$OnSubscribe;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static create()Lrx/subjects/ReplaySubject;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">()",
+            "Lrx/subjects/ReplaySubject<",
+            "TT;>;"
+        }
+    .end annotation
+
+    const/16 v0, 0x10
+
+    .line 1
+    invoke-static {v0}, Lrx/subjects/ReplaySubject;->create(I)Lrx/subjects/ReplaySubject;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static create(I)Lrx/subjects/ReplaySubject;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(I)",
+            "Lrx/subjects/ReplaySubject<",
+            "TT;>;"
+        }
+    .end annotation
+
+    if-lez p0, :cond_0
+
+    .line 2
+    new-instance v0, Lrx/subjects/ReplaySubject$ReplayUnboundedBuffer;
+
+    invoke-direct {v0, p0}, Lrx/subjects/ReplaySubject$ReplayUnboundedBuffer;-><init>(I)V
+
+    .line 3
+    new-instance p0, Lrx/subjects/ReplaySubject$ReplayState;
+
+    invoke-direct {p0, v0}, Lrx/subjects/ReplaySubject$ReplayState;-><init>(Lrx/subjects/ReplaySubject$ReplayBuffer;)V
+
+    .line 4
+    new-instance v0, Lrx/subjects/ReplaySubject;
+
+    invoke-direct {v0, p0}, Lrx/subjects/ReplaySubject;-><init>(Lrx/subjects/ReplaySubject$ReplayState;)V
+
+    return-object v0
+
+    .line 5
+    :cond_0
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string/jumbo v2, "capacity > 0 required but it was "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method static createUnbounded()Lrx/subjects/ReplaySubject;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">()",
+            "Lrx/subjects/ReplaySubject<",
+            "TT;>;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Lrx/subjects/ReplaySubject$ReplaySizeBoundBuffer;
+
+    .line 2
+    .line 3
+    const v1, 0x7fffffff
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {v0, v1}, Lrx/subjects/ReplaySubject$ReplaySizeBoundBuffer;-><init>(I)V
+
+    .line 7
+    .line 8
+    .line 9
+    new-instance v1, Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 10
+    .line 11
+    invoke-direct {v1, v0}, Lrx/subjects/ReplaySubject$ReplayState;-><init>(Lrx/subjects/ReplaySubject$ReplayBuffer;)V
+
+    .line 12
+    .line 13
+    .line 14
+    new-instance v0, Lrx/subjects/ReplaySubject;
+
+    .line 15
+    .line 16
+    invoke-direct {v0, v1}, Lrx/subjects/ReplaySubject;-><init>(Lrx/subjects/ReplaySubject$ReplayState;)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-object v0
+.end method
+
+.method static createUnboundedTime()Lrx/subjects/ReplaySubject;
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">()",
+            "Lrx/subjects/ReplaySubject<",
+            "TT;>;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Lrx/subjects/ReplaySubject$ReplaySizeAndTimeBoundBuffer;
+
+    .line 2
+    .line 3
+    const-wide v1, 0x7fffffffffffffffL
+
+    .line 4
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    invoke-static {}, Lrx/schedulers/Schedulers;->immediate()Lrx/Scheduler;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v3
+
+    .line 12
+    const v4, 0x7fffffff
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-direct {v0, v4, v1, v2, v3}, Lrx/subjects/ReplaySubject$ReplaySizeAndTimeBoundBuffer;-><init>(IJLrx/Scheduler;)V
+
+    .line 16
+    .line 17
+    .line 18
+    new-instance v1, Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 19
+    .line 20
+    invoke-direct {v1, v0}, Lrx/subjects/ReplaySubject$ReplayState;-><init>(Lrx/subjects/ReplaySubject$ReplayBuffer;)V
+
+    .line 21
+    .line 22
+    .line 23
+    new-instance v0, Lrx/subjects/ReplaySubject;
+
+    .line 24
+    .line 25
+    invoke-direct {v0, v1}, Lrx/subjects/ReplaySubject;-><init>(Lrx/subjects/ReplaySubject$ReplayState;)V
+
+    .line 26
+    .line 27
+    .line 28
+    return-object v0
+.end method
+
+.method public static createWithSize(I)Lrx/subjects/ReplaySubject;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(I)",
+            "Lrx/subjects/ReplaySubject<",
+            "TT;>;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Lrx/subjects/ReplaySubject$ReplaySizeBoundBuffer;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Lrx/subjects/ReplaySubject$ReplaySizeBoundBuffer;-><init>(I)V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance p0, Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 7
+    .line 8
+    invoke-direct {p0, v0}, Lrx/subjects/ReplaySubject$ReplayState;-><init>(Lrx/subjects/ReplaySubject$ReplayBuffer;)V
+
+    .line 9
+    .line 10
+    .line 11
+    new-instance v0, Lrx/subjects/ReplaySubject;
+
+    .line 12
+    .line 13
+    invoke-direct {v0, p0}, Lrx/subjects/ReplaySubject;-><init>(Lrx/subjects/ReplaySubject$ReplayState;)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-object v0
+.end method
+
+.method public static createWithTime(JLjava/util/concurrent/TimeUnit;Lrx/Scheduler;)Lrx/subjects/ReplaySubject;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(J",
+            "Ljava/util/concurrent/TimeUnit;",
+            "Lrx/Scheduler;",
+            ")",
+            "Lrx/subjects/ReplaySubject<",
+            "TT;>;"
+        }
+    .end annotation
+
+    .line 1
+    const v0, 0x7fffffff
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p0, p1, p2, v0, p3}, Lrx/subjects/ReplaySubject;->createWithTimeAndSize(JLjava/util/concurrent/TimeUnit;ILrx/Scheduler;)Lrx/subjects/ReplaySubject;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    return-object p0
+.end method
+
+.method public static createWithTimeAndSize(JLjava/util/concurrent/TimeUnit;ILrx/Scheduler;)Lrx/subjects/ReplaySubject;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(J",
+            "Ljava/util/concurrent/TimeUnit;",
+            "I",
+            "Lrx/Scheduler;",
+            ")",
+            "Lrx/subjects/ReplaySubject<",
+            "TT;>;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Lrx/subjects/ReplaySubject$ReplaySizeAndTimeBoundBuffer;
+
+    .line 2
+    .line 3
+    invoke-virtual {p2, p0, p1}, Ljava/util/concurrent/TimeUnit;->toMillis(J)J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide p0
+
+    .line 7
+    invoke-direct {v0, p3, p0, p1, p4}, Lrx/subjects/ReplaySubject$ReplaySizeAndTimeBoundBuffer;-><init>(IJLrx/Scheduler;)V
+
+    .line 8
+    .line 9
+    .line 10
+    new-instance p0, Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 11
+    .line 12
+    invoke-direct {p0, v0}, Lrx/subjects/ReplaySubject$ReplayState;-><init>(Lrx/subjects/ReplaySubject$ReplayBuffer;)V
+
+    .line 13
+    .line 14
+    .line 15
+    new-instance p1, Lrx/subjects/ReplaySubject;
+
+    .line 16
+    .line 17
+    invoke-direct {p1, p0}, Lrx/subjects/ReplaySubject;-><init>(Lrx/subjects/ReplaySubject$ReplayState;)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-object p1
+.end method
+
+
+# virtual methods
+.method public getThrowable()Ljava/lang/Throwable;
+    .locals 1
+    .annotation build Lrx/annotations/Beta;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lrx/subjects/ReplaySubject$ReplayState;->isTerminated()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 10
+    .line 11
+    iget-object v0, v0, Lrx/subjects/ReplaySubject$ReplayState;->buffer:Lrx/subjects/ReplaySubject$ReplayBuffer;
+
+    .line 12
+    .line 13
+    invoke-interface {v0}, Lrx/subjects/ReplaySubject$ReplayBuffer;->error()Ljava/lang/Throwable;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    return-object v0
+
+    .line 18
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 19
+    return-object v0
+.end method
+
+.method public getValue()Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
+
+    .annotation build Lrx/annotations/Beta;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lrx/subjects/ReplaySubject$ReplayState;->buffer:Lrx/subjects/ReplaySubject$ReplayBuffer;
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lrx/subjects/ReplaySubject$ReplayBuffer;->last()Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+.end method
+
+.method public getValues()[Ljava/lang/Object;
+    .locals 2
+    .annotation build Lrx/annotations/Beta;
+    .end annotation
+
+    .line 2
+    sget-object v0, Lrx/subjects/ReplaySubject;->EMPTY_ARRAY:[Ljava/lang/Object;
+
+    invoke-virtual {p0, v0}, Lrx/subjects/ReplaySubject;->getValues([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object v1
+
+    if-ne v1, v0, :cond_0
+
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    return-object v0
+
+    :cond_0
+    return-object v1
+.end method
+
+.method public getValues([Ljava/lang/Object;)[Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "([TT;)[TT;"
+        }
+    .end annotation
+
+    .annotation build Lrx/annotations/Beta;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    iget-object v0, v0, Lrx/subjects/ReplaySubject$ReplayState;->buffer:Lrx/subjects/ReplaySubject$ReplayBuffer;
+
+    invoke-interface {v0, p1}, Lrx/subjects/ReplaySubject$ReplayBuffer;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public hasAnyValue()Z
+    .locals 1
+    .annotation build Lrx/annotations/Beta;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lrx/subjects/ReplaySubject$ReplayState;->buffer:Lrx/subjects/ReplaySubject$ReplayBuffer;
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lrx/subjects/ReplaySubject$ReplayBuffer;->isEmpty()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    xor-int/lit8 v0, v0, 0x1
+
+    .line 10
+    .line 11
+    return v0
+.end method
+
+.method public hasCompleted()Z
+    .locals 1
+    .annotation build Lrx/annotations/Beta;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lrx/subjects/ReplaySubject$ReplayState;->isTerminated()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 10
+    .line 11
+    iget-object v0, v0, Lrx/subjects/ReplaySubject$ReplayState;->buffer:Lrx/subjects/ReplaySubject$ReplayBuffer;
+
+    .line 12
+    .line 13
+    invoke-interface {v0}, Lrx/subjects/ReplaySubject$ReplayBuffer;->error()Ljava/lang/Throwable;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    if-nez v0, :cond_0
+
+    .line 18
+    .line 19
+    const/4 v0, 0x1
+
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 22
+    :goto_0
+    return v0
+.end method
+
+.method public hasObservers()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lrx/subjects/ReplaySubject$ReplayProducer;
+
+    .line 8
+    .line 9
+    array-length v0, v0
+
+    .line 10
+    if-eqz v0, :cond_0
+
+    .line 11
+    .line 12
+    const/4 v0, 0x1
+
+    .line 13
+    goto :goto_0
+
+    .line 14
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 15
+    :goto_0
+    return v0
+.end method
+
+.method public hasThrowable()Z
+    .locals 1
+    .annotation build Lrx/annotations/Beta;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lrx/subjects/ReplaySubject$ReplayState;->isTerminated()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 10
+    .line 11
+    iget-object v0, v0, Lrx/subjects/ReplaySubject$ReplayState;->buffer:Lrx/subjects/ReplaySubject$ReplayBuffer;
+
+    .line 12
+    .line 13
+    invoke-interface {v0}, Lrx/subjects/ReplaySubject$ReplayBuffer;->error()Ljava/lang/Throwable;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    if-eqz v0, :cond_0
+
+    .line 18
+    .line 19
+    const/4 v0, 0x1
+
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 22
+    :goto_0
+    return v0
+.end method
+
+.method public hasValue()Z
+    .locals 1
+    .annotation build Lrx/annotations/Beta;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Lrx/subjects/ReplaySubject;->hasAnyValue()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    return v0
+.end method
+
+.method public onCompleted()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lrx/subjects/ReplaySubject$ReplayState;->onCompleted()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onError(Ljava/lang/Throwable;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lrx/subjects/ReplaySubject$ReplayState;->onError(Ljava/lang/Throwable;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onNext(Ljava/lang/Object;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lrx/subjects/ReplaySubject$ReplayState;->onNext(Ljava/lang/Object;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public size()I
+    .locals 1
+    .annotation build Lrx/annotations/Beta;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lrx/subjects/ReplaySubject$ReplayState;->buffer:Lrx/subjects/ReplaySubject$ReplayBuffer;
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lrx/subjects/ReplaySubject$ReplayBuffer;->size()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+.end method
+
+.method subscriberCount()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lrx/subjects/ReplaySubject;->state:Lrx/subjects/ReplaySubject$ReplayState;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lrx/subjects/ReplaySubject$ReplayProducer;
+
+    .line 8
+    .line 9
+    array-length v0, v0
+
+    .line 10
+    return v0
+.end method

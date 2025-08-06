@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bitmap android:src="@drawable/token_bg" android:tint="@color/qui_common_bg_nav_bottom"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

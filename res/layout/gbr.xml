@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/l_l" android:layout_width="wrap_content" android:layout_height="26.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.RoundImageView android:id="@id/1ea" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/n_v" app:aoh="fic" app:ap_="fic" app:apa="0.0" />
+    <ImageView android:id="@id/1ed" android:layout_width="11.0dip" android:layout_height="12.5dip" android:src="@drawable/n_u" android:layout_marginStart="7.0dip" app:aoh="fic" app:ap0="fic" app:ap6="fic" app:ap_="fic" app:apa="0.466" />
+    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/alb" android:id="@id/1ec" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3ye" android:maxEms="10" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="5.0dip" app:aoh="fic" app:ap5="@id/1ed" app:ap_="fic" />
+    <ImageView android:id="@id/1eb" android:layout_width="1.0dip" android:layout_height="8.0dip" android:src="@drawable/n_s" android:layout_marginStart="5.0dip" app:aoh="fic" app:ap5="@id/1ec" app:ap_="fic" app:apa="0.466" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/alb" android:ellipsize="end" android:id="@id/1e7" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:maxEms="14" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="5.0dip" app:aoh="fic" app:ap5="@id/1eb" app:ap_="fic" />
+    <ImageView android:id="@id/1e6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/n_r" android:layout_marginStart="3.0dip" app:aoh="fic" app:ap5="@id/1e7" app:ap_="fic" app:apa="0.466" />
+    <TextView android:id="@id/1e_" android:layout_width="0.100000024dip" android:layout_height="0.100000024dip" android:layout_marginStart="8.0dip" app:aoh="fic" app:ap5="@id/1e6" app:ap_="fic" app:apa="0.466" />
+</androidx.constraintlayout.widget.ConstraintLayout>

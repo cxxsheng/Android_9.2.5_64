@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.ui.ConversationContainer android:orientation="vertical" android:id="@id/root" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/a46" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:id="@id/ec3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/j2j">
+        <com.tencent.mobileqq.activity.home.view.ListViewBackgroundView android:id="@id/yq1" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <include android:id="@id/z25" layout="@layout/e4w" />
+        <include android:id="@id/z26" layout="@layout/few" />
+        <ViewStub android:id="@id/j5l" android:visibility="gone" android:layout="@layout/ath" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <View android:background="@drawable/skin_header_bar_shadow" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_alignParentTop="true" />
+        <RelativeLayout android:id="@id/w9y" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <FrameLayout android:id="@id/wzi" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/cg9" />
+            <com.tencent.mobileqq.activity.home.chats.biz.guild.GuildChatsFrameLayout android:id="@id/wsg" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginTop="@dimen/cg9" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:elevation="15.0dip" />
+        </RelativeLayout>
+        <androidx.fragment.app.FragmentContainerView android:id="@id/x6e" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:translationZ="2.0dip" />
+    </RelativeLayout>
+    <com.tencent.mobileqq.portal.BreathEffectView android:orientation="vertical" android:id="@id/d7a" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height" android:src="@drawable/o2o" android:scaleType="fitStart" android:layout_below="@id/j2j" />
+    <ImageView android:id="@id/d7f" android:visibility="gone" android:layout_width="@dimen/af5" android:layout_height="@dimen/af3" android:layout_marginTop="20.0dip" android:layout_centerHorizontal="true" />
+    <RelativeLayout android:id="@id/0uf" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="33.0dip" android:layout_alignParentRight="true">
+        <ImageView android:gravity="center" android:id="@id/0ue" android:layout_width="@dimen/ne" android:layout_height="@dimen/ne" android:layout_marginRight="50.0dip" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</com.tencent.mobileqq.ui.ConversationContainer>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="113.0dip" android:paddingStart="@dimen/c58" android:paddingEnd="@dimen/c58"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.widgets.QFSPressEffectRelativeLayout android:id="@id/3zp" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:contentDescription="@string/4jm">
+        <ImageView android:id="@id/y82" android:layout_width="@dimen/d1a" android:layout_height="@dimen/d1a" android:layout_marginTop="8.0dip" android:layout_centerHorizontal="true" />
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dip" android:layout_alignTop="@id/y82" android:layout_marginStart="-14.0dip" android:layout_toEndOf="@id/y82">
+            <include layout="@layout/g2f" />
+        </FrameLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_below="@id/y82" android:layout_centerHorizontal="true">
+            <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/6_k" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4jl" android:includeFontPadding="false" />
+            <ImageView android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@drawable/qui_at_text_primary" />
+        </LinearLayout>
+    </com.tencent.biz.qqcircle.widgets.QFSPressEffectRelativeLayout>
+    <com.tencent.biz.qqcircle.widgets.QFSPressEffectRelativeLayout android:id="@id/40z" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:contentDescription="@string/4jn">
+        <ImageView android:id="@id/ycc" android:layout_width="@dimen/d1a" android:layout_height="@dimen/d1a" android:layout_marginTop="8.0dip" android:layout_centerHorizontal="true" />
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dip" android:layout_alignTop="@id/ycc" android:layout_marginStart="-14.0dip" android:layout_toEndOf="@id/ycc">
+            <include layout="@layout/g2f" />
+        </FrameLayout>
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/4jn" android:includeFontPadding="false" android:layout_below="@id/ycc" android:layout_centerHorizontal="true" />
+    </com.tencent.biz.qqcircle.widgets.QFSPressEffectRelativeLayout>
+    <com.tencent.biz.qqcircle.widgets.QFSPressEffectRelativeLayout android:id="@id/410" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:contentDescription="@string/4jo">
+        <ImageView android:id="@id/yck" android:layout_width="@dimen/d1a" android:layout_height="@dimen/d1a" android:layout_marginTop="8.0dip" android:layout_centerHorizontal="true" />
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dip" android:layout_alignTop="@id/yck" android:layout_marginStart="-14.0dip" android:layout_toEndOf="@id/yck">
+            <include layout="@layout/g2f" />
+        </FrameLayout>
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/4jo" android:includeFontPadding="false" android:layout_below="@id/yck" android:layout_centerHorizontal="true" />
+    </com.tencent.biz.qqcircle.widgets.QFSPressEffectRelativeLayout>
+</LinearLayout>

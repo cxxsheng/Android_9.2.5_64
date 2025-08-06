@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bitmap android:src="@drawable/guild_little_world_author_entry" android:tint="@color/qui_common_icon_nav_primary"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

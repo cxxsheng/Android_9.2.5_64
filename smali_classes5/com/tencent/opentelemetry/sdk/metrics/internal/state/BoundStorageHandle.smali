@@ -1,0 +1,14 @@
+.class public interface abstract Lcom/tencent/opentelemetry/sdk/metrics/internal/state/BoundStorageHandle;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# virtual methods
+.method public abstract recordDouble(DLcom/tencent/opentelemetry/api/common/Attributes;Lcom/tencent/opentelemetry/context/Context;)V
+.end method
+
+.method public abstract recordLong(JLcom/tencent/opentelemetry/api/common/Attributes;Lcom/tencent/opentelemetry/context/Context;)V
+.end method
+
+.method public abstract release()V
+.end method

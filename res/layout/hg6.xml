@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#fffff5e8" android:layout_width="332.0dip" android:layout_height="495.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/4mu" android:layout_width="332.0dip" android:layout_height="388.0dip" android:scaleType="fitStart" />
+    <ScrollView android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="30.0dip" android:layout_marginBottom="30.0dip" android:layout_above="@id/4mv">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="105.0dip" android:textColor="@color/black" android:gravity="center" android:id="@id/4n1" android:background="@drawable/nvh" android:layout_width="143.0dip" android:layout_height="143.0dip" android:layout_marginLeft="25.0dip" />
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="22.5dip" android:layout_toRightOf="@id/4n1" android:layout_alignTop="@id/4n1" android:layout_alignBottom="@id/4n1">
+                <LinearLayout android:orientation="vertical" android:id="@id/umx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                    <TextView android:textColor="#ffb6aeaa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="拼音" />
+                    <TextView android:textColor="#ffb6aeaa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="部首" />
+                    <TextView android:textColor="#ffb6aeaa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="笔画" />
+                    <TextView android:textColor="#ffb6aeaa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="繁体" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_toRightOf="@id/umx" android:layout_centerVertical="true">
+                    <TextView android:textColor="@color/black" android:id="@id/4mx" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textColor="@color/black" android:id="@id/4my" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+                    <TextView android:textColor="@color/black" android:id="@id/4mz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+                    <TextView android:textColor="@color/black" android:id="@id/4n0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+                </LinearLayout>
+            </RelativeLayout>
+            <TextView android:textSize="16.0dip" android:textColor="@color/black" android:id="@id/umy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="25.0dip" android:layout_marginTop="25.0dip" android:text="基本解释" android:layout_below="@id/4n1" />
+            <TextView android:textColor="#ffb6aeaa" android:id="@id/4mw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="25.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="25.0dip" android:layout_below="@id/umy" android:lineSpacingMultiplier="1.5" />
+        </RelativeLayout>
+    </ScrollView>
+    <TextView android:textColor="@color/ckd" android:gravity="center" android:id="@id/4mv" android:background="#ffffe4d8" android:layout_width="103.0dip" android:layout_height="20.0dip" android:layout_marginBottom="26.0dip" android:text="翻卡片 看金额" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

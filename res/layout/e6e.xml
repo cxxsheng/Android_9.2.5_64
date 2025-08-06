@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/m6z" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/0j0" android:layout_width="fill_parent" android:layout_height="@dimen/diw">
+            <FrameLayout android:id="@id/0iu" android:background="@drawable/jhk" android:focusable="true" android:clickable="true" android:layout_width="@dimen/diw" android:layout_height="@dimen/diw">
+                <com.tencent.mm.ui.widget.imageview.WeImageView android:layout_gravity="center|left" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@raw/dm" android:layout_centerVertical="true" android:layout_marginStart="10.0dip" app:aki="@color/aiq" />
+            </FrameLayout>
+            <TextView android:textSize="17.0dip" android:textColor="@color/c5m" android:ellipsize="end" android:gravity="center" android:id="@id/0iw" android:paddingTop="@dimen/blb" android:paddingBottom="@dimen/blb" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </RelativeLayout>
+        <FrameLayout android:id="@id/0iv" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="#00000000" />
+        <TextView android:textSize="20.0dip" android:textColor="@color/but" android:gravity="center" android:layout_gravity="center" android:id="@id/6l6" android:padding="@dimen/bhv" android:paddingTop="50.0dip" android:paddingBottom="50.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <View android:id="@id/0ix" android:background="@drawable/m6x" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/di_" />
+        <include layout="@layout/feb" />
+    </LinearLayout>
+</FrameLayout>

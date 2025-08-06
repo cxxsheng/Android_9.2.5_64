@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/bg_texture" android:layout_width="fill_parent" android:layout_height="fill_parent" tencent:qw="contact_list_bg"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tencent="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/rlCommenTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" tencent:a4a="jfo" tencent:aqe="xoa" tencent:b58="jfo" />
+    <FrameLayout android:id="@id/ixw" android:background="@drawable/jh" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/rlCommenTitle">
+        <com.tencent.biz.qui.quipagetabbar.QUIPageTabBar android:id="@id/077" android:background="@drawable/jh" android:layout_width="fill_parent" android:layout_height="50.0dip" />
+    </FrameLayout>
+    <com.tencent.mobileqq.widget.QQViewPager android:id="@id/au1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/ixw" />
+</RelativeLayout>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/ucx" android:background="@drawable/jzw" android:clickable="true" android:layout_width="wrap_content" android:layout_height="52.0dip">
+        <com.tencent.qqmini.sdk.launcher.widget.SquareImageView android:id="@id/fbg" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_centerVertical="true" android:layout_marginStart="8.0dip" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/g1v" android:layout_width="40.0dip" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="8.0dip">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:id="@id/0nq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="17" />
+            <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="%" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/5lp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="8.0dip" android:layout_toEndOf="@id/fbg">
+            <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/z2f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="150.0dip" android:singleLine="true" android:includeFontPadding="false" />
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#80ffffff" android:ellipsize="end" android:id="@id/525" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="150.0dip" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+        <ImageView android:id="@id/zb5" android:layout_width="13.0dip" android:layout_height="13.0dip" android:layout_marginTop="5.5dip" android:src="@drawable/n1e" android:layout_marginStart="18.0dip" android:layout_toEndOf="@id/5lp" />
+        <ImageView android:id="@id/e_r" android:layout_width="1.0px" android:layout_height="10.0dip" android:layout_marginTop="7.0dip" android:src="#ffffffff" android:layout_marginStart="4.5dip" android:layout_toEndOf="@id/zb5" />
+        <ImageView android:id="@id/azb" android:padding="2.3299866dip" android:layout_width="13.0dip" android:layout_height="13.0dip" android:layout_marginTop="5.5dip" android:src="@drawable/n1d" android:layout_marginStart="4.5dip" android:layout_marginEnd="5.5dip" android:layout_toEndOf="@id/e_r" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/uc2" android:background="@drawable/jzu" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="30.0dip">
+        <com.tencent.qqmini.sdk.launcher.widget.SquareImageView android:id="@id/vjm" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_centerVertical="true" android:layout_marginStart="8.0dip" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/vjn" android:layout_width="24.0dip" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="8.0dip">
+            <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:id="@id/vjo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="17" />
+            <TextView android:textSize="5.399994sp" android:textStyle="bold" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="%" />
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/vjj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="150.0dip" android:text="玩5分钟该游戏领Q币abcdefghijk" android:singleLine="true" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_marginStart="6.0dip" android:layout_toEndOf="@id/vjm" />
+        <ImageView android:id="@id/vjk" android:clickable="true" android:layout_width="13.0dip" android:layout_height="13.0dip" android:src="@drawable/n1e" android:layout_centerVertical="true" android:layout_marginStart="18.0dip" android:layout_toEndOf="@id/vjj" />
+        <ImageView android:id="@id/vjh" android:layout_width="1.0px" android:layout_height="10.0dip" android:src="#ffffffff" android:layout_centerVertical="true" android:layout_marginStart="4.5dip" android:layout_toEndOf="@id/vjk" />
+        <ImageView android:id="@id/vjf" android:padding="2.3299866dip" android:clickable="true" android:layout_width="13.0dip" android:layout_height="13.0dip" android:src="@drawable/n1d" android:layout_centerVertical="true" android:layout_marginStart="4.5dip" android:layout_marginEnd="5.5dip" android:layout_toEndOf="@id/vjh" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/ucd" android:background="@drawable/jzv" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip">
+        <com.tencent.qqmini.sdk.launcher.widget.SquareImageView android:id="@id/zb6" android:layout_width="21.599976dip" android:layout_height="21.599976dip" android:layout_centerInParent="true" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/zb7" android:layout_width="21.599976dip" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:id="@id/zb8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="17" />
+            <TextView android:textSize="5.399994sp" android:textStyle="bold" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="%" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

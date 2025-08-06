@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="0.0" android:layout_centerInParent="true">
+        <TextView android:textStyle="bold" android:id="@id/4wi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" />
+        <LinearLayout android:orientation="vertical" android:id="@id/urc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/4wi">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:id="@id/0n7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="0MB / 0MB" android:layout_alignParentLeft="true" style="@android:style/TextAppearance.Small" />
+                <TextView android:id="@id/0n8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0%" android:layout_alignRight="@id/g1g" style="@android:style/TextAppearance.Small" />
+                <ProgressBar android:id="@id/g1g" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="10.0dip" android:layout_weight="1.0" android:layout_below="@id/0n7" style="?android:progressBarStyleHorizontal" />
+                <TextView android:id="@id/0n9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_below="@id/g1g" android:layout_alignParentLeft="true" style="@android:style/TextAppearance.Small" />
+                <TextView android:id="@id/0na" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/g1g" android:layout_alignRight="@id/g1g" style="@android:style/TextAppearance.Small" />
+            </RelativeLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/urc" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Button android:layout_gravity="center_vertical" android:id="@id/08u" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="10.0dip" android:minWidth="94.0dip" android:minHeight="40.0dip" android:text="@string/72k" android:layout_weight="0.0" />
+                <Button android:layout_gravity="center_vertical" android:id="@id/trx" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="10.0dip" android:minWidth="94.0dip" android:minHeight="40.0dip" android:text="@string/72i" android:layout_weight="0.0" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/t2_" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <TextView android:id="@id/5do" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:text="@string/72q" />
+        <TextView android:id="@id/5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:text="@string/72r" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/tpd" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:layout_gravity="center" android:id="@id/3va" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:text="@string/72m" />
+            <Button android:layout_gravity="center" android:id="@id/7e6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:text="@string/72n" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

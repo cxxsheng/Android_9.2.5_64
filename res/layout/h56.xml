@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/7co" android:background="@color/bw" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/7d0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:layout_gravity="center|right" android:id="@id/7cp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+    </FrameLayout>
+    <FrameLayout android:orientation="horizontal" android:id="@id/7cq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="41.0dip" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip">
+        <FrameLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/7cu" android:layout_width="30.0dip" android:layout_height="30.0dip" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:id="@id/7cr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="34.0dip" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/alb" android:id="@id/7cx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:includeFontPadding="false" android:layout_marginStart="34.0dip" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/7cv" android:layout_width="30.0dip" android:layout_height="30.0dip" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:id="@id/7cs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="34.0dip" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/alb" android:id="@id/7cy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:includeFontPadding="false" android:layout_marginStart="34.0dip" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="center|right" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/7cw" android:layout_width="30.0dip" android:layout_height="30.0dip" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:id="@id/7ct" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="34.0dip" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/alb" android:id="@id/7cz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:includeFontPadding="false" android:layout_marginStart="34.0dip" />
+        </FrameLayout>
+    </FrameLayout>
+</FrameLayout>

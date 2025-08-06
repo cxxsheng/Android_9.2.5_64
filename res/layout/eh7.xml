@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/xmc" android:background="@drawable/guild_audio_dialog_title_bg" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/c8f"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="center_horizontal" android:background="@drawable/guild_drag_popup_top_gray_layout" android:layout_width="40.0dip" android:layout_height="4.0dip" android:layout_marginTop="12.0dip" />
+    <TextView android:textSize="@dimen/day" android:textColor="@color/guild_skin_000000_ffffff" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="56.0dip" android:layout_marginTop="32.0dip" android:text="@string/0en" android:includeFontPadding="false" />
+    <com.tencent.mobileqq.guild.widget.GuildSwitchButton android:layout_gravity="right" android:id="@id/w6c" android:focusable="true" android:layout_width="47.0dip" android:layout_height="26.0dip" android:layout_marginTop="47.0dip" app:am4="false" />
+    <View android:background="@drawable/guild_discover_search_history_split_line_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="88.0dip" />
+    <TextView android:textColor="@color/guild_color_999999_5d6064" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="100.0dip" android:layout_marginBottom="50.0dip" android:text="@string/0eo" />
+</FrameLayout>

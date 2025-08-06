@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/if5" android:background="@color/aj0" android:padding="0.5px" android:layout_width="fill_parent" android:layout_height="230.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/uph" style="@style/a0e" />
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:textColor="@color/c5n" android:id="@id/jdw" android:background="@drawable/lpt" android:text="1" style="@style/a9r" />
+        <ImageView android:id="@id/upm" style="@style/aj6" />
+        <TextView android:textColor="@color/c5n" android:id="@id/jdx" android:background="@drawable/lpt" android:text="2" style="@style/a9r" />
+        <ImageView android:id="@id/upn" style="@style/aj6" />
+        <TextView android:textColor="@color/c5n" android:id="@id/jdy" android:background="@drawable/lpt" android:text="3" style="@style/a9r" />
+    </LinearLayout>
+    <ImageView android:id="@id/upo" style="@style/a0e" />
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:textColor="@color/c5n" android:id="@id/jdz" android:background="@drawable/lpt" android:text="4" style="@style/a9r" />
+        <ImageView android:id="@id/upp" style="@style/aj6" />
+        <TextView android:textColor="@color/c5n" android:id="@id/je0" android:background="@drawable/lpt" android:text="5" style="@style/a9r" />
+        <ImageView android:id="@id/upq" style="@style/aj6" />
+        <TextView android:textColor="@color/c5n" android:id="@id/je1" android:background="@drawable/lpt" android:text="6" style="@style/a9r" />
+    </LinearLayout>
+    <ImageView android:id="@id/upr" style="@style/a0e" />
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:textColor="@color/c5n" android:id="@id/je2" android:background="@drawable/lpt" android:text="7" style="@style/a9r" />
+        <ImageView android:id="@id/ups" style="@style/aj6" />
+        <TextView android:textColor="@color/c5n" android:id="@id/je3" android:background="@drawable/lpt" android:text="8" style="@style/a9r" />
+        <ImageView android:id="@id/upt" style="@style/aj6" />
+        <TextView android:textColor="@color/c5n" android:id="@id/je4" android:background="@drawable/lpt" android:text="9" style="@style/a9r" />
+    </LinearLayout>
+    <ImageView android:id="@id/upi" style="@style/a0e" />
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="26.0dip" android:textColor="@color/c5n" android:id="@id/je6" android:background="@drawable/lpo" android:text="" style="@style/a9r" />
+        <ImageView android:id="@id/upj" style="@style/aj6" />
+        <TextView android:textColor="@color/c5n" android:id="@id/jdv" android:background="@drawable/lpt" android:text="0" style="@style/a9r" />
+        <ImageView android:id="@id/upk" style="@style/aj6" />
+        <RelativeLayout android:id="@id/je5" android:background="@drawable/lpo" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:contentDescription="@string/20u">
+            <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/5bj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@raw/dw" android:layout_centerInParent="true" app:aki="@color/ar6" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

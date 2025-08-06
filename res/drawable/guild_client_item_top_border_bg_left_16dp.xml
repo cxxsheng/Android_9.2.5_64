@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <padding android:left="16.0dip" />
+            <solid android:color="@color/guild_color_ffffff_1d1d20" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="@color/guild_skin_form_divider" />
+        </shape>
+    </item>
+    <item android:top="0.5dip">
+        <shape>
+            <solid android:color="@color/guild_color_ffffff_1d1d20" />
+            <padding android:right="16.0dip" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:padding="@dimen/mp" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/war" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:scaleType="centerInside" app:ap6="fic" app:ap_="fic" app:om="@dimen/n6" />
+    <TextView android:textSize="@dimen/aw3" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/wat" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="@dimen/na" android:layout_marginEnd="@dimen/na" app:aoh="@id/war" app:aon="fic" app:aow="0.0" app:ap5="@id/war" app:ap_="@id/war" app:apd="7ll" />
+    <TextView android:textSize="@dimen/aw3" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/was" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" app:aoh="@id/war" app:aon="fic" app:ap5="@id/wat" app:ap_="@id/war" />
+</androidx.constraintlayout.widget.ConstraintLayout>

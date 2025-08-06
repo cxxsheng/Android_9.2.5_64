@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.immersive.views.qqliveod.QFSWaveAnimationView android:id="@id/4tt" android:layout_width="76.0dip" android:layout_height="76.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic" app:b39="2" app:b3_="1000" app:b3a="50.0dip" app:b3b="50.0dip" app:b3c="#80ffffff" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/6v2" android:layout_width="69.0dip" android:layout_height="69.0dip" android:src="@drawable/ncx" app:aoh="@id/4tt" app:aon="@id/4tt" app:ap6="@id/4tt" app:ap_="@id/4tt" />
+    <com.tencent.biz.qqcircle.widgets.RoundImageView android:id="@id/4e4" android:layout_width="48.0dip" android:layout_height="48.0dip" app:aoh="@id/4tt" app:aon="@id/4tt" app:ap6="@id/4tt" app:ap_="@id/4tt" app:b2d="24.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/4e6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="70.0dip" android:lines="1" android:includeFontPadding="false" app:aon="fic" app:ap6="fic" app:ap9="@id/6v2" />
+</androidx.constraintlayout.widget.ConstraintLayout>

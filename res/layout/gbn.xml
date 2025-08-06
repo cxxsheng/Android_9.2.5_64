@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/1d6" android:layout_width="270.0dip" android:layout_height="138.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.biz.qqcircle.widgets.QCircleRoundImageView android:id="@id/1d4" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+        <ImageView android:id="@id/1d3" android:layout_width="38.0dip" android:layout_height="16.0dip" android:layout_marginTop="8.0dip" android:src="@drawable/mi2" android:layout_marginStart="8.0dip" />
+        <ImageView android:id="@id/1d5" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_margin="10.5dip" android:src="@drawable/nqp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</FrameLayout>

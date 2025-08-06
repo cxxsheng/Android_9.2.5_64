@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/w8s" android:background="@drawable/guild_setting_common_bg_selector" android:layout_width="fill_parent" android:layout_height="55.0dip">
+        <TextView android:textSize="16.0dip" android:textColor="@color/guild_skin_content_text" android:ellipsize="end" android:gravity="start" android:id="@id/tyl" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" android:layout_marginStart="16.0dip" android:layout_marginEnd="8.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/guild_skin_form_text_gray" android:layout_gravity="end|center" android:id="@id/slf" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:layout_gravity="end|center" android:id="@id/w8h" android:background="@drawable/guild_right_arrow" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginStart="5.0dip" android:layout_marginEnd="16.0dip" />
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:id="@id/aco" android:background="@drawable/guild_setting_form_divider_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginStart="16.0dip" />
+</FrameLayout>

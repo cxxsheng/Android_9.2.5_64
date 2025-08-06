@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/k7g" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/b8q" android:layout_width="@dimen/biy" android:layout_height="wrap_content" android:minHeight="@dimen/bj6">
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/icon" android:layout_width="@dimen/bhz" android:layout_height="@dimen/bhz" android:layout_marginTop="@dimen/bhv" app:aki="@color/c6q" />
+        <TextView android:textSize="@dimen/bjv" android:textColor="@color/c6q" android:gravity="center_horizontal" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bge" android:layout_marginBottom="@dimen/bhv" android:maxLines="2" />
+    </LinearLayout>
+</LinearLayout>

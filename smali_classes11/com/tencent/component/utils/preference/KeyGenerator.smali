@@ -1,0 +1,8 @@
+.class interface abstract Lcom/tencent/component/utils/preference/KeyGenerator;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# virtual methods
+.method public abstract generate(Ljava/lang/String;)Ljava/lang/String;
+.end method

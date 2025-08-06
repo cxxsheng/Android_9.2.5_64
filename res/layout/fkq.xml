@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom" android:background="#ff05001f" android:layout_width="fill_parent" android:layout_height="146.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:ellipsize="end" android:layout_gravity="center_horizontal" android:id="@id/5mf" android:paddingLeft="12.0dip" android:paddingTop="24.0dip" android:paddingBottom="24.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="测试嘉宾" android:maxEms="8" android:singleLine="true" />
+        <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/5mg" android:paddingTop="24.0dip" android:paddingRight="12.0dip" android:paddingBottom="24.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="（1号位）" />
+    </LinearLayout>
+    <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:layout_gravity="right" android:id="@id/4e5" android:paddingLeft="12.0dip" android:paddingTop="24.0dip" android:paddingRight="24.0dip" android:paddingBottom="24.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="嘉宾资料" />
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="62.0dip">
+        <LinearLayout android:orientation="vertical" android:id="@id/zpp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <FrameLayout android:layout_gravity="center_horizontal" android:background="@drawable/k2b" android:layout_width="40.0dip" android:layout_height="40.0dip">
+                <ImageView android:layout_gravity="center" android:id="@id/zpq" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/m" />
+            </FrameLayout>
+            <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/zpr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text=" 静音 " />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/trr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <FrameLayout android:layout_gravity="center_horizontal" android:background="@drawable/k2b" android:layout_width="40.0dip" android:layout_height="40.0dip">
+                <ImageView android:layout_gravity="center" android:id="@id/trs" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/e" />
+            </FrameLayout>
+            <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/trt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="关闭摄像头" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/zih" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <FrameLayout android:layout_gravity="center_horizontal" android:background="@drawable/k2b" android:layout_width="40.0dip" android:layout_height="40.0dip">
+                <ImageView android:layout_gravity="center" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/k" />
+            </FrameLayout>
+            <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="麦位命名" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/yp6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <FrameLayout android:layout_gravity="center_horizontal" android:background="@drawable/k2b" android:layout_width="40.0dip" android:layout_height="40.0dip">
+                <ImageView android:layout_gravity="center" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/i" />
+            </FrameLayout>
+            <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="断开连麦" />
+        </LinearLayout>
+    </LinearLayout>
+    <include layout="@layout/fkd" />
+</FrameLayout>

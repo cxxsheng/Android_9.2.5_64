@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:background="@drawable/lxh" android:layout_width="fill_parent" android:layout_height="44.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.qqui.widget.ColorNickTextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/f5q" android:background="@drawable/lxd" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="4.0dip" android:singleLine="true" />
+</RelativeLayout>

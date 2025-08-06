@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="@dimen/dds"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.timi.game.team.impl.team.MicWaveViewLottie android:id="@id/zae" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="@id/6v1" app:aom="1:1" app:aon="@id/6v1" app:ap6="@id/6v1" app:ap_="@id/6v1" />
+    <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:id="@id/6v1" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="@dimen/ddt" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.image.URLImageView android:id="@id/6uz" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/o80" android:scaleType="centerInside" app:aoh="@id/6v1" app:aon="@id/6v1" app:ap6="@id/6v1" app:ap_="@id/6v1" />
+    <com.tencent.timi.game.userinfo.api.view.AvatarSpeakingMicImageView android:id="@id/zad" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_marginTop="25.0dip" android:scaleType="fitCenter" app:ap0="@id/6v1" app:ap4="@id/6v1" app:ap_="@id/6v1" />
+    <com.tencent.timi.game.userinfo.api.view.AvatarTextView android:textSize="10.0dip" android:textColor="@color/al3" android:ellipsize="end" android:gravity="center" android:id="@id/6vg" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:maxLines="1" android:maxEms="5" android:includeFontPadding="false" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    <TextView android:textSize="10.0dip" android:textColor="@color/al3" android:id="@id/014" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text="上麦" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.media.widget.RoundCornerLayout android:id="@id/x15" android:background="@drawable/guild_profile_feed_item_pressed" android:layout_width="105.0dip" android:layout_height="105.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/x16" android:background="@drawable/guild_profile_list_item_img_place" android:layout_width="105.0dip" android:layout_height="105.0dip" />
+    <com.tencent.mobileqq.guild.widget.GuildCustomUnderlinedTextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center|left" android:id="@id/x17" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:text="" android:maxLines="4" android:singleLine="false" android:layout_centerInParent="true" android:lineSpacingExtra="3.0dip" app:aim="@color/bqu" app:ain="4.0dip" app:aio="0.5dip" />
+    <ImageView android:id="@id/x18" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/guild_profile_feed_play_icon" android:layout_centerInParent="true" />
+</com.tencent.mobileqq.guild.media.widget.RoundCornerLayout>

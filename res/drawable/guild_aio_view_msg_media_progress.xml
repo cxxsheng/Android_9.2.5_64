@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rotate android:fromDegrees="270.0" android:toDegrees="270.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shape android:shape="ring" android:useLevel="true" android:thickness="3.0dip">
+        <stroke android:dashWidth="3.0dip" />
+        <solid android:color="@color/al3" />
+        <size android:height="32.0dip" android:width="32.0dip" />
+    </shape>
+</rotate>

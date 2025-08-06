@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:id="@id/root_layout" android:background="@drawable/kdq" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginLeft="2.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="2.0dip" android:layout_marginBottom="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="38.0dip">
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:layout_gravity="center|left|top" android:id="@id/ukf" android:layout_width="fill_parent" android:layout_height="24.0dip" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="14.0dip">
+            <ImageView android:layout_gravity="center" android:id="@id/5jx" android:background="@drawable/kdr" android:layout_width="12.0dip" android:layout_height="12.0dip" />
+            <TextView android:textSize="10.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/4wq" android:layout_width="wrap_content" android:layout_height="14.0dip" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

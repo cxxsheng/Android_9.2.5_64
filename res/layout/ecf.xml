@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.widget.RoundRectUrlImageView android:id="@id/xqd" android:layout_width="227.0dip" android:layout_height="fill_parent" android:scaleType="fitCenter" />
+    <ImageView android:id="@id/5jc" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/mxe" android:layout_centerInParent="true" />
+</RelativeLayout>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory app:7x="true" app:7z="true" app:akq="false" app:ann="pref_category_debug" app:title="常用的调试功能">
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="check_update" app:akq="false" app:ann="check_update" app:b0j="false" app:bca="check_update" app:title="检查更新" />
+        <com.tencent.xweb.debug.XWebDebugSwitchPreference app:7x="true" app:7z="true" app:a_g="enable_remote_debug" app:a_s="false" app:akq="false" app:ann="enable_remote_debug" app:b0j="false" app:bca="enable_remote_debug" app:title="开启调试模式" />
+        <com.tencent.xweb.debug.XWebDebugSwitchPreference app:7x="true" app:7z="true" app:a_g="enable_show_version" app:a_s="false" app:akq="false" app:ann="enable_show_version" app:b0j="false" app:bca="enable_show_version" app:title="在WebView顶部显示版本信息" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="load_cache_package" app:akq="false" app:ann="load_cache_package" app:b0j="false" app:bca="load_cache_package" app:title="从应用cache目录加载内核文件" />
+        <com.tencent.xweb.debug.XWebDebugListPreference app:7x="true" app:7z="true" app:a_g="mm_webview_mode" app:a_s="4" app:fo="@array/cl" app:adj="@array/cm" app:akq="false" app:ann="mm_webview_mode" app:b0j="false" app:bca="mm_webview_mode" app:title="主进程的多进程模式(mm_webview_mode)" />
+    </PreferenceCategory>
+    <PreferenceCategory app:7x="true" app:7z="true" app:akq="false" app:alh="3" app:ann="pref_category_wechat" app:title="微信专属调试功能">
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="kill_all_process" app:akq="false" app:ann="kill_all_process" app:b0j="false" app:bca="kill_all_process" app:title="杀掉所有进程" />
+        <com.tencent.xweb.debug.XWebDebugListPreference app:7x="true" app:7z="true" app:a_g="set_mm_config" app:a_s="WV_KIND_NONE" app:fo="@array/cq" app:adj="@array/cr" app:akq="false" app:ann="set_mm_config" app:b0j="false" app:bca="set_mm_config" app:title="主进程的内核类型" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="reset_webview_kind_sys" app:akq="false" app:ann="reset_webview_kind_sys" app:b0j="false" app:bca="reset_webview_kind_sys" app:title="一键系统内核" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="reset_webview_kind_xweb" app:akq="false" app:ann="reset_webview_kind_xweb" app:b0j="false" app:bca="reset_webview_kind_xweb" app:title="一键XWeb内核" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="reset_webview_kind" app:akq="false" app:ann="reset_webview_kind" app:b0j="false" app:bca="reset_webview_kind" app:title="一键还原自动内核" />
+        <com.tencent.xweb.debug.XWebDebugSwitchPreference app:7x="true" app:7z="true" app:a_g="enable_test_base_config" app:a_s="false" app:akq="false" app:ann="enable_test_base_config" app:b0j="false" app:bca="enable_test_base_config" app:title="启用红版内核配置" />
+        <com.tencent.xweb.debug.XWebDebugListPreference app:7x="true" app:7z="true" app:a_g="set_dark_mode" app:a_s="4" app:fo="@array/cj" app:adj="@array/ck" app:akq="false" app:ann="set_dark_mode" app:b0j="false" app:bca="set_dark_mode" app:title="设置暗黑模式" />
+        <com.tencent.xweb.debug.XWebDebugListPreference app:7x="true" app:7z="true" app:a_g="set_appbrand_config" app:a_s="WV_KIND_NONE" app:fo="@array/cq" app:adj="@array/cr" app:akq="false" app:ann="set_appbrand_config" app:b0j="false" app:bca="set_appbrand_config" app:title="小程序进程的内核类型" />
+        <com.tencent.xweb.debug.XWebDebugListPreference app:7x="true" app:7z="true" app:a_g="set_tools_config" app:a_s="WV_KIND_NONE" app:fo="@array/cq" app:adj="@array/cr" app:akq="false" app:ann="set_tools_config" app:b0j="false" app:bca="set_tools_config" app:title="tools进程的内核类型" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="kill_tools_process" app:akq="false" app:ann="kill_tools_process" app:b0j="false" app:bca="kill_tools_process" app:title="杀掉tools进程" />
+    </PreferenceCategory>
+    <PreferenceCategory app:7x="true" app:7z="true" app:akq="false" app:alh="3" app:ann="pref_category_switch" app:title="调试类功能开关">
+        <com.tencent.xweb.debug.XWebDebugSwitchPreference app:7x="true" app:7z="true" app:a_g="enable_auto_check_update" app:a_s="false" app:akq="false" app:ann="enable_auto_check_update" app:b0j="false" app:bca="enable_auto_check_update" app:title="开启自动检查更新" />
+        <com.tencent.xweb.debug.XWebDebugSwitchPreference app:7x="true" app:7z="true" app:a_g="enable_show_save_page" app:a_s="false" app:akq="false" app:ann="enable_show_save_page" app:b0j="false" app:bca="enable_show_save_page" app:title="开启显示保存网页按钮" />
+        <com.tencent.xweb.debug.XWebDebugSwitchPreference app:7x="true" app:7z="true" app:a_g="enable_show_fps" app:a_s="false" app:akq="false" app:ann="enable_show_fps" app:b0j="false" app:bca="enable_show_fps" app:title="开启显示FPS" />
+        <com.tencent.xweb.debug.XWebDebugSwitchPreference app:7x="true" app:7z="true" app:a_g="enable_debug_package" app:a_s="false" app:akq="false" app:ann="enable_debug_package" app:b0j="false" app:bca="enable_debug_package" app:title="开启使用测试内核包" />
+        <com.tencent.xweb.debug.XWebDebugSwitchPreference app:7x="true" app:7z="true" app:a_g="enable_new_debug_page" app:a_s="false" app:akq="false" app:ann="enable_new_debug_page" app:b0j="false" app:bca="enable_new_debug_page" app:title="启用新版本调试组件" />
+        <com.tencent.xweb.debug.XWebDebugSwitchPreference app:7x="true" app:7z="true" app:a_g="enable_check_thread" app:a_s="false" app:akq="false" app:ann="enable_check_thread" app:b0j="false" app:bca="enable_check_thread" app:title="开启WebView线程检查" />
+        <com.tencent.xweb.debug.XWebDebugSwitchPreference app:7x="true" app:7z="true" app:a_g="ignore_crash_watch" app:a_s="false" app:akq="false" app:ann="ignore_crash_watch" app:b0j="false" app:bca="ignore_crash_watch" app:title="忽略最近创建WebView的异常" />
+        <com.tencent.xweb.debug.XWebDebugSwitchPreference app:7x="true" app:7z="true" app:a_g="enable_check_storage" app:a_s="false" app:akq="false" app:ann="enable_check_storage" app:b0j="false" app:bca="enable_check_storage" app:title="检查内核目录的存储空间占用" />
+        <com.tencent.xweb.debug.XWebDebugSwitchPreference app:7x="true" app:7z="true" app:a_g="enable_forbid_download_code" app:a_s="false" app:akq="false" app:ann="enable_forbid_download_code" app:b0j="false" app:bca="enable_forbid_download_code" app:title="禁止下载内核" />
+    </PreferenceCategory>
+    <PreferenceCategory app:7x="true" app:7z="true" app:akq="false" app:alh="3" app:ann="pref_category_actions" app:title="调试类功能操作">
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="clear_all_version" app:akq="false" app:ann="clear_all_version" app:b0j="false" app:bca="clear_all_version" app:title="清理所有版本的内核" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="clear_cache" app:akq="false" app:ann="clear_cache" app:b0j="false" app:bca="clear_cache" app:title="清除缓存" />
+        <com.tencent.xweb.debug.XWebDebugEditTextPreference app:7x="true" app:7z="true" app:a_g="set_config_url" app:akq="false" app:ann="set_config_url" app:b0j="false" app:bca="" app:title="设置配置链接" />
+        <com.tencent.xweb.debug.XWebDebugEditTextPreference app:7x="true" app:7z="true" app:a_g="set_gray_value" app:akq="false" app:ann="set_gray_value" app:b0j="false" app:bca="" app:title="设置灰度值" />
+        <com.tencent.xweb.debug.XWebDebugEditTextPreference app:7x="true" app:7z="true" app:a_g="delete_origin" app:akq="false" app:ann="delete_origin" app:b0j="false" app:bca="delete_origin" app:title="删除指定域名的缓存" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="clear_old_version" app:akq="false" app:ann="clear_old_version" app:b0j="false" app:bca="clear_old_version" app:title="清理旧版本的内核" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="load_sdcard_package" app:akq="false" app:ann="load_sdcard_package" app:b0j="false" app:bca="load_sdcard_package" app:title="从sd卡目录加载内核文件" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="clear_config_timestamp" app:akq="false" app:ann="clear_config_timestamp" app:b0j="false" app:bca="clear_config_timestamp" app:title="重置上次拉取配置时间" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="clear_schedule" app:akq="false" app:ann="clear_schedule" app:b0j="false" app:bca="clear_schedule" app:title="清除本地的更新计划" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="clear_test_setting" app:akq="false" app:ann="clear_test_setting" app:b0j="false" app:bca="clear_test_setting" app:title="清空测试配置" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="clean_download_zip" app:akq="false" app:ann="clean_download_zip" app:b0j="false" app:bca="clean_download_zip" app:title="清理下载的zip包" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="reset_crash_count" app:akq="false" app:ann="reset_crash_count" app:b0j="false" app:bca="reset_crash_count" app:title="重置子进程异常的计数" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="check_files" app:akq="false" app:ann="check_files" app:b0j="false" app:bca="check_files" app:title="检查内核相关文件" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="load_saved_page" app:akq="false" app:ann="load_saved_page" app:b0j="false" app:bca="load_saved_page" app:title="加载保存的网页" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="clear_saved_page" app:akq="false" app:ann="clear_saved_page" app:b0j="false" app:bca="clear_saved_page" app:title="清理保存的网页" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="clear_config_commands" app:akq="false" app:ann="clear_config_commands" app:b0j="false" app:bca="clear_config_commands" app:title="清理内核配置项" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="recheck_config_commands" app:akq="false" app:ann="recheck_config_commands" app:b0j="false" app:bca="recheck_config_commands" app:title="重新检查内核配置项" />
+    </PreferenceCategory>
+    <PreferenceCategory app:7x="true" app:7z="true" app:akq="false" app:alh="3" app:ann="pref_category_multiprocess" app:title="多进程模式相关操作">
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="kill_gpu_process" app:akq="false" app:ann="kill_gpu_process" app:b0j="false" app:bca="kill_gpu_process" app:title="杀掉gpu进程" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="kill_render_process" app:akq="false" app:ann="kill_render_process" app:b0j="false" app:bca="kill_render_process" app:title="杀掉render进程" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="browser_native_crash" app:akq="false" app:ann="browser_native_crash" app:b0j="false" app:bca="browser_native_crash" app:title="模拟触发browser native crash" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="render_native_crash" app:akq="false" app:ann="render_native_crash" app:b0j="false" app:bca="render_native_crash" app:title="模拟触发render native crash" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="gpu_native_crash" app:akq="false" app:ann="gpu_native_crash" app:b0j="false" app:bca="gpu_native_crash" app:title="模拟触发gpu native crash" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="gpu_java_crash" app:akq="false" app:ann="gpu_java_crash" app:b0j="false" app:bca="gpu_java_crash" app:title="模拟触发gpu java crash" />
+    </PreferenceCategory>
+</PreferenceScreen>

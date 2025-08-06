@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_middle_light_bg_cornor_16" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginTop="32.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="22.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/4ae" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:fontFamily="sans-serif-medium" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/4a_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="" android:maxLines="3" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="53.0dip" android:layout_marginTop="22.0dip" android:layout_marginRight="53.0dip" android:layout_marginBottom="51.0dip">
+        <com.tencent.biz.qui.quibutton.QUIButton android:enabled="true" android:gravity="center" android:id="@id/4ad" android:clickable="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" android:minHeight="45.0dip" android:text="@string/4o0" android:layout_weight="0.5" android:layout_marginStart="6.0dip" android:layout_marginEnd="6.0dip" style="@style/a68" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:enabled="true" android:gravity="center" android:id="@id/4a9" android:clickable="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" android:minHeight="45.0dip" android:text="@string/4nz" android:layout_weight="0.5" android:layout_marginStart="6.0dip" style="@style/a66" />
+    </LinearLayout>
+</LinearLayout>

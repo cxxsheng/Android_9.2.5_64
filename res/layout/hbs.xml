@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" app:apb="4uv"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <android.support.v7.widget.RecyclerView android:id="@id/5dw" android:layout_width="fill_parent" android:layout_height="72.0dip" app:aoi="@id/u7_" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/u7_" android:layout_width="fill_parent" android:layout_height="17.0dip" android:layout_marginLeft="22.0dip" app:aoi="@id/u78" app:aon="fic" app:ap6="fic" app:ap9="@id/5dw">
+        <TextView android:textSize="12.0sp" android:textColor="@color/bdm" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="字色" android:includeFontPadding="false" />
+        <View android:background="#33ffffff" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/u78" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="15.0dip" app:aoi="@id/5d3" app:aon="fic" app:ap6="fic" app:ap9="@id/u7_">
+        <androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginLeft="2.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="2.0dip" app:bz="3.0dip" app:c0="0.0dip">
+            <LinearLayout android:orientation="horizontal" android:id="@id/u77" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </androidx.cardview.widget.CardView>
+        <View android:id="@id/u76" android:background="@drawable/kx5" android:visibility="invisible" android:layout_width="20.0dip" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.Group android:id="@id/5d4" android:layout_width="0.0dip" android:layout_height="0.0dip" app:a87="textBgContentSep,textBgContentRv" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/5d3" android:layout_width="fill_parent" android:layout_height="17.0dip" android:layout_marginLeft="22.0dip" app:aoi="@id/5d2" app:aon="fic" app:ap6="fic" app:ap9="@id/u78">
+        <TextView android:textSize="12.0sp" android:textColor="@color/bdm" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="衬底" android:includeFontPadding="false" />
+        <View android:background="#33ffffff" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+    </LinearLayout>
+    <android.support.v7.widget.RecyclerView android:id="@id/5d2" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginLeft="20.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/5d3" />
+</androidx.constraintlayout.widget.ConstraintLayout>

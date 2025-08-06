@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="@dimen/dex" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/5w8" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/5w4" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="8.0dip" app:fk="8.0dip" app:aom="343:192" app:aon="fic" app:ap6="fic" app:ap_="fic">
+            <androidx.viewpager2.widget.ViewPager2 android:id="@id/5w9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <View android:layout_gravity="bottom" android:background="@drawable/lwh" android:layout_width="fill_parent" android:layout_height="40.0dip" />
+            <androidx.appcompat.widget.LinearLayoutCompat android:layout_gravity="end|bottom|center" android:id="@id/5w6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8.0dip" />
+        </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+        <TextView android:textSize="@dimen/ayo" android:textColor="@color/qui_common_text_link" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/5w7" android:paddingTop="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="编辑群封面" app:aon="fic" app:ap6="fic" app:ap9="@id/5w4" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/5w5" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_8" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aom="343:192" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <ImageView android:background="@drawable/mzx" android:layout_width="80.0dip" android:layout_height="80.0dip" />
+        <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="丰富群聊资料，吸引更多成员加入" android:includeFontPadding="false" />
+        <TextView android:textSize="@dimen/ayo" android:textColor="@color/qui_common_text_link" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="添加群封面" android:includeFontPadding="false" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

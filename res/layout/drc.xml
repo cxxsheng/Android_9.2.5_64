@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/bt" android:background="@drawable/jjl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_marginTop="31.0dip" android:layout_marginRight="14.0dip">
+        <TextView android:textSize="12.0dip" android:textColor="@color/cc6" android:layout_gravity="center_horizontal" android:id="@id/bq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:layout_marginBottom="2.0dip" android:text="@string/zm" android:layout_centerVertical="true" />
+        <RelativeLayout android:gravity="center_horizontal" android:paddingLeft="17.0dip" android:paddingRight="17.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="9.0dip">
+            <ImageView android:id="@id/dv8" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/j33" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/aa7" />
+            <ImageView android:id="@id/y5z" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/j2x" android:layout_toLeftOf="@id/dv8" android:layout_centerVertical="true" android:contentDescription="@string/f5u" />
+            <com.tencent.mobileqq.profile.view.ReboundHorizontalScrollView android:id="@id/seh" android:scrollbars="none" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/y5z" android:layout_centerVertical="true">
+                <LinearLayout android:orientation="horizontal" android:id="@id/b8" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </com.tencent.mobileqq.profile.view.ReboundHorizontalScrollView>
+            <View android:id="@id/4lm" android:background="@drawable/n5f" android:clickable="false" android:layout_width="15.0dip" android:layout_height="62.0dip" android:layout_alignRight="@id/seh" />
+        </RelativeLayout>
+    </LinearLayout>
+</merge>

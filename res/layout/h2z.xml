@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.qqnt.widget.SwipeMenuLayout android:id="@id/z4q" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/z4r" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <RelativeLayout android:gravity="center" android:id="@id/z4s" android:paddingLeft="@dimen/n3" android:paddingRight="@dimen/n3" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/n3" />
+</com.tencent.qqnt.widget.SwipeMenuLayout>

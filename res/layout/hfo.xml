@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_middle_light_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="44.0dip">
+        <Button android:id="@id/ivTitleBtnLeft" android:background="@null" android:layout_width="55.0dip" android:layout_height="36.0dip" android:drawableLeft="@drawable/lbw" android:contentDescription="@string/e18" android:layout_marginStart="16.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="21.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/ynk" android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" android:includeFontPadding="false" app:aoh="fic" app:aoo="@id/3y1" app:aox="06p" app:ap6="fic" app:ap_="fic" />
+        <ImageView android:id="@id/ynj" android:layout_width="29.0dip" android:layout_height="16.0dip" app:ap5="@id/ynk" app:ap_="@id/ynk" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/3y1" android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" android:includeFontPadding="false" android:layout_marginStart="30.0dip" app:aoh="fic" app:aon="fic" app:ap5="@id/ynk" app:ap_="fic" />
+        <ImageView android:id="@id/3y0" android:layout_width="29.0dip" android:layout_height="16.0dip" app:ap5="@id/3y1" app:ap_="@id/3y1" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/cks" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" app:ap_="fic" />
+</LinearLayout>

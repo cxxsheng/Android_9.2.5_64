@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/guild_ai_search_feedback_input_bg" android:layout_width="fill_parent" android:layout_height="144.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <EditText android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_tertiary" android:gravity="center|left|top" android:id="@id/wr0" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="12.0dip" android:inputType="textMultiLine" android:textCursorDrawable="@drawable/qui_input_cursor" android:lineHeight="24.0dip" />
+</FrameLayout>

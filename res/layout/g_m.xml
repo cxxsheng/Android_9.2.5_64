@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/kik" android:paddingLeft="10.0dip" android:paddingTop="12.0dip" android:paddingRight="10.0dip" android:paddingBottom="12.0dip" android:layout_width="270.0dip" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="60.0dip" android:layout_marginRight="16.0dip">
+        <TextView android:textSize="10.0dip" android:textColor="@color/alb" android:id="@id/6zp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="版本：" android:layout_alignParentRight="true" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/alb" android:ellipsize="end" android:id="@id/u91" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="开发者：" android:singleLine="true" android:layout_toLeftOf="@id/6zp" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/alb" android:id="@id/0aq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text=" 应用权限" android:layout_below="@id/u91" android:layout_alignParentRight="true" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/alb" android:id="@id/4wa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="政策隐私 |" android:layout_toLeftOf="@id/0aq" android:layout_below="@id/u91" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/alb" android:ellipsize="end" android:id="@id/sxr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginRight="5.0dip" android:text="应用名称：" android:singleLine="true" android:layout_toLeftOf="@id/4wa" android:layout_below="@id/u91" android:layout_alignParentLeft="true" />
+    </RelativeLayout>
+</LinearLayout>

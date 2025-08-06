@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:scrollbars="vertical" android:fadingEdge="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/bg_texture" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:textSize="17.0sp" android:id="@id/tob" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="40.0dip" android:text="日志压缩上传测试" />
+        <Button android:textSize="17.0sp" android:id="@id/tns" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="SSO 上传测试" />
+        <Button android:textSize="17.0sp" android:id="@id/tm0" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="JVM 增压" />
+        <Button android:textSize="17.0sp" android:id="@id/tkd" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="CPU 增压" />
+        <Button android:textSize="17.0sp" android:id="@id/tl0" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="FD 增压" />
+        <Button android:textSize="17.0sp" android:id="@id/tld" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="IO 增压" />
+        <Button android:textSize="17.0sp" android:id="@id/tl3" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="RMonitor 一键功能验证" />
+        <Button android:textSize="17.0sp" android:id="@id/to6" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="TriggerCostingThreads" />
+        <Button android:textSize="17.0sp" android:id="@id/to5" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="TriggerSync" />
+        <EditText android:id="@id/slb" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="200;100" android:hint="阈值;层级（阈值和层级之间用分号间隔）" />
+        <Button android:textSize="17.0sp" android:id="@id/tj3" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="调整 Trace 阈值和层级" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <EditText android:textSize="17.0sp" android:id="@id/xg1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1000" android:hint="打印间隔" android:inputType="number" android:layout_marginStart="10.0dip" />
+                <TextView android:textSize="17.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="打印间隔(ms)" android:layout_marginStart="10.0dip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <EditText android:textSize="17.0sp" android:id="@id/xg0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="200" android:hint="打印次数" android:inputType="number" android:layout_marginStart="10.0dip" />
+                <TextView android:textSize="17.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="打印次数" android:layout_marginStart="10.0dip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <EditText android:textSize="17.0sp" android:id="@id/xfz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="测试日志" android:hint="内容" android:inputType="text" android:layout_marginStart="10.0dip" />
+                <TextView android:textSize="17.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="日志内容" android:layout_marginStart="10.0dip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <CheckBox android:textSize="11.0sp" android:id="@id/xg5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="新对象" android:layout_marginStart="10.0dip" />
+                <CheckBox android:textSize="11.0sp" android:id="@id/xg2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="主线程" android:layout_marginStart="10.0dip" />
+                <CheckBox android:textSize="11.0sp" android:id="@id/xg6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="随机数" android:layout_marginStart="10.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="高频日志测试" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:textSize="17.0sp" android:id="@id/xfy" android:focusable="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" formItem:b2="iwf" formItem:s7="false" formItem:sb="启动测试" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:textSize="17.0sp" android:id="@id/xg3" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:focusable="true" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="高频日志监控（关闭中）" android:paddingHorizontal="10.0dip" formItem:b2="iwf" />
+            <CheckBox android:textSize="11.0sp" android:id="@id/xg4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TAG 纬度" android:layout_marginStart="10.0dip" />
+        </LinearLayout>
+        <com.tencent.mobileqq.widget.FormSwitchItem android:textSize="17.0sp" android:id="@id/41m" android:focusable="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" formItem:b2="iwf" formItem:s7="false" formItem:sb="RMonitor DEBUG 开关（重启生效）" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:textSize="17.0sp" android:id="@id/41o" android:focusable="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" formItem:b2="iwf" formItem:s7="true" formItem:sb="启用 native 触顶监控" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:textSize="17.0sp" android:id="@id/41n" android:focusable="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" formItem:b2="iwf" formItem:s7="true" formItem:sb="RMonitor FD 触顶监控" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:textSize="17.0sp" android:id="@id/4zb" android:focusable="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="20.0dip" formItem:b2="iwf" formItem:s7="false" formItem:sb="严格模式开关（重启生效）" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:textSize="17.0sp" android:id="@id/ymo" android:focusable="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" formItem:b2="iwf" formItem:s7="false" formItem:sb="内存泄漏弹窗提醒开关（即刻生效）" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:textSize="17.0sp" android:id="@id/z4l" android:focusable="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" formItem:b2="iwf" formItem:s7="false" formItem:sb="Matrix DEBUG 总开关（重启生效）" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:textSize="17.0sp" android:id="@id/z8j" android:focusable="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" formItem:b2="iwf" formItem:s7="false" formItem:sb="内存信息 Dump 浮窗开关" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:textSize="17.0sp" android:id="@id/vsu" android:focusable="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" formItem:b2="iwf" formItem:s7="false" formItem:sb="Gc监控测试开关" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:textSize="17.0sp" android:id="@id/z8i" android:focusable="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" formItem:b2="iwf" formItem:s7="false" formItem:sb="缓存组件是否使用本地配置" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:textSize="17.0sp" android:id="@id/tci" android:focusable="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" formItem:b2="iwf" formItem:s7="false" formItem:sb="dump后台冷启动类" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:textSize="17.0sp" android:id="@id/yg1" android:focusable="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" formItem:b2="iwf" formItem:s7="false" formItem:sb="卡顿提单弹窗" />
+        <Button android:textSize="17.0sp" android:id="@id/uw6" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:focusable="true" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="编辑后台进程管控配置" android:paddingHorizontal="10.0dip" formItem:b2="iwf" />
+        <Button android:textSize="17.0sp" android:id="@id/uwo" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:focusable="true" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="编辑前台进程管控配置" android:paddingHorizontal="10.0dip" formItem:b2="iwf" />
+        <Button android:textSize="17.0sp" android:id="@id/uwt" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:focusable="true" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="编辑主进程管控配置" android:paddingHorizontal="10.0dip" formItem:b2="iwf" />
+        <Button android:textSize="17.0sp" android:id="@id/uwu" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:focusable="true" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="编辑内存管控配置" android:paddingHorizontal="10.0dip" formItem:b2="iwf" />
+        <Button android:textSize="17.0sp" android:id="@id/tll" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="LightMsg信息展示" />
+        <Button android:textSize="17.0sp" android:id="@id/tlk" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="增加一条Handler" />
+        <Button android:textSize="17.0sp" android:id="@id/tlm" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="移除一条Handler" />
+        <Button android:textSize="17.0sp" android:id="@id/tln" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="对最后一条handler setFd" />
+    </LinearLayout>
+</ScrollView>

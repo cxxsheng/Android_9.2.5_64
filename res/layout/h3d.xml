@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AlwaysCanDragFlingAppBarLayout android:theme="@style/ad5" android:id="@id/sxw" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="wrap_content" app:acn="0.0dip">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/u71" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="44.0dip" app:aq2="ii8|v47">
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <include android:id="@id/5vw" android:layout_width="fill_parent" android:layout_height="196.0dip" app:aoa="087" app:aob="0.3" app:ap_="fic" layout="@layout/h3f" />
+                <Space android:id="@id/udd" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="16.0dip" app:aoh="@id/5vw" />
+                <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@id/u6y" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap_="@id/udd">
+                    <include android:id="@id/xsq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" layout="@layout/h3a" />
+                    <include android:id="@id/z4x" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ms" layout="@layout/h3n" />
+                    <include android:id="@id/vps" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" layout="@layout/h3k" />
+                    <include android:id="@id/z_z" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" layout="@layout/h3m" />
+                    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/v3e" android:background="@drawable/qui_common_bg_bottom_light_bg" android:paddingTop="16.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/788" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" />
+                </androidx.appcompat.widget.LinearLayoutCompat>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+        <com.tencent.biz.qui.quipagetabbar.QUIPageTabBar android:id="@id/j_7" android:background="@drawable/qui_common_bg_bottom_light_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="56.0dip" />
+    </com.google.android.material.appbar.AlwaysCanDragFlingAppBarLayout>
+    <androidx.viewpager.widget.ViewPager android:id="@id/kwk" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="77.0dip" app:ao_="@string/z3n" />
+    <include android:id="@id/zrj" android:layout_width="fill_parent" android:layout_height="44.0dip" app:ao_="com.tencent.mobileqq.troop.troopcard.reborn.TroopInfoCardTitleBehavior" layout="@layout/h3r" />
+    <include android:layout_gravity="bottom" android:id="@id/acy" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/h3b" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

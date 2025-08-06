@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/whi" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="0.0dip" android:layout_height="wrap_content" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic">
+        <com.google.android.flexbox.FlexboxLayout android:orientation="horizontal" android:id="@id/wi4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/mp" android:layout_toStartOf="@id/wi8" android:layout_alignParentStart="true" app:7v="as_" app:af9="47w" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/wi8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentEnd="true">
+            <TextView android:textSize="@dimen/ayk" android:textColor="@color/qui_common_feedback_error" android:layout_gravity="center_vertical" android:id="@id/wgv" android:paddingLeft="5.0dip" android:paddingTop="2.0dip" android:paddingRight="5.0dip" android:paddingBottom="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="置顶" android:includeFontPadding="false" android:paddingHorizontal="5.0dip" android:paddingVertical="2.0dip" />
+            <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/whh" android:visibility="gone" android:layout_width="@dimen/c8m" android:layout_height="@dimen/c8m" android:layout_marginStart="@dimen/ms" android:layout_alignParentEnd="true" style="@style/a6v" />
+        </LinearLayout>
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

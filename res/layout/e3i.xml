@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ldl" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="40.0dip">
+        <com.tencent.mobileqq.widget.BounceScrollView android:id="@id/lah" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerVertical="true">
+            <com.tencent.mobileqq.colornote.list.ColorNoteListLayoutV2 android:orientation="vertical" android:id="@id/u7g" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </com.tencent.mobileqq.widget.BounceScrollView>
+    </RelativeLayout>
+    <com.tencent.mobileqq.widget.AutoBgImageView android:layout_gravity="center|right|top" android:id="@id/a3u" android:layout_width="56.0dip" android:layout_height="48.0dip" android:src="@drawable/color_note_settings" android:scaleType="center" android:contentDescription="@string/zmj" />
+    <View android:layout_gravity="center|left|top" android:id="@id/u7e" android:layout_width="56.0dip" android:layout_height="48.0dip" android:scaleType="center" android:contentDescription="@string/zmh" />
+    <ViewStub android:layout_gravity="center" android:id="@id/a3t" android:layout="@layout/lp" android:inflatedId="@id/a3t" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:layout_gravity="center" android:id="@id/u7d" android:layout="@layout/e3g" android:inflatedId="@id/u7d" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/iet" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingTop="50.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/tix" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="系统表情数据" />
+            <Button android:id="@id/tij" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="收藏表情数据" />
+            <Button android:id="@id/tin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="热图表情数据" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/tiv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="搜索表情数据" />
+            <Button android:id="@id/tiq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="加载更多" />
+            <Button android:id="@id/tih" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="收藏表情" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/tii" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="表情包" />
+        </LinearLayout>
+        <com.tencent.timi.game.emo.ui.TimiEmoPanelView android:id="@id/5kz" android:background="@color/lw" android:layout_width="fill_parent" android:layout_height="350.0dip" android:layout_marginTop="12.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+            <Button android:id="@id/3m2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="随机选择" />
+        </LinearLayout>
+        <com.tencent.image.URLImageView android:id="@id/5cd" android:layout_width="162.0dip" android:layout_height="162.0dip" />
+    </LinearLayout>
+</ScrollView>

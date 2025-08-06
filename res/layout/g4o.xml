@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.filemanager.widget.AsyncImageView android:id="@id/c_5" android:layout_width="@dimen/abu" android:layout_height="@dimen/abu" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" android:src="@drawable/bqc" android:scaleType="centerCrop" android:importantForAccessibility="no" app:dw="@dimen/qp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <com.tencent.mobileqq.troop.widget.EllipsizingTextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="middle" android:id="@id/c_g" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/c_3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" />
+    </LinearLayout>
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_link_selector" android:id="@id/c1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="移除" android:layout_marginEnd="16.0dip" />
+</LinearLayout>

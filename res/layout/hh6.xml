@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/d4l" android:layout_width="fill_parent" android:layout_height="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageButton android:id="@id/az7" android:background="@drawable/nvc" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginTop="15.0dip" android:contentDescription="@string/lr0" android:layout_marginStart="13.0dip" app:ap0="fic" app:ap_="fic" />
+    <ImageButton android:id="@id/a47" android:background="@drawable/nvb" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginTop="15.0dip" android:scaleType="centerCrop" android:contentDescription="@string/lr0" android:layout_marginStart="13.0dip" app:ap0="fic" app:ap_="fic" />
+    <TextView android:textSize="17.0dip" android:textColor="#ff1a1c1e" android:ellipsize="end" android:gravity="center" android:id="@id/5n6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_centerInParent="true" android:textFontWeight="500" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/c8j" android:ellipsize="end" android:id="@id/5oi" android:padding="10.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginEnd="13.0dip" android:textFontWeight="400" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

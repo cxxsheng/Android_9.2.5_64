@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/3rn" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.widget.HongBaoSmartRefreshLayout android:id="@id/3q_" android:layout_width="fill_parent" android:layout_height="fill_parent" app:b_l="0.75" app:ba0="false" app:ba4="true" app:ba8="false" app:bag="2340.0dip">
+        <com.tencent.qqnt.chats.view.ClipSkinnableRecycleView android:scrollbarThumbVertical="@drawable/qui_scrollbar" android:id="@id/u13" android:scrollbars="none" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" />
+    </com.tencent.widget.HongBaoSmartRefreshLayout>
+    <ViewStub android:id="@id/4q4" android:layout="@layout/e2r" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.qqnt.biz.lightbusiness.lightinteraction.view.LIAAnimView android:id="@id/u12" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/5s0" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</FrameLayout>

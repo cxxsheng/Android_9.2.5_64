@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/zre" android:layout_width="fill_parent" android:layout_height="wrap_content" app:a4_="@string/0p7" app:a4a="jfo" app:ap0="fic" app:ap_="fic" app:aqe="xoa" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/b9y" android:layout_width="fill_parent" android:layout_height="0.0dip" android:overScrollMode="never" app:aoh="fic" app:ap0="fic" app:ap9="@id/zre" />
+    <FrameLayout android:id="@id/0p5" android:background="@drawable/guild_home_visitor_join_btn" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="100.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic">
+        <com.tencent.mobileqq.guild.widget.ShadowFrameLayout android:layout_gravity="center_horizontal" android:layout_width="240.0dip" android:layout_height="48.0dip" android:layout_marginBottom="30.0dip" app:dw="5.0dip" app:qd="#3f0099ff" app:qg="3.0dip" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/d82" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_horizontal" android:id="@id/vyr" android:layout_width="240.0dip" android:layout_height="48.0dip" android:text="@string/0p6" app:a3n="4rp" app:a3u="0kp" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

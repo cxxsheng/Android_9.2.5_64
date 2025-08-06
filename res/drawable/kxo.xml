@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/qui_common_bg_bottom_light" android:pathData="M12,3.3L12,3.3A2.7,2.7 0,0 1,14.7 6L14.7,12A2.7,2.7 0,0 1,12 14.7L12,14.7A2.7,2.7 0,0 1,9.3 12L9.3,6A2.7,2.7 0,0 1,12 3.3z" android:strokeColor="@color/qui_common_bg_bottom_light" android:strokeWidth="1.8" />
+    <path android:fillColor="#00000000" android:pathData="M12,18.801V22.401" android:strokeColor="@color/qui_common_bg_bottom_light" android:strokeWidth="1.8" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M13.199,21.6L10.799,21.6" android:strokeColor="@color/qui_common_bg_bottom_light" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M18,12V12C18,15.314 15.314,18 12,18V18C8.686,18 6,15.314 6,12V12" android:strokeColor="@color/qui_common_bg_bottom_light" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>

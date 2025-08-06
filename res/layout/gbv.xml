@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/1iy" android:background="@drawable/kjp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="64.0dip" android:layout_marginBottom="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.richframework.widget.SquareImageView android:layout_gravity="center" android:id="@id/1iw" android:focusable="false" android:clickable="false" android:layout_width="40.0dip" android:layout_height="40.0dip" android:scaleType="centerCrop" android:layout_marginStart="12.0dip" app:pw="8.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="130.0dip" android:layout_height="fill_parent">
+        <TextView android:textSize="14.0dip" android:textColor="@color/bdl" android:ellipsize="end" android:id="@id/1ix" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="8.0dip" android:layout_marginEnd="10.0dip" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/bdm" android:ellipsize="end" android:id="@id/1iv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:maxLines="2" android:layout_marginStart="8.0dip" android:layout_marginEnd="10.0dip" />
+    </LinearLayout>
+    <Button android:textSize="12.0dip" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/1iu" android:background="@drawable/kfb" android:focusable="false" android:clickable="false" android:layout_width="66.0dip" android:layout_height="26.0dip" android:text="玩玩看" android:layout_marginEnd="12.0dip" />
+</LinearLayout>

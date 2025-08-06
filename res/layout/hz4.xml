@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qui.profileskin.widget.QUILinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qui.profileskin.widget.QUILinearLayout android:orientation="vertical" android:id="@id/yoy" android:background="@drawable/qui_common_bg_middle_standard_bg_corner_4" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.biz.qui.profileskin.widget.QUIRelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.biz.qui.profileskin.widget.QUITextView android:textSize="15.0sp" android:textColor="@color/qui_common_brand_standard" android:id="@id/bjv" android:padding="16.0dip" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/7hr" android:layout_marginStart="10.0dip" android:layout_alignParentStart="true" />
+            <com.tencent.biz.qui.profileskin.widget.QUITextView android:textSize="15.0sp" android:textColor="@color/qui_common_brand_standard" android:id="@id/uo5" android:padding="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/7hy" android:layout_marginEnd="10.0dip" android:layout_alignParentEnd="true" />
+        </com.tencent.biz.qui.profileskin.widget.QUIRelativeLayout>
+        <View android:id="@id/unr" android:background="@color/bab" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginBottom="12.0dip" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip" />
+        <com.tencent.tuxmeterqui.timepicker.TuxDateTimePicker android:id="@id/uk5" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </com.tencent.biz.qui.profileskin.widget.QUILinearLayout>
+</com.tencent.biz.qui.profileskin.widget.QUILinearLayout>

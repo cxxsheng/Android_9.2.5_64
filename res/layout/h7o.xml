@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="@color/black" android:id="@id/z_x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="使用基础弹幕需支付66金币，确认支付并发送弹幕吗？" app:ap6="fic" app:ap_="fic" />
+    <CheckedTextView android:id="@id/axa" android:background="@drawable/h_" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="8.0dip" app:ap6="fic" app:ap9="@id/z_x" />
+    <TextView android:textSize="14.0dip" android:textColor="#ff8c8c8c" android:layout_width="wrap_content" android:layout_height="18.0dip" android:layout_marginTop="6.0dip" android:text="下次不再提醒" android:layout_marginStart="6.0dip" app:ap5="@id/axa" app:ap9="@id/z_x" />
+</androidx.constraintlayout.widget.ConstraintLayout>

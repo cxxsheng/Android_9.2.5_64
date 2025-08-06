@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/2ts" android:layout_width="250.0dip" android:layout_height="170.5dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/2tr" android:background="@drawable/kuq" android:layout_width="fill_parent" android:layout_height="70.0dip">
+        <FrameLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="2.0dip">
+            <ImageView android:id="@id/2tp" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/kus" />
+            <ImageView android:id="@id/2to" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/ng9" />
+            <ImageView android:id="@id/2tq" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/kuu" android:scaleType="fitCenter" />
+        </FrameLayout>
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/2u3" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="20.0dip" android:maxLines="2" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/2tt" android:background="@drawable/kuj" android:layout_width="fill_parent" android:layout_height="100.5dip" android:layout_below="@id/2tr">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+            <FrameLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip">
+                <ImageView android:id="@id/2tj" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/com" />
+                <ImageView android:id="@id/2tk" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/kul" android:scaleType="fitCenter" />
+            </FrameLayout>
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/2tz" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="15.0dip" android:maxLines="2" android:layout_toRightOf="@id/2tj" />
+        </LinearLayout>
+        <ImageView android:id="@id/2tl" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:layout_width="16.0dip" android:layout_height="24.0dip" android:layout_marginLeft="20.0dip" android:layout_marginBottom="12.0dip" android:src="@drawable/ng7" android:layout_alignParentBottom="true" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/2u0" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginLeft="2.0dip" android:maxLines="1" android:layout_toRightOf="@id/2tl" android:layout_alignTop="@id/2tl" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/2u1" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginRight="20.0dip" android:maxLines="1" android:layout_alignTop="@id/2u0" android:layout_alignParentRight="true" />
+        <ImageView android:id="@id/2tm" android:paddingLeft="4.0dip" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:layout_width="20.0dip" android:layout_height="24.0dip" android:src="@drawable/clk" android:layout_toLeftOf="@id/2u1" android:layout_alignTop="@id/2tl" android:contentDescription="@string/30t" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/2u2" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginRight="13.599976dip" android:maxLines="1" android:layout_toLeftOf="@id/2tm" android:layout_alignTop="@id/2u0" />
+        <ImageView android:id="@id/2tn" android:paddingLeft="2.0dip" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:layout_width="20.0dip" android:layout_height="24.0dip" android:src="@drawable/ngo" android:layout_toLeftOf="@id/2u2" android:layout_alignTop="@id/2tl" />
+    </RelativeLayout>
+    <View android:background="@drawable/kup" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

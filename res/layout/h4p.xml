@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/ub4" android:background="@drawable/l1a" android:layout_width="60.0dip" android:layout_height="60.0dip" android:layout_centerHorizontal="true">
+        <ImageView android:layout_gravity="center" android:id="@id/ub3" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/ub7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:text="白羊座" android:layout_below="@id/ub4" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="10.0sp" android:textColor="#ff999999" android:gravity="center" android:id="@id/ub1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:text="03.21-04.19" android:maxLines="1" android:layout_below="@id/ub7" android:layout_centerHorizontal="true" />
+</RelativeLayout>

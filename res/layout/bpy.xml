@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/s5v"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tencent="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.widget.FadeIconImageView android:layout_gravity="center" android:id="@id/g4s" android:background="@drawable/b6u" android:visibility="visible" android:layout_width="@dimen/art" android:layout_height="fill_parent" android:layout_marginRight="@dimen/ar6" android:src="@drawable/nxg" android:scaleType="fitCenter" android:maxHeight="@dimen/art" android:includeFontPadding="false" tencent:qw="title_right_view" />
+        <TextView android:layout_gravity="end|center|top" android:id="@id/g4t" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="16.0dip" android:layout_marginEnd="3.0dip" style="@style/hb" />
+    </FrameLayout>
+</FrameLayout>

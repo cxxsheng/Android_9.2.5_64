@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="@dimen/c92"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/3a5" android:layout_width="@dimen/n_" android:layout_height="fill_parent" android:contentDescription="@string/u3" android:paddingStart="@dimen/ng" android:paddingEnd="@dimen/ng" android:layout_marginStart="@dimen/ng" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayp" android:gravity="center" android:id="@id/3a7" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/xd" android:paddingStart="@dimen/mv" android:paddingEnd="@dimen/mv" android:layout_marginEnd="@dimen/n1" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    <View android:id="@id/3ap" android:layout_width="0.0dip" android:layout_height="@dimen/n_" android:importantForAccessibility="no" app:aoh="fic" app:aoo="@id/3a7" app:ap5="@id/3a5" app:ap_="fic" />
+    <FrameLayout android:id="@id/3bv" android:layout_width="wrap_content" android:layout_height="fill_parent" android:importantForAccessibility="no" app:aoh="@id/3ap" app:aoo="@id/3ar" app:aox="06p" app:ap6="@id/3ap" app:ap_="@id/3ap" />
+    <com.tencent.mobileqq.search.view.AutoHintLayout android:id="@id/3ar" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginStart="@dimen/nd" android:layout_marginEnd="@dimen/ms" app:aoh="@id/3ap" app:aoo="@id/3ak" app:ap5="@id/3bv" app:ap_="@id/3ap">
+        <com.tencent.mobileqq.search.view.QuickPinyinEditText android:textSize="@dimen/ayp" android:textColorHint="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/3aq" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="@string/h_a" android:maxLines="1" android:inputType="textNoSuggestions" android:textCursorDrawable="@drawable/qui_input_cursor" />
+    </com.tencent.mobileqq.search.view.AutoHintLayout>
+    <ImageView android:id="@id/3ak" android:visibility="gone" android:layout_width="@dimen/n7" android:layout_height="0.0dip" android:contentDescription="@string/a3k" android:paddingEnd="@dimen/mp" app:aoh="@id/3ap" app:aon="@id/3ap" app:ap5="@id/3ar" app:ap_="@id/3ap" />
+</merge>

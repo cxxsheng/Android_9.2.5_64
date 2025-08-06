@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="22.0dip" android:paddingTop="15.0dip" android:paddingRight="22.0dip" android:paddingBottom="15.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="22.0dip" android:paddingVertical="15.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/7gf" android:layout_width="0.0dip" android:layout_height="0.0dip" android:shadowColor="#40000000" app:by="@color/qui_common_bg_nav_bottom" app:bz="16.0dip" app:c0="6.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <View android:background="@drawable/odi" android:layout_width="fill_parent" android:layout_height="136.0dip" android:elevation="2.0dip" app:ap_="fic" />
+            <View android:background="@drawable/odh" android:layout_width="fill_parent" android:layout_height="128.0dip" android:elevation="2.0dip" app:aoh="fic" />
+            <FrameLayout android:id="@id/7gr" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <TextView android:textSize="27.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:id="@id/7gi" android:paddingBottom="2.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:shadowColor="#33000000" android:shadowDx="2.0" android:shadowDy="2.0" android:shadowRadius="2.0" android:layout_marginStart="21.0dip" android:layout_marginEnd="@dimen/ni" android:elevation="2.0dip" app:aoo="@id/7go" app:ap6="fic" app:ap_="fic" />
+            <ImageView android:id="@id/7gn" android:visibility="invisible" android:layout_width="@dimen/n8" android:layout_height="@dimen/n8" android:layout_marginTop="@dimen/n6" android:src="@drawable/ovw" android:scaleType="centerCrop" android:contentDescription="分享" android:layout_marginEnd="@dimen/c8f" android:elevation="2.0dip" app:aon="fic" app:ap_="@id/7gi" />
+            <ImageView android:id="@id/7go" android:visibility="invisible" android:layout_width="@dimen/n8" android:layout_height="@dimen/n8" android:layout_marginTop="@dimen/n6" android:src="@drawable/ovx" android:scaleType="centerCrop" android:contentDescription="声音" android:layout_marginEnd="@dimen/ni" android:elevation="2.0dip" app:aoo="@id/7gn" app:ap_="@id/7gi" />
+            <TextView android:textSize="12.0sp" android:textStyle="normal" android:textColor="#ffffffff" android:id="@id/7gq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="21.0dip" android:elevation="2.0dip" app:ap6="fic" app:ap9="@id/7gi" />
+            <LinearLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="@dimen/na" android:elevation="3.0dip" app:aoh="@id/7gq" app:ap5="@id/7gq" app:ap_="@id/7gq">
+                <TextView android:textSize="10.0dip" android:textColor="@color/qui_button_text_primary_default" android:ellipsize="end" android:id="@id/7j0" android:background="@drawable/m6c" android:paddingLeft="5.0dip" android:paddingTop="2.0dip" android:paddingRight="5.0dip" android:paddingBottom="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="@dimen/na" android:paddingHorizontal="5.0dip" android:paddingVertical="2.0dip" android:textFontWeight="400" app:ape="99.0dip" />
+                <TextView android:textSize="10.0dip" android:textColor="@color/qui_button_text_primary_default" android:ellipsize="end" android:id="@id/7j1" android:background="@drawable/m6e" android:paddingLeft="5.0dip" android:paddingTop="2.0dip" android:paddingRight="5.0dip" android:paddingBottom="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="@dimen/na" android:paddingHorizontal="5.0dip" android:paddingVertical="2.0dip" android:textFontWeight="400" app:apd="7ll" app:ape="150.0dip" />
+            </LinearLayout>
+            <View android:id="@id/7gp" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoi="@id/7gl" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+            <com.tencent.mobileqq.wink.magicstudio.detailpage.WinkMagicStudioHistoryBgLayout android:id="@id/7gg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="67.0dip" android:layout_marginBottom="71.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic">
+                <com.tencent.qui.quiblurview.QQBlurViewWrapper android:id="@id/7gb" android:layout_width="0.0dip" android:layout_height="fill_parent" app:aon="@id/7gh" app:ap6="@id/7gh" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/7gh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="9.0dip" android:paddingEnd="4.0dip" app:aon="fic" app:ap6="fic" />
+            </com.tencent.mobileqq.wink.magicstudio.detailpage.WinkMagicStudioHistoryBgLayout>
+            <FrameLayout android:id="@id/7gl" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="81.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic">
+                <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_gravity="center" android:layout_width="220.0dip" android:layout_height="45.0dip" app:fk="50.0dip">
+                    <com.tencent.qui.quiblurview.QQBlurViewWrapper android:id="@id/7gk" android:layout_width="220.0dip" android:layout_height="45.0dip" />
+                </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+                <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/7ge" android:layout_width="264.0dip" android:layout_height="71.0dip" android:scaleType="fitXY" app:ei="true" />
+                <FrameLayout android:layout_gravity="center" android:id="@id/7gj" android:layout_width="220.0dip" android:layout_height="45.0dip" android:translationZ="2.0dip">
+                    <LinearLayout android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <ImageView android:id="@id/7nn" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/osd" android:scaleType="fitCenter" android:layout_marginEnd="@dimen/na" />
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/7gm" android:layout_width="wrap_content" android:layout_height="45.0dip" />
+                    </LinearLayout>
+                </FrameLayout>
+            </FrameLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

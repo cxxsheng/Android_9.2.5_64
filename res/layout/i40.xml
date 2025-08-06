@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/7hc" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/t9d" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/qui_chevron_left_icon_navigation_02_selector" android:contentDescription="返回" android:layout_marginStart="16.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.biz.qui.quicheckbox.QUICheckBox android:textSize="14.0sp" android:id="@id/4fs" android:visibility="invisible" android:includeFontPadding="false" android:layout_marginEnd="16.0dip" app:a3r="zwc" app:aoh="fic" app:aon="fic" app:ap_="fic" style="@style/a6u" />
+</androidx.constraintlayout.widget.ConstraintLayout>

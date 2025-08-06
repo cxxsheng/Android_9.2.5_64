@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="127.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/4x8" android:visibility="invisible" android:layout_width="121.0dip" android:layout_height="58.0dip" android:src="@drawable/nkx" android:layout_centerHorizontal="true" />
+    <View android:id="@id/7_j" android:layout_width="121.0dip" android:layout_height="154.0dip" />
+    <com.tencent.mobileqq.vasgift.view.QQGiftCircleProgress android:id="@id/g1f" android:layout_width="68.0dip" android:layout_height="68.0dip" android:layout_marginTop="6.0dip" android:layout_below="@id/4x8" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/send_btn" android:layout_width="60.0dip" android:layout_height="60.0dip" android:layout_marginTop="10.0dip" android:src="@drawable/nkh" android:layout_below="@id/4x8" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="12.0sp" android:textColor="#ffb23f06" android:gravity="center" android:id="@id/u7l" android:background="@drawable/nki" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginRight="52.0dip" android:text="x1" android:layout_below="@id/4x8" android:layout_alignRight="@id/g1f" />
+    <View android:id="@id/tf2" android:layout_width="127.0dip" android:layout_height="127.0dip" android:layout_marginTop="28.0dip" />
+</RelativeLayout>

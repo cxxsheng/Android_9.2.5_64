@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/guild_vas_theme_channel_item_bg_with_border" android:layout_width="70.0dip" android:layout_height="70.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/icon" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/guild_begin_mission_list_icon" android:scaleType="fitXY" />
+    <TextView android:textSize="13.0dip" android:textColor="@color/qui_common_text_secondary_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:text="@string/0fe" android:includeFontPadding="false" />
+</LinearLayout>

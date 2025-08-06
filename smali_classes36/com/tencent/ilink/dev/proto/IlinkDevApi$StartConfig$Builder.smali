@@ -1,0 +1,533 @@
+.class public final Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig$Builder;
+.super Lcom/google/protobuf/GeneratedMessageLite$a;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfigOrBuilder;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Builder"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/protobuf/GeneratedMessageLite$a<",
+        "Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;",
+        "Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig$Builder;",
+        ">;",
+        "Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfigOrBuilder;"
+    }
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 1
+
+    .line 2
+    invoke-static {}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->access$000()Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lcom/google/protobuf/GeneratedMessageLite$a;-><init>(Lcom/google/protobuf/GeneratedMessageLite;)V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/tencent/ilink/dev/proto/IlinkDevApi$1;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig$Builder;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public clearDebugIp()Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$a;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->access$700(Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public clearDebugNet()Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$a;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->access$500(Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public clearFileDir()Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$a;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->access$200(Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public clearSelectDomain()Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$a;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->access$1000(Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public getDebugIp()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->getDebugIp()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+.end method
+
+.method public getDebugIpBytes()Lcom/google/protobuf/ByteString;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->getDebugIpBytes()Lcom/google/protobuf/ByteString;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+.end method
+
+.method public getDebugNet()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->getDebugNet()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+.end method
+
+.method public getFileDir()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->getFileDir()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+.end method
+
+.method public getFileDirBytes()Lcom/google/protobuf/ByteString;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->getFileDirBytes()Lcom/google/protobuf/ByteString;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+.end method
+
+.method public getSelectDomain()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->getSelectDomain()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+.end method
+
+.method public hasDebugIp()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->hasDebugIp()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+.end method
+
+.method public hasDebugNet()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->hasDebugNet()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+.end method
+
+.method public hasFileDir()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->hasFileDir()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+.end method
+
+.method public hasSelectDomain()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->hasSelectDomain()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+.end method
+
+.method public setDebugIp(Ljava/lang/String;)Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$a;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->access$600(Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setDebugIpBytes(Lcom/google/protobuf/ByteString;)Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$a;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->access$800(Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;Lcom/google/protobuf/ByteString;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setDebugNet(I)Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$a;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->access$400(Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;I)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setFileDir(Ljava/lang/String;)Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$a;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->access$100(Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setFileDirBytes(Lcom/google/protobuf/ByteString;)Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$a;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->access$300(Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;Lcom/google/protobuf/ByteString;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setSelectDomain(I)Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig$Builder;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$a;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$a;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;->access$900(Lcom/tencent/ilink/dev/proto/IlinkDevApi$StartConfig;I)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method

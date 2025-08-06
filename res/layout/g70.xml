@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_vertical" android:id="@id/15y" android:paddingLeft="9.0dip" android:paddingRight="9.0dip" android:layout_width="wrap_content" android:layout_height="@dimen/cz6"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <ImageView android:id="@id/15z" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_at" />
+        <TextView android:textSize="13.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/15w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxEms="5" android:singleLine="true" android:includeFontPadding="false" android:textFontWeight="500" />
+        <ImageView android:id="@id/160" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_at" />
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarListView android:id="@id/15u" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" app:9i="@dimen/cz5" app:9l="90" app:9m="@dimen/cz5" app:9v="@color/qui_common_bg_middle_light" app:9w="1.0dip" app:b_5="0.6" />
+    </LinearLayout>
+    <FrameLayout android:layout_gravity="center|right" android:id="@id/15v" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <View android:background="@drawable/qui_common_fill_allblack_strong_bg_corner_10" android:layout_width="@dimen/cz5" android:layout_height="@dimen/cz5" />
+        <TextView android:textSize="11.0dip" android:textColor="@color/qui_common_text_allwhite_primary" android:gravity="center" android:id="@id/15x" android:layout_width="@dimen/cz5" android:layout_height="@dimen/cz5" />
+    </FrameLayout>
+</FrameLayout>

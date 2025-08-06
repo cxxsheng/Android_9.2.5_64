@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/root_layout" android:background="@drawable/lji" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/b64" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <View android:id="@id/icon" android:background="@drawable/qui_qq_zone" android:layout_marginLeft="16.0dip" android:layout_marginRight="12.0dip" style="@style/bw" />
+        <RelativeLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="0.0dip" android:layout_marginBottom="0.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/jj7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:fontFamily="PingFangSC-Regular" />
+            <LinearLayout android:gravity="center_vertical" android:id="@id/zuk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true">
+                <TextView android:textSize="@dimen/uj" android:textColor="@color/qui_common_text_primary" android:id="@id/zuj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:fontFamily="PingFangSC-Regular" />
+                <ImageView android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/ljh" android:scaleType="centerCrop" android:layout_marginStart="4.0dip" />
+            </LinearLayout>
+        </RelativeLayout>
+        <ImageView android:id="@id/dcv" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:layout_marginStart="4.0dip" android:layout_marginEnd="16.0dip" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/z62" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip" />
+</LinearLayout>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/utv" android:background="@drawable/qui_common_bg_nav_secondary_bg" android:layout_width="fill_parent" android:layout_height="92.0dip" />
+    <RelativeLayout android:id="@id/utu" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="44.0dip" android:layout_marginRight="16.0dip">
+        <LinearLayout android:orientation="horizontal" android:id="@id/uuh" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_centerVertical="true" android:contentDescription="天气" android:layout_marginEnd="10.0dip" android:layout_toStartOf="@id/utn" android:layout_alignParentStart="true" />
+        <FrameLayout android:id="@id/utn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:layout_centerVertical="true" android:layout_toStartOf="@id/028" android:layout_alignParentStart="true">
+            <com.tencent.mobileqq.widget.RoundFrameLayout android:id="@id/utp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.tencent.qui.quiblurview.QQBlurViewWrapper android:visibility="gone" android:layout_width="70.0dip" android:layout_height="34.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/uto" android:paddingTop="7.0dip" android:paddingBottom="7.0dip" android:layout_width="wrap_content" android:layout_height="34.0dip" android:paddingStart="10.0dip" android:paddingEnd="10.0dip">
+                    <com.tencent.image.URLImageView android:id="@id/utk" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/qui_daka_icon_white" android:scaleType="centerCrop" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_allwhite_primary" android:ellipsize="end" android:id="@id/utm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vvw" android:singleLine="true" android:layout_marginStart="2.0dip" />
+                </LinearLayout>
+            </com.tencent.mobileqq.widget.RoundFrameLayout>
+        </FrameLayout>
+        <com.tencent.mobileqq.widget.RoundFrameLayout android:gravity="center" android:id="@id/028" android:layout_width="wrap_content" android:layout_height="34.0dip" android:layout_centerVertical="true" android:layout_marginEnd="7.0dip" android:layout_toStartOf="@id/utc" />
+        <com.tencent.mobileqq.widget.RoundFrameLayout android:id="@id/utc" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_centerVertical="true" android:layout_marginEnd="8.0dip" android:layout_toStartOf="@id/usa" android:accessibilityTraversalAfter="@id/uto">
+            <com.tencent.qui.quiblurview.QQBlurViewWrapper android:visibility="gone" android:layout_width="34.0dip" android:layout_height="34.0dip" />
+            <ImageView android:id="@id/utb" android:padding="7.0dip" android:layout_width="34.0dip" android:layout_height="34.0dip" android:src="@drawable/qui_qrcode_icon_white" android:scaleType="fitXY" android:contentDescription="@string/r2h" />
+        </com.tencent.mobileqq.widget.RoundFrameLayout>
+        <com.tencent.mobileqq.widget.RoundFrameLayout android:id="@id/usa" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:accessibilityTraversalAfter="@id/uto">
+            <com.tencent.qui.quiblurview.QQBlurViewWrapper android:visibility="gone" android:layout_width="34.0dip" android:layout_height="34.0dip" />
+            <ImageView android:id="@id/us_" android:padding="7.0dip" android:layout_width="34.0dip" android:layout_height="34.0dip" android:src="@drawable/qui_close_icon_white" android:scaleType="fitXY" android:contentDescription="@string/lr0" />
+        </com.tencent.mobileqq.widget.RoundFrameLayout>
+    </RelativeLayout>
+</RelativeLayout>

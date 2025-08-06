@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/jo9" android:background="@color/qui_common_bg_nav_secondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.qqnt.base.widget.NTImmersiveTitleBar android:id="@id/xrt" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    <RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="44.0dip">
+        <TextView android:textSize="17.0sp" android:textColor="#ff03081a" android:gravity="center|left" android:id="@id/ivTitleBtnLeft" android:background="@drawable/qui_chevron_left_icon_primary" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="@dimen/title_bar_height" android:maxWidth="99.0dip" android:minWidth="40.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="14.5dip" />
+        <TextView android:textSize="16.0sp" android:textColor="#ff03081a" android:gravity="center|left" android:id="@id/k4v" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="title" android:layout_weight="1.0" android:layout_centerInParent="true" />
+        <TextView android:textSize="17.0sp" android:textColor="#ff03081a" android:gravity="center|right" android:id="@id/66q" android:layout_width="wrap_content" android:layout_height="fill_parent" android:maxWidth="99.0dip" android:minWidth="40.0dip" android:singleLine="true" android:layout_alignParentRight="true" android:layout_marginEnd="14.5dip" />
+    </RelativeLayout>
+</LinearLayout>

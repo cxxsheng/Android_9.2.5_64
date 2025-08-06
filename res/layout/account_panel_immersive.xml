@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.onlinestatus.view.AccountPanelRootLayout android:id="@id/if5" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/drd" />
+    <View android:id="@id/025" android:background="#ffdaeafa" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_below="@id/zqx" android:layout_alignParentBottom="true" />
+    <ScrollView android:id="@id/b9j" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/zqx">
+        <LinearLayout android:orientation="vertical" android:id="@id/b_7" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <FrameLayout android:orientation="vertical" android:id="@id/fda" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <include layout="@layout/drc" />
+        </LinearLayout>
+    </ScrollView>
+</com.tencent.mobileqq.onlinestatus.view.AccountPanelRootLayout>

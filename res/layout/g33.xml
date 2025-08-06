@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/0wi" android:layout_width="fill_parent" android:layout_height="76.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center_vertical" android:id="@id/0wf" android:layout_width="@dimen/d1m" android:layout_height="@dimen/d1m" android:layout_marginLeft="16.0dip" app:8u="false" />
+    <LinearLayout android:orientation="vertical" android:id="@id/0wj" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="15.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/0wk" android:layout_width="wrap_content" android:layout_height="22.0dip" android:maxWidth="180.0dip" android:singleLine="true" android:includeFontPadding="true" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/0wg" android:layout_width="wrap_content" android:layout_height="22.0dip" android:layout_marginTop="2.0dip" android:maxWidth="180.0dip" android:singleLine="true" android:includeFontPadding="true" />
+    </LinearLayout>
+    <com.tencent.biz.qqcircle.widgets.QFSFollowView android:textSize="14.0dip" android:textStyle="bold" android:gravity="center" android:layout_gravity="end|center" android:id="@id/0wh" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_marginRight="16.0dip" app:b30="@drawable/qui_button_bg_secondary_disable_bg_corner_4_border_1" app:b31="@drawable/qui_button_bg_secondary_disable_bg_corner_4_border_1" app:b32="@drawable/qui_button_bg_secondary_default_bg_corner_4_border_1" app:b33="@color/qui_button_text_secondary_default" app:b3k="@drawable/qui_button_bg_primary_default_bg_corner_4" app:b3l="@color/qui_button_text_primary_default" />
+</LinearLayout>

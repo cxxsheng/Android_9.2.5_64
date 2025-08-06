@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.RoundImageView android:id="@id/xdc" android:layout_width="296.0dip" android:layout_height="170.0dip" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/m4_" android:layout_width="296.0dip" android:layout_height="178.0dip">
+        <TextView android:textSize="17.0dip" android:textColor="#ffffffff" android:id="@id/xdd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:text="画质增强" />
+        <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="29.0dip" android:layout_marginRight="27.0dip" android:layout_marginBottom="20.0dip" android:text="为不同视频量身定制，增强色彩表现，提升画面清晰程度，去除干扰元素。" />
+        <Button android:textSize="17.0dip" android:textColor="#ffffffff" android:id="@id/7fj" android:background="@drawable/m47" android:layout_width="238.0dip" android:layout_height="41.0dip" android:text="我知道了" />
+    </LinearLayout>
+    <ImageView android:id="@id/7fk" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginTop="32.0dip" android:src="@drawable/l96" />
+</LinearLayout>

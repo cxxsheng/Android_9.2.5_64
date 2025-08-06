@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:background="@drawable/trans" android:layout_width="fill_parent" android:layout_height="40.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ut9" android:background="@drawable/ro" android:layout_width="wrap_content" android:layout_height="40.0dip">
+        <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/ut7" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="6.0dip" />
+        <TextView android:textSize="16.0sp" android:textColor="#ffffffff" android:id="@id/ut8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="3.0dip" android:singleLine="true" />
+        <ImageView android:id="@id/ut6" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="7.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:scaleType="centerInside" style="@style/g5" />
+    </LinearLayout>
+</LinearLayout>

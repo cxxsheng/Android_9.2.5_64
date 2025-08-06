@@ -1,0 +1,136 @@
+.class public final Lcom/tencent/mobileqq/search/business/contact/entity/UIType$g;
+.super Lcom/tencent/mobileqq/search/business/contact/entity/UIType$b;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/mobileqq/search/business/contact/entity/UIType;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "g"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000&\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0004\u0018\u00002\u00020\u0001B9\u0012\u0006\u0010\u0007\u001a\u00020\u0002\u0012\u0008\u0008\u0002\u0010\t\u001a\u00020\u0008\u0012\u0008\u0008\u0002\u0010\u000b\u001a\u00020\n\u0012\u0008\u0008\u0002\u0010\u000c\u001a\u00020\n\u0012\n\u0008\u0002\u0010\u000e\u001a\u0004\u0018\u00010\r\u00a2\u0006\u0004\u0008\u000f\u0010\u0010R\u0017\u0010\u0007\u001a\u00020\u00028\u0006\u00a2\u0006\u000c\n\u0004\u0008\u0003\u0010\u0004\u001a\u0004\u0008\u0005\u0010\u0006\u00a8\u0006\u0011"
+    }
+    d2 = {
+        "Lcom/tencent/mobileqq/search/business/contact/entity/UIType$g;",
+        "Lcom/tencent/mobileqq/search/business/contact/entity/UIType$b;",
+        "Lcom/tencent/mobileqq/search/business/contact/entity/c;",
+        "f",
+        "Lcom/tencent/mobileqq/search/business/contact/entity/c;",
+        "g",
+        "()Lcom/tencent/mobileqq/search/business/contact/entity/c;",
+        "itemData",
+        "Lcom/tencent/mobileqq/search/business/contact/entity/UIType$CheckStatus;",
+        "isCheck",
+        "",
+        "canEditCheckStatus",
+        "clickable",
+        "Lcom/tencent/mobileqq/search/business/contact/entity/i;",
+        "reportEmSingleResult",
+        "<init>",
+        "(Lcom/tencent/mobileqq/search/business/contact/entity/c;Lcom/tencent/mobileqq/search/business/contact/entity/UIType$CheckStatus;ZZLcom/tencent/mobileqq/search/business/contact/entity/i;)V",
+        "qqsearch-impl_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+.end annotation
+
+
+# instance fields
+.field private final f:Lcom/tencent/mobileqq/search/business/contact/entity/c;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lcom/tencent/mobileqq/search/business/contact/entity/c;Lcom/tencent/mobileqq/search/business/contact/entity/UIType$CheckStatus;ZZLcom/tencent/mobileqq/search/business/contact/entity/i;)V
+    .locals 7
+    .param p1    # Lcom/tencent/mobileqq/search/business/contact/entity/c;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lcom/tencent/mobileqq/search/business/contact/entity/UIType$CheckStatus;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p5    # Lcom/tencent/mobileqq/search/business/contact/entity/i;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string/jumbo v0, "itemData"
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 5
+    .line 6
+    .line 7
+    const-string/jumbo v0, "isCheck"
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    const/4 v5, -0x1
+
+    .line 14
+    move-object v1, p0
+
+    .line 15
+    move-object v2, p2
+
+    .line 16
+    move v3, p3
+
+    .line 17
+    move v4, p4
+
+    .line 18
+    move-object v6, p5
+
+    .line 19
+    invoke-direct/range {v1 .. v6}, Lcom/tencent/mobileqq/search/business/contact/entity/UIType$b;-><init>(Lcom/tencent/mobileqq/search/business/contact/entity/UIType$CheckStatus;ZZILcom/tencent/mobileqq/search/business/contact/entity/i;)V
+
+    .line 20
+    .line 21
+    .line 22
+    iput-object p1, p0, Lcom/tencent/mobileqq/search/business/contact/entity/UIType$g;->f:Lcom/tencent/mobileqq/search/business/contact/entity/c;
+
+    .line 23
+    .line 24
+    return-void
+.end method
+
+
+# virtual methods
+.method public final g()Lcom/tencent/mobileqq/search/business/contact/entity/c;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mobileqq/search/business/contact/entity/UIType$g;->f:Lcom/tencent/mobileqq/search/business/contact/entity/c;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method

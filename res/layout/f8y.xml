@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/f92" />
+    <com.tencent.mobileqq.guild.schedule.list.widget.GuildCalendarLayout android:id="@id/w8_" android:layout_width="fill_parent" android:layout_height="fill_parent" app:a42="@id/w8b" app:a8p="@id/w_2" app:amm="true" app:amn="true" app:ang="41.0dip" app:ani="8.0dip" app:anj="16.0sp" app:atf="@id/wwv" app:awn="@id/wyu" app:b_7="10.0dip" app:b_8="@id/x84" app:bmn="99.0dip" app:bmo="@id/xas">
+        <FrameLayout android:id="@id/w8b" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.viewpager2.widget.ViewPager2 android:id="@id/wyu" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="294.0dip" android:layout_marginTop="99.0dip" />
+            <androidx.viewpager2.widget.ViewPager2 android:id="@id/xas" android:layout_width="fill_parent" android:layout_height="90.0dip" android:layout_marginTop="58.0dip" />
+            <include layout="@layout/eib" />
+        </FrameLayout>
+        <View android:layout_gravity="center_horizontal" android:id="@id/x84" android:background="@drawable/guild_drag_popup_top_gray_layout" android:layout_width="40.0dip" android:layout_height="4.0dip" android:layout_marginTop="390.0dip" />
+        <FrameLayout android:id="@id/w_2" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="403.0dip">
+            <com.tencent.mobileqq.guild.widget.RecyclerViewWithHeaderFooter android:id="@id/w_1" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+            <ViewStub android:id="@id/wd_" android:layout="@layout/f8x" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+        <View android:id="@id/wwv" android:layout_width="fill_parent" android:layout_height="15.0dip" android:layout_marginTop="403.0dip" />
+        <FrameLayout android:layout_gravity="end|bottom|center" android:layout_width="fill_parent" android:layout_height="65.0dip" android:layout_marginBottom="89.0dip">
+            <ViewStub android:layout_gravity="end|center" android:id="@id/w_b" android:layout="@layout/f8w" android:layout_width="208.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n6" android:layout_marginEnd="81.0dip" />
+            <ImageView android:layout_gravity="center|right" android:id="@id/w_8" android:background="@drawable/guild_schedule_create_bg" android:layout_width="54.0dip" android:layout_height="54.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/guild_schedule_create_tint" android:scaleType="center" android:contentDescription="@string/1j4" android:elevation="3.0dip" android:stateListAnimator="@animator/n" />
+        </FrameLayout>
+    </com.tencent.mobileqq.guild.schedule.list.widget.GuildCalendarLayout>
+</LinearLayout>

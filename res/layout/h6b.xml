@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="78.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/a7v" android:layout_width="310.0dip" android:layout_height="fill_parent" android:src="@drawable/nkg" android:scaleType="fitXY" android:layout_alignParentBottom="true" />
+    <org.libpag.PAGView android:id="@id/06r" android:layout_width="310.0dip" android:layout_height="fill_parent" />
+    <TextView android:textSize="10.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/zw6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="54.0dip" android:layout_marginBottom="2.5dip" android:maxWidth="40.0dip" android:maxLines="1" android:layout_alignParentBottom="true" />
+    <TextView android:textSize="10.0dip" android:textColor="#ffffe99f" android:id="@id/vws" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.5dip" android:layout_toRightOf="@id/zw6" android:layout_alignParentBottom="true" />
+    <TextView android:textSize="10.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/zw5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.5dip" android:maxWidth="40.0dip" android:maxLines="1" android:layout_toRightOf="@id/vws" android:layout_alignParentBottom="true" />
+    <com.tencent.mobileqq.vasgift.mvvm.business.banner.HitNumberView android:id="@id/fca" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="200.0dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

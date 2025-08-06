@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.mainframe.centerpanel.GuildMainFrameLayout android:id="@id/root" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.mainframe.view.GuildDragFrameLayout android:id="@id/urt" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/vcy" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="33.0dip">
+            <FrameLayout android:id="@id/wwh" android:paddingLeft="@dimen/cfd" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toEndOf="@id/ynv" android:elevation="20.0dip" />
+            <FrameLayout android:id="@id/ynv" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginTop="11.0dip" />
+        </RelativeLayout>
+        <FrameLayout android:id="@id/4dk" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.mobileqq.guild.mainframe.view.GuildDragFrameLayout>
+    <com.tencent.mobileqq.guild.mainframe.view.GuildRoundRectLayout android:id="@id/v1w" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/u0y" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/wzp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/wzo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <View android:layout_gravity="end|center|top" android:id="@id/wzn" android:background="@drawable/guild_new_user_anim_btn_close" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginTop="60.0dip" android:layout_marginEnd="32.0dip" />
+    </FrameLayout>
+</com.tencent.mobileqq.guild.mainframe.centerpanel.GuildMainFrameLayout>

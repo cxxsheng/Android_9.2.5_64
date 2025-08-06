@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/kd" android:background="@null" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="wrap_content" android:layout_marginEnd="5.0dip" app:aoh="@id/input" app:aon="@id/input" app:ap_="@id/input">
+        <ImageButton android:layout_gravity="center_vertical" android:id="@id/kc" android:background="@null" android:layout_width="fill_parent" android:layout_height="@dimen/ad9" android:scaleType="centerInside" android:layout_marginEnd="5.0dip" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.quibadge.QUIBadgeDragLayout android:orientation="vertical" android:id="@id/evx" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/5s0" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout android:id="@id/3q_" android:layout_width="fill_parent" android:layout_height="fill_parent" app:b_l="0.75" app:ba0="false" app:ba4="true" app:ba8="false" app:bag="2340.0dip">
+        <com.tencent.qqnt.chats.view.SkinnableRecycleView android:scrollbarThumbVertical="@drawable/qui_scrollbar" android:id="@id/u13" android:scrollbars="none" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" />
+    </com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout>
+    <ViewStub android:id="@id/4q4" android:layout="@layout/e2r" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="63.0dip" />
+    <com.tencent.qqnt.biz.lightbusiness.lightinteraction.view.LIAAnimView android:id="@id/u12" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/5io" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/3np" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.tencent.mobileqq.quibadge.QUIBadgeDragLayout>

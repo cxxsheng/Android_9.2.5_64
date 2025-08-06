@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_standard" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/u3v" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/zri" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aqe="xoa" />
+            <ImageView android:id="@id/u3u" android:layout_width="140.0dip" android:layout_height="140.0dip" android:layout_marginTop="-36.0dip" android:layout_alignTop="@id/u3w" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" />
+            <TextView android:textSize="27.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/u3w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8f" android:layout_marginBottom="@dimen/ms" android:layout_below="@id/zri" android:layout_marginStart="31.0dip" />
+            <com.tencent.mobileqq.troop.troopcreate.classify.detail.TroopClassifyContainerView android:orientation="vertical" android:id="@id/u3t" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/u3w" android:paddingHorizontal="@dimen/c8f" />
+            <com.tencent.mobileqq.troop.troopcreate.classify.detail.TroopClassifyNewContainerView android:orientation="vertical" android:id="@id/zui" android:background="@drawable/lwf" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginRight="@dimen/c8f" android:layout_below="@id/u3w" />
+        </RelativeLayout>
+    </ScrollView>
+    <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/zrh" android:layout_width="fill_parent" android:layout_height="wrap_content" app:a4a="jfo" app:aqe="xoa" />
+</FrameLayout>

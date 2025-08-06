@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="38.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/mv" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/45l" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/ms" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+    <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:id="@id/447" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/ms" android:text="查看更多" android:drawablePadding="@dimen/na" />
+</LinearLayout>

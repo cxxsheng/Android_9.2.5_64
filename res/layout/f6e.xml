@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.robot.components.panel.at.ui.RobotAtPanelTouchController android:gravity="bottom" android:orientation="vertical" android:id="@id/41y" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/content" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:gravity="center" android:id="@id/420" android:background="@drawable/guild_popup_drag_window_titlebar_bg" android:layout_width="fill_parent" android:layout_height="32.0dip">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/qui_halfscreen_default_header_drag_icon" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <com.tencent.mobileqq.guild.widget.qqui.QQViewPager android:id="@id/421" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <FrameLayout android:id="@id/efs" android:background="@drawable/qui_common_bg_middle_light_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="120.0dip">
+            <ProgressBar android:layout_gravity="center" android:id="@id/loading" android:layout_width="20.0dip" android:layout_height="20.0dip" android:indeterminateDrawable="@drawable/jt" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center" android:id="@id/yya" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1em" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center" android:id="@id/yye" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1en" />
+        </FrameLayout>
+    </LinearLayout>
+</com.tencent.mobileqq.guild.robot.components.panel.at.ui.RobotAtPanelTouchController>

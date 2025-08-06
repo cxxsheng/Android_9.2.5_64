@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/aym" android:textColor="#ffffffff" android:id="@id/591" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="10.0dip" android:text="车队名称" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayk" android:textColor="#99ffffff" android:id="@id/590" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" app:aoh="@id/591" app:ap5="@id/591" app:ap_="@id/591" />
+    <RelativeLayout android:id="@id/58w" android:background="@drawable/lu4" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="12.0dip" android:layout_marginHorizontal="12.0dip" app:ap9="@id/591">
+        <EditText android:textSize="@dimen/aym" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center|left" android:id="@id/58z" android:background="@null" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:layout_marginRight="6.0dip" android:singleLine="true" android:maxLength="15" android:layout_toLeftOf="@id/592" android:textCursorDrawable="@drawable/lrs" />
+        <ImageView android:id="@id/592" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:layout_marginRight="12.0dip" android:src="@drawable/o9x" android:layout_toLeftOf="@id/58y" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/58y" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/o9u" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

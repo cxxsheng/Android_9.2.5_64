@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/sq8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip">
+        <LinearLayout android:orientation="horizontal" android:id="@id/sq9" android:layout_width="fill_parent" android:layout_height="44.0dip">
+            <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/sq_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="150.0dip" android:text="情侣互动" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+        <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <include android:id="@id/z17" layout="@layout/fce" />
+        <include android:id="@id/vcw" layout="@layout/fce" />
+        <include android:id="@id/6p9" layout="@layout/fce" />
+        <include android:id="@id/5iv" layout="@layout/fce" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:background="@color/al3" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/adk" />
+    <include android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" app:ap9="@id/jo9" layout="@layout/hf5" />
+    <Button android:id="@id/xmo" android:visibility="gone" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip" android:text="@string/68c" android:layout_marginStart="@dimen/cxs" android:layout_marginEnd="@dimen/cxs" app:aoi="@id/xlt" app:ap0="fic" app:apn="20.0dip" style="@style/ay3" />
+    <TextView android:textSize="14.0sp" android:id="@id/xlt" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/tb" />
+    <com.tenpay.api.MyKeyboardWindow android:id="@id/xls" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

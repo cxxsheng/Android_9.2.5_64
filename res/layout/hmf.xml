@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/44z" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:focusable="true" android:clickable="true" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:importantForAccessibility="no"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:res="http://schemas.android.com/apk/res-auto" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/5oa" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="24.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:translationZ="10.0dip" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/tuw" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="20.0dip" android:layout_marginBottom="45.0dip" android:layout_below="@id/5oa">
+        <androidx.cardview.widget.CardView android:id="@id/38a" android:layout_width="348.0dip" android:layout_height="wrap_content" android:elevation="8.0dip" app:by="@color/ajr" app:bz="16.0dip" app:c0="0.0dip">
+            <RelativeLayout android:id="@id/38_" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/38c" android:layout_width="wrap_content" android:layout_height="60.0dip" android:layout_marginLeft="30.0dip" android:layout_marginTop="32.0dip" android:layout_marginRight="30.0dip" android:layout_marginHorizontal="30.0dip">
+                    <com.tencent.biz.richframework.widget.RFWRoundImageView android:layout_gravity="center" android:id="@id/ybf" android:layout_width="60.0dip" android:layout_height="60.0dip" android:scaleType="centerCrop" app:wd="@color/qui_common_border_standard" app:wf="2.0dip" />
+                    <TextView android:textSize="20.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/6gh" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:maxEms="15" android:layout_weight="1.0" android:layout_marginStart="16.0dip" />
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/qq_troop_bot_icon" android:layout_marginStart="4.0dip" />
+                </LinearLayout>
+                <View android:id="@id/ycr" android:background="@drawable/ljn" android:layout_width="fill_parent" android:layout_height="1.5dip" android:layout_marginLeft="30.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="30.0dip" android:layout_marginBottom="16.0dip" android:layout_below="@id/38c" android:layout_marginHorizontal="30.0dip" android:layout_marginVertical="16.0dip" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/6k1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginRight="30.0dip" android:maxLines="3" android:layout_below="@id/ycr" android:lineSpacingExtra="2.0dip" android:layout_marginHorizontal="30.0dip" />
+                <com.tencent.robot.qrcode.widget.RobotQRCodeLoadingComponent android:id="@id/ycs" android:layout_width="275.0dip" android:layout_height="275.0dip" android:layout_marginTop="36.0dip" android:layout_marginBottom="32.0dip" android:layout_below="@id/6k1" android:layout_centerHorizontal="true" />
+                <RelativeLayout android:id="@id/388" android:visibility="gone" android:layout_width="275.0dip" android:layout_height="275.0dip" android:layout_marginTop="36.0dip" android:layout_marginBottom="32.0dip" android:layout_below="@id/6k1" android:layout_centerHorizontal="true">
+                    <ImageView android:id="@id/ydn" android:layout_width="42.0dip" android:layout_height="42.0dip" android:src="@drawable/lj6" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+                    <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="该机器人暂不支持分享" android:layout_below="@id/ydn" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/6ga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="@string/6h3" />
+        <RelativeLayout android:orientation="horizontal" android:id="@id/tqi" android:layout_width="fill_parent" android:layout_height="91.0dip" android:layout_marginTop="35.0dip">
+            <LinearLayout android:orientation="horizontal" android:id="@id/384" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_centerHorizontal="true">
+                <RelativeLayout android:id="@id/385" android:layout_width="64.0dip" android:layout_height="91.0dip" android:layout_marginEnd="20.0dip">
+                    <ImageView android:layout_width="64.0dip" android:layout_height="64.0dip" android:src="@drawable/ljm" android:scaleType="fitCenter" />
+                    <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip" android:src="@drawable/m9g" android:scaleType="fitCenter" android:layout_centerHorizontal="true" android:layout_marginVertical="20.0dip" />
+                    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="保存" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/386" android:layout_width="64.0dip" android:layout_height="91.0dip" android:layout_marginStart="20.0dip">
+                    <ImageView android:layout_width="64.0dip" android:layout_height="64.0dip" android:src="@drawable/ljm" android:scaleType="fitCenter" />
+                    <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip" android:src="@drawable/ljl" android:scaleType="fitCenter" android:layout_centerHorizontal="true" android:layout_marginVertical="20.0dip" />
+                    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="分享" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <include android:id="@id/4md" android:clipChildren="false" android:layout_width="428.0dip" android:layout_height="761.0dip" android:layout_alignParentBottom="true" android:layout_marginEnd="-428.0dip" android:layout_alignParentEnd="true" layout="@layout/hmg" />
+</RelativeLayout>

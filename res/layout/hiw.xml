@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/3jv" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginLeft="8.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/3ju" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="6.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/3jw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" " />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_link" android:ellipsize="end" android:id="@id/3jx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/6af" android:lines="1" />
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_button_text_primary_default" android:gravity="center" android:id="@id/3jy" android:background="@drawable/qui_button_bg_primary_default_bg_corner_4" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="26.0dip" android:layout_marginLeft="4.0dip" android:text="@string/6ag" />
+        <ImageView android:id="@id/3jt" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="30.0dip" android:layout_height="fill_parent" android:src="@drawable/qui_close" android:contentDescription="@string/close" />
+    </LinearLayout>
+</FrameLayout>

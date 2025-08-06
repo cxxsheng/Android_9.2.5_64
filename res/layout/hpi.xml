@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="30.0sp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/5bp" android:background="@android:color/white" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="1" android:layout_weight="1.0" />
+        <View android:id="@id/5c3" android:background="@android:color/darker_gray" android:layout_width="1.0px" android:layout_height="fill_parent" />
+        <TextView android:textSize="30.0sp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/5bq" android:background="@android:color/white" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="2" android:layout_weight="1.0" />
+        <View android:id="@id/5c4" android:background="@android:color/darker_gray" android:layout_width="1.0px" android:layout_height="fill_parent" />
+        <TextView android:textSize="30.0sp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/5br" android:background="@android:color/white" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="3" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:id="@id/5c0" android:background="@android:color/darker_gray" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="30.0sp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/5bs" android:background="@android:color/white" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="4" android:layout_weight="1.0" />
+        <View android:id="@id/5c5" android:background="@android:color/darker_gray" android:layout_width="1.0px" android:layout_height="fill_parent" />
+        <TextView android:textSize="30.0sp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/5bt" android:background="@android:color/white" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="5" android:layout_weight="1.0" />
+        <View android:id="@id/5c6" android:background="@android:color/darker_gray" android:layout_width="1.0px" android:layout_height="fill_parent" />
+        <TextView android:textSize="30.0sp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/5bu" android:background="@android:color/white" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="6" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:id="@id/5c1" android:background="@android:color/darker_gray" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="30.0sp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/5bv" android:background="@android:color/white" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="7" android:layout_weight="1.0" />
+        <View android:id="@id/5c7" android:background="@android:color/darker_gray" android:layout_width="1.0px" android:layout_height="fill_parent" />
+        <TextView android:textSize="30.0sp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/5bw" android:background="@android:color/white" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="8" android:layout_weight="1.0" />
+        <View android:id="@id/5c8" android:background="@android:color/darker_gray" android:layout_width="1.0px" android:layout_height="fill_parent" />
+        <TextView android:textSize="30.0sp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/5bx" android:background="@android:color/white" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="9" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:id="@id/5c2" android:background="@android:color/darker_gray" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="30.0sp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/5c9" android:background="@color/crd" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="" android:layout_weight="1.0" />
+        <View android:background="@android:color/darker_gray" android:layout_width="1.0px" android:layout_height="fill_parent" />
+        <TextView android:textSize="30.0sp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/5bo" android:background="@android:color/white" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="0" android:layout_weight="1.0" />
+        <View android:background="@android:color/darker_gray" android:layout_width="1.0px" android:layout_height="fill_parent" />
+        <RelativeLayout android:textColor="@android:color/black" android:gravity="center" android:id="@id/5by" android:background="@color/crd" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/5bz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/o3j" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

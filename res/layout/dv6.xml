@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quipagetabbar.QUIPageTabBar android:id="@id/5qt" android:paddingBottom="8.0dip" android:layout_width="300.0dip" android:layout_height="44.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <ImageView android:id="@id/close" android:layout_width="@dimen/c8q" android:layout_height="@dimen/c8q" android:src="@drawable/qui_close" android:translationY="-5.0dip" android:layout_marginStart="@dimen/c8f" app:aoh="@id/5qt" app:ap6="fic" app:ap_="@id/5qt" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/fho" android:paddingBottom="44.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/5qt" />
+    <ImageView android:id="@id/yo3" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/l79" android:translationY="-5.0dip" android:layout_marginEnd="@dimen/c8f" app:aoh="@id/5qt" app:aon="fic" app:ap_="@id/5qt" />
+    <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/bdl" android:gravity="center" android:id="@id/uh1" android:background="@drawable/qvideo_skin_qqwink_editor_next_btn_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="clear" app:aoh="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

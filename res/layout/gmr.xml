@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/cme" android:layout_width="276.0dip" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/cjk" android:id="@id/28y" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:text="@string/4ej" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/28v" android:visibility="gone" android:layout_width="204.0dip" android:layout_height="204.0dip" android:layout_marginTop="44.0dip" />
+    <ViewStub android:layout_gravity="center" android:id="@id/28x" android:layout="@layout/gmt" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:layout_gravity="center" android:id="@id/28t" android:layout="@layout/gms" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</FrameLayout>

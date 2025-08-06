@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="59.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/a2o" android:layout_width="@dimen/cyt" android:layout_height="@dimen/cyt" app:9g="@color/qvideo_skin_color_avatar_frame" app:9h="0.5dip" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/qvideo_skin_color_icon_primary" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxWidth="120.0dip" android:maxLines="1" android:singleLine="true" android:layout_weight="1.0" android:layout_marginStart="10.0dip" android:layout_marginEnd="36.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qvideo_skin_color_text_light" android:ellipsize="end" android:id="@id/k8i" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="86.0dip" android:maxLines="1" android:singleLine="true" />
+</LinearLayout>

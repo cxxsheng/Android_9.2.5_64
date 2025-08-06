@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ypz" android:clipChildren="false" android:clipToPadding="false" android:layout_width="@dimen/cfj" android:layout_height="61.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/0j8" android:clipChildren="false" android:clipToPadding="false" android:layout_width="65.0dip" android:layout_height="61.0dip">
+        <FrameLayout android:layout_width="48.0dip" android:layout_height="36.0dip" android:layout_marginTop="19.0dip" android:layout_marginStart="12.0dip">
+            <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/t8w" android:background="@color/ajr" android:layout_width="48.0dip" android:layout_height="fill_parent" android:elevation="6.0dip" app:fk="4.0dip" />
+        </FrameLayout>
+        <RelativeLayout android:id="@id/t88" android:layout_width="58.0dip" android:layout_height="58.0dip" android:layout_centerVertical="true" android:layout_marginStart="7.0dip">
+            <com.tencent.mobileqq.guild.widget.LeftBarAvatarFrameLayout android:id="@id/t8b" android:layout_width="58.0dip" android:layout_height="58.0dip">
+                <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_gravity="center" android:id="@id/t8u" android:background="@drawable/qui_common_bg_middle_light_bg" android:clipChildren="true" android:layout_width="48.0dip" android:layout_height="48.0dip" app:fk="8.0dip">
+                    <ImageView android:id="@id/t8j" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/coo" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+                </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+            </com.tencent.mobileqq.guild.widget.LeftBarAvatarFrameLayout>
+            <com.tencent.mobileqq.guild.mainframe.view.GuildDragTextView android:textColor="@color/skin_qq_conversation_unread_red_text_color" android:gravity="center" android:id="@id/kio" android:background="@drawable/guild_num_point_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_alignTop="@id/t8b" android:layout_alignEnd="@id/t8b" style="@style/cg" />
+            <ImageView android:id="@id/4w7" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="4.0dip" android:layout_marginBottom="4.0dip" android:layout_alignRight="@id/t8b" android:layout_alignBottom="@id/t8b" />
+            <ViewStub android:id="@id/w7d" android:layout="@layout/exc" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</FrameLayout>

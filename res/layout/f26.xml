@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="top" android:background="@drawable/guild_discovery_divider_background" android:layout_width="fill_parent" android:layout_height="1.0dip" android:scaleType="centerCrop" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center|left" android:layout_gravity="center_vertical" android:paddingTop="24.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="@string/0mf" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+    <FrameLayout android:layout_gravity="bottom|center|right" android:id="@id/zjr" android:paddingLeft="12.5dip" android:paddingTop="24.0dip" android:paddingRight="12.5dip" android:paddingBottom="4.0dip" android:layout_width="67.5dip" android:layout_height="wrap_content" android:paddingHorizontal="12.5dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center|right" android:layout_gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1k6" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+        <ImageView android:layout_gravity="center|left" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="26.5dip" android:src="@drawable/qui_arrow_right_icon_secondary_01" />
+    </FrameLayout>
+</FrameLayout>

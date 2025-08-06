@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:id="@id/0j4" android:background="@mipmap/f" android:paddingRight="40.0dip" android:layout_width="218.0dip" android:layout_height="48.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.5dip" android:layout_marginBottom="12.5dip" android:text="@string/zey" android:layout_marginStart="12.5dip" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/u4d" android:background="@drawable/k23" android:layout_width="121.0dip" android:layout_height="28.0dip" android:paddingStart="6.5dip">
+            <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/vw5" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:layout_weight="1.0" android:layout_marginStart="2.0dip" />
+            <ImageView android:id="@id/4fo" android:layout_width="4.5dip" android:layout_height="9.0dip" android:src="@drawable/n30" android:layout_marginEnd="7.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center_vertical" android:id="@id/0br" android:background="#f2110f2c" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

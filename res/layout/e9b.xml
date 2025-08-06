@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/yhx" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="1.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        <ImageView android:id="@id/yhw" android:layout_width="wrap_content" android:layout_height="48.0dip" android:layout_marginTop="1.0dip" android:src="@drawable/qui_emoji_selector" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+        <ImageView android:id="@id/yhv" android:layout_width="wrap_content" android:layout_height="48.0dip" android:layout_marginTop="1.0dip" android:src="@drawable/qui_arrow_down" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/uzi" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="49.0dip">
+        <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="1.0px" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    </LinearLayout>
+</FrameLayout>

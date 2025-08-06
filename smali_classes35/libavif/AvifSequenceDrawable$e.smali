@@ -1,0 +1,14 @@
+.class public interface abstract Llibavif/AvifSequenceDrawable$e;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Llibavif/AvifSequenceDrawable;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "e"
+.end annotation

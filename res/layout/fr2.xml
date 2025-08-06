@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RadioGroup android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/z5y" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="22.0dip" android:layout_marginRight="22.0dip">
+        <RadioButton android:textSize="14.0dip" android:textColor="@color/c7v" android:gravity="center" android:id="@id/55p" android:background="@color/ajr" android:layout_width="0.0dip" android:layout_height="40.0dip" android:checked="true" android:button="@null" android:text="@string/354" android:includeFontPadding="false" android:layout_weight="1.0" android:fontFamily="PingFangSC-Regular" />
+        <RadioButton android:textSize="14.0dip" android:textColor="@color/c7v" android:gravity="center" android:id="@id/56g" android:background="@color/ajr" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="0.0dip" android:layout_height="40.0dip" android:button="@null" android:text="@string/356" android:includeFontPadding="false" android:layout_weight="1.0" android:fontFamily="PingFangSC-Regular" />
+        <RadioButton android:textSize="14.0dip" android:textColor="@color/c7v" android:gravity="center" android:id="@id/55t" android:background="@color/ajr" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="0.0dip" android:layout_height="40.0dip" android:button="@null" android:text="@string/355" android:includeFontPadding="false" android:layout_weight="1.0" android:fontFamily="PingFangSC-Regular" />
+    </RadioGroup>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/z5v" android:layout_width="fill_parent" android:layout_height="wrap_content" app:acn="0.0dip" />
+        <com.tencent.qqnt.qbasealbum.view.NoScrollViewPager android:id="@id/z5x" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao_="@string/z3n" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</LinearLayout>

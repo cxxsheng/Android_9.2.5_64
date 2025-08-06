@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/vuh" android:layout_width="fill_parent" android:layout_height="325.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/vug" android:layout_width="fill_parent" android:layout_height="325.0dip" android:alpha="0.0" app:aoh="fic" app:ap0="fic" app:ap4="fic">
+        <ImageView android:id="@id/vui" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/jt1" app:ap4="fic" app:ap_="fic" />
+        <com.tencent.gdtad.views.image.GdtRoundedURIImageView android:id="@id/vub" android:layout_width="70.0dip" android:layout_height="70.0dip" android:layout_marginTop="30.0dip" app:be="#fff2f6ff" app:bg="1.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic" app:om="10.0dip" />
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:ellipsize="end" android:gravity="center" android:id="@id/vuc" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginTop="12.0dip" android:text="专属咨询顾问" android:singleLine="true" android:includeFontPadding="false" app:ap0="fic" app:ap4="fic" app:ap9="@id/vub" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:ellipsize="end" android:gravity="center" android:id="@id/vuj" android:padding="4.0dip" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginTop="3.0dip" android:text="火热咨询中..." android:singleLine="true" android:includeFontPadding="false" app:ap0="fic" app:ap4="fic" app:ap9="@id/vuc" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/vud" android:layout_width="261.0dip" android:layout_height="48.0dip" android:layout_marginTop="28.0dip" app:ap0="fic" app:ap4="fic" app:ap9="@id/vuj">
+            <ImageView android:id="@id/vue" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/jt0" app:aoh="fic" app:aoo="@id/vuf" app:aow="0.5" app:aox="06p" app:ap6="fic" app:ap_="fic" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/vuf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="咨询微信客服" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="4.0dip" app:aoh="fic" app:aon="fic" app:aow="0.5" app:ap5="@id/vue" app:ap_="fic" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView android:textSize="13.0sp" android:textColor="#ff999999" android:ellipsize="end" android:gravity="center" android:id="@id/vua" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginTop="10.0dip" android:text="打开微信客服获取更多内容" android:singleLine="true" android:includeFontPadding="false" app:ap0="fic" app:ap4="fic" app:ap9="@id/vud" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:layout_marginStart="16.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/eap" android:scrollbars="none" android:clipToPadding="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" android:overScrollMode="never" android:paddingEnd="16.0dip" android:layout_marginStart="8.0dip" android:layout_marginVertical="12.0dip" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" app:aoh="fic" app:aon="fic" app:ap5="@id/title" app:ap_="fic" app:apr="8.0dip" />
+</androidx.constraintlayout.widget.ConstraintLayout>

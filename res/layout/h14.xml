@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.BounceScrollView android:scrollbarThumbVertical="@drawable/b2n" android:id="@id/ii_" android:background="@drawable/bg_texture" android:focusable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/f1b" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/m5e" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/al1" formItem:b2="jsv" formItem:ih="@string/ije" formItem:qi="true" />
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/m5d" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="abp" formItem:ih="@string/ijf" formItem:qi="true" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/qq_setting_sync_msg_switch" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/al1" formItem:b2="jsv" formItem:s7="true" formItem:sb="@string/fta" />
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/eqs" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="abp" formItem:ih="@string/c8l" formItem:pm="ab6" formItem:qi="true" />
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/31p" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/al1" formItem:b2="iwf" formItem:ih="@string/2rw" formItem:qi="false" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/31q" android:focusable="true" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="abp" formItem:s7="false" formItem:sb="@string/2rx" />
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/delRecentList" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/d7d" formItem:b2="jsv" formItem:ih="@string/ajt" />
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/delChatHistory" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="abp" formItem:ih="@string/ajf" />
+    </LinearLayout>
+</com.tencent.mobileqq.widget.BounceScrollView>

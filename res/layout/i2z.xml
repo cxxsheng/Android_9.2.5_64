@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/m48" android:layout_width="wrap_content" android:layout_height="32.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.wink.editor.hdr.HDRProgressView android:id="@id/7fl" android:layout_width="32.0dip" android:layout_height="32.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="#ffffffff" android:id="@id/7fm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dip" android:layout_marginRight="7.0dip" />
+    <ImageView android:id="@id/7fi" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/jhn" />
+</LinearLayout>

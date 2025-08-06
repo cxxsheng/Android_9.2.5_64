@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/enc" android:background="@drawable/k3v" android:layout_width="fill_parent" android:layout_height="@dimen/hj" />
+    <ViewStub android:id="@id/v7i" android:layout="@layout/fl9" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <FrameLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/t8a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="76.0dip" android:layout_above="@id/v_x" android:layout_centerHorizontal="true">
+        <com.tencent.mobileqq.nearbypro.avatar.NearbyAvatarView android:id="@id/zsp" android:visibility="gone" android:layout_width="300.0dip" android:layout_height="300.0dip" />
+        <FrameLayout android:id="@id/t8c" android:visibility="gone" android:layout_width="300.0dip" android:layout_height="300.0dip" />
+    </FrameLayout>
+    <com.tencent.mobileqq.nearbypro.feedscheck.widgets.FeedBubble android:id="@id/zth" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/t8a" android:layout_centerHorizontal="true" />
+    <LinearLayout android:id="@id/v_x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="50.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <com.tencent.mobileqq.nearbypro.feedscheck.widgets.FeedsStatusListView android:id="@id/v_y" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/htc" android:paddingLeft="@dimen/apm" android:paddingTop="@dimen/apn" android:clipChildren="false" android:layout_width="86.0dip" android:layout_height="86.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.qzone.widget.AsyncMarkGifImageView android:id="@id/3lq" android:focusable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    <com.qzone.reborn.widget.QZoneRoundCorneredLayout android:id="@id/3ln" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:layout_centerInParent="true">
+        <com.qzone.reborn.widget.QZonePublishSquareImageView android:layout_gravity="center" android:id="@id/3lp" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+        <ImageView android:id="@id/3lo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/g25" android:scaleType="centerCrop" android:adjustViewBounds="true" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </com.qzone.reborn.widget.QZoneRoundCorneredLayout>
+    <com.tencent.biz.qqcircle.richframework.widget.RoundCorneredFrameLayout android:id="@id/3ii" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:background="#4d000000" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <TextView android:textSize="24.0dip" android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center" android:id="@id/3ih" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.tencent.biz.qqcircle.richframework.widget.RoundCorneredFrameLayout>
+    <ImageView android:id="@id/fp4" android:padding="4.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/gai" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    <RelativeLayout android:id="@id/hta" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true">
+        <ImageView android:id="@id/ht_" android:layout_width="17.0dip" android:layout_height="17.0dip" android:src="@drawable/asf" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/hth" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/nxf" android:layout_centerInParent="true" android:contentDescription="@string/glo" />
+    <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:id="@id/htg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:layout_marginBottom="6.0dip" android:includeFontPadding="false" android:shadowColor="#4d000000" android:shadowDx="0.0" android:shadowDy="1.0" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/al3" android:gravity="center_vertical" android:id="@id/htd" android:background="@drawable/ghb" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.5dip" android:layout_marginBottom="4.5dip" android:text="@string/s_w" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+    <com.qzone.reborn.widget.QZoneRoundCorneredLayout android:id="@id/ht8" android:background="@drawable/lvz" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.qzone.widget.PhotoCarouselView android:id="@id/hst" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ee2" android:background="@drawable/qui_common_fill_standard_primary_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.qzone.widget.AsyncImageView android:id="@id/ht7" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_image" />
+            <TextView android:textSize="13.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/ht9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/s_i" android:contentDescription="" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <View android:id="@id/htf" android:background="@drawable/bse" android:visibility="gone" android:layout_width="9.0dip" android:layout_height="9.0dip" android:layout_alignParentRight="true" />
+    </com.qzone.reborn.widget.QZoneRoundCorneredLayout>
+    <ProgressBar android:id="@id/hte" android:visibility="gone" android:layout_width="19.0dip" android:layout_height="19.0dip" android:indeterminate="true" android:indeterminateDrawable="@drawable/common_loading6" android:indeterminateBehavior="repeat" android:layout_centerInParent="true" />
+    <RelativeLayout android:id="@id/3lm" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <ImageView android:background="@drawable/kfw" android:layout_width="fill_parent" android:layout_height="24.0dip" />
+        <TextView android:textSize="11.0dip" android:textColor="@color/al3" android:gravity="center" android:layout_width="fill_parent" android:layout_height="24.0dip" android:text="编辑封面" />
+    </RelativeLayout>
+</RelativeLayout>

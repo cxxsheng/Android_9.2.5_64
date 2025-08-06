@@ -1,0 +1,1522 @@
+.class public Lcom/tencent/luggage/wxa/in/d5;
+.super Lcom/tencent/luggage/wxa/in/s8;
+.source "P"
+
+
+# instance fields
+.field public e:Ljava/lang/String;
+
+.field public f:Ljava/lang/String;
+
+.field public g:I
+
+.field public h:Ljava/lang/String;
+
+.field public i:Ljava/lang/String;
+
+.field public j:I
+
+.field public k:I
+
+.field public l:I
+
+.field public m:Ljava/lang/String;
+
+.field public n:Ljava/lang/String;
+
+.field public o:Ljava/lang/String;
+
+.field public p:I
+
+.field public q:Ljava/lang/String;
+
+.field public r:Ljava/lang/String;
+
+.field public s:Ljava/lang/String;
+
+.field public t:I
+
+.field public u:I
+
+.field public v:I
+
+.field public w:I
+
+.field public x:J
+
+.field public y:I
+
+.field public z:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/tencent/luggage/wxa/in/s8;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final varargs a(I[Ljava/lang/Object;)I
+    .locals 17
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    move/from16 v1, p1
+
+    .line 4
+    .line 5
+    const/16 v9, 0xc
+
+    .line 6
+    .line 7
+    const/16 v10, 0xd
+
+    .line 8
+    .line 9
+    const/16 v11, 0xb
+
+    .line 10
+    .line 11
+    const/16 v12, 0xa
+
+    .line 12
+    .line 13
+    const/4 v13, 0x6
+
+    .line 14
+    const/16 v14, 0x9
+
+    .line 15
+    .line 16
+    const/16 v15, 0x8
+
+    .line 17
+    .line 18
+    const/4 v2, 0x7
+
+    .line 19
+    const/4 v3, 0x5
+
+    .line 20
+    const/4 v4, 0x4
+
+    .line 21
+    const/4 v5, 0x3
+
+    .line 22
+    const/4 v6, 0x2
+
+    .line 23
+    const/4 v7, 0x1
+
+    .line 24
+    const/16 v16, 0x0
+
+    .line 25
+    .line 26
+    if-nez v1, :cond_b
+
+    .line 27
+    .line 28
+    aget-object v1, p2, v16
+
+    .line 29
+    .line 30
+    check-cast v1, Lcom/tencent/luggage/wxa/nr/a;
+
+    .line 31
+    .line 32
+    iget-object v8, v0, Lcom/tencent/luggage/wxa/in/s8;->d:Lcom/tencent/luggage/wxa/in/g0;
+
+    .line 33
+    .line 34
+    if-eqz v8, :cond_0
+
+    .line 35
+    .line 36
+    invoke-virtual {v8}, Lcom/tencent/luggage/wxa/gn/b;->a()I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v8
+
+    .line 40
+    invoke-virtual {v1, v7, v8}, Lcom/tencent/luggage/wxa/nr/a;->c(II)V
+
+    .line 41
+    .line 42
+    .line 43
+    iget-object v7, v0, Lcom/tencent/luggage/wxa/in/s8;->d:Lcom/tencent/luggage/wxa/in/g0;
+
+    .line 44
+    .line 45
+    invoke-virtual {v7, v1}, Lcom/tencent/luggage/wxa/gn/b;->a(Lcom/tencent/luggage/wxa/nr/a;)V
+
+    .line 46
+    .line 47
+    .line 48
+    :cond_0
+    iget-object v7, v0, Lcom/tencent/luggage/wxa/in/d5;->e:Ljava/lang/String;
+
+    .line 49
+    .line 50
+    if-eqz v7, :cond_1
+
+    .line 51
+    .line 52
+    invoke-virtual {v1, v6, v7}, Lcom/tencent/luggage/wxa/nr/a;->a(ILjava/lang/String;)V
+
+    .line 53
+    .line 54
+    .line 55
+    :cond_1
+    iget-object v6, v0, Lcom/tencent/luggage/wxa/in/d5;->f:Ljava/lang/String;
+
+    .line 56
+    .line 57
+    if-eqz v6, :cond_2
+
+    .line 58
+    .line 59
+    invoke-virtual {v1, v5, v6}, Lcom/tencent/luggage/wxa/nr/a;->a(ILjava/lang/String;)V
+
+    .line 60
+    .line 61
+    .line 62
+    :cond_2
+    iget v5, v0, Lcom/tencent/luggage/wxa/in/d5;->g:I
+
+    .line 63
+    .line 64
+    invoke-virtual {v1, v4, v5}, Lcom/tencent/luggage/wxa/nr/a;->b(II)V
+
+    .line 65
+    .line 66
+    .line 67
+    iget-object v4, v0, Lcom/tencent/luggage/wxa/in/d5;->h:Ljava/lang/String;
+
+    .line 68
+    .line 69
+    if-eqz v4, :cond_3
+
+    .line 70
+    .line 71
+    invoke-virtual {v1, v3, v4}, Lcom/tencent/luggage/wxa/nr/a;->a(ILjava/lang/String;)V
+
+    .line 72
+    .line 73
+    .line 74
+    :cond_3
+    iget-object v3, v0, Lcom/tencent/luggage/wxa/in/d5;->i:Ljava/lang/String;
+
+    .line 75
+    .line 76
+    if-eqz v3, :cond_4
+
+    .line 77
+    .line 78
+    invoke-virtual {v1, v13, v3}, Lcom/tencent/luggage/wxa/nr/a;->a(ILjava/lang/String;)V
+
+    .line 79
+    .line 80
+    .line 81
+    :cond_4
+    iget v3, v0, Lcom/tencent/luggage/wxa/in/d5;->j:I
+
+    .line 82
+    .line 83
+    invoke-virtual {v1, v2, v3}, Lcom/tencent/luggage/wxa/nr/a;->b(II)V
+
+    .line 84
+    .line 85
+    .line 86
+    iget v2, v0, Lcom/tencent/luggage/wxa/in/d5;->k:I
+
+    .line 87
+    .line 88
+    invoke-virtual {v1, v15, v2}, Lcom/tencent/luggage/wxa/nr/a;->b(II)V
+
+    .line 89
+    .line 90
+    .line 91
+    iget v2, v0, Lcom/tencent/luggage/wxa/in/d5;->l:I
+
+    .line 92
+    .line 93
+    invoke-virtual {v1, v14, v2}, Lcom/tencent/luggage/wxa/nr/a;->b(II)V
+
+    .line 94
+    .line 95
+    .line 96
+    iget-object v2, v0, Lcom/tencent/luggage/wxa/in/d5;->m:Ljava/lang/String;
+
+    .line 97
+    .line 98
+    if-eqz v2, :cond_5
+
+    .line 99
+    .line 100
+    invoke-virtual {v1, v12, v2}, Lcom/tencent/luggage/wxa/nr/a;->a(ILjava/lang/String;)V
+
+    .line 101
+    .line 102
+    .line 103
+    :cond_5
+    iget-object v2, v0, Lcom/tencent/luggage/wxa/in/d5;->n:Ljava/lang/String;
+
+    .line 104
+    .line 105
+    if-eqz v2, :cond_6
+
+    .line 106
+    .line 107
+    invoke-virtual {v1, v11, v2}, Lcom/tencent/luggage/wxa/nr/a;->a(ILjava/lang/String;)V
+
+    .line 108
+    .line 109
+    .line 110
+    :cond_6
+    iget-object v2, v0, Lcom/tencent/luggage/wxa/in/d5;->o:Ljava/lang/String;
+
+    .line 111
+    .line 112
+    if-eqz v2, :cond_7
+
+    .line 113
+    .line 114
+    invoke-virtual {v1, v9, v2}, Lcom/tencent/luggage/wxa/nr/a;->a(ILjava/lang/String;)V
+
+    .line 115
+    .line 116
+    .line 117
+    :cond_7
+    iget v2, v0, Lcom/tencent/luggage/wxa/in/d5;->p:I
+
+    .line 118
+    .line 119
+    invoke-virtual {v1, v10, v2}, Lcom/tencent/luggage/wxa/nr/a;->b(II)V
+
+    .line 120
+    .line 121
+    .line 122
+    iget-object v2, v0, Lcom/tencent/luggage/wxa/in/d5;->q:Ljava/lang/String;
+
+    .line 123
+    .line 124
+    if-eqz v2, :cond_8
+
+    .line 125
+    .line 126
+    const/16 v3, 0xe
+
+    .line 127
+    .line 128
+    invoke-virtual {v1, v3, v2}, Lcom/tencent/luggage/wxa/nr/a;->a(ILjava/lang/String;)V
+
+    .line 129
+    .line 130
+    .line 131
+    :cond_8
+    iget-object v2, v0, Lcom/tencent/luggage/wxa/in/d5;->r:Ljava/lang/String;
+
+    .line 132
+    .line 133
+    if-eqz v2, :cond_9
+
+    .line 134
+    .line 135
+    const/16 v3, 0xf
+
+    .line 136
+    .line 137
+    invoke-virtual {v1, v3, v2}, Lcom/tencent/luggage/wxa/nr/a;->a(ILjava/lang/String;)V
+
+    .line 138
+    .line 139
+    .line 140
+    :cond_9
+    iget-object v2, v0, Lcom/tencent/luggage/wxa/in/d5;->s:Ljava/lang/String;
+
+    .line 141
+    .line 142
+    if-eqz v2, :cond_a
+
+    .line 143
+    .line 144
+    const/16 v3, 0x10
+
+    .line 145
+    .line 146
+    invoke-virtual {v1, v3, v2}, Lcom/tencent/luggage/wxa/nr/a;->a(ILjava/lang/String;)V
+
+    .line 147
+    .line 148
+    .line 149
+    :cond_a
+    iget v2, v0, Lcom/tencent/luggage/wxa/in/d5;->t:I
+
+    .line 150
+    .line 151
+    const/16 v3, 0x11
+
+    .line 152
+    .line 153
+    invoke-virtual {v1, v3, v2}, Lcom/tencent/luggage/wxa/nr/a;->b(II)V
+
+    .line 154
+    .line 155
+    .line 156
+    iget v2, v0, Lcom/tencent/luggage/wxa/in/d5;->u:I
+
+    .line 157
+    .line 158
+    const/16 v3, 0x12
+
+    .line 159
+    .line 160
+    invoke-virtual {v1, v3, v2}, Lcom/tencent/luggage/wxa/nr/a;->b(II)V
+
+    .line 161
+    .line 162
+    .line 163
+    iget v2, v0, Lcom/tencent/luggage/wxa/in/d5;->v:I
+
+    .line 164
+    .line 165
+    const/16 v3, 0x13
+
+    .line 166
+    .line 167
+    invoke-virtual {v1, v3, v2}, Lcom/tencent/luggage/wxa/nr/a;->b(II)V
+
+    .line 168
+    .line 169
+    .line 170
+    iget v2, v0, Lcom/tencent/luggage/wxa/in/d5;->w:I
+
+    .line 171
+    .line 172
+    const/16 v3, 0x14
+
+    .line 173
+    .line 174
+    invoke-virtual {v1, v3, v2}, Lcom/tencent/luggage/wxa/nr/a;->b(II)V
+
+    .line 175
+    .line 176
+    .line 177
+    iget-wide v2, v0, Lcom/tencent/luggage/wxa/in/d5;->x:J
+
+    .line 178
+    .line 179
+    const/16 v4, 0x15
+
+    .line 180
+    .line 181
+    invoke-virtual {v1, v4, v2, v3}, Lcom/tencent/luggage/wxa/nr/a;->a(IJ)V
+
+    .line 182
+    .line 183
+    .line 184
+    iget v2, v0, Lcom/tencent/luggage/wxa/in/d5;->y:I
+
+    .line 185
+    .line 186
+    const/16 v3, 0x16
+
+    .line 187
+    .line 188
+    invoke-virtual {v1, v3, v2}, Lcom/tencent/luggage/wxa/nr/a;->b(II)V
+
+    .line 189
+    .line 190
+    .line 191
+    iget v2, v0, Lcom/tencent/luggage/wxa/in/d5;->z:I
+
+    .line 192
+    .line 193
+    const/16 v3, 0x17
+
+    .line 194
+    .line 195
+    invoke-virtual {v1, v3, v2}, Lcom/tencent/luggage/wxa/nr/a;->b(II)V
+
+    .line 196
+    .line 197
+    .line 198
+    return v16
+
+    .line 199
+    :cond_b
+    if-ne v1, v7, :cond_17
+
+    .line 200
+    .line 201
+    iget-object v1, v0, Lcom/tencent/luggage/wxa/in/s8;->d:Lcom/tencent/luggage/wxa/in/g0;
+
+    .line 202
+    .line 203
+    if-eqz v1, :cond_c
+
+    .line 204
+    .line 205
+    invoke-virtual {v1}, Lcom/tencent/luggage/wxa/gn/b;->a()I
+
+    .line 206
+    .line 207
+    .line 208
+    move-result v1
+
+    .line 209
+    invoke-static {v7, v1}, Lcom/tencent/luggage/wxa/hr/a;->c(II)I
+
+    .line 210
+    .line 211
+    .line 212
+    move-result v1
+
+    .line 213
+    add-int/lit8 v16, v1, 0x0
+
+    .line 214
+    .line 215
+    :cond_c
+    iget-object v1, v0, Lcom/tencent/luggage/wxa/in/d5;->e:Ljava/lang/String;
+
+    .line 216
+    .line 217
+    if-eqz v1, :cond_d
+
+    .line 218
+    .line 219
+    invoke-static {v6, v1}, Lcom/tencent/luggage/wxa/hr/a;->a(ILjava/lang/String;)I
+
+    .line 220
+    .line 221
+    .line 222
+    move-result v1
+
+    .line 223
+    add-int v16, v16, v1
+
+    .line 224
+    .line 225
+    :cond_d
+    iget-object v1, v0, Lcom/tencent/luggage/wxa/in/d5;->f:Ljava/lang/String;
+
+    .line 226
+    .line 227
+    if-eqz v1, :cond_e
+
+    .line 228
+    .line 229
+    invoke-static {v5, v1}, Lcom/tencent/luggage/wxa/hr/a;->a(ILjava/lang/String;)I
+
+    .line 230
+    .line 231
+    .line 232
+    move-result v1
+
+    .line 233
+    add-int v16, v16, v1
+
+    .line 234
+    .line 235
+    :cond_e
+    iget v1, v0, Lcom/tencent/luggage/wxa/in/d5;->g:I
+
+    .line 236
+    .line 237
+    invoke-static {v4, v1}, Lcom/tencent/luggage/wxa/hr/a;->b(II)I
+
+    .line 238
+    .line 239
+    .line 240
+    move-result v1
+
+    .line 241
+    add-int v16, v16, v1
+
+    .line 242
+    .line 243
+    iget-object v1, v0, Lcom/tencent/luggage/wxa/in/d5;->h:Ljava/lang/String;
+
+    .line 244
+    .line 245
+    if-eqz v1, :cond_f
+
+    .line 246
+    .line 247
+    invoke-static {v3, v1}, Lcom/tencent/luggage/wxa/hr/a;->a(ILjava/lang/String;)I
+
+    .line 248
+    .line 249
+    .line 250
+    move-result v1
+
+    .line 251
+    add-int v16, v16, v1
+
+    .line 252
+    .line 253
+    :cond_f
+    iget-object v1, v0, Lcom/tencent/luggage/wxa/in/d5;->i:Ljava/lang/String;
+
+    .line 254
+    .line 255
+    if-eqz v1, :cond_10
+
+    .line 256
+    .line 257
+    invoke-static {v13, v1}, Lcom/tencent/luggage/wxa/hr/a;->a(ILjava/lang/String;)I
+
+    .line 258
+    .line 259
+    .line 260
+    move-result v1
+
+    .line 261
+    add-int v16, v16, v1
+
+    .line 262
+    .line 263
+    :cond_10
+    iget v1, v0, Lcom/tencent/luggage/wxa/in/d5;->j:I
+
+    .line 264
+    .line 265
+    invoke-static {v2, v1}, Lcom/tencent/luggage/wxa/hr/a;->b(II)I
+
+    .line 266
+    .line 267
+    .line 268
+    move-result v1
+
+    .line 269
+    add-int v16, v16, v1
+
+    .line 270
+    .line 271
+    iget v1, v0, Lcom/tencent/luggage/wxa/in/d5;->k:I
+
+    .line 272
+    .line 273
+    invoke-static {v15, v1}, Lcom/tencent/luggage/wxa/hr/a;->b(II)I
+
+    .line 274
+    .line 275
+    .line 276
+    move-result v1
+
+    .line 277
+    add-int v16, v16, v1
+
+    .line 278
+    .line 279
+    iget v1, v0, Lcom/tencent/luggage/wxa/in/d5;->l:I
+
+    .line 280
+    .line 281
+    invoke-static {v14, v1}, Lcom/tencent/luggage/wxa/hr/a;->b(II)I
+
+    .line 282
+    .line 283
+    .line 284
+    move-result v1
+
+    .line 285
+    add-int v16, v16, v1
+
+    .line 286
+    .line 287
+    iget-object v1, v0, Lcom/tencent/luggage/wxa/in/d5;->m:Ljava/lang/String;
+
+    .line 288
+    .line 289
+    if-eqz v1, :cond_11
+
+    .line 290
+    .line 291
+    invoke-static {v12, v1}, Lcom/tencent/luggage/wxa/hr/a;->a(ILjava/lang/String;)I
+
+    .line 292
+    .line 293
+    .line 294
+    move-result v1
+
+    .line 295
+    add-int v16, v16, v1
+
+    .line 296
+    .line 297
+    :cond_11
+    iget-object v1, v0, Lcom/tencent/luggage/wxa/in/d5;->n:Ljava/lang/String;
+
+    .line 298
+    .line 299
+    if-eqz v1, :cond_12
+
+    .line 300
+    .line 301
+    invoke-static {v11, v1}, Lcom/tencent/luggage/wxa/hr/a;->a(ILjava/lang/String;)I
+
+    .line 302
+    .line 303
+    .line 304
+    move-result v1
+
+    .line 305
+    add-int v16, v16, v1
+
+    .line 306
+    .line 307
+    :cond_12
+    iget-object v1, v0, Lcom/tencent/luggage/wxa/in/d5;->o:Ljava/lang/String;
+
+    .line 308
+    .line 309
+    if-eqz v1, :cond_13
+
+    .line 310
+    .line 311
+    invoke-static {v9, v1}, Lcom/tencent/luggage/wxa/hr/a;->a(ILjava/lang/String;)I
+
+    .line 312
+    .line 313
+    .line 314
+    move-result v1
+
+    .line 315
+    add-int v16, v16, v1
+
+    .line 316
+    .line 317
+    :cond_13
+    iget v1, v0, Lcom/tencent/luggage/wxa/in/d5;->p:I
+
+    .line 318
+    .line 319
+    invoke-static {v10, v1}, Lcom/tencent/luggage/wxa/hr/a;->b(II)I
+
+    .line 320
+    .line 321
+    .line 322
+    move-result v1
+
+    .line 323
+    add-int v16, v16, v1
+
+    .line 324
+    .line 325
+    iget-object v1, v0, Lcom/tencent/luggage/wxa/in/d5;->q:Ljava/lang/String;
+
+    .line 326
+    .line 327
+    if-eqz v1, :cond_14
+
+    .line 328
+    .line 329
+    const/16 v2, 0xe
+
+    .line 330
+    .line 331
+    invoke-static {v2, v1}, Lcom/tencent/luggage/wxa/hr/a;->a(ILjava/lang/String;)I
+
+    .line 332
+    .line 333
+    .line 334
+    move-result v1
+
+    .line 335
+    add-int v16, v16, v1
+
+    .line 336
+    .line 337
+    :cond_14
+    iget-object v1, v0, Lcom/tencent/luggage/wxa/in/d5;->r:Ljava/lang/String;
+
+    .line 338
+    .line 339
+    if-eqz v1, :cond_15
+
+    .line 340
+    .line 341
+    const/16 v2, 0xf
+
+    .line 342
+    .line 343
+    invoke-static {v2, v1}, Lcom/tencent/luggage/wxa/hr/a;->a(ILjava/lang/String;)I
+
+    .line 344
+    .line 345
+    .line 346
+    move-result v1
+
+    .line 347
+    add-int v16, v16, v1
+
+    .line 348
+    .line 349
+    :cond_15
+    iget-object v1, v0, Lcom/tencent/luggage/wxa/in/d5;->s:Ljava/lang/String;
+
+    .line 350
+    .line 351
+    if-eqz v1, :cond_16
+
+    .line 352
+    .line 353
+    const/16 v2, 0x10
+
+    .line 354
+    .line 355
+    invoke-static {v2, v1}, Lcom/tencent/luggage/wxa/hr/a;->a(ILjava/lang/String;)I
+
+    .line 356
+    .line 357
+    .line 358
+    move-result v1
+
+    .line 359
+    add-int v16, v16, v1
+
+    .line 360
+    .line 361
+    :cond_16
+    iget v1, v0, Lcom/tencent/luggage/wxa/in/d5;->t:I
+
+    .line 362
+    .line 363
+    const/16 v2, 0x11
+
+    .line 364
+    .line 365
+    invoke-static {v2, v1}, Lcom/tencent/luggage/wxa/hr/a;->b(II)I
+
+    .line 366
+    .line 367
+    .line 368
+    move-result v1
+
+    .line 369
+    add-int v16, v16, v1
+
+    .line 370
+    .line 371
+    iget v1, v0, Lcom/tencent/luggage/wxa/in/d5;->u:I
+
+    .line 372
+    .line 373
+    const/16 v2, 0x12
+
+    .line 374
+    .line 375
+    invoke-static {v2, v1}, Lcom/tencent/luggage/wxa/hr/a;->b(II)I
+
+    .line 376
+    .line 377
+    .line 378
+    move-result v1
+
+    .line 379
+    add-int v16, v16, v1
+
+    .line 380
+    .line 381
+    iget v1, v0, Lcom/tencent/luggage/wxa/in/d5;->v:I
+
+    .line 382
+    .line 383
+    const/16 v2, 0x13
+
+    .line 384
+    .line 385
+    invoke-static {v2, v1}, Lcom/tencent/luggage/wxa/hr/a;->b(II)I
+
+    .line 386
+    .line 387
+    .line 388
+    move-result v1
+
+    .line 389
+    add-int v16, v16, v1
+
+    .line 390
+    .line 391
+    iget v1, v0, Lcom/tencent/luggage/wxa/in/d5;->w:I
+
+    .line 392
+    .line 393
+    const/16 v2, 0x14
+
+    .line 394
+    .line 395
+    invoke-static {v2, v1}, Lcom/tencent/luggage/wxa/hr/a;->b(II)I
+
+    .line 396
+    .line 397
+    .line 398
+    move-result v1
+
+    .line 399
+    add-int v16, v16, v1
+
+    .line 400
+    .line 401
+    iget-wide v1, v0, Lcom/tencent/luggage/wxa/in/d5;->x:J
+
+    .line 402
+    .line 403
+    const/16 v3, 0x15
+
+    .line 404
+    .line 405
+    invoke-static {v3, v1, v2}, Lcom/tencent/luggage/wxa/hr/a;->a(IJ)I
+
+    .line 406
+    .line 407
+    .line 408
+    move-result v1
+
+    .line 409
+    add-int v16, v16, v1
+
+    .line 410
+    .line 411
+    iget v1, v0, Lcom/tencent/luggage/wxa/in/d5;->y:I
+
+    .line 412
+    .line 413
+    const/16 v2, 0x16
+
+    .line 414
+    .line 415
+    invoke-static {v2, v1}, Lcom/tencent/luggage/wxa/hr/a;->b(II)I
+
+    .line 416
+    .line 417
+    .line 418
+    move-result v1
+
+    .line 419
+    add-int v16, v16, v1
+
+    .line 420
+    .line 421
+    iget v1, v0, Lcom/tencent/luggage/wxa/in/d5;->z:I
+
+    .line 422
+    .line 423
+    const/16 v2, 0x17
+
+    .line 424
+    .line 425
+    invoke-static {v2, v1}, Lcom/tencent/luggage/wxa/hr/a;->b(II)I
+
+    .line 426
+    .line 427
+    .line 428
+    move-result v1
+
+    .line 429
+    add-int v16, v16, v1
+
+    .line 430
+    .line 431
+    return v16
+
+    .line 432
+    :cond_17
+    if-ne v1, v6, :cond_1a
+
+    .line 433
+    .line 434
+    aget-object v1, p2, v16
+
+    .line 435
+    .line 436
+    check-cast v1, [B
+
+    .line 437
+    .line 438
+    new-instance v2, Lcom/tencent/luggage/wxa/ir/a;
+
+    .line 439
+    .line 440
+    sget-object v3, Lcom/tencent/luggage/wxa/gn/b;->c:Lcom/tencent/luggage/wxa/jr/b;
+
+    .line 441
+    .line 442
+    invoke-direct {v2, v1, v3}, Lcom/tencent/luggage/wxa/ir/a;-><init>([BLcom/tencent/luggage/wxa/jr/b;)V
+
+    .line 443
+    .line 444
+    .line 445
+    invoke-static {v2}, Lcom/tencent/luggage/wxa/gn/b;->a(Lcom/tencent/luggage/wxa/ir/a;)I
+
+    .line 446
+    .line 447
+    .line 448
+    move-result v1
+
+    .line 449
+    :goto_0
+    if-lez v1, :cond_19
+
+    .line 450
+    .line 451
+    invoke-super {v0, v2, v0, v1}, Lcom/tencent/luggage/wxa/gn/b;->a(Lcom/tencent/luggage/wxa/ir/a;Lcom/tencent/luggage/wxa/gn/b;I)Z
+
+    .line 452
+    .line 453
+    .line 454
+    move-result v1
+
+    .line 455
+    if-nez v1, :cond_18
+
+    .line 456
+    .line 457
+    invoke-virtual {v2}, Lcom/tencent/luggage/wxa/ir/a;->b()V
+
+    .line 458
+    .line 459
+    .line 460
+    :cond_18
+    invoke-static {v2}, Lcom/tencent/luggage/wxa/gn/b;->a(Lcom/tencent/luggage/wxa/ir/a;)I
+
+    .line 461
+    .line 462
+    .line 463
+    move-result v1
+
+    .line 464
+    goto :goto_0
+
+    .line 465
+    :cond_19
+    return v16
+
+    .line 466
+    :cond_1a
+    const/4 v2, -0x1
+
+    .line 467
+    if-ne v1, v5, :cond_1d
+
+    .line 468
+    .line 469
+    aget-object v1, p2, v16
+
+    .line 470
+    .line 471
+    check-cast v1, Lcom/tencent/luggage/wxa/ir/a;
+
+    .line 472
+    .line 473
+    aget-object v3, p2, v7
+
+    .line 474
+    .line 475
+    check-cast v3, Lcom/tencent/luggage/wxa/in/d5;
+
+    .line 476
+    .line 477
+    aget-object v4, p2, v6
+
+    .line 478
+    .line 479
+    check-cast v4, Ljava/lang/Integer;
+
+    .line 480
+    .line 481
+    invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
+
+    .line 482
+    .line 483
+    .line 484
+    move-result v4
+
+    .line 485
+    packed-switch v4, :pswitch_data_0
+
+    .line 486
+    .line 487
+    .line 488
+    return v2
+
+    .line 489
+    :pswitch_0
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->f(I)I
+
+    .line 490
+    .line 491
+    .line 492
+    move-result v1
+
+    .line 493
+    iput v1, v3, Lcom/tencent/luggage/wxa/in/d5;->z:I
+
+    .line 494
+    .line 495
+    return v16
+
+    .line 496
+    :pswitch_1
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->f(I)I
+
+    .line 497
+    .line 498
+    .line 499
+    move-result v1
+
+    .line 500
+    iput v1, v3, Lcom/tencent/luggage/wxa/in/d5;->y:I
+
+    .line 501
+    .line 502
+    return v16
+
+    .line 503
+    :pswitch_2
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->g(I)J
+
+    .line 504
+    .line 505
+    .line 506
+    move-result-wide v1
+
+    .line 507
+    iput-wide v1, v3, Lcom/tencent/luggage/wxa/in/d5;->x:J
+
+    .line 508
+    .line 509
+    return v16
+
+    .line 510
+    :pswitch_3
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->f(I)I
+
+    .line 511
+    .line 512
+    .line 513
+    move-result v1
+
+    .line 514
+    iput v1, v3, Lcom/tencent/luggage/wxa/in/d5;->w:I
+
+    .line 515
+    .line 516
+    return v16
+
+    .line 517
+    :pswitch_4
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->f(I)I
+
+    .line 518
+    .line 519
+    .line 520
+    move-result v1
+
+    .line 521
+    iput v1, v3, Lcom/tencent/luggage/wxa/in/d5;->v:I
+
+    .line 522
+    .line 523
+    return v16
+
+    .line 524
+    :pswitch_5
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->f(I)I
+
+    .line 525
+    .line 526
+    .line 527
+    move-result v1
+
+    .line 528
+    iput v1, v3, Lcom/tencent/luggage/wxa/in/d5;->u:I
+
+    .line 529
+    .line 530
+    return v16
+
+    .line 531
+    :pswitch_6
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->f(I)I
+
+    .line 532
+    .line 533
+    .line 534
+    move-result v1
+
+    .line 535
+    iput v1, v3, Lcom/tencent/luggage/wxa/in/d5;->t:I
+
+    .line 536
+    .line 537
+    return v16
+
+    .line 538
+    :pswitch_7
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->i(I)Ljava/lang/String;
+
+    .line 539
+    .line 540
+    .line 541
+    move-result-object v1
+
+    .line 542
+    iput-object v1, v3, Lcom/tencent/luggage/wxa/in/d5;->s:Ljava/lang/String;
+
+    .line 543
+    .line 544
+    return v16
+
+    .line 545
+    :pswitch_8
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->i(I)Ljava/lang/String;
+
+    .line 546
+    .line 547
+    .line 548
+    move-result-object v1
+
+    .line 549
+    iput-object v1, v3, Lcom/tencent/luggage/wxa/in/d5;->r:Ljava/lang/String;
+
+    .line 550
+    .line 551
+    return v16
+
+    .line 552
+    :pswitch_9
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->i(I)Ljava/lang/String;
+
+    .line 553
+    .line 554
+    .line 555
+    move-result-object v1
+
+    .line 556
+    iput-object v1, v3, Lcom/tencent/luggage/wxa/in/d5;->q:Ljava/lang/String;
+
+    .line 557
+    .line 558
+    return v16
+
+    .line 559
+    :pswitch_a
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->f(I)I
+
+    .line 560
+    .line 561
+    .line 562
+    move-result v1
+
+    .line 563
+    iput v1, v3, Lcom/tencent/luggage/wxa/in/d5;->p:I
+
+    .line 564
+    .line 565
+    return v16
+
+    .line 566
+    :pswitch_b
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->i(I)Ljava/lang/String;
+
+    .line 567
+    .line 568
+    .line 569
+    move-result-object v1
+
+    .line 570
+    iput-object v1, v3, Lcom/tencent/luggage/wxa/in/d5;->o:Ljava/lang/String;
+
+    .line 571
+    .line 572
+    return v16
+
+    .line 573
+    :pswitch_c
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->i(I)Ljava/lang/String;
+
+    .line 574
+    .line 575
+    .line 576
+    move-result-object v1
+
+    .line 577
+    iput-object v1, v3, Lcom/tencent/luggage/wxa/in/d5;->n:Ljava/lang/String;
+
+    .line 578
+    .line 579
+    return v16
+
+    .line 580
+    :pswitch_d
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->i(I)Ljava/lang/String;
+
+    .line 581
+    .line 582
+    .line 583
+    move-result-object v1
+
+    .line 584
+    iput-object v1, v3, Lcom/tencent/luggage/wxa/in/d5;->m:Ljava/lang/String;
+
+    .line 585
+    .line 586
+    return v16
+
+    .line 587
+    :pswitch_e
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->f(I)I
+
+    .line 588
+    .line 589
+    .line 590
+    move-result v1
+
+    .line 591
+    iput v1, v3, Lcom/tencent/luggage/wxa/in/d5;->l:I
+
+    .line 592
+    .line 593
+    return v16
+
+    .line 594
+    :pswitch_f
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->f(I)I
+
+    .line 595
+    .line 596
+    .line 597
+    move-result v1
+
+    .line 598
+    iput v1, v3, Lcom/tencent/luggage/wxa/in/d5;->k:I
+
+    .line 599
+    .line 600
+    return v16
+
+    .line 601
+    :pswitch_10
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->f(I)I
+
+    .line 602
+    .line 603
+    .line 604
+    move-result v1
+
+    .line 605
+    iput v1, v3, Lcom/tencent/luggage/wxa/in/d5;->j:I
+
+    .line 606
+    .line 607
+    return v16
+
+    .line 608
+    :pswitch_11
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->i(I)Ljava/lang/String;
+
+    .line 609
+    .line 610
+    .line 611
+    move-result-object v1
+
+    .line 612
+    iput-object v1, v3, Lcom/tencent/luggage/wxa/in/d5;->i:Ljava/lang/String;
+
+    .line 613
+    .line 614
+    return v16
+
+    .line 615
+    :pswitch_12
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->i(I)Ljava/lang/String;
+
+    .line 616
+    .line 617
+    .line 618
+    move-result-object v1
+
+    .line 619
+    iput-object v1, v3, Lcom/tencent/luggage/wxa/in/d5;->h:Ljava/lang/String;
+
+    .line 620
+    .line 621
+    return v16
+
+    .line 622
+    :pswitch_13
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->f(I)I
+
+    .line 623
+    .line 624
+    .line 625
+    move-result v1
+
+    .line 626
+    iput v1, v3, Lcom/tencent/luggage/wxa/in/d5;->g:I
+
+    .line 627
+    .line 628
+    return v16
+
+    .line 629
+    :pswitch_14
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->i(I)Ljava/lang/String;
+
+    .line 630
+    .line 631
+    .line 632
+    move-result-object v1
+
+    .line 633
+    iput-object v1, v3, Lcom/tencent/luggage/wxa/in/d5;->f:Ljava/lang/String;
+
+    .line 634
+    .line 635
+    return v16
+
+    .line 636
+    :pswitch_15
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->i(I)Ljava/lang/String;
+
+    .line 637
+    .line 638
+    .line 639
+    move-result-object v1
+
+    .line 640
+    iput-object v1, v3, Lcom/tencent/luggage/wxa/in/d5;->e:Ljava/lang/String;
+
+    .line 641
+    .line 642
+    return v16
+
+    .line 643
+    :pswitch_16
+    invoke-virtual {v1, v4}, Lcom/tencent/luggage/wxa/ir/a;->h(I)Ljava/util/LinkedList;
+
+    .line 644
+    .line 645
+    .line 646
+    move-result-object v1
+
+    .line 647
+    invoke-virtual {v1}, Ljava/util/LinkedList;->size()I
+
+    .line 648
+    .line 649
+    .line 650
+    move-result v2
+
+    .line 651
+    move/from16 v4, v16
+
+    .line 652
+    .line 653
+    :goto_1
+    if-ge v4, v2, :cond_1c
+
+    .line 654
+    .line 655
+    invoke-virtual {v1, v4}, Ljava/util/LinkedList;->get(I)Ljava/lang/Object;
+
+    .line 656
+    .line 657
+    .line 658
+    move-result-object v5
+
+    .line 659
+    check-cast v5, [B
+
+    .line 660
+    .line 661
+    new-instance v6, Lcom/tencent/luggage/wxa/in/g0;
+
+    .line 662
+    .line 663
+    invoke-direct {v6}, Lcom/tencent/luggage/wxa/in/g0;-><init>()V
+
+    .line 664
+    .line 665
+    .line 666
+    if-eqz v5, :cond_1b
+
+    .line 667
+    .line 668
+    array-length v7, v5
+
+    .line 669
+    if-lez v7, :cond_1b
+
+    .line 670
+    .line 671
+    invoke-virtual {v6, v5}, Lcom/tencent/luggage/wxa/gn/b;->a([B)Lcom/tencent/luggage/wxa/gn/b;
+
+    .line 672
+    .line 673
+    .line 674
+    :cond_1b
+    iput-object v6, v3, Lcom/tencent/luggage/wxa/in/s8;->d:Lcom/tencent/luggage/wxa/in/g0;
+
+    .line 675
+    .line 676
+    add-int/lit8 v4, v4, 0x1
+
+    .line 677
+    .line 678
+    goto :goto_1
+
+    .line 679
+    :cond_1c
+    return v16
+
+    .line 680
+    :cond_1d
+    return v2
+
+    .line 681
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_16
+        :pswitch_15
+        :pswitch_14
+        :pswitch_13
+        :pswitch_12
+        :pswitch_11
+        :pswitch_10
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

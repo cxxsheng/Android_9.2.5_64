@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="34.0dip" android:layout_height="34.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/wrn" android:layout_width="22.0dip" android:layout_height="22.0dip" />
+    <ViewStub android:id="@id/w3h" android:layout="@layout/eim" android:layout_width="34.0dip" android:layout_height="34.0dip" />
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="bottom|center|right" android:id="@id/wpa" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="-1.0dip" android:layout_marginBottom="3.0dip" app:ei="true" />
+</FrameLayout>

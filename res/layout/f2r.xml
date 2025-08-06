@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/si2" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/5nb" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.159" />
+    <TextView android:textSize="32.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/w2c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" app:aoi="@id/5nb" app:aon="fic" app:ap6="fic" />
+    <TextView android:textSize="20.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/w2b" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap9="@id/5nb" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/xpg" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.269" />
+    <com.tencent.image.URLImageView android:id="@id/w2_" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aom="1:1" app:aon="fic" app:aot="428.0dip" app:ap6="fic" app:ap9="@id/xpg" app:ape="428.0dip" />
+    <ImageView android:layout_gravity="center" android:id="@id/w2a" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" app:aoh="@id/w2_" app:aon="fic" app:ap6="fic" app:ap_="@id/w2_" />
+</androidx.constraintlayout.widget.ConstraintLayout>

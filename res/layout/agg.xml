@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:control="http://schemas.android.com/apk/res-auto">
+    <View android:layout_marginBottom="15.0dip" style="@style/ta" />
+    <com.tenpay.sdk.view.NameValueText android:gravity="center_vertical" android:id="@id/jeu" android:layout_width="fill_parent" android:layout_height="35.0dip" control:axg="提现金额" control:axh="777777" control:axi="16" control:blt="32" control:blu="" control:blv="000000" control:blw="23" />
+    <com.tenpay.sdk.view.NameValueText android:gravity="center_vertical" android:id="@id/jet" android:layout_width="fill_parent" android:layout_height="35.0dip" control:axg="手续费" control:axh="777777" control:axi="16" control:blt="32" control:blu="" control:blv="777777" control:blw="16" />
+    <com.tenpay.sdk.view.NameValueText android:gravity="center_vertical" android:id="@id/fj8" android:layout_width="fill_parent" android:layout_height="35.0dip" control:axg="实扣余额" control:axh="777777" control:axi="16" control:blt="32" control:blu="" control:blv="777777" control:blw="16" />
+    <View android:layout_marginTop="13.0dip" android:layout_marginBottom="18.0dip" style="@style/ta" />
+    <com.tenpay.sdk.view.NameValueText android:id="@id/l4d" android:layout_width="fill_parent" android:layout_height="wrap_content" control:a_q="777777" control:a_r="16" control:axg="提现银行卡" control:blu="" />
+    <com.tenpay.sdk.view.NameValueText android:id="@id/gi6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginBottom="18.0dip" control:a_q="777777" control:a_r="16" control:axg="交易订单" control:blu="" control:blw="14" />
+</merge>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/bja" android:background="@drawable/qui_common_bg_middle_light_bg_cornor_16" android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/3zh" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/y6q" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_chevron_left" android:layout_centerVertical="true" />
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/68c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <View android:id="@id/e_1" android:background="#ffebedf5" android:visibility="visible" android:layout_width="210.0dip" android:layout_height="0.5dip" android:layout_marginTop="15.0dip" android:layout_marginBottom="16.0dip" android:layout_below="@id/3zh" android:layout_centerHorizontal="true" />
+    <ListView android:id="@id/z1o" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="@null" android:layout_below="@id/e_1" />
+</RelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="142.0dip" app:ap0="fic" app:ap_="fic"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/tc7" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="24.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="15.0dip" android:layout_marginHorizontal="16.0dip" app:aoh="fic" app:ap0="fic">
+        <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/z21" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginEnd="4.0dip" app:aoh="fic" app:ap0="fic" app:ap3="@id/az1" app:ap_="fic" />
+        <ImageView android:id="@id/az1" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_close_filled_icon_white" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

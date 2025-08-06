@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.flexbox.FlexboxLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:paddingTop="3.3299866dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:7v="as_" app:af9="u7i" app:ank="as_" app:ao7="4za"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.flexbox.FlexboxLayout android:paddingLeft="16.0dip" android:paddingTop="10.0dip" android:paddingRight="16.0dip" android:paddingBottom="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" app:7v="as_" app:af9="47w" app:ank="4to" app:ao7="4za">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/6_j" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/6ik" android:includeFontPadding="false" app:ao7="t6t" app:apm="0.0" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/6_h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="添加机器人后可使用指令" android:includeFontPadding="false" app:ao7="t6t" />
+    </com.google.android.flexbox.FlexboxLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/u7t" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="10.0dip" app:ao6="androidx.recyclerview.widget.GridLayoutManager" app:b_9="2" />
+    <com.google.android.flexbox.FlexboxLayout android:layout_gravity="center" android:id="@id/zju" android:layout_width="wrap_content" android:layout_height="38.0dip" app:7v="as_" app:af9="47w" app:ank="as_">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/zjv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" app:ao7="t6t" app:apm="0.0" />
+        <ImageView android:id="@id/zjt" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginLeft="3.0dip" android:src="@drawable/qui_chevron_down_icon_secondary" app:apm="0.0" />
+    </com.google.android.flexbox.FlexboxLayout>
+</com.google.android.flexbox.FlexboxLayout>

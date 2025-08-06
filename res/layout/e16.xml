@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/tt7" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/tt1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <FrameLayout android:id="@id/tt0" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_alignParentTop="true" app:aoh="fic" app:aom="16:9" app:aon="fic" app:ap6="fic" app:ap_="fic">
+                <ImageView android:id="@id/tsw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" />
+                <com.tencent.mobileqq.ad.cardad.views.CardAdVideoViewContainer android:id="@id/tts" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <FrameLayout android:layout_gravity="right" android:id="@id/tt5" android:background="@drawable/jfp" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginTop="9.0dip" android:layout_marginEnd="13.0dip">
+                    <ImageView android:layout_gravity="center" android:id="@id/tt4" android:layout_width="10.0dip" android:layout_height="10.0dip" android:src="@drawable/jfq" />
+                </FrameLayout>
+            </FrameLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView android:textSize="@dimen/aym" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:layout_gravity="bottom" android:id="@id/tsq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="广告描述" android:maxLines="2" android:layout_below="@id/tt1" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" android:lineHeight="21.0dip" />
+        <RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:layout_below="@id/tsq" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip">
+            <ImageView android:id="@id/tsu" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_centerVertical="true" android:layout_marginEnd="4.0dip" />
+            <TextView android:textSize="@dimen/ayk" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/tt3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="广告名称" android:maxLines="1" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_toStartOf="@id/tsr" android:layout_toEndOf="@id/tsu" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/tsr" android:background="@drawable/jfh" android:layout_width="wrap_content" android:layout_height="12.0dip" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+                <TextView android:textSize="8.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_vertical" android:id="@id/tst" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="广告" android:includeFontPadding="false" android:layout_marginStart="4.0dip" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/tss" android:layout_width="6.0dip" android:layout_height="6.0dip" android:src="@drawable/jfj" android:layout_marginStart="3.0dip" android:layout_marginEnd="3.0dip" />
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</FrameLayout>

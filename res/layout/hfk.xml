@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/4qx" android:layout_width="0.0dip" android:layout_height="0.0dip" android:src="@drawable/ntv" android:scaleType="fitCenter" app:aoh="fic" app:aon="fic" app:aov="1.17" app:ap6="fic" app:ap_="fic" app:apa="0.25" />
+    <ImageView android:id="@id/4qk" android:layout_width="0.0dip" android:layout_height="0.0dip" android:src="@drawable/fpw" android:scaleType="fitStart" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/4qv" android:layout_width="0.0dip" android:layout_height="0.0dip" android:src="@drawable/nu7" android:scaleType="fitXY" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="@id/3qq" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/xhk" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.78" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/3qq" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.7" />
+    <ImageView android:id="@id/4qy" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/xhk" app:aom="H,1:1" app:aon="fic" app:ap6="fic" app:ap_="@id/xhk" app:apd="0am" app:apg="0.26" />
+    <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:ellipsize="end" android:id="@id/4ql" android:background="#fff5c870" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:maxEms="5" app:aon="fic" app:ap_="fic" />
+    <RelativeLayout android:ellipsize="end" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aon="fic" app:aow="0.0" app:ap6="fic" app:ap_="fic">
+        <TextView android:textSize="8.0sp" android:textColor="@android:color/white" android:ellipsize="end" android:gravity="center" android:id="@id/4qn" android:background="@drawable/lbp" android:layout_width="wrap_content" android:layout_height="13.5dip" android:maxLines="1" android:maxEms="5" android:paddingStart="4.0dip" android:paddingEnd="4.0dip" app:aon="fic" app:aow="0.0" app:ap6="fic" app:ap_="fic" app:apf="24.0dip" />
+    </RelativeLayout>
+    <ImageView android:id="@id/4qf" android:layout_width="24.0dip" android:layout_height="13.5dip" android:layout_margin="8.0dip" android:scaleType="fitCenter" app:ap6="fic" app:ap_="fic" />
+</merge>

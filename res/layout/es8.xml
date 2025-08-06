@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="239.0dip" android:layout_height="191.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/ddn" android:layout_width="239.0dip" android:layout_height="191.0dip" android:scaleType="centerCrop" />
+    <ImageView android:layout_gravity="center" android:id="@id/0fr" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" />
+</FrameLayout>

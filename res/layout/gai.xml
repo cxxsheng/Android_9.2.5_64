@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/ajr" android:paddingTop="1.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/1pb" android:background="@drawable/qvideo_skin_shape_default_bg_r20" android:paddingTop="9.0dip" android:paddingBottom="9.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="12.0dip" android:paddingStart="8.0dip" android:paddingEnd="8.0dip">
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center_vertical" android:id="@id/1pa" android:layout_width="24.0dip" android:layout_height="24.0dip" app:8u="false" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:layout_gravity="center_vertical" android:id="@id/1pc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10.0dip" />
+        <ImageView android:layout_gravity="center_vertical" android:background="@drawable/qui_chevron_right" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginStart="9.0dip" />
+    </LinearLayout>
+</FrameLayout>

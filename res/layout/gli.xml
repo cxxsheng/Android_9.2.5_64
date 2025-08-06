@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/jod" android:background="@drawable/qui_status_bar_bg" android:layout_width="fill_parent" android:layout_height="@dimen/d2l">
+        <ImageView android:id="@id/a4a" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_chevron_left_icon_nav_secondary" android:layout_centerVertical="true" android:layout_marginStart="13.0dip" />
+        <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_nav_secondary" android:id="@id/jq2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/26k" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/26l" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/26p" android:layout_width="fill_parent" android:layout_height="345.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="51.0dip" android:layout_marginRight="16.0dip" android:maxWidth="420.0dip" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:layout_gravity="bottom|center" android:id="@id/26h" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginBottom="60.0dip" android:maxWidth="420.0dip" android:text="@string/46w" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" style="@style/a5z" />
+    </FrameLayout>
+</LinearLayout>

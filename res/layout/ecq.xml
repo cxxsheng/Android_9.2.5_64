@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/idg" android:background="@drawable/jra" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/kbr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="添加链接" android:layout_centerHorizontal="true" />
+    <EditText android:textColor="#ff000000" android:id="@id/v3o" android:layout_marginTop="16.0dip" android:hint="可粘贴输入" android:layout_below="@id/kbr" android:textCursorDrawable="@drawable/bc" style="@style/aur" />
+    <EditText android:textColor="#ff000000" android:id="@id/bzb" android:layout_marginTop="12.0dip" android:text="啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈啊哈哈哈" android:hint="标题（选填）" android:layout_below="@id/v3o" android:textCursorDrawable="@drawable/bc" android:paddingEnd="63.0dip" style="@style/aur" />
+    <TextView android:textSize="14.0dip" android:textColor="#ffcccccc" android:id="@id/6n4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:text="(24/24)" android:layout_alignTop="@id/bzb" android:layout_alignRight="@id/bzb" />
+    <View android:id="@id/kmm" android:background="#ffe6e6e6" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="16.0dip" android:layout_below="@id/bzb" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="53.5dip" android:layout_below="@id/kmm">
+        <TextView android:textSize="@dimen/ayp" android:textStyle="bold" android:textColor="@color/ccx" android:gravity="center" android:id="@id/k60" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="取消" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/ayp" android:textStyle="bold" android:textColor="@color/ccx" android:gravity="center" android:id="@id/67i" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="添加" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

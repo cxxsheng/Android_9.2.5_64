@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/yqt" android:background="@drawable/kl8" android:layout_width="10.0dip" android:layout_height="10.0dip" />
+    <ImageView android:layout_gravity="center" android:id="@id/yqs" android:background="@drawable/kl9" android:layout_width="10.0dip" android:layout_height="10.0dip" />
+    <com.tencent.biz.qqcircle.widgets.RoundImageView android:layout_gravity="center" android:id="@id/yqr" android:background="@drawable/nsm" android:layout_width="10.0dip" android:layout_height="10.0dip" />
+</merge>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/xtm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="@dimen/mp" android:layout_alignParentLeft="true">
+        <com.tencent.mobileqq.proavatar.QQProAvatarView android:layout_gravity="center_vertical" android:id="@id/5v1" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/com" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/ni">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/61i" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/61j" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/5wh" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="@dimen/ni" android:layout_marginRight="@dimen/c8f" android:layout_marginBottom="@dimen/mp" android:layout_below="@id/xtm" android:layout_alignParentLeft="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/5wg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+        <View android:layout_gravity="bottom" android:id="@id/5wi" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/c8u" />
+    </FrameLayout>
+    <View android:id="@id/bn3" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_below="@id/5wh" />
+</RelativeLayout>

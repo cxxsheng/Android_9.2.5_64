@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.activity.recent.cur.DragFrameLayout android:orientation="vertical" android:id="@id/evx" android:background="@drawable/b4w" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/5s0" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <RelativeLayout android:id="@id/0oo" android:background="@drawable/qui_common_fill_standard_brand_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <FrameLayout android:id="@id/5r0" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout android:id="@id/3q_" android:layout_width="fill_parent" android:layout_height="fill_parent" app:b_l="0.75" app:ba0="false" app:ba4="false" app:ba8="false">
+            <com.tencent.qqnt.chats.view.SkinnableRecycleView android:id="@id/u13" android:scrollbars="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" />
+        </com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout>
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/bwb" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <ImageView android:id="@id/bwf" android:layout_width="42.0dip" android:layout_height="42.0dip" android:src="@drawable/n3z" android:scaleType="fitXY" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/skin_unite_search_text_black_000000_6991b8" android:id="@id/bws" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/2n7" android:layout_below="@id/bwf" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</com.tencent.mobileqq.activity.recent.cur.DragFrameLayout>

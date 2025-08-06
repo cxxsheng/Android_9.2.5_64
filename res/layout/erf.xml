@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/5ba" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_8" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.RoundImageView android:gravity="center" android:id="@id/5jb" android:layout_width="72.0dip" android:layout_height="72.0dip" android:layout_marginTop="@dimen/ms" android:layout_marginBottom="@dimen/ms" android:src="@drawable/o3d" android:layout_marginStart="@dimen/ms" app:aoh="fic" app:aom="H,1:1" app:ap0="fic" app:ap_="fic" app:oi="6.0dip" />
+    <com.tencent.mobileqq.widget.RoundImageView android:gravity="center" android:id="@id/e16" android:layout_width="72.0dip" android:layout_height="72.0dip" android:layout_marginTop="@dimen/ms" android:layout_marginBottom="@dimen/ms" android:layout_marginStart="@dimen/ms" app:aoh="fic" app:aom="H,1:1" app:ap0="fic" app:ap_="fic" app:oi="6.0dip" />
+    <RelativeLayout android:id="@id/kq_" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="@dimen/ms" android:layout_marginEnd="12.0dip" app:aoh="fic" app:ap1="@id/e16" app:ap3="@id/y8a" app:ap_="fic">
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/uqe" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/uqd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:singleLine="true" android:layout_below="@id/uqe" />
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_below="@id/uqd">
+            <ImageView android:id="@id/0fi" android:layout_width="@dimen/ms" android:layout_height="@dimen/ms" android:src="@drawable/o3e" android:layout_centerVertical="true" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary_light" android:ellipsize="end" android:id="@id/uqb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_toRightOf="@id/0fi" android:layout_centerVertical="true" android:layout_marginStart="3.0dip" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <ImageView android:id="@id/y8a" android:padding="3.0dip" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/guild_aio_post_media_preview_btn_close" app:ap4="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

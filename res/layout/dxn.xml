@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.qqnt.aio.holder.template.TemplateLayout android:id="@id/root" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/zm5" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <FrameLayout android:id="@id/f24" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap9="@id/zm5" />
+    <ViewStub android:id="@id/zlh" android:layout="@layout/dwy" android:inflatedId="@id/zlh" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ap6="fic" app:ap9="@id/f24" />
+    <FrameLayout android:id="@id/zl5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bzv" android:layout_marginRight="@dimen/bzu" app:ap4="fic" app:ap9="@id/f24" />
+    <FrameLayout android:id="@id/zvu" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bzv" android:layout_marginStart="@dimen/c02" android:layout_marginEnd="@dimen/c00" app:aod="true" app:aoo="@id/zl5" app:aow="1.0" app:ap5="@id/zlh" app:ap9="@id/f24" />
+    <com.tencent.qqnt.aio.holder.template.BubbleLayoutCompatPress android:orientation="vertical" android:id="@id/ude" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aod="true" app:aoo="@id/zl5" app:aow="1.0" app:ap5="@id/zlh" app:ap9="@id/zvu" />
+    <ViewStub android:id="@id/udf" android:layout="@layout/dx0" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/ude" app:aon="@id/ude" app:ap6="@id/ude" app:ap_="@id/ude" />
+    <FrameLayout android:id="@id/f21" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/bzz" android:layout_marginEnd="@dimen/bzy" app:aoh="@id/ude" app:aoo="@id/ude" />
+    <FrameLayout android:id="@id/zlc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/bzt" android:layout_marginEnd="@dimen/bzs" app:aoh="@id/ude" app:aoo="@id/ude" />
+    <ViewStub android:id="@id/ynq" android:layout="@layout/dwy" android:inflatedId="@id/ynq" android:layout_width="wrap_content" android:layout_height="0.0dip" app:aoh="@id/ude" app:ap5="fic" app:ap_="@id/zl5" />
+    <ViewStub android:id="@id/zl4" android:layout="@layout/dwy" android:inflatedId="@id/zl4" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ap_="fic" />
+    <ViewStub android:id="@id/t8g" android:layout="@layout/dwy" android:inflatedId="@id/t8g" android:layout_width="wrap_content" android:layout_height="fill_parent" app:aon="fic" app:ap9="@id/f24" />
+    <FrameLayout android:id="@id/zm4" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap9="@id/ude" />
+</com.tencent.qqnt.aio.holder.template.TemplateLayout>

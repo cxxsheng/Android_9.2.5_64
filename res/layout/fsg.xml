@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/gmz" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.signature.view.VasQUIPageTabBar android:id="@id/074" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="56.0dip" />
+    <com.tencent.mobileqq.widget.QQViewPager android:id="@id/w5y" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/074" />
+    <LinearLayout android:orientation="vertical" android:id="@id/0ik" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="12.0sp" android:textColor="#7a000000" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/0il" android:layout_width="wrap_content" android:layout_height="72.0dip" android:layout_marginTop="20.0dip" android:lineHeight="@dimen/n4" />
+        <ImageView android:id="@id/0ij" android:layout_width="fill_parent" android:layout_height="244.0dip" android:layout_marginLeft="24.0dip" android:layout_marginTop="-15.0dip" android:layout_marginRight="24.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="10.0sp" android:textColor="#7a000000" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/4un" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginTop="-4.0dip" android:drawableRight="@drawable/dxg" />
+        <com.tencent.mobileqq.pendant.view.ShopBlockContainer android:id="@id/teo" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/yma" android:background="@color/al3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="93.0dip" android:layout_alignParentBottom="true">
+        <TextView android:gravity="center" android:id="@id/5g6" android:layout_width="wrap_content" android:layout_height="18.0dip" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:text="购买后有效期一个月" android:layout_centerHorizontal="true" />
+        <Button android:textSize="17.0sp" android:textColor="@color/al3" android:id="@id/tr4" android:background="@drawable/kq2" android:layout_width="343.0dip" android:layout_height="45.0dip" android:layout_marginBottom="20.0dip" android:text="立即使用" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/ym_" android:background="@color/al3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <Button android:textSize="17.0sp" android:textColor="@color/al3" android:layout_gravity="center" android:id="@id/tr0" android:background="@drawable/kq2" android:layout_width="343.0dip" android:layout_height="45.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="20.0dip" android:text="立即使用" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/abt" android:gravity="center" android:id="@id/5eu" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="网络异常，请重试" android:drawablePadding="10.0dip" android:layout_centerInParent="true" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/k8" android:gravity="center" android:id="@id/5fd" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="加载中请稍后" android:drawablePadding="10.0dip" android:layout_centerInParent="true" />
+</RelativeLayout>

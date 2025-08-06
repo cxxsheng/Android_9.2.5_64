@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:clipChildren="true" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginLeft="@dimen/c8f" android:layout_marginRight="@dimen/c8f" android:layout_marginHorizontal="@dimen/c8f" app:fk="@dimen/ni">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wvm" android:background="@drawable/qui_common_fill_light_secondary_bg_selector" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" app:fk="8.0dip">
+                <ImageView android:id="@id/wrh" android:layout_width="@dimen/n8" android:layout_height="@dimen/n8" android:scaleType="centerCrop" />
+            </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+            <TextView android:textSize="16.0dip" android:textColor="@color/guild_skin_content_text" android:ellipsize="end" android:gravity="center" android:id="@id/x9z" android:layout_width="wrap_content" android:layout_height="@dimen/n8" android:layout_marginLeft="@dimen/ni" android:fontFamily="PingFangSC-Regular" />
+            <View android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+            <ImageView android:id="@id/w92" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="@dimen/mp" android:src="@drawable/guild_client_array_right" />
+        </LinearLayout>
+    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/wmy" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="@dimen/ms" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip" />
+</LinearLayout>

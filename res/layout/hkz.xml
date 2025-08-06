@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/uoi" android:background="@drawable/qui_common_fill_light_secondary_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="72.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.richframework.widget.RoundCornerImageView android:id="@id/c_u" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginLeft="17.0dip" android:layout_marginTop="12.0dip" android:src="@drawable/bqc" android:scaleType="centerCrop" android:layout_alignParentLeft="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="18.0dip" android:layout_marginBottom="12.0dip" android:layout_toRightOf="@id/c_u">
+        <com.tencent.biz.qui.profileskin.widget.QUITextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="bottom" android:id="@id/c_x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" />
+        <com.tencent.biz.qui.profileskin.widget.QUITextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/vb_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+    </LinearLayout>
+</RelativeLayout>

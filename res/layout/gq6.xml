@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/bba" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:gravity="center_horizontal" android:id="@id/1lu" android:paddingTop="50.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.biz.qqcircle.widgets.person.QFSPersonalAigcQrcodeView android:id="@id/1lv" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.tencent.biz.qqcircle.widgets.person.QFSPersonalNormalQrcodeView android:id="@id/1lw" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <FrameLayout android:gravity="center" android:layout_gravity="bottom" android:id="@id/14_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="212.0dip">
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/1x9" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/149" android:background="@drawable/kit" android:layout_width="130.0dip" android:text="@string/4ie" style="@style/a5y" />
+            <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/148" android:layout_width="130.0dip" android:text="@string/4id" android:layout_marginStart="20.0dip" style="@style/a5z" />
+        </LinearLayout>
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0dip" android:layout_gravity="center_horizontal" android:id="@id/147" android:visibility="gone" android:layout_width="168.0dip" android:text="@string/4ic" style="@style/a5z" />
+        <com.tencent.biz.qqcircle.widgets.QFSPressEffectImageView android:layout_gravity="center_horizontal" android:id="@id/1px" android:visibility="gone" android:layout_width="216.0dip" android:layout_height="56.0dip" android:contentDescription="生成高能二维码" />
+    </FrameLayout>
+</FrameLayout>

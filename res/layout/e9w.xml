@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/b9w" android:layout_width="fill_parent" android:layout_height="104.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="16.0dip">
+        <EditText android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_secondary_light" android:ellipsize="end" android:gravity="center|left|top" android:id="@id/zoe" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginRight="20.0dip" android:hint="给好友捎句话..." android:layout_toLeftOf="@id/zo4" />
+        <RelativeLayout android:id="@id/zo4" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/zoc" android:layout_width="343.0dip" android:layout_height="45.0dip" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip" android:text="发送" android:layout_below="@id/b9w" android:layout_centerHorizontal="true" style="@style/a5z" />
+</merge>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/guild_checkin_detail_card_bg" android:layout_width="fill_parent" android:layout_height="283.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="180.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/trm" android:layout_width="254.0dip" android:layout_height="180.0dip" android:scaleType="centerCrop" />
+        <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center_horizontal" android:id="@id/trn" android:layout_width="135.0dip" android:layout_height="125.0dip" android:layout_marginTop="37.0dip" app:ei="true" />
+    </FrameLayout>
+    <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_link" android:gravity="center" android:id="@id/5pp" android:background="@drawable/guild_checkin_active_value_bg" android:paddingLeft="13.0dip" android:paddingRight="13.0dip" android:layout_width="wrap_content" android:layout_height="36.0dip" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" android:paddingHorizontal="13.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/thm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="18.0dip" android:layout_marginRight="12.0dip" android:text="连续签到可得额外活跃值，快来完成今日签到吧！" android:includeFontPadding="false" android:layout_marginHorizontal="12.0dip" android:lineHeight="18.0dip" />
+</LinearLayout>

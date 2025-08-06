@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/yn_" android:paddingLeft="@dimen/bhv" android:paddingTop="@dimen/bhz" android:paddingBottom="@dimen/bha" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:background="@drawable/jdh" android:padding="@dimen/bgc" android:layout_width="@dimen/bi_" android:layout_height="@dimen/bi_" android:src="@raw/dd" android:contentDescription="@string/zgl" android:rotation="90.0" app:aki="@color/ar6" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/u5z" android:background="@drawable/jtg" android:layout_width="@dimen/bit" android:layout_height="@dimen/bi_" android:layout_centerInParent="true" android:contentDescription="@string/zgl">
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:layout_gravity="center" android:id="@id/azb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@raw/dd" android:rotation="90.0" app:aki="@color/ar6" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/blc" android:textColor="@color/ben" android:id="@id/ian" android:paddingLeft="@dimen/bi_" android:paddingRight="@dimen/bi_" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/zgk" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

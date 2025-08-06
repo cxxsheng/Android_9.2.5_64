@@ -1,0 +1,1364 @@
+.class public final Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000<\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0011\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\u0008\u0004\n\u0002\u0018\u0002\n\u0002\u0008\u0006\u0008\u00c0\u0002\u0018\u00002\u00020\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0017\u0010\u0018J-\u0010\u0008\u001a\n\u0012\u0004\u0012\u00020\u0007\u0018\u00010\u00062\u0006\u0010\u0003\u001a\u00020\u00022\u0008\u0008\u0002\u0010\u0005\u001a\u00020\u0004H\u0082@\u00f8\u0001\u0000\u00a2\u0006\u0004\u0008\u0008\u0010\tJ8\u0010\u000f\u001a\u00020\u000e2\u0014\u0010\u000b\u001a\u0010\u0012\u000c\u0012\n\u0012\u0004\u0012\u00020\u0007\u0018\u00010\u00060\n2\u0006\u0010\u0003\u001a\u00020\u00022\u0008\u0008\u0002\u0010\u0005\u001a\u00020\u00042\u0006\u0010\r\u001a\u00020\u000cH\u0002J-\u0010\u0010\u001a\n\u0012\u0004\u0012\u00020\u0007\u0018\u00010\u00062\u0006\u0010\u0003\u001a\u00020\u00022\u0008\u0008\u0002\u0010\u0005\u001a\u00020\u0004H\u0086@\u00f8\u0001\u0000\u00a2\u0006\u0004\u0008\u0010\u0010\tJ\u001d\u0010\u0011\u001a\n\u0012\u0004\u0012\u00020\u0007\u0018\u00010\u00062\u0006\u0010\u0003\u001a\u00020\u0002\u00a2\u0006\u0004\u0008\u0011\u0010\u0012R\u0014\u0010\u0016\u001a\u00020\u00138\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008\u0014\u0010\u0015\u0082\u0002\u0004\n\u0002\u0008\u0019\u00a8\u0006\u0019"
+    }
+    d2 = {
+        "Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;",
+        "",
+        "Lcom/tencent/qqnt/avatar/meta/a;",
+        "avatarBean",
+        "",
+        "skipMemory",
+        "",
+        "Lcom/tencent/qqnt/avatar/meta/info/a;",
+        "e",
+        "(Lcom/tencent/qqnt/avatar/meta/a;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;",
+        "Lkotlinx/coroutines/CancellableContinuation;",
+        "cancellableContinuation",
+        "Lcom/tencent/qqnt/avatar/meta/info/b;",
+        "callback",
+        "",
+        "d",
+        "f",
+        "h",
+        "(Lcom/tencent/qqnt/avatar/meta/a;)[Lcom/tencent/qqnt/avatar/meta/info/a;",
+        "Lcom/tencent/qqnt/avatar/meta/task/TaskManager;",
+        "b",
+        "Lcom/tencent/qqnt/avatar/meta/task/TaskManager;",
+        "taskManager",
+        "<init>",
+        "()V",
+        "avatar_util_kit_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+.end annotation
+
+
+# static fields
+.field static $redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+.field public static final a:Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private static final b:Lcom/tencent/qqnt/avatar/meta/task/TaskManager;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 12
+
+    .line 1
+    const v0, 0xa023
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {v0}, Lcom/tencent/mobileqq/qfix/redirect/PatchRedirectCenter;->getRedirector(I)Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object v0
+
+    .line 8
+    sput-object v0, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 9
+    .line 10
+    if-eqz v0, :cond_0
+
+    .line 11
+    .line 12
+    const/4 v1, 0x4
+
+    .line 13
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v2
+
+    .line 17
+    if-eqz v2, :cond_0
+
+    .line 18
+    .line 19
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(S)Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+
+    .line 23
+    :cond_0
+    new-instance v0, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;
+
+    .line 24
+    .line 25
+    invoke-direct {v0}, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;-><init>()V
+
+    .line 26
+    .line 27
+    .line 28
+    sput-object v0, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;->a:Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;
+
+    .line 29
+    .line 30
+    new-instance v0, Lcom/tencent/qqnt/avatar/meta/task/TaskManager;
+
+    .line 31
+    .line 32
+    const-string/jumbo v2, "AvatarInfoRequestManager"
+
+    .line 33
+    .line 34
+    .line 35
+    const/4 v3, 0x0
+
+    .line 36
+    const/16 v4, 0xc8
+
+    .line 37
+    .line 38
+    const-wide/16 v5, 0x0
+
+    .line 39
+    .line 40
+    const/4 v7, 0x0
+
+    .line 41
+    const/4 v8, 0x0
+
+    .line 42
+    const/4 v9, 0x0
+
+    .line 43
+    const/16 v10, 0x7a
+
+    .line 44
+    .line 45
+    const/4 v11, 0x0
+
+    .line 46
+    move-object v1, v0
+
+    .line 47
+    invoke-direct/range {v1 .. v11}, Lcom/tencent/qqnt/avatar/meta/task/TaskManager;-><init>(Ljava/lang/String;Lkotlinx/coroutines/CoroutineScope;IJIIZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 48
+    .line 49
+    .line 50
+    sput-object v0, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;->b:Lcom/tencent/qqnt/avatar/meta/task/TaskManager;
+
+    .line 51
+    .line 52
+    return-void
+.end method
+
+.method constructor <init>()V
+    .locals 3
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_0
+
+    .line 7
+    .line 8
+    const/4 v1, 0x1
+
+    .line 9
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v2
+
+    .line 13
+    if-eqz v2, :cond_0
+
+    .line 14
+    .line 15
+    invoke-interface {v0, v1, p0}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;)Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_0
+    return-void
+.end method
+
+.method public static final synthetic a(Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;Lkotlinx/coroutines/CancellableContinuation;Lcom/tencent/qqnt/avatar/meta/a;ZLcom/tencent/qqnt/avatar/meta/info/b;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;->d(Lkotlinx/coroutines/CancellableContinuation;Lcom/tencent/qqnt/avatar/meta/a;ZLcom/tencent/qqnt/avatar/meta/info/b;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic b(Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;Lcom/tencent/qqnt/avatar/meta/a;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3}, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;->e(Lcom/tencent/qqnt/avatar/meta/a;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static final synthetic c()Lcom/tencent/qqnt/avatar/meta/task/TaskManager;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;->b:Lcom/tencent/qqnt/avatar/meta/task/TaskManager;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method private final d(Lkotlinx/coroutines/CancellableContinuation;Lcom/tencent/qqnt/avatar/meta/a;ZLcom/tencent/qqnt/avatar/meta/info/b;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlinx/coroutines/CancellableContinuation<",
+            "-[",
+            "Lcom/tencent/qqnt/avatar/meta/info/a;",
+            ">;",
+            "Lcom/tencent/qqnt/avatar/meta/a;",
+            "Z",
+            "Lcom/tencent/qqnt/avatar/meta/info/b;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p2}, Lcom/tencent/qqnt/avatar/bean/a;->a()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    invoke-virtual {p2}, Lcom/tencent/qqnt/avatar/bean/a;->c()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 10
+    .line 11
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 15
+    .line 16
+    .line 17
+    const-string/jumbo v0, "_"
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v0
+
+    .line 30
+    if-eqz p3, :cond_0
+
+    .line 31
+    .line 32
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 33
+    .line 34
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 38
+    .line 39
+    .line 40
+    const-string/jumbo v0, "_skipMemory"
+
+    .line 41
+    .line 42
+    .line 43
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object v0
+
+    .line 50
+    :cond_0
+    new-instance v1, Lcom/tencent/qqnt/avatar/meta/info/BaseInfoRequestTask;
+
+    .line 51
+    .line 52
+    invoke-direct {v1, v0, p2, p4, p3}, Lcom/tencent/qqnt/avatar/meta/info/BaseInfoRequestTask;-><init>(Ljava/lang/String;Lcom/tencent/qqnt/avatar/meta/a;Lcom/tencent/qqnt/avatar/meta/info/b;Z)V
+
+    .line 53
+    .line 54
+    .line 55
+    sget-object p2, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;->b:Lcom/tencent/qqnt/avatar/meta/task/TaskManager;
+
+    .line 56
+    .line 57
+    const/4 p3, 0x2
+
+    .line 58
+    const/4 p4, 0x0
+
+    .line 59
+    const/4 v0, 0x0
+
+    .line 60
+    invoke-static {p2, v1, v0, p3, p4}, Lcom/tencent/qqnt/avatar/meta/task/TaskManager;->p(Lcom/tencent/qqnt/avatar/meta/task/TaskManager;Lcom/tencent/qqnt/avatar/meta/task/a;ZILjava/lang/Object;)V
+
+    .line 61
+    .line 62
+    .line 63
+    new-instance p2, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$asyncGetAvatarInfo$1;
+
+    .line 64
+    .line 65
+    invoke-direct {p2, v1}, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$asyncGetAvatarInfo$1;-><init>(Lcom/tencent/qqnt/avatar/meta/info/BaseInfoRequestTask;)V
+
+    .line 66
+    .line 67
+    .line 68
+    invoke-interface {p1, p2}, Lkotlinx/coroutines/CancellableContinuation;->invokeOnCancellation(Lkotlin/jvm/functions/Function1;)V
+
+    .line 69
+    .line 70
+    .line 71
+    return-void
+.end method
+
+.method private final e(Lcom/tencent/qqnt/avatar/meta/a;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 10
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/tencent/qqnt/avatar/meta/a;",
+            "Z",
+            "Lkotlin/coroutines/Continuation<",
+            "-[",
+            "Lcom/tencent/qqnt/avatar/meta/info/a;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    .line 1
+    instance-of v0, p1, Lcom/tencent/qqnt/avatar/meta/b;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    .line 6
+    move-object v0, p1
+
+    .line 7
+    check-cast v0, Lcom/tencent/qqnt/avatar/meta/b;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0}, Lcom/tencent/qqnt/avatar/meta/b;->l()Landroid/net/Uri;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    if-eqz v0, :cond_0
+
+    .line 14
+    .line 15
+    new-instance p2, Lcom/tencent/qqnt/avatar/meta/info/a;
+
+    .line 16
+    .line 17
+    invoke-virtual {p1}, Lcom/tencent/qqnt/avatar/meta/a;->h()Ljava/lang/String;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v3
+
+    .line 21
+    check-cast p1, Lcom/tencent/qqnt/avatar/meta/b;
+
+    .line 22
+    .line 23
+    invoke-virtual {p1}, Lcom/tencent/qqnt/avatar/meta/b;->l()Landroid/net/Uri;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p1
+
+    .line 27
+    invoke-virtual {p1}, Landroid/net/Uri;->toString()Ljava/lang/String;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v4
+
+    .line 31
+    const-string/jumbo p1, "avatarBean.uri.toString()"
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-static {v4, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 35
+    .line 36
+    .line 37
+    const-wide/16 v5, 0x0
+
+    .line 38
+    .line 39
+    const/4 v7, 0x0
+
+    .line 40
+    const/16 v8, 0xc
+
+    .line 41
+    .line 42
+    const/4 v9, 0x0
+
+    .line 43
+    move-object v2, p2
+
+    .line 44
+    invoke-direct/range {v2 .. v9}, Lcom/tencent/qqnt/avatar/meta/info/a;-><init>(Ljava/lang/String;Ljava/lang/String;JLjava/util/HashMap;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 45
+    .line 46
+    .line 47
+    new-array p1, v1, [Lcom/tencent/qqnt/avatar/meta/info/a;
+
+    .line 48
+    .line 49
+    const/4 p3, 0x0
+
+    .line 50
+    aput-object p2, p1, p3
+
+    .line 51
+    .line 52
+    return-object p1
+
+    .line 53
+    :cond_0
+    new-instance v0, Lkotlinx/coroutines/CancellableContinuationImpl;
+
+    .line 54
+    .line 55
+    invoke-static {p3}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->intercepted(Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object v2
+
+    .line 59
+    invoke-direct {v0, v2, v1}, Lkotlinx/coroutines/CancellableContinuationImpl;-><init>(Lkotlin/coroutines/Continuation;I)V
+
+    .line 60
+    .line 61
+    .line 62
+    invoke-virtual {v0}, Lkotlinx/coroutines/CancellableContinuationImpl;->initCancellability()V
+
+    .line 63
+    .line 64
+    .line 65
+    sget-object v1, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;->a:Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;
+
+    .line 66
+    .line 67
+    new-instance v2, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$a;
+
+    .line 68
+    .line 69
+    invoke-direct {v2, v0}, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$a;-><init>(Lkotlinx/coroutines/CancellableContinuation;)V
+
+    .line 70
+    .line 71
+    .line 72
+    invoke-static {v1, v0, p1, p2, v2}, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;->a(Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;Lkotlinx/coroutines/CancellableContinuation;Lcom/tencent/qqnt/avatar/meta/a;ZLcom/tencent/qqnt/avatar/meta/info/b;)V
+
+    .line 73
+    .line 74
+    .line 75
+    invoke-virtual {v0}, Lkotlinx/coroutines/CancellableContinuationImpl;->getResult()Ljava/lang/Object;
+
+    .line 76
+    .line 77
+    .line 78
+    move-result-object p1
+
+    .line 79
+    invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
+
+    .line 80
+    .line 81
+    .line 82
+    move-result-object p2
+
+    .line 83
+    if-ne p1, p2, :cond_1
+
+    .line 84
+    .line 85
+    invoke-static {p3}, Lkotlin/coroutines/jvm/internal/DebugProbesKt;->probeCoroutineSuspended(Lkotlin/coroutines/Continuation;)V
+
+    .line 86
+    .line 87
+    .line 88
+    :cond_1
+    return-object p1
+.end method
+
+.method public static synthetic g(Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;Lcom/tencent/qqnt/avatar/meta/a;ZLkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    and-int/lit8 p4, p4, 0x2
+
+    .line 2
+    .line 3
+    if-eqz p4, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p2, 0x0
+
+    .line 6
+    :cond_0
+    invoke-virtual {p0, p1, p2, p3}, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;->f(Lcom/tencent/qqnt/avatar/meta/a;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p0
+
+    .line 10
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final f(Lcom/tencent/qqnt/avatar/meta/a;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 16
+    .param p1    # Lcom/tencent/qqnt/avatar/meta/a;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Lkotlin/coroutines/Continuation;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/tencent/qqnt/avatar/meta/a;",
+            "Z",
+            "Lkotlin/coroutines/Continuation<",
+            "-[",
+            "Lcom/tencent/qqnt/avatar/meta/info/a;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    move-object/from16 v8, p1
+
+    .line 4
+    .line 5
+    move-object/from16 v1, p3
+
+    .line 6
+    .line 7
+    sget-object v2, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 8
+    .line 9
+    const/4 v3, 0x1
+
+    .line 10
+    const/4 v9, 0x2
+
+    .line 11
+    if-eqz v2, :cond_0
+
+    .line 12
+    .line 13
+    invoke-interface {v2, v9}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v4
+
+    .line 17
+    if-eqz v4, :cond_0
+
+    .line 18
+    .line 19
+    const/4 v4, 0x4
+
+    .line 20
+    new-array v4, v4, [Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    const/4 v5, 0x0
+
+    .line 23
+    aput-object v0, v4, v5
+
+    .line 24
+    .line 25
+    aput-object v8, v4, v3
+
+    .line 26
+    .line 27
+    invoke-static/range {p2 .. p2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v3
+
+    .line 31
+    aput-object v3, v4, v9
+
+    .line 32
+    .line 33
+    const/4 v3, 0x3
+
+    .line 34
+    aput-object v1, v4, v3
+
+    .line 35
+    .line 36
+    invoke-interface {v2, v9, v4}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(S[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object v1
+
+    .line 40
+    return-object v1
+
+    .line 41
+    :cond_0
+    instance-of v2, v1, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;
+
+    .line 42
+    .line 43
+    if-eqz v2, :cond_1
+
+    .line 44
+    .line 45
+    move-object v2, v1
+
+    .line 46
+    check-cast v2, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;
+
+    .line 47
+    .line 48
+    iget v4, v2, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;->label:I
+
+    .line 49
+    .line 50
+    const/high16 v5, -0x80000000
+
+    .line 51
+    .line 52
+    and-int v6, v4, v5
+
+    .line 53
+    .line 54
+    if-eqz v6, :cond_1
+
+    .line 55
+    .line 56
+    sub-int/2addr v4, v5
+
+    .line 57
+    iput v4, v2, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;->label:I
+
+    .line 58
+    .line 59
+    goto :goto_0
+
+    .line 60
+    :cond_1
+    new-instance v2, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;
+
+    .line 61
+    .line 62
+    invoke-direct {v2, v0, v1}, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;-><init>(Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;Lkotlin/coroutines/Continuation;)V
+
+    .line 63
+    .line 64
+    .line 65
+    :goto_0
+    move-object v10, v2
+
+    .line 66
+    iget-object v1, v10, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;->result:Ljava/lang/Object;
+
+    .line 67
+    .line 68
+    invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
+
+    .line 69
+    .line 70
+    .line 71
+    move-result-object v11
+
+    .line 72
+    iget v2, v10, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;->label:I
+
+    .line 73
+    .line 74
+    const/4 v12, 0x0
+
+    .line 75
+    if-eqz v2, :cond_4
+
+    .line 76
+    .line 77
+    if-eq v2, v3, :cond_3
+
+    .line 78
+    .line 79
+    if-ne v2, v9, :cond_2
+
+    .line 80
+    .line 81
+    iget-object v2, v10, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;->L$2:Ljava/lang/Object;
+
+    .line 82
+    .line 83
+    check-cast v2, [Lcom/tencent/qqnt/avatar/meta/info/a;
+
+    .line 84
+    .line 85
+    iget-object v3, v10, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;->L$1:Ljava/lang/Object;
+
+    .line 86
+    .line 87
+    check-cast v3, Lkotlin/jvm/internal/Ref$BooleanRef;
+
+    .line 88
+    .line 89
+    iget-object v4, v10, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;->L$0:Ljava/lang/Object;
+
+    .line 90
+    .line 91
+    check-cast v4, Lcom/tencent/qqnt/avatar/meta/a;
+
+    .line 92
+    .line 93
+    invoke-static {v1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    .line 94
+    .line 95
+    .line 96
+    goto :goto_2
+
+    .line 97
+    :cond_2
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    .line 98
+    .line 99
+    const-string/jumbo v2, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 100
+    .line 101
+    .line 102
+    invoke-direct {v1, v2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 103
+    .line 104
+    .line 105
+    throw v1
+
+    .line 106
+    :cond_3
+    invoke-static {v1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    .line 107
+    .line 108
+    .line 109
+    goto :goto_1
+
+    .line 110
+    :cond_4
+    invoke-static {v1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    .line 111
+    .line 112
+    .line 113
+    sget-object v1, Lcom/tencent/qqnt/avatar/meta/info/c;->a:Lcom/tencent/qqnt/avatar/meta/info/c;
+
+    .line 114
+    .line 115
+    invoke-virtual {v1}, Lcom/tencent/qqnt/avatar/meta/info/c;->c()Lcom/tencent/qqnt/avatar/meta/info/f;
+
+    .line 116
+    .line 117
+    .line 118
+    move-result-object v1
+
+    .line 119
+    if-eqz v1, :cond_a
+
+    .line 120
+    .line 121
+    invoke-interface {v1, v8}, Lcom/tencent/qqnt/avatar/meta/info/f;->a(Lcom/tencent/qqnt/avatar/meta/a;)Ljava/util/List;
+
+    .line 122
+    .line 123
+    .line 124
+    move-result-object v2
+
+    .line 125
+    if-nez v2, :cond_5
+
+    .line 126
+    .line 127
+    goto :goto_3
+
+    .line 128
+    :cond_5
+    invoke-interface {v2}, Ljava/util/List;->isEmpty()Z
+
+    .line 129
+    .line 130
+    .line 131
+    move-result v1
+
+    .line 132
+    if-eqz v1, :cond_7
+
+    .line 133
+    .line 134
+    iput v3, v10, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;->label:I
+
+    .line 135
+    .line 136
+    move/from16 v6, p2
+
+    .line 137
+    .line 138
+    invoke-direct {v0, v8, v6, v10}, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;->e(Lcom/tencent/qqnt/avatar/meta/a;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    .line 139
+    .line 140
+    .line 141
+    move-result-object v1
+
+    .line 142
+    if-ne v1, v11, :cond_6
+
+    .line 143
+    .line 144
+    return-object v11
+
+    .line 145
+    :cond_6
+    :goto_1
+    return-object v1
+
+    .line 146
+    :cond_7
+    move/from16 v6, p2
+
+    .line 147
+    .line 148
+    new-instance v13, Lkotlin/jvm/internal/Ref$BooleanRef;
+
+    .line 149
+    .line 150
+    invoke-direct {v13}, Lkotlin/jvm/internal/Ref$BooleanRef;-><init>()V
+
+    .line 151
+    .line 152
+    .line 153
+    invoke-interface {v2}, Ljava/util/List;->size()I
+
+    .line 154
+    .line 155
+    .line 156
+    move-result v1
+
+    .line 157
+    new-array v14, v1, [Lcom/tencent/qqnt/avatar/meta/info/a;
+
+    .line 158
+    .line 159
+    new-instance v15, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$2;
+
+    .line 160
+    .line 161
+    const/4 v7, 0x0
+
+    .line 162
+    move-object v1, v15
+
+    .line 163
+    move-object v3, v13
+
+    .line 164
+    move-object/from16 v4, p1
+
+    .line 165
+    .line 166
+    move-object v5, v14
+
+    .line 167
+    move/from16 v6, p2
+
+    .line 168
+    .line 169
+    invoke-direct/range {v1 .. v7}, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$2;-><init>(Ljava/util/List;Lkotlin/jvm/internal/Ref$BooleanRef;Lcom/tencent/qqnt/avatar/meta/a;[Lcom/tencent/qqnt/avatar/meta/info/a;ZLkotlin/coroutines/Continuation;)V
+
+    .line 170
+    .line 171
+    .line 172
+    iput-object v8, v10, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;->L$0:Ljava/lang/Object;
+
+    .line 173
+    .line 174
+    iput-object v13, v10, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;->L$1:Ljava/lang/Object;
+
+    .line 175
+    .line 176
+    iput-object v14, v10, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;->L$2:Ljava/lang/Object;
+
+    .line 177
+    .line 178
+    iput v9, v10, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager$getAvatarInfoArr$1;->label:I
+
+    .line 179
+    .line 180
+    invoke-static {v15, v10}, Lkotlinx/coroutines/CoroutineScopeKt;->coroutineScope(Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    .line 181
+    .line 182
+    .line 183
+    move-result-object v1
+
+    .line 184
+    if-ne v1, v11, :cond_8
+
+    .line 185
+    .line 186
+    return-object v11
+
+    .line 187
+    :cond_8
+    move-object v4, v8
+
+    .line 188
+    move-object v3, v13
+
+    .line 189
+    move-object v2, v14
+
+    .line 190
+    :goto_2
+    iget-boolean v1, v3, Lkotlin/jvm/internal/Ref$BooleanRef;->element:Z
+
+    .line 191
+    .line 192
+    if-eqz v1, :cond_9
+
+    .line 193
+    .line 194
+    goto :goto_3
+
+    .line 195
+    :cond_9
+    const-string/jumbo v1, "null cannot be cast to non-null type kotlin.Array<com.tencent.qqnt.avatar.meta.info.AvatarInfo>"
+
+    .line 196
+    .line 197
+    .line 198
+    invoke-static {v2, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 199
+    .line 200
+    .line 201
+    sget-object v1, Lcom/tencent/qqnt/avatar/cache/AvatarInfoCache;->a:Lcom/tencent/qqnt/avatar/cache/AvatarInfoCache;
+
+    .line 202
+    .line 203
+    invoke-virtual {v1, v4, v2}, Lcom/tencent/qqnt/avatar/cache/AvatarInfoCache;->e(Lcom/tencent/qqnt/avatar/meta/a;[Lcom/tencent/qqnt/avatar/meta/info/a;)V
+
+    .line 204
+    .line 205
+    .line 206
+    move-object v12, v2
+
+    .line 207
+    :cond_a
+    :goto_3
+    return-object v12
+.end method
+
+.method public final h(Lcom/tencent/qqnt/avatar/meta/a;)[Lcom/tencent/qqnt/avatar/meta/info/a;
+    .locals 9
+    .param p1    # Lcom/tencent/qqnt/avatar/meta/a;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/tencent/qqnt/avatar/meta/info/AvatarInfoRequestManager;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x3
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0, p1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    check-cast p1, [Lcom/tencent/qqnt/avatar/meta/info/a;
+
+    .line 17
+    .line 18
+    return-object p1
+
+    .line 19
+    :cond_0
+    const-string/jumbo v0, "avatarBean"
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 23
+    .line 24
+    .line 25
+    instance-of v0, p1, Lcom/tencent/qqnt/avatar/meta/b;
+
+    .line 26
+    .line 27
+    if-eqz v0, :cond_1
+
+    .line 28
+    .line 29
+    move-object v0, p1
+
+    .line 30
+    check-cast v0, Lcom/tencent/qqnt/avatar/meta/b;
+
+    .line 31
+    .line 32
+    invoke-virtual {v0}, Lcom/tencent/qqnt/avatar/meta/b;->l()Landroid/net/Uri;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v0
+
+    .line 36
+    if-eqz v0, :cond_1
+
+    .line 37
+    .line 38
+    new-instance v0, Lcom/tencent/qqnt/avatar/meta/info/a;
+
+    .line 39
+    .line 40
+    invoke-virtual {p1}, Lcom/tencent/qqnt/avatar/meta/a;->h()Ljava/lang/String;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v2
+
+    .line 44
+    check-cast p1, Lcom/tencent/qqnt/avatar/meta/b;
+
+    .line 45
+    .line 46
+    invoke-virtual {p1}, Lcom/tencent/qqnt/avatar/meta/b;->l()Landroid/net/Uri;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object p1
+
+    .line 50
+    invoke-virtual {p1}, Landroid/net/Uri;->toString()Ljava/lang/String;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object v3
+
+    .line 54
+    const-string/jumbo p1, "avatarBean.uri.toString()"
+
+    .line 55
+    .line 56
+    .line 57
+    invoke-static {v3, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 58
+    .line 59
+    .line 60
+    const-wide/16 v4, 0x0
+
+    .line 61
+    .line 62
+    const/4 v6, 0x0
+
+    .line 63
+    const/16 v7, 0xc
+
+    .line 64
+    .line 65
+    const/4 v8, 0x0
+
+    .line 66
+    move-object v1, v0
+
+    .line 67
+    invoke-direct/range {v1 .. v8}, Lcom/tencent/qqnt/avatar/meta/info/a;-><init>(Ljava/lang/String;Ljava/lang/String;JLjava/util/HashMap;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 68
+    .line 69
+    .line 70
+    const/4 p1, 0x1
+
+    .line 71
+    new-array p1, p1, [Lcom/tencent/qqnt/avatar/meta/info/a;
+
+    .line 72
+    .line 73
+    const/4 v1, 0x0
+
+    .line 74
+    aput-object v0, p1, v1
+
+    .line 75
+    .line 76
+    return-object p1
+
+    .line 77
+    :cond_1
+    sget-object v0, Lcom/tencent/qqnt/avatar/cache/AvatarInfoCache;->a:Lcom/tencent/qqnt/avatar/cache/AvatarInfoCache;
+
+    .line 78
+    .line 79
+    invoke-virtual {v0, p1}, Lcom/tencent/qqnt/avatar/cache/AvatarInfoCache;->c(Lcom/tencent/qqnt/avatar/meta/a;)[Lcom/tencent/qqnt/avatar/meta/info/a;
+
+    .line 80
+    .line 81
+    .line 82
+    move-result-object v1
+
+    .line 83
+    if-eqz v1, :cond_2
+
+    .line 84
+    .line 85
+    return-object v1
+
+    .line 86
+    :cond_2
+    sget-object v1, Lcom/tencent/qqnt/avatar/meta/info/c;->a:Lcom/tencent/qqnt/avatar/meta/info/c;
+
+    .line 87
+    .line 88
+    invoke-virtual {v1}, Lcom/tencent/qqnt/avatar/meta/info/c;->b()Lcom/tencent/qqnt/avatar/meta/info/d;
+
+    .line 89
+    .line 90
+    .line 91
+    move-result-object v2
+
+    .line 92
+    const/4 v3, 0x0
+
+    .line 93
+    if-eqz v2, :cond_3
+
+    .line 94
+    .line 95
+    invoke-interface {v2, p1}, Lcom/tencent/qqnt/avatar/meta/info/d;->b(Lcom/tencent/qqnt/avatar/meta/a;)[Ljava/util/Map;
+
+    .line 96
+    .line 97
+    .line 98
+    move-result-object v2
+
+    .line 99
+    goto :goto_0
+
+    .line 100
+    :cond_3
+    move-object v2, v3
+
+    .line 101
+    :goto_0
+    if-eqz v2, :cond_4
+
+    .line 102
+    .line 103
+    invoke-virtual {v1}, Lcom/tencent/qqnt/avatar/meta/info/c;->a()Lcom/tencent/qqnt/avatar/meta/info/e;
+
+    .line 104
+    .line 105
+    .line 106
+    move-result-object v1
+
+    .line 107
+    if-eqz v1, :cond_4
+
+    .line 108
+    .line 109
+    invoke-interface {v1, p1, v2}, Lcom/tencent/qqnt/avatar/meta/info/e;->a(Lcom/tencent/qqnt/avatar/meta/a;[Ljava/util/Map;)[Lcom/tencent/qqnt/avatar/meta/info/a;
+
+    .line 110
+    .line 111
+    .line 112
+    move-result-object v1
+
+    .line 113
+    move-object v3, v1
+
+    .line 114
+    :cond_4
+    if-eqz v3, :cond_5
+
+    .line 115
+    .line 116
+    invoke-virtual {v0, p1, v3}, Lcom/tencent/qqnt/avatar/cache/AvatarInfoCache;->e(Lcom/tencent/qqnt/avatar/meta/a;[Lcom/tencent/qqnt/avatar/meta/info/a;)V
+
+    .line 117
+    .line 118
+    .line 119
+    :cond_5
+    return-object v3
+.end method

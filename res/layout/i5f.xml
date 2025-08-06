@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/d3z" layout="@layout/i5g" />
+    <TextView android:textColor="@color/qui_common_text_secondary" android:id="@id/yny" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:text="@string/7rh" app:ap0="fic" app:ap4="fic" app:ap9="@id/d3z" />
+    <androidx.cardview.widget.CardView android:id="@id/0g3" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="28.0dip" app:by="@color/qvideo_skin_color_bg_skeleton" app:bz="8.0dip" app:c0="0.0dip" app:aoi="@id/554" app:aom="0.5625" app:ap0="fic" app:ap4="fic" app:ap9="@id/yny">
+        <ImageView android:id="@id/ef9" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    </androidx.cardview.widget.CardView>
+    <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:id="@id/v2t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/610" android:drawableLeft="@drawable/ode" android:drawableTint="@color/al3" app:aoh="@id/0g3" app:ap0="@id/0g3" app:ap4="@id/0g3" app:ap_="@id/0g3" />
+    <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/554" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="16.0dip" android:layout_marginBottom="15.0dip" app:aoi="@id/0op" app:ap0="fic" style="@style/a6y" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginBottom="14.0dip" android:text="@string/7nh" app:aoi="@id/0op" app:ap1="@id/554" />
+    <androidx.cardview.widget.CardView android:id="@id/0op" android:layout_width="0.0dip" android:layout_height="40.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="38.0dip" app:by="@color/coh" app:bz="4.0dip" app:c0="0.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center" android:id="@id/0ot" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/7rj" android:includeFontPadding="false" android:drawablePadding="4.0dip" />
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

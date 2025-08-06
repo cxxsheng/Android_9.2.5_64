@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/e2a" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/is" />
+    <FrameLayout android:background="@drawable/qui_common_fill_standard_primary_bg_corner_4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip">
+        <EditText android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_secondary" android:gravity="top" android:id="@id/c30" android:background="@color/ajr" android:padding="2.0dip" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="6.0dip" android:ems="10" android:singleLine="false" android:maxLength="36" android:lineSpacingExtra="2.0dip" />
+    </FrameLayout>
+    <TextView android:textSize="13.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="right" android:id="@id/6ed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0/36" android:layout_marginStart="6.0dip" android:layout_marginEnd="10.0dip" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/1i_" android:visibility="gone" android:layout_width="@dimen/d01" android:layout_height="@dimen/czv" android:splitMotionEvents="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleRecommendImageView android:layout_gravity="center_horizontal" android:id="@id/dvj" android:layout_width="@dimen/d08" android:layout_height="@dimen/d08" android:layout_margin="@dimen/d05" app:a0_="@null" app:av5="@drawable/oo_" app:b00="5" app:b2b="@drawable/oo_" app:bl7="@drawable/oq3" />
+    <com.tencent.biz.qqcircle.immersive.views.QFSCircleProgressView android:layout_gravity="center_horizontal" android:id="@id/14l" android:padding="@dimen/d05" android:visibility="gone" android:layout_width="@dimen/d0_" android:layout_height="@dimen/d0_" android:scaleType="centerCrop" app:a5l="#4d0099ff" app:a5m="@color/ch8" app:co="14.0dip" app:a5p="2.5dip" app:sw="#ffffffff" app:t2="11.0dip" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/14k" android:padding="@dimen/d05" android:layout_width="@dimen/d0_" android:layout_height="@dimen/d0_" />
+    <ImageView android:id="@id/14j" android:layout_width="@dimen/d0_" android:layout_height="@dimen/d0_" />
+    <TextView android:id="@id/28m" android:visibility="gone" android:text="开宝箱" style="@style/aye" />
+    <TextView android:id="@id/ycl" android:text="@string/3pf" style="@style/aye" />
+</FrameLayout>

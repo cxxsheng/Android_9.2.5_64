@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/guild_av_mic_off_btn" />
+    <item android:drawable="@drawable/guild_av_mic_off_btn_red_slash" />
+</layer-list>

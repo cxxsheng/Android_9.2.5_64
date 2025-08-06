@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.guild.widgets.RedDotImageView android:id="@id/w42" android:layout_width="@dimen/cav" android:layout_height="@dimen/cav" android:src="@drawable/qui_add_circle_aio_oversized_icon_aio_toolbar_normal" android:scaleType="center" />
+</merge>

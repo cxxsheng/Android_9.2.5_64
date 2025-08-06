@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/4zm" android:layout="@layout/g06" android:layout_width="150.0dip" android:layout_height="150.0dip" />
+    <ViewStub android:id="@id/4zn" android:layout="@layout/g08" android:layout_width="140.0dip" android:layout_height="wrap_content" android:minHeight="140.0dip" />
+</FrameLayout>

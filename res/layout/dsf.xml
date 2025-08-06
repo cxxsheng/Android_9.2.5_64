@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/ags" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageButton android:id="@id/dum" android:background="@drawable/j3s" android:padding="12.0dip" android:layout_width="@dimen/dh6" android:layout_height="@dimen/dh6" android:src="@drawable/m9x" android:scaleType="fitCenter" android:layout_alignParentTop="true" />
+    <Button android:id="@id/tms" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="96.0dip" android:layout_marginRight="96.0dip" android:layout_marginBottom="96.0dip" android:minWidth="184.0dip" android:text="@string/7x8" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="@style/a24" />
+    <ScrollView android:id="@id/udv" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_above="@id/tms" android:layout_below="@id/dum">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/yfz" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginTop="56.0dip" />
+            <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/ah9" android:id="@id/6or" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/ah9" android:gravity="center" android:id="@id/k74" android:paddingLeft="24.0dip" android:paddingRight="24.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.qqnt.widget.SwipeMenuLayout android:id="@id/u0s" android:layout_width="fill_parent" android:layout_height="70.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/tzn" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.appcompat.widget.LinearLayoutCompat android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/u0a" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+</com.tencent.qqnt.widget.SwipeMenuLayout>

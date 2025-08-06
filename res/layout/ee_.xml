@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/w62" android:background="@drawable/guild_popup_drag_window_card_bg" android:paddingLeft="16.0dip" android:paddingTop="10.0dip" android:paddingRight="16.0dip" android:paddingBottom="10.0dip" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginTop="4.0dip" android:contentDescription="@null"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center_horizontal" android:background="@drawable/guild_audio_item_head_bg" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginEnd="9.0dip">
+        <com.tencent.mobileqq.guild.media.widget.RoundCornerLayout android:layout_gravity="center_vertical" android:layout_width="40.0dip" android:layout_height="40.0dip" app:aqa="20" app:aqd="20" app:b55="20" app:b57="20">
+            <ImageView android:layout_gravity="center" android:id="@id/x3i" android:focusable="true" android:clickable="true" android:layout_width="40.0dip" android:layout_height="40.0dip" android:foreground="@drawable/guild_audio_aio_member_avatar_bg" android:contentDescription="@null" />
+        </com.tencent.mobileqq.guild.media.widget.RoundCornerLayout>
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/w63" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="true">
+                <TextView android:textSize="16.0sp" android:textColor="@color/guild_skin_content_text" android:ellipsize="end" android:id="@id/x3y" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" />
+                <ImageView android:layout_gravity="center" android:id="@id/x43" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/qq_troop_bot_icon" android:layout_marginStart="4.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="12.0sp" android:textColor="@color/guild_skin_drag_window_sub_text" android:gravity="bottom" android:layout_gravity="left" android:id="@id/x3m" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="263.0dip" android:text="这里是机器人的简介" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/w3k" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_width="60.0dip" android:layout_height="29.0dip" android:src="@drawable/guild_add_robot_btn_selector" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/guild_skin_content_text" android:gravity="center" android:layout_gravity="center" android:layout_width="60.0dip" android:layout_height="29.0dip" android:text="添加" android:layout_centerInParent="true" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/x_z" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/xa0" android:layout_width="60.0dip" android:layout_height="29.0dip" android:src="@drawable/guild_upmic_robot_btn" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center" android:id="@id/xa1" android:layout_width="60.0dip" android:layout_height="29.0dip" android:text="@string/1re" android:layout_centerInParent="true" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

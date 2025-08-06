@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/guild_feed_bottom_dialog_background" android:layout_width="fill_parent" android:layout_height="292.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/aze" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:layout_marginTop="18.5dip" android:layout_marginBottom="17.5dip" android:src="@drawable/qui_close" android:layout_marginEnd="16.0dip" app:aon="fic" app:ap_="fic" />
+    <ImageView android:id="@id/533" android:layout_width="78.0dip" android:layout_height="78.0dip" android:layout_marginTop="39.0dip" android:src="@drawable/guild_feed_icon_success" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayp" android:textColor="@color/qui_common_text_primary" android:id="@id/jq_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.5dip" android:text="置顶成功" android:fontFamily="PingFangSC-Medium" app:aon="fic" app:ap6="fic" app:ap9="@id/533" />
+    <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:id="@id/b_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/jq_" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/4k2" android:layout_width="fill_parent" android:layout_height="@dimen/c8w" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="31.0dip" android:layout_marginRight="@dimen/c8f" android:layout_marginBottom="39.0dip" android:text="设置取消置顶时间" android:layout_marginHorizontal="@dimen/c8f" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/b_6" style="@style/a66" />
+</androidx.constraintlayout.widget.ConstraintLayout>

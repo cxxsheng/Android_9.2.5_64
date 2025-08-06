@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="296.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.image.URLImageView android:id="@id/04k" android:layout_width="296.0dip" android:layout_height="351.0dip" android:scaleType="fitXY" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/3ox" android:background="@drawable/k11" android:clickable="false" android:layout_width="278.0dip" android:layout_height="133.0dip" android:layout_marginLeft="9.0dip" android:layout_marginTop="43.0dip" android:layout_marginBottom="10.0dip" android:layout_alignBottom="@id/04k" android:layout_alignParentLeft="true" />
+    <View android:id="@id/04l" android:layout_width="296.0dip" android:layout_height="fill_parent" android:layout_above="@id/zgm" />
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff000000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="20.0dip" android:text="@string/2g8" android:layout_alignLeft="@id/3ox" android:layout_alignTop="@id/3ox" android:fontFamily="PingFangSC-Medium" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/zgm" android:paddingLeft="15.0dip" android:paddingTop="21.0dip" android:paddingRight="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/3ox" android:layout_alignRight="@id/3ox">
+        <ImageView android:layout_gravity="center" android:id="@id/zgl" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginRight="4.0dip" android:src="@drawable/no7" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff000000" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="换一换" android:includeFontPadding="false" android:fontFamily="PingFangSC-Semibold" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/i2z" android:background="@drawable/k11" android:clickable="false" android:layout_width="wrap_content" android:layout_height="64.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="49.0dip" android:layout_marginBottom="20.0dip" android:layout_alignLeft="@id/3ox" android:layout_alignTop="@id/3ox" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/zgu" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="128.0dip" android:layout_marginTop="183.0dip" android:src="@drawable/nz6" android:layout_alignTop="@id/3ox" />
+    <ImageView android:id="@id/zgv" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginLeft="257.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/nz6" android:layout_alignLeft="@id/04k" />
+</RelativeLayout>

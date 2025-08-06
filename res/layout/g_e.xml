@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/kn3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="32.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="@dimen/c8f" android:layout_height="16.0dip" android:src="@drawable/opb" android:contentDescription="@string/4gl" android:layout_marginStart="8.0dip" />
+    <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/4gl" android:paddingStart="@dimen/na" android:paddingEnd="@dimen/na" />
+    <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="·" />
+    <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/6c8" android:layout_width="0.0dip" android:layout_height="fill_parent" android:maxLines="1" android:layout_weight="1.0" android:paddingStart="@dimen/na" android:paddingEnd="0.0dip" />
+    <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/nqq" android:contentDescription="@string/4gl" android:layout_marginStart="4.0dip" android:layout_marginEnd="8.0dip" />
+</LinearLayout>

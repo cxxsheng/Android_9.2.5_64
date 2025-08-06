@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="@dimen/che"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/xbh" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="16.0dip" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textColor="@color/al3" android:id="@id/xbi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="易鑫车贷官方提供服务" android:layout_marginStart="6.0dip" app:aoh="@id/xbh" app:ap5="@id/xbh" app:ap_="@id/xbh" />
+    <ImageView android:id="@id/xbj" android:background="@drawable/lc2" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginTop="14.0dip" app:ap9="@id/xbh" />
+    <ImageView android:id="@id/du6" android:paddingLeft="10.0dip" android:paddingTop="5.0dip" android:paddingRight="10.0dip" android:paddingBottom="5.0dip" android:visibility="invisible" android:layout_width="40.0dip" android:layout_height="37.0dip" android:src="@drawable/lc1" app:aoh="@id/xbj" app:ap6="@id/xbj" app:ap_="@id/xbj" />
+    <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="?b4d" android:ellipsize="end" android:gravity="center" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:paddingStart="50.0dip" android:paddingEnd="50.0dip" app:aoh="@id/xbj" app:aon="@id/xbj" app:ap6="@id/xbj" app:ap_="@id/xbj" />
+    <ImageView android:id="@id/dum" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/lc3" app:aoh="@id/xbj" app:aon="@id/xbj" app:ap_="@id/xbj" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/5w2" android:layout_width="100.0dip" android:layout_height="100.0dip" android:layout_marginTop="16.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayo" android:textColor="@color/qui_common_text_link" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/5w3" android:paddingTop="12.0dip" android:paddingBottom="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="编辑群头像" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/5w2" />
+</androidx.constraintlayout.widget.ConstraintLayout>

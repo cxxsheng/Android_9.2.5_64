@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="90.0dip">
+        <TextView android:textSize="26.0dip" android:textColor="@color/guild_skin_content_text" android:gravity="center" android:id="@id/6fe" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" />
+        <TextView android:textSize="13.0dip" android:textColor="#ff999999" android:gravity="center" android:id="@id/6kj" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="11.0dip" android:maxLines="2" android:lineSpacingExtra="6.0px" />
+    </LinearLayout>
+    <com.tencent.widget.RoundRectImageView android:layout_gravity="center" android:id="@id/0k3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" />
+</LinearLayout>

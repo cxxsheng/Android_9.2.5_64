@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/3zr" android:background="@drawable/bg_texture" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0dip" android:ellipsize="end" android:gravity="center|left" android:id="@id/zb2" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n8" android:layout_marginTop="@dimen/mv" android:layout_marginRight="@dimen/n8" android:layout_marginBottom="@dimen/c8a" android:singleLine="true" android:inputType="textMultiLine" android:contentDescription="@string/71d" />
+    <com.tencent.widget.XListView android:id="@id/ebs" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/c8f" android:layout_marginRight="@dimen/c8f" android:listSelector="@android:color/transparent" android:divider="@null" android:dividerHeight="0.0dip" android:layout_below="@id/zb2" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/skin_blue_item" android:gravity="center" android:id="@id/cbn" android:visibility="gone" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="44.0dip" android:text="@string/fty" android:singleLine="true" android:layout_alignParentBottom="true" android:contentDescription="@string/hwt" />
+</RelativeLayout>

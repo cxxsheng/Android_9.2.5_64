@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/4up" android:background="@drawable/guild_divider_list" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginStart="@dimen/ms" android:layout_marginEnd="@dimen/ms" />
+</FrameLayout>

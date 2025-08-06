@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/xs5" android:background="@drawable/guild_notice_feed_item_bg_selector" android:paddingLeft="14.0dip" android:paddingTop="11.0dip" android:paddingRight="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/xs4" android:layout_width="40.0dip" android:layout_height="40.0dip" />
+    <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/xs_" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" />
+    <LinearLayout android:orientation="vertical" android:id="@id/xs6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/xs7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:maxLines="2" android:lineSpacingExtra="6.0dip" />
+        <com.tencent.mobileqq.guild.feed.widget.GuildRoundCornerLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/xjg" android:background="@drawable/guild_message_reply_selected_bg" android:layout_width="wrap_content" android:layout_height="22.0dip" android:layout_marginTop="6.0dip" android:paddingEnd="2.0dip">
+            <View android:id="@id/wq9" android:layout_width="1.2999878dip" android:layout_height="fill_parent" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary_light" android:ellipsize="end" android:id="@id/xs8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="6.0dip" android:maxWidth="260.0dip" android:singleLine="true" />
+            <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.tencent.mobileqq.widget.RoundImageView android:id="@id/wq3" android:background="@drawable/guild_inbox_message_pic_bg" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginRight="2.0dip" android:scaleType="centerCrop" app:oi="2.0dip" />
+                <com.tencent.mobileqq.widget.RoundImageView android:id="@id/wq4" android:background="@drawable/guild_inbox_message_pic_num_bg_shape" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginRight="2.0dip" android:src="@drawable/guild_icon_inbox_video_play" android:scaleType="center" app:oi="2.0dip" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.tencent.mobileqq.widget.RoundImageView android:id="@id/wq5" android:background="@drawable/guild_inbox_message_pic_bg" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginRight="2.0dip" android:scaleType="centerCrop" app:oi="2.0dip" />
+                <com.tencent.mobileqq.widget.RoundImageView android:id="@id/wq6" android:background="@drawable/guild_inbox_message_pic_num_bg_shape" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginRight="2.0dip" android:src="@drawable/guild_icon_inbox_video_play" android:scaleType="center" app:oi="2.0dip" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.tencent.mobileqq.widget.RoundImageView android:id="@id/wq7" android:background="@drawable/guild_inbox_message_pic_bg" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginRight="2.0dip" android:scaleType="centerCrop" app:oi="2.0dip" />
+                <com.tencent.mobileqq.widget.RoundImageView android:id="@id/wq8" android:background="@drawable/guild_inbox_message_pic_num_bg_shape" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginRight="2.0dip" android:src="@drawable/guild_icon_inbox_video_play" android:scaleType="center" app:oi="2.0dip" />
+                <TextView android:textSize="@dimen/az4" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center" android:id="@id/wqa" android:background="@drawable/guild_inbox_message_pic_num_bg_shape" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" />
+            </FrameLayout>
+        </com.tencent.mobileqq.guild.feed.widget.GuildRoundCornerLinearLayout>
+        <TextView android:textSize="11.0sp" android:textColor="@color/qui_common_text_secondary_light" android:id="@id/xs9" android:layout_width="wrap_content" android:layout_height="13.0dip" android:layout_marginTop="7.0dip" />
+        <View android:id="@id/wqb" android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="11.0dip" />
+    </LinearLayout>
+</LinearLayout>

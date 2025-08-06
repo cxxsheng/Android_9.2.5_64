@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/a5v"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.image.URLImageView android:id="@id/usl" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="16.0dip" android:scaleType="centerCrop" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/usp" android:layout_width="0.0dip" android:layout_height="54.0dip" android:layout_weight="1.0">
+        <com.tencent.mobileqq.redtouch.RedTouchTextView android:id="@id/usq" android:text="@string/qq_setting_xiangce" style="@style/a5q" />
+        <FrameLayout android:gravity="center_vertical" android:id="@id/usk" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="54.0dip" android:layout_weight="1.0" />
+    </LinearLayout>
+    <com.tencent.widget.ThemeLabelTextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/uso" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dip" android:maxWidth="130.0dip" android:maxLines="1" />
+    <ImageView android:id="@id/usn" android:layout_marginRight="14.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" style="@style/a5o" />
+</LinearLayout>

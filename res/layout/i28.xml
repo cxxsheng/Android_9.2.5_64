@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingBottom="16.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/5jj" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="75.0dip" android:layout_height="75.0dip" android:paddingStart="5.0dip" android:paddingEnd="5.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <View android:background="@drawable/m2l" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.tencent.mobileqq.wink.view.WinkRoundedCornerImageView android:id="@id/y9k" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:layout_centerInParent="true" app:a23="10.0dip" app:a26="10.0dip" app:bi5="10.0dip" app:bi7="10.0dip" />
+    </RelativeLayout>
+    <View android:id="@id/4g1" android:background="@drawable/l50" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/5jj" app:aon="@id/5jj" app:ap6="@id/5jj" app:ap_="@id/5jj" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/tv_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:maxLines="1" android:layout_marginStart="2.0dip" android:layout_marginEnd="2.0dip" android:textFontWeight="400" app:aon="@id/5jj" app:ap6="@id/5jj" app:ap9="@id/5jj" />
+</androidx.constraintlayout.widget.ConstraintLayout>

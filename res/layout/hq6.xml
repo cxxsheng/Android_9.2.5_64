@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@drawable/lqo" android:layout_width="fill_parent" android:layout_height="360.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/5t6" android:background="@drawable/lq0" android:layout_width="32.0dip" android:layout_height="5.0dip" android:layout_marginTop="11.0dip" android:layout_centerHorizontal="true" />
+    <View android:id="@id/5t5" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="-10.0dip" android:layout_marginBottom="-10.0dip" android:layout_alignTop="@id/5t6" android:layout_alignBottom="@id/5t6" />
+    <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="17.0dip" android:textColor="#ffffffff" android:id="@id/5mk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_marginTop="27.0dip" android:text="绑定你的王者荣耀账号" android:includeFontPadding="false" android:layout_below="@id/5t6" />
+    <View android:id="@id/lft" android:background="#ff252544" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="16.0dip" android:layout_below="@id/5mk" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/se5" android:layout_width="fill_parent" android:layout_height="189.0dip" android:layout_below="@id/lft" />
+    <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="19.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/u_g" android:background="@drawable/lr0" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="11.0dip" android:layout_marginRight="16.0dip" android:text="确定" android:layout_below="@id/se5" />
+</merge>

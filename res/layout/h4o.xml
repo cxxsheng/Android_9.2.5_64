@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ub6" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/ub5" android:background="@drawable/l1d" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="18.0sp" android:textColor="@color/black" android:layout_gravity="center_horizontal" android:id="@id/ub8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="选择你的星座" />
+        <ImageView android:layout_gravity="right" android:id="@id/ub0" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="14.0dip" android:src="@drawable/l19" android:contentDescription="关闭" android:layout_marginEnd="18.0dip" />
+        <GridView android:id="@id/ub2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="52.0dip" android:numColumns="4" />
+    </FrameLayout>
+</FrameLayout>

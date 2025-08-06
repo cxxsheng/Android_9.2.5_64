@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/js9" android:background="@drawable/b6n" android:layout_width="wrap_content" android:layout_height="52.0dip" android:layout_marginLeft="6.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="6.0dip" android:layout_marginBottom="6.0dip">
+        <LinearLayout android:gravity="center" android:layout_gravity="top" android:orientation="horizontal" android:id="@id/jse" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/toast_icon" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="4.0dip" android:src="@drawable/common_black_tips_icon_info" android:scaleType="fitXY" />
+            <TextView android:textSize="14.0sp" android:textColor="#ff000000" android:ellipsize="end" android:gravity="center" android:id="@id/toast_msg" android:layout_width="200.0dip" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:layout_marginRight="14.0dip" android:text="免费时长仅剩10分钟，做任务即可领取做任务即可领取" android:maxLines="2" />
+        </LinearLayout>
+        <TextView android:textSize="16.0sp" android:textColor="#ff2d77e5" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/6pb" android:visibility="gone" android:layout_width="48.0dip" android:layout_height="wrap_content" android:layout_marginRight="24.0dip" android:text="去领取" android:maxLines="1" />
+    </LinearLayout>
+</LinearLayout>

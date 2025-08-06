@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="@dimen/c91" android:paddingHorizontal="@dimen/c8f">
+        <TextView android:textSize="@dimen/day" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="群头衔" android:lineHeight="@dimen/n4" android:textFontWeight="400" />
+        <com.tencent.mobileqq.troop.widget.troopmemberlevel.TroopMemberNewLevelView android:layout_gravity="end|center" android:id="@id/5xs" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+</LinearLayout>

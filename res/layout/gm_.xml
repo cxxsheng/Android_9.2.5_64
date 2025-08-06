@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom|center|right" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="23.0dip" android:layout_marginBottom="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.widgets.QFSPressEffectImageView android:layout_gravity="bottom|center|right" android:id="@id/0qj" android:padding="12.0dip" android:visibility="visible" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_marginBottom="10.0dip" android:src="@drawable/klw" android:scaleType="centerInside" />
+    <com.tencent.mobileqq.vas.ui.VasPagView android:layout_gravity="bottom|center|right" android:id="@id/tqh" android:visibility="gone" android:layout_width="80.0dip" android:layout_height="100.0dip" android:scaleType="fitCenter" android:foregroundGravity="bottom|center|right" />
+    <com.tencent.mobileqq.vas.ui.VasPagView android:layout_gravity="bottom|center|right" android:id="@id/5q7" android:visibility="gone" android:layout_width="176.0dip" android:layout_height="190.0dip" android:layout_marginBottom="12.0dip" android:scaleType="fitCenter" android:alpha="0.0" />
+</FrameLayout>

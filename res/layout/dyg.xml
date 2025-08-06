@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ViewFlipper android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/kwa" android:layout_width="fill_parent" android:layout_height="20.0dip" android:measureAllChildren="false" android:inAnimation="@anim/vt" android:outAnimation="@anim/vu" android:flipInterval="2000" android:autoStart="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

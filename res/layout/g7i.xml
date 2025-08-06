@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/0tq" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/veq" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ViewStub android:id="@id/uvl" android:layout="@layout/g6y" android:layout_width="fill_parent" android:layout_height="@dimen/cz3" android:layout_marginLeft="16.0dip" android:layout_marginRight="44.0dip" />
+            <ViewStub android:id="@id/u81" android:layout="@layout/g74" android:layout_width="fill_parent" android:layout_height="@dimen/cz_" />
+        </FrameLayout>
+        <com.tencent.biz.qqcircle.fragments.QCircleBlockContainer android:id="@id/0ts" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/veq" />
+        <ImageView android:id="@id/y9m" android:padding="13.0dip" android:visibility="gone" android:layout_width="@dimen/cz2" android:layout_height="@dimen/cz2" android:layout_toStartOf="@id/y9l" />
+        <ImageView android:id="@id/y9l" android:padding="13.0dip" android:layout_width="@dimen/cz2" android:layout_height="@dimen/cz2" android:src="@drawable/qui_close" android:layout_alignParentEnd="true" />
+        <ImageView android:id="@id/16k" android:visibility="gone" android:layout_width="185.0dip" android:layout_height="79.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="@dimen/cza" android:layout_marginRight="16.0dip" />
+    </RelativeLayout>
+    <ViewStub android:layout_gravity="end" android:id="@id/u80" android:layout="@layout/g6z" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="7.0dip" />
+</FrameLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/3e2" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/3dw" android:layout_width="@dimen/d_2" android:layout_height="@dimen/d_1">
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/3e4" android:layout_width="@dimen/d_2" android:layout_height="@dimen/d_1" />
+        <ImageView android:id="@id/3e9" android:visibility="gone" android:layout_width="138.0dip" android:layout_height="115.0dip" android:layout_marginLeft="1.0dip" android:layout_marginRight="1.0dip" android:scaleType="centerCrop" android:layout_alignParentTop="true" />
+        <ImageView android:id="@id/3e_" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <ImageView android:id="@id/3dz" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="60.0dip" android:src="@drawable/nu7" android:scaleType="centerCrop" android:layout_alignParentBottom="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/3e0" android:layout_width="@dimen/d_2" android:layout_height="150.0dip" android:layout_alignParentTop="true">
+            <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/3e1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="14.0dip" />
+            <RelativeLayout android:id="@id/3e8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip">
+                <TextView android:textSize="17.0dip" android:textColor="@color/ck_" android:ellipsize="end" android:id="@id/3e5" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="11.5dip" android:maxLines="2" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="20.0dip" android:textColor="@color/cka" android:ellipsize="end" android:gravity="center" android:id="@id/3e6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:layout_below="@id/3e5" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <ImageView android:id="@id/3e3" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_marginBottom="29.0dip" android:src="@drawable/nui" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="13.0dip" android:textColor="@color/cka" android:ellipsize="end" android:gravity="center" android:id="@id/3e7" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginRight="18.0dip" android:layout_marginBottom="6.0dip" android:singleLine="true" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0sp" android:textColor="#9affffff" android:id="@id/3dy" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginRight="18.0dip" android:layout_marginBottom="6.0dip" android:maxLines="1" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/3dx" android:background="@drawable/aoi" android:visibility="gone" android:layout_width="@dimen/d_2" android:layout_height="@dimen/d_1" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:id="@id/h3w" android:background="@drawable/las" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:maxWidth="140.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_below="@id/3dw" android:layout_alignParentLeft="true" />
+</RelativeLayout>

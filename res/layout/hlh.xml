@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="6.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.robot.aio.bottombar.picture.RobotPictureRecyclerView android:gravity="start|center" android:id="@id/44h" android:layout_width="fill_parent" android:layout_height="@dimen/c97" android:paddingStart="@dimen/nj" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/44i" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

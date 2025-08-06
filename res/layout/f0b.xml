@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="bottom|center" android:id="@id/6p8" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="35.0dip">
+        <FrameLayout android:background="@drawable/guild_onlooker_more_user_icon_bg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:layout_gravity="center" android:id="@id/w3a" android:layout_width="23.0dip" android:layout_height="23.0dip" android:layout_margin="2.0dip" android:contentDescription="@null" />
+        </FrameLayout>
+        <FrameLayout android:background="@drawable/guild_onlooker_more_user_icon_bg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:layout_gravity="center" android:id="@id/w3b" android:layout_width="23.0dip" android:layout_height="23.0dip" android:layout_margin="2.0dip" android:contentDescription="@null" />
+        </FrameLayout>
+    </LinearLayout>
+    <RelativeLayout android:layout_gravity="bottom|center" android:id="@id/5is" android:visibility="gone" android:layout_width="46.0dip" android:layout_height="42.0dip" android:layout_marginBottom="24.0dip">
+        <FrameLayout android:background="@drawable/guild_onlooker_more_user_icon_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentStart="true">
+            <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/w3c" android:layout_width="23.0dip" android:layout_height="23.0dip" android:layout_margin="2.0dip" android:contentDescription="@null" />
+        </FrameLayout>
+        <FrameLayout android:background="@drawable/guild_onlooker_more_user_icon_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+            <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/w3d" android:layout_width="23.0dip" android:layout_height="23.0dip" android:layout_margin="2.0dip" android:contentDescription="@null" />
+        </FrameLayout>
+        <FrameLayout android:background="@drawable/guild_onlooker_more_user_icon_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true">
+            <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/w3e" android:layout_width="23.0dip" android:layout_height="23.0dip" android:layout_margin="2.0dip" android:contentDescription="@null" />
+        </FrameLayout>
+    </RelativeLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/bq_" android:layout_gravity="bottom|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1ke" />
+</FrameLayout>

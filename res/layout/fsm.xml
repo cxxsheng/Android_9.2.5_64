@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/if5" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/jqb" android:layout_width="fill_parent" android:layout_height="44.0dip">
+        <ImageView android:id="@id/a47" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_chevron_left" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_alignParentStart="true" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/6n8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="88.0dip" android:layout_marginRight="88.0dip" android:text="@string/76r" android:singleLine="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <com.tencent.widget.XListView android:id="@id/t23" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="#00000000" android:scrollingCache="false" android:cacheColorHint="#00000000" android:childDivider="@null" android:divider="@null" android:dividerHeight="0.0dip" android:layout_below="@id/jqb" />
+</RelativeLayout>

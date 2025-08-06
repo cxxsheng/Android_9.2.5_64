@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="44.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center" android:id="@id/6li" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="每一个你都值得被认识✨" android:textFontWeight="600" />
+    <ViewStub android:layout_gravity="center" android:id="@id/74r" android:layout="@layout/gl1" android:inflatedId="@id/vcz" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</FrameLayout>

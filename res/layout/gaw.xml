@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qvideo_skin_shape_default_bg_top_r8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/d2x" android:paddingEnd="@dimen/d2x"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="15.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:id="@id/6e2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/v1d" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dip">
+        <ImageView android:id="@id/1qr" android:layout_width="176.0dip" android:layout_height="132.0dip" />
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qvideo_skin_color_text_primary" android:id="@id/1qq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+        <TextView android:textSize="13.0dip" android:textColor="@color/qvideo_skin_color_text_secondary" android:id="@id/1qp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" />
+    </LinearLayout>
+</LinearLayout>

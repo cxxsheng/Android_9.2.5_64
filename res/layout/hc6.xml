@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/tsl" android:layout_width="fill_parent" android:layout_height="fill_parent" app:by="@color/bbe" app:bz="3.0dip" app:c0="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/yf3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ytr" android:background="@drawable/l6s" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="23.0dip">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/oow" />
+            <TextView android:textSize="10.0dip" android:textColor="@color/al3" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="编辑文字" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/ye7" android:background="@drawable/l1l" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="center" />
+    <ImageView android:layout_gravity="end|center|top" android:id="@id/yeh" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/opf" />
+    <ImageView android:layout_gravity="bottom|center|right" android:id="@id/y8q" android:background="@drawable/l6r" android:padding="2.0dip" android:visibility="invisible" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="2.0dip" android:layout_marginBottom="2.0dip" android:src="@drawable/oou" />
+    <ImageView android:layout_gravity="bottom|center|right" android:id="@id/yao" android:background="@drawable/l6r" android:padding="2.0dip" android:visibility="invisible" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="2.0dip" android:layout_marginBottom="2.0dip" android:src="@drawable/od7" />
+    <ImageView android:layout_gravity="bottom|center|right" android:id="@id/yda" android:background="@drawable/l6r" android:padding="2.0dip" android:visibility="invisible" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="2.0dip" android:layout_marginBottom="2.0dip" android:src="@drawable/ode" />
+    <com.tencent.mobileqq.wink.editor.view.WinkDownLoadingView android:layout_gravity="bottom|center|right" android:id="@id/g2d" android:visibility="invisible" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="2.0dip" android:layout_marginBottom="2.0dip" />
+</androidx.cardview.widget.CardView>

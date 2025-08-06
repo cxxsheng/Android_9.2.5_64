@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/a47" android:layout_width="44.0dip" android:layout_height="44.0dip" android:src="@drawable/qui_chevron_left_selector" android:scaleType="center" android:contentDescription="@string/lr0" android:layout_marginStart="2.0dip" />
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/5tw" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="24.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/68r" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:paddingStart="48.0dip" android:paddingEnd="48.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/68s" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:paddingStart="48.0dip" android:paddingEnd="48.0dip" />
+        <include layout="@layout/gw6" />
+        <include layout="@layout/gw8" />
+    </LinearLayout>
+</LinearLayout>

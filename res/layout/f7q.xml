@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/w8s" android:background="@drawable/guild_setting_common_bg_selector" android:layout_width="fill_parent" android:layout_height="55.0dip">
+        <RelativeLayout android:id="@id/xjv" android:background="@drawable/guild_channel_item_icon_bg_skin" android:layout_width="31.0dip" android:layout_height="31.0dip" android:layout_marginStart="12.0dip">
+            <ImageView android:id="@id/icon" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <View android:id="@id/bww" android:visibility="gone" android:layout_width="8.0dip" android:layout_height="fill_parent" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/guild_skin_content_text" android:ellipsize="end" android:gravity="left" android:id="@id/ato" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:singleLine="true" android:layout_weight="1.0" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/guild_skin_form_text_gray" android:id="@id/slf" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/w92" android:background="@drawable/guild_right_arrow" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="5.0dip" android:layout_marginRight="16.0dip" />
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:id="@id/aco" android:background="@drawable/guild_setting_form_divider_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+</FrameLayout>

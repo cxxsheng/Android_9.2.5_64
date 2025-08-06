@@ -1,0 +1,868 @@
+.class public final Lzw4/g;
+.super Lcom/google/protobuf/nano/ExtendableMessageNano;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/protobuf/nano/ExtendableMessageNano<",
+        "Lzw4/g;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public a:I
+
+.field public b:Ljava/lang/String;
+
+.field public c:[Lzw4/e;
+
+.field public d:[Lzw4/az;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/google/protobuf/nano/ExtendableMessageNano;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Lzw4/g;->a()Lzw4/g;
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public static c([B)Lzw4/g;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/google/protobuf/nano/InvalidProtocolBufferNanoException;
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Lzw4/g;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lzw4/g;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-static {v0, p0}, Lcom/google/protobuf/nano/MessageNano;->mergeFrom(Lcom/google/protobuf/nano/MessageNano;[B)Lcom/google/protobuf/nano/MessageNano;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p0
+
+    .line 10
+    check-cast p0, Lzw4/g;
+
+    .line 11
+    .line 12
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public a()Lzw4/g;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput v0, p0, Lzw4/g;->a:I
+
+    .line 3
+    .line 4
+    const-string/jumbo v0, ""
+
+    .line 5
+    .line 6
+    .line 7
+    iput-object v0, p0, Lzw4/g;->b:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    invoke-static {}, Lzw4/e;->b()[Lzw4/e;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    iput-object v0, p0, Lzw4/g;->c:[Lzw4/e;
+
+    .line 14
+    .line 15
+    invoke-static {}, Lzw4/az;->b()[Lzw4/az;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    iput-object v0, p0, Lzw4/g;->d:[Lzw4/az;
+
+    .line 20
+    .line 21
+    const/4 v0, 0x0
+
+    .line 22
+    iput-object v0, p0, Lcom/google/protobuf/nano/ExtendableMessageNano;->unknownFieldData:Lcom/google/protobuf/nano/FieldArray;
+
+    .line 23
+    .line 24
+    const/4 v0, -0x1
+
+    .line 25
+    iput v0, p0, Lcom/google/protobuf/nano/MessageNano;->cachedSize:I
+
+    .line 26
+    .line 27
+    return-object p0
+.end method
+
+.method public b(Lcom/google/protobuf/nano/CodedInputByteBufferNano;)Lzw4/g;
+    .locals 5
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 1
+    :cond_0
+    :goto_0
+    invoke-virtual {p1}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readTag()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_b
+
+    .line 6
+    .line 7
+    const/16 v1, 0x8
+
+    .line 8
+    .line 9
+    if-eq v0, v1, :cond_a
+
+    .line 10
+    .line 11
+    const/16 v1, 0x12
+
+    .line 12
+    .line 13
+    if-eq v0, v1, :cond_9
+
+    .line 14
+    .line 15
+    const/16 v1, 0x1a
+
+    .line 16
+    .line 17
+    const/4 v2, 0x0
+
+    .line 18
+    if-eq v0, v1, :cond_5
+
+    .line 19
+    .line 20
+    const/16 v1, 0x22
+
+    .line 21
+    .line 22
+    if-eq v0, v1, :cond_1
+
+    .line 23
+    .line 24
+    invoke-virtual {p0, p1, v0}, Lcom/google/protobuf/nano/ExtendableMessageNano;->storeUnknownField(Lcom/google/protobuf/nano/CodedInputByteBufferNano;I)Z
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v0
+
+    .line 28
+    if-nez v0, :cond_0
+
+    .line 29
+    .line 30
+    return-object p0
+
+    .line 31
+    :cond_1
+    invoke-static {p1, v1}, Lcom/google/protobuf/nano/WireFormatNano;->getRepeatedFieldArrayLength(Lcom/google/protobuf/nano/CodedInputByteBufferNano;I)I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result v0
+
+    .line 35
+    iget-object v1, p0, Lzw4/g;->d:[Lzw4/az;
+
+    .line 36
+    .line 37
+    if-nez v1, :cond_2
+
+    .line 38
+    .line 39
+    move v3, v2
+
+    .line 40
+    goto :goto_1
+
+    .line 41
+    :cond_2
+    array-length v3, v1
+
+    .line 42
+    :goto_1
+    add-int/2addr v0, v3
+
+    .line 43
+    new-array v4, v0, [Lzw4/az;
+
+    .line 44
+    .line 45
+    if-eqz v3, :cond_3
+
+    .line 46
+    .line 47
+    invoke-static {v1, v2, v4, v2, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 48
+    .line 49
+    .line 50
+    :cond_3
+    :goto_2
+    add-int/lit8 v1, v0, -0x1
+
+    .line 51
+    .line 52
+    if-ge v3, v1, :cond_4
+
+    .line 53
+    .line 54
+    new-instance v1, Lzw4/az;
+
+    .line 55
+    .line 56
+    invoke-direct {v1}, Lzw4/az;-><init>()V
+
+    .line 57
+    .line 58
+    .line 59
+    aput-object v1, v4, v3
+
+    .line 60
+    .line 61
+    invoke-virtual {p1, v1}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readMessage(Lcom/google/protobuf/nano/MessageNano;)V
+
+    .line 62
+    .line 63
+    .line 64
+    invoke-virtual {p1}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readTag()I
+
+    .line 65
+    .line 66
+    .line 67
+    add-int/lit8 v3, v3, 0x1
+
+    .line 68
+    .line 69
+    goto :goto_2
+
+    .line 70
+    :cond_4
+    new-instance v0, Lzw4/az;
+
+    .line 71
+    .line 72
+    invoke-direct {v0}, Lzw4/az;-><init>()V
+
+    .line 73
+    .line 74
+    .line 75
+    aput-object v0, v4, v3
+
+    .line 76
+    .line 77
+    invoke-virtual {p1, v0}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readMessage(Lcom/google/protobuf/nano/MessageNano;)V
+
+    .line 78
+    .line 79
+    .line 80
+    iput-object v4, p0, Lzw4/g;->d:[Lzw4/az;
+
+    .line 81
+    .line 82
+    goto :goto_0
+
+    .line 83
+    :cond_5
+    invoke-static {p1, v1}, Lcom/google/protobuf/nano/WireFormatNano;->getRepeatedFieldArrayLength(Lcom/google/protobuf/nano/CodedInputByteBufferNano;I)I
+
+    .line 84
+    .line 85
+    .line 86
+    move-result v0
+
+    .line 87
+    iget-object v1, p0, Lzw4/g;->c:[Lzw4/e;
+
+    .line 88
+    .line 89
+    if-nez v1, :cond_6
+
+    .line 90
+    .line 91
+    move v3, v2
+
+    .line 92
+    goto :goto_3
+
+    .line 93
+    :cond_6
+    array-length v3, v1
+
+    .line 94
+    :goto_3
+    add-int/2addr v0, v3
+
+    .line 95
+    new-array v4, v0, [Lzw4/e;
+
+    .line 96
+    .line 97
+    if-eqz v3, :cond_7
+
+    .line 98
+    .line 99
+    invoke-static {v1, v2, v4, v2, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 100
+    .line 101
+    .line 102
+    :cond_7
+    :goto_4
+    add-int/lit8 v1, v0, -0x1
+
+    .line 103
+    .line 104
+    if-ge v3, v1, :cond_8
+
+    .line 105
+    .line 106
+    new-instance v1, Lzw4/e;
+
+    .line 107
+    .line 108
+    invoke-direct {v1}, Lzw4/e;-><init>()V
+
+    .line 109
+    .line 110
+    .line 111
+    aput-object v1, v4, v3
+
+    .line 112
+    .line 113
+    invoke-virtual {p1, v1}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readMessage(Lcom/google/protobuf/nano/MessageNano;)V
+
+    .line 114
+    .line 115
+    .line 116
+    invoke-virtual {p1}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readTag()I
+
+    .line 117
+    .line 118
+    .line 119
+    add-int/lit8 v3, v3, 0x1
+
+    .line 120
+    .line 121
+    goto :goto_4
+
+    .line 122
+    :cond_8
+    new-instance v0, Lzw4/e;
+
+    .line 123
+    .line 124
+    invoke-direct {v0}, Lzw4/e;-><init>()V
+
+    .line 125
+    .line 126
+    .line 127
+    aput-object v0, v4, v3
+
+    .line 128
+    .line 129
+    invoke-virtual {p1, v0}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readMessage(Lcom/google/protobuf/nano/MessageNano;)V
+
+    .line 130
+    .line 131
+    .line 132
+    iput-object v4, p0, Lzw4/g;->c:[Lzw4/e;
+
+    .line 133
+    .line 134
+    goto/16 :goto_0
+
+    .line 135
+    .line 136
+    :cond_9
+    invoke-virtual {p1}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readString()Ljava/lang/String;
+
+    .line 137
+    .line 138
+    .line 139
+    move-result-object v0
+
+    .line 140
+    iput-object v0, p0, Lzw4/g;->b:Ljava/lang/String;
+
+    .line 141
+    .line 142
+    goto/16 :goto_0
+
+    .line 143
+    .line 144
+    :cond_a
+    invoke-virtual {p1}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readUInt32()I
+
+    .line 145
+    .line 146
+    .line 147
+    move-result v0
+
+    .line 148
+    iput v0, p0, Lzw4/g;->a:I
+
+    .line 149
+    .line 150
+    goto/16 :goto_0
+
+    .line 151
+    .line 152
+    :cond_b
+    return-object p0
+.end method
+
+.method protected computeSerializedSize()I
+    .locals 5
+
+    .line 1
+    invoke-super {p0}, Lcom/google/protobuf/nano/ExtendableMessageNano;->computeSerializedSize()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    iget v1, p0, Lzw4/g;->a:I
+
+    .line 6
+    .line 7
+    if-eqz v1, :cond_0
+
+    .line 8
+    .line 9
+    const/4 v2, 0x1
+
+    .line 10
+    invoke-static {v2, v1}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->computeUInt32Size(II)I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v1
+
+    .line 14
+    add-int/2addr v0, v1
+
+    .line 15
+    :cond_0
+    iget-object v1, p0, Lzw4/g;->b:Ljava/lang/String;
+
+    .line 16
+    .line 17
+    const-string/jumbo v2, ""
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v1
+
+    .line 24
+    if-nez v1, :cond_1
+
+    .line 25
+    .line 26
+    const/4 v1, 0x2
+
+    .line 27
+    iget-object v2, p0, Lzw4/g;->b:Ljava/lang/String;
+
+    .line 28
+    .line 29
+    invoke-static {v1, v2}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->computeStringSize(ILjava/lang/String;)I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v1
+
+    .line 33
+    add-int/2addr v0, v1
+
+    .line 34
+    :cond_1
+    iget-object v1, p0, Lzw4/g;->c:[Lzw4/e;
+
+    .line 35
+    .line 36
+    const/4 v2, 0x0
+
+    .line 37
+    if-eqz v1, :cond_3
+
+    .line 38
+    .line 39
+    array-length v1, v1
+
+    .line 40
+    if-lez v1, :cond_3
+
+    .line 41
+    .line 42
+    move v1, v2
+
+    .line 43
+    :goto_0
+    iget-object v3, p0, Lzw4/g;->c:[Lzw4/e;
+
+    .line 44
+    .line 45
+    array-length v4, v3
+
+    .line 46
+    if-ge v1, v4, :cond_3
+
+    .line 47
+    .line 48
+    aget-object v3, v3, v1
+
+    .line 49
+    .line 50
+    if-eqz v3, :cond_2
+
+    .line 51
+    .line 52
+    const/4 v4, 0x3
+
+    .line 53
+    invoke-static {v4, v3}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->computeMessageSize(ILcom/google/protobuf/nano/MessageNano;)I
+
+    .line 54
+    .line 55
+    .line 56
+    move-result v3
+
+    .line 57
+    add-int/2addr v0, v3
+
+    .line 58
+    :cond_2
+    add-int/lit8 v1, v1, 0x1
+
+    .line 59
+    .line 60
+    goto :goto_0
+
+    .line 61
+    :cond_3
+    iget-object v1, p0, Lzw4/g;->d:[Lzw4/az;
+
+    .line 62
+    .line 63
+    if-eqz v1, :cond_5
+
+    .line 64
+    .line 65
+    array-length v1, v1
+
+    .line 66
+    if-lez v1, :cond_5
+
+    .line 67
+    .line 68
+    :goto_1
+    iget-object v1, p0, Lzw4/g;->d:[Lzw4/az;
+
+    .line 69
+    .line 70
+    array-length v3, v1
+
+    .line 71
+    if-ge v2, v3, :cond_5
+
+    .line 72
+    .line 73
+    aget-object v1, v1, v2
+
+    .line 74
+    .line 75
+    if-eqz v1, :cond_4
+
+    .line 76
+    .line 77
+    const/4 v3, 0x4
+
+    .line 78
+    invoke-static {v3, v1}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->computeMessageSize(ILcom/google/protobuf/nano/MessageNano;)I
+
+    .line 79
+    .line 80
+    .line 81
+    move-result v1
+
+    .line 82
+    add-int/2addr v0, v1
+
+    .line 83
+    :cond_4
+    add-int/lit8 v2, v2, 0x1
+
+    .line 84
+    .line 85
+    goto :goto_1
+
+    .line 86
+    :cond_5
+    return v0
+.end method
+
+.method public bridge synthetic mergeFrom(Lcom/google/protobuf/nano/CodedInputByteBufferNano;)Lcom/google/protobuf/nano/MessageNano;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0, p1}, Lzw4/g;->b(Lcom/google/protobuf/nano/CodedInputByteBufferNano;)Lzw4/g;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    return-object p1
+.end method
+
+.method public writeTo(Lcom/google/protobuf/nano/CodedOutputByteBufferNano;)V
+    .locals 4
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 1
+    iget v0, p0, Lzw4/g;->a:I
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x1
+
+    .line 6
+    invoke-virtual {p1, v1, v0}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->writeUInt32(II)V
+
+    .line 7
+    .line 8
+    .line 9
+    :cond_0
+    iget-object v0, p0, Lzw4/g;->b:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    const-string/jumbo v1, ""
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 15
+    .line 16
+    .line 17
+    move-result v0
+
+    .line 18
+    if-nez v0, :cond_1
+
+    .line 19
+    .line 20
+    const/4 v0, 0x2
+
+    .line 21
+    iget-object v1, p0, Lzw4/g;->b:Ljava/lang/String;
+
+    .line 22
+    .line 23
+    invoke-virtual {p1, v0, v1}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->writeString(ILjava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    :cond_1
+    iget-object v0, p0, Lzw4/g;->c:[Lzw4/e;
+
+    .line 27
+    .line 28
+    const/4 v1, 0x0
+
+    .line 29
+    if-eqz v0, :cond_3
+
+    .line 30
+    .line 31
+    array-length v0, v0
+
+    .line 32
+    if-lez v0, :cond_3
+
+    .line 33
+    .line 34
+    move v0, v1
+
+    .line 35
+    :goto_0
+    iget-object v2, p0, Lzw4/g;->c:[Lzw4/e;
+
+    .line 36
+    .line 37
+    array-length v3, v2
+
+    .line 38
+    if-ge v0, v3, :cond_3
+
+    .line 39
+    .line 40
+    aget-object v2, v2, v0
+
+    .line 41
+    .line 42
+    if-eqz v2, :cond_2
+
+    .line 43
+    .line 44
+    const/4 v3, 0x3
+
+    .line 45
+    invoke-virtual {p1, v3, v2}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->writeMessage(ILcom/google/protobuf/nano/MessageNano;)V
+
+    .line 46
+    .line 47
+    .line 48
+    :cond_2
+    add-int/lit8 v0, v0, 0x1
+
+    .line 49
+    .line 50
+    goto :goto_0
+
+    .line 51
+    :cond_3
+    iget-object v0, p0, Lzw4/g;->d:[Lzw4/az;
+
+    .line 52
+    .line 53
+    if-eqz v0, :cond_5
+
+    .line 54
+    .line 55
+    array-length v0, v0
+
+    .line 56
+    if-lez v0, :cond_5
+
+    .line 57
+    .line 58
+    :goto_1
+    iget-object v0, p0, Lzw4/g;->d:[Lzw4/az;
+
+    .line 59
+    .line 60
+    array-length v2, v0
+
+    .line 61
+    if-ge v1, v2, :cond_5
+
+    .line 62
+    .line 63
+    aget-object v0, v0, v1
+
+    .line 64
+    .line 65
+    if-eqz v0, :cond_4
+
+    .line 66
+    .line 67
+    const/4 v2, 0x4
+
+    .line 68
+    invoke-virtual {p1, v2, v0}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->writeMessage(ILcom/google/protobuf/nano/MessageNano;)V
+
+    .line 69
+    .line 70
+    .line 71
+    :cond_4
+    add-int/lit8 v1, v1, 0x1
+
+    .line 72
+    .line 73
+    goto :goto_1
+
+    .line 74
+    :cond_5
+    invoke-super {p0, p1}, Lcom/google/protobuf/nano/ExtendableMessageNano;->writeTo(Lcom/google/protobuf/nano/CodedOutputByteBufferNano;)V
+
+    .line 75
+    .line 76
+    .line 77
+    return-void
+.end method

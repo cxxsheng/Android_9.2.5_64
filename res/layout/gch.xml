@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/1it" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/1j2" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true" />
+    <FrameLayout android:id="@id/yri" android:background="@drawable/kjv" android:layout_width="fill_parent" android:layout_height="160.0dip" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/yrh" android:background="@drawable/kkd" android:paddingBottom="54.0dip" android:layout_width="fill_parent" android:layout_height="240.0dip" />
+    <FrameLayout android:layout_gravity="bottom|center" android:id="@id/v4a" android:layout_width="200.0dip" android:layout_height="78.0dip" android:layout_marginBottom="165.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/v4c" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <ImageView android:id="@id/v4b" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    </FrameLayout>
+    <TextView android:textSize="16.0sp" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/yrk" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="48.0dip" android:layout_marginBottom="242.0dip" android:text="直播已结束" android:drawablePadding="30.0dip" android:drawableStart="@drawable/kmn" android:drawableEnd="@drawable/kmn" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/u4f" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginBottom="174.0dip">
+        <View android:layout_gravity="center|left" android:id="@id/ysh" android:background="#4dffffff" android:visibility="visible" android:layout_width="67.0dip" android:layout_height="1.0dip" android:layout_marginLeft="17.0dip" />
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/u4g" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="点击进入直播间" />
+        <View android:layout_gravity="center|right" android:id="@id/ysi" android:background="#4dffffff" android:visibility="visible" android:layout_width="67.0dip" android:layout_height="1.0dip" android:layout_marginRight="17.0dip" />
+        <ImageView android:layout_gravity="center" android:id="@id/790" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="85.0dip" android:layout_marginRight="85.0dip" android:scaleType="fitXY" />
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="78.0dip" android:weightSum="1.0">
+        <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <FrameLayout android:paddingLeft="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <include layout="@layout/gcc" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/yse" android:paddingLeft="16.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <include layout="@layout/gcd" />
+            </FrameLayout>
+        </LinearLayout>
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/0vh" android:visibility="gone" android:layout_width="68.0dip" android:layout_height="87.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="12.0dip" />
+    </LinearLayout>
+    <ViewStub android:id="@id/192" android:layout="@layout/g8a" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:layout_gravity="end|bottom|center" android:id="@id/1pw" android:layout="@layout/gar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="13.0dip" android:layout_marginBottom="452.0dip" />
+</merge>

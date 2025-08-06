@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/3ea" android:background="@color/by" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:id="@id/3ef" android:focusable="true" android:visibility="invisible" android:clickable="true" android:layout_width="332.0dip" android:layout_height="495.0dip" android:layout_centerInParent="true">
+        <ImageView android:id="@id/3eb" android:layout_width="332.0dip" android:layout_height="140.0dip" android:src="@drawable/nu_" android:scaleType="fitStart" android:layout_alignParentBottom="true" />
+        <ImageView android:id="@id/3er" android:layout_width="332.0dip" android:layout_height="388.0dip" android:src="@drawable/nup" android:scaleType="fitEnd" />
+        <TextView android:textSize="22.0sp" android:textColor="@color/cke" android:id="@id/g6_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginTop="106.0dip" android:layout_marginRight="30.0dip" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/cke" android:ellipsize="middle" android:gravity="right" android:id="@id/3ep" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginTop="27.0dip" android:layout_marginRight="30.0dip" android:maxLines="1" android:layout_below="@id/g6_" />
+        <ImageView android:id="@id/797" android:layout_width="150.0dip" android:layout_height="35.0dip" android:layout_marginBottom="15.0dip" android:layout_above="@id/jnh" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/ur" android:id="@id/jnh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="18.0dip" android:text="@string/d87" android:layout_above="@id/i3o" android:layout_centerHorizontal="true" />
+        <com.tencent.mobileqq.qwallet.hb.grap.RecordMicView android:id="@id/i3o" android:background="@drawable/ld9" android:layout_width="87.0dip" android:layout_height="87.0dip" android:layout_marginBottom="65.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/ckf" android:id="@id/3ed" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="28.0dip" android:text="@string/rhq" android:drawableRight="@drawable/dww" android:drawablePadding="8.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:drawableEnd="@drawable/dww" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="34.0dip" android:layout_height="100.0dip" android:layout_below="@id/3ef" android:layout_centerHorizontal="true">
+        <ImageButton android:id="@id/3ec" android:background="@drawable/nub" android:layout_width="34.0dip" android:layout_height="34.0dip" android:scaleType="fitXY" android:layout_centerInParent="true" android:contentDescription="@string/e2p" />
+    </RelativeLayout>
+</RelativeLayout>

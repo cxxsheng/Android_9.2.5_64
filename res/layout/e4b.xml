@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_fill_light_primary_bg" android:paddingTop="@dimen/c67" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/c66"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary_light" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/k8u" android:paddingLeft="16.0dip" android:focusable="true" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="17.0dip" android:singleLine="true" />
+</FrameLayout>

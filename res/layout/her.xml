@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/4u1" android:layout_width="@dimen/chj" android:layout_height="@dimen/chi" android:src="@drawable/ntp" app:aoi="@id/xd5" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.qqnt.qwallet.aio.hb.RedPacketCover android:id="@id/xc9" android:layout_width="@dimen/chk" android:layout_height="@dimen/chf" android:layout_marginLeft="8.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="10.0dip" android:layout_marginHorizontal="8.0dip" app:aoi="@id/xd5" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/4rv" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.8667" />
+        <ImageView android:id="@id/5rg" android:padding="1.0dip" android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_marginTop="10.0dip" android:src="@drawable/fq3" android:scaleType="fitCenter" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" app:apa="0.1429" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/ck_" android:ellipsize="end" android:gravity="center" android:id="@id/z2h" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:maxLines="2" android:layout_marginHorizontal="8.0dip" app:96="20.0sp" app:97="14.0sp" app:99="1.0sp" app:9_="6t3" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/ck_" android:ellipsize="end" android:gravity="center" android:id="@id/4ru" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:layout_marginBottom="2.0dip" android:maxLines="1" android:layout_marginHorizontal="4.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="@id/4rv" />
+    </com.tencent.qqnt.qwallet.aio.hb.RedPacketCover>
+    <TextView android:id="@id/xd5" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:ap6="fic" style="@style/a7_" />
+</merge>

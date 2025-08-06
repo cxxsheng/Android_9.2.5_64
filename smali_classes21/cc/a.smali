@@ -1,0 +1,66 @@
+.class public final synthetic Lcc/a;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/biz/richframework/queue/RFWDownloadQueue$QueryBizTaskStateCallback;
+
+
+# instance fields
+.field public final synthetic a:Lcc/b;
+
+.field public final synthetic b:Lcom/tencent/biz/richframework/queue/RFWDownloadQueue$QueryBizTaskStateCallback;
+
+.field public final synthetic c:Ljava/lang/String;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcc/b;Lcom/tencent/biz/richframework/queue/RFWDownloadQueue$QueryBizTaskStateCallback;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcc/a;->a:Lcc/b;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lcc/a;->b:Lcom/tencent/biz/richframework/queue/RFWDownloadQueue$QueryBizTaskStateCallback;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lcc/a;->c:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onTaskListRsp(Ljava/util/List;)V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lcc/a;->a:Lcc/b;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcc/a;->b:Lcom/tencent/biz/richframework/queue/RFWDownloadQueue$QueryBizTaskStateCallback;
+
+    .line 4
+    .line 5
+    iget-object v2, p0, Lcc/a;->c:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    invoke-static {v0, v1, v2, p1}, Lcc/b;->a(Lcc/b;Lcom/tencent/biz/richframework/queue/RFWDownloadQueue$QueryBizTaskStateCallback;Ljava/lang/String;Ljava/util/List;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method

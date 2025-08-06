@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/g5_" android:background="@drawable/qui_common_bg_bottom_standard" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <com.tencent.mobileqq.troop.homework.xmediaeditor.XMediaEditor android:gravity="center" android:id="@id/g59" android:background="@drawable/qui_common_bg_bottom_light_bg" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:overScrollMode="never" />
+    </LinearLayout>
+    <HorizontalScrollView android:id="@id/j02" android:background="@drawable/qui_common_bg_bottom_light_bg" android:visibility="gone" android:scrollbars="none" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="59.0dip" android:overScrollMode="never">
+        <LinearLayout android:orientation="horizontal" android:id="@id/j01" android:paddingTop="5.0dip" android:paddingBottom="12.0dip" android:layout_width="wrap_content" android:layout_height="60.0dip" />
+    </HorizontalScrollView>
+    <LinearLayout android:id="@id/5x7" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/5x6" android:background="@drawable/ka6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip">
+            <ImageView android:id="@id/62n" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="56.0dip" android:layout_height="60.0dip" android:src="@drawable/lxx" android:layout_alignParentLeft="true" />
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginTop="-4.0dip" android:layout_marginRight="36.0dip" android:layout_toRightOf="@id/62n" android:layout_centerVertical="true">
+                <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/62p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/62o" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3en" />
+            </LinearLayout>
+            <ImageButton android:id="@id/62m" android:background="@color/ajr" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/nig" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@id/5x3" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/5x2" android:background="@drawable/ka6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip">
+            <ImageView android:id="@id/5w0" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="56.0dip" android:layout_height="60.0dip" android:src="@drawable/nih" android:layout_alignParentLeft="true" />
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginTop="-4.0dip" android:layout_marginRight="36.0dip" android:layout_toRightOf="@id/5w0" android:layout_centerVertical="true">
+                <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/62r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/62q" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3e8" />
+            </LinearLayout>
+            <ImageButton android:id="@id/5vz" android:background="@color/ajr" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/nig" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@id/5x5" android:background="@drawable/qui_common_bg_bottom_light_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/5x4" android:background="@drawable/ka6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="16.0dip">
+            <ImageView android:id="@id/62l" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="58.0dip" android:layout_height="58.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/nii" android:layout_alignParentLeft="true" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/5xg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="TESTTESTTEST" android:layout_toRightOf="@id/62l" android:layout_centerVertical="true" />
+            <ImageButton android:id="@id/62k" android:background="@color/ajr" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/nig" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <View android:id="@id/jyp" android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="2.0px" />
+    <LinearLayout android:orientation="vertical" android:id="@id/j00" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:id="@id/b60" android:paddingTop="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/g56" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="evy" app:a45="false" app:sb="@string/eo1" />
+        <com.tencent.mobileqq.widget.QFormSimpleItem android:id="@id/0p_" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="abp" app:a45="false" app:ih="@string/3eg" app:qi="true" />
+        <com.tencent.mobileqq.widget.QFormSimpleItem android:id="@id/g55" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="abp" app:a45="false" app:ih="@string/eo2" app:qi="true" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/0by" android:background="@drawable/ero" android:paddingLeft="7.0dip" android:paddingRight="7.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginLeft="113.0dip" android:layout_marginTop="-40.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:layout_gravity="top" android:id="@id/0bx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3eo" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/adi" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="45.0dip">
+        <View android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="2.0px" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip">
+            <ImageButton android:layout_gravity="center_vertical" android:id="@id/g57" android:background="@color/ajr" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginLeft="20.0dip" android:src="@drawable/qui_image" android:scaleType="fitCenter" />
+            <ImageButton android:layout_gravity="center_vertical" android:id="@id/g5d" android:background="@color/ajr" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginLeft="20.0dip" android:src="@drawable/qui_camera" android:scaleType="fitCenter" />
+            <ImageButton android:layout_gravity="center_vertical" android:id="@id/g5e" android:background="@color/ajr" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginLeft="20.0dip" android:src="@drawable/qui_microphone_on" android:scaleType="fitCenter" />
+            <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/0p0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip">
+                <ImageButton android:id="@id/0p1" android:background="@color/ajr" android:focusable="false" android:clickable="false" android:layout_width="25.0dip" android:layout_height="25.0dip" android:src="@drawable/qui_tencent_library_outline" android:scaleType="fitCenter" />
+                <TextView android:textSize="8.0dip" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_vertical" android:id="@id/0p2" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-4.0dip" android:includeFontPadding="false" android:layout_toRightOf="@id/0p1" />
+            </RelativeLayout>
+            <ImageButton android:layout_gravity="center_vertical" android:id="@id/0pj" android:background="@color/ajr" android:visibility="gone" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginLeft="20.0dip" android:src="@drawable/l00" android:scaleType="fitCenter" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.tencent.mobileqq.troop.homework.entry.ui.view.InputMethodGuard android:id="@id/dmx" android:layout_width="wrap_content" android:layout_height="0.0dip" />
+</LinearLayout>

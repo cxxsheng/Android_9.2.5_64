@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="78.0dip">
+        <ImageView android:id="@id/zdk" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginLeft="16.0dip" android:scaleType="fitXY" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:enabled="true" android:textSize="14.0dip" android:gravity="center" android:id="@id/zdq" android:paddingLeft="0.0dip" android:paddingRight="0.0dip" android:clickable="false" android:layout_width="60.0dip" android:layout_height="31.0dip" android:text="@string/2ff" android:layout_centerVertical="true" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" style="@style/a6h" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="54.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="16.0dip" android:layout_toLeftOf="@id/zdq" android:layout_toRightOf="@id/zdk" android:layout_centerVertical="true">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/zdl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxEms="10" android:singleLine="true" />
+                <com.tencent.biz.qui.quitagview.QUITagView android:id="@id/zdm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/zdj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:singleLine="true" />
+            <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/zdr" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <View android:layout_gravity="center_vertical" android:id="@id/zdo" android:background="@drawable/qui_divider_border_standard" android:layout_width="0.5dip" android:layout_height="10.0dip" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/zdn" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/zdp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/zde" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+        <include android:id="@id/lt4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" layout="@layout/c8w" />
+        <include android:id="@id/lt5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_below="@id/lt4" layout="@layout/c8w" />
+        <include android:id="@id/lt6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_below="@id/lt5" layout="@layout/c8w" />
+        <include android:id="@id/lt7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_below="@id/lt6" layout="@layout/c8w" />
+        <View android:id="@id/lt1" android:layout_width="fill_parent" android:layout_height="20.0dip" android:layout_below="@id/lt7" />
+    </RelativeLayout>
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/zdd" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:maxLines="1" />
+    <HorizontalScrollView android:id="@id/zdc" android:visibility="gone" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="10.0dip">
+        <LinearLayout android:orientation="horizontal" android:id="@id/zdb" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </HorizontalScrollView>
+</LinearLayout>

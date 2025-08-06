@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:background="@drawable/skin_rect_shape_ffffff" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="10.0dip" android:paddingEnd="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/xyo" android:background="@drawable/skin_rect_shape_fafafa" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_margin="1.0dip" app:aom="1:1" app:ap0="fic" app:ap3="@id/xyp" app:ap_="fic">
+        <ImageView android:id="@id/dh0" android:padding="22.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:cropToPadding="true" />
+        <com.tencent.mobileqq.widget.NumberCheckBox android:id="@id/axb" android:clickable="false" android:layout_margin="4.0dip" android:layout_alignTop="@id/dh0" android:layout_alignRight="@id/dh0" style="@style/e_" />
+        <ImageView android:id="@id/dht" android:background="@drawable/co_" android:clickable="false" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_margin="4.0dip" android:layout_alignTop="@id/dh0" android:layout_alignRight="@id/dh0" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/xyp" android:background="@drawable/skin_rect_shape_fafafa" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_margin="1.0dip" app:aom="1:1" app:ap1="@id/xyo" app:ap3="@id/xyq" app:ap_="fic">
+        <ImageView android:id="@id/dh1" android:padding="22.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:cropToPadding="true" />
+        <com.tencent.mobileqq.widget.NumberCheckBox android:id="@id/axc" android:clickable="false" android:layout_margin="4.0dip" android:layout_alignTop="@id/dh1" android:layout_alignRight="@id/dh1" style="@style/e_" />
+        <ImageView android:id="@id/dhu" android:background="@drawable/co_" android:clickable="false" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_margin="4.0dip" android:layout_alignTop="@id/dh1" android:layout_alignRight="@id/dh1" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/xyq" android:background="@drawable/skin_rect_shape_fafafa" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_margin="1.0dip" app:aom="1:1" app:ap1="@id/xyp" app:ap4="fic" app:ap_="fic">
+        <ImageView android:id="@id/dh2" android:padding="22.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:cropToPadding="true" />
+        <com.tencent.mobileqq.widget.NumberCheckBox android:id="@id/axd" android:clickable="false" android:layout_margin="4.0dip" android:layout_alignTop="@id/dh2" android:layout_alignRight="@id/dh2" style="@style/e_" />
+        <ImageView android:id="@id/dhv" android:background="@drawable/co_" android:clickable="false" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_margin="4.0dip" android:layout_alignTop="@id/dh2" android:layout_alignRight="@id/dh2" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

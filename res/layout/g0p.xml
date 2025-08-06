@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewSwitcher android:id="@id/77c" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/al3" android:id="@id/6av" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.5dip" android:layout_marginStart="2.0dip" app:gf="PingFangSC-Semibold" app:aoo="@id/6at" app:aox="06p" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:id="@id/6at" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:text="@string/3mh" android:layout_marginStart="3.0dip" app:gf="PingFangSC-Semibold" app:aoo="@id/dtx" app:ap5="@id/6av" app:ap_="fic" />
+    <ImageView android:id="@id/dtx" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="8.0dip" android:src="@drawable/ooj" android:layout_marginStart="0.5dip" app:aon="fic" app:ap5="@id/6at" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

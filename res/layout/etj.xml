@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.OverScrollRecyclerViewWithHeaderFooter android:id="@id/eap" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:overScrollMode="never" android:layout_marginHorizontal="12.0dip" />
+    <FrameLayout android:layout_gravity="center" android:id="@id/v19" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="34.0dip" />
+    <FrameLayout android:layout_gravity="bottom|center" android:id="@id/yga" android:background="@drawable/guild_home_visitor_join_btn" android:layout_width="fill_parent" android:layout_height="100.0dip">
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0dip" android:textColor="@color/qui_button_text_primary_default" android:layout_gravity="center_horizontal" android:id="@id/ygq" android:layout_width="280.0dip" android:layout_height="45.0dip" android:layout_marginLeft="74.0dip" android:layout_marginTop="19.0dip" android:layout_marginRight="74.0dip" android:minWidth="100.0dip" android:text="@string/0q8" android:layout_marginHorizontal="74.0dip" app:a3n="z66" app:a3u="0kp" />
+    </FrameLayout>
+    <ImageView android:layout_gravity="bottom|center|right" android:id="@id/ugu" android:background="@drawable/guild_home_action_icon_bg" android:padding="16.0dip" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="43.0dip" android:src="@drawable/guild_token_tab_icon_add" android:scaleType="centerInside" android:elevation="3.0dip" />
+</FrameLayout>

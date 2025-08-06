@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="88.0dip" android:layout_height="88.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.timi.game.liveroom.impl.room.bottombtn.RedPointIconView android:id="@id/tfy" android:layout_width="@dimen/n8" android:layout_height="@dimen/n8" android:layout_marginTop="@dimen/n0" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayk" android:textColor="@color/al3" android:id="@id/tfz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" app:ap0="fic" app:ap4="fic" app:ap9="@id/tfy" />
+</androidx.constraintlayout.widget.ConstraintLayout>

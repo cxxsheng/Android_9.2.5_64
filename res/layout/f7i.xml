@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/x3g" android:paddingLeft="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="88.0dip" android:layout_marginTop="28.0dip" app:ap9="@id/6jy"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/x3f" android:layout_width="fill_parent" android:layout_height="@dimen/nb">
+        <TextView android:textSize="17.0sp" android:textColor="@color/guild_skin_content_text" android:gravity="center_vertical" android:id="@id/x3h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1fm" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/x3e" android:visibility="visible" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/guild_add_guild_option_icon" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/c8f" />
+    </RelativeLayout>
+    <View android:background="@drawable/guild_robot_list_bottom_line_bg" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <RelativeLayout android:id="@id/x3w" android:layout_width="fill_parent" android:layout_height="@dimen/nb">
+        <TextView android:textSize="17.0sp" android:textColor="@color/guild_skin_content_text" android:gravity="center_vertical" android:id="@id/x3x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1fn" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/x3v" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/guild_add_guild_option_icon" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/c8f" />
+    </RelativeLayout>
+</LinearLayout>

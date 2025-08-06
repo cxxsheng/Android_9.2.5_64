@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.discover.widget.tab.TabLayout android:id="@id/j_o" android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="12.0dip" android:layout_marginRight="@dimen/c8f" app:aiv="@color/qui_common_text_primary" app:aiw="false" app:aix="abp" app:aiy="2.0dip" app:aiz="24.0dip" app:aj2="m7o" app:aj5="@android:color/transparent" app:aj6="@color/qui_common_text_primary" app:aj7="@color/qui_common_text_secondary_light" app:aj8="14.0dip" />
+    <View android:background="@drawable/guild_fill_standard_extra_bg" android:layout_width="fill_parent" android:layout_height="5.0dip" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/kwk" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

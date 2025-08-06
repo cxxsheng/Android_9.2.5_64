@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/zsb" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap0="fic" app:ap_="fic">
+        <ImageView android:id="@id/zt5" android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:layout_marginTop="@dimen/ng" app:ap0="fic" app:ap_="fic" />
+        <TextView android:textSize="@dimen/ms" android:textColor="@color/black" android:id="@id/zt8" android:paddingLeft="@dimen/n1" android:paddingRight="@dimen/n1" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="@id/zt5" app:ap1="@id/zt5" app:ap_="@id/zt5" />
+        <TextView android:textSize="@dimen/aym" android:textColor="@color/black" android:id="@id/zsa" android:paddingRight="@dimen/c8v" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ni" app:ap0="fic" app:ap9="@id/zt5" />
+        <ImageView android:id="@id/zsd" android:layout_width="140.0dip" android:layout_height="140.0dip" android:layout_marginTop="@dimen/na" android:scaleType="centerCrop" app:ap0="fic" app:ap9="@id/zsa" app:aps="@dimen/ni" />
+        <ImageView android:id="@id/zsj" android:paddingBottom="@dimen/n1" android:layout_width="@dimen/mu" android:layout_height="@dimen/mw" android:layout_marginTop="@dimen/ms" android:src="@drawable/n3o" app:ap0="fic" app:ap9="@id/zsd" />
+        <TextView android:textSize="@dimen/ms" android:textColor="@color/ej" android:ellipsize="end" android:id="@id/zsi" android:paddingLeft="@dimen/n6" android:paddingRight="@dimen/n6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="200.0dip" android:singleLine="true" android:includeFontPadding="false" app:aoh="@id/zsj" app:ap1="@id/zsj" app:ap_="@id/zsj" />
+        <TextView android:textSize="@dimen/ms" android:textColor="@color/ej" android:id="@id/zsl" android:paddingLeft="@dimen/mo" android:paddingRight="@dimen/mo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dip" android:layout_marginTop="@dimen/ni" android:includeFontPadding="false" app:ap0="fic" app:ap9="@id/zsj" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="@id/zsl" app:ap4="fic">
+            <LinearLayout android:orientation="horizontal" android:id="@id/zsg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/zsf" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/n3n" />
+                <TextView android:textSize="12.0sp" android:textColor="#ff8c8c8c" android:id="@id/zsh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.5dip" android:includeFontPadding="false" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/zs_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip">
+                <ImageView android:id="@id/zs9" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/n36" />
+                <TextView android:textSize="12.0sp" android:textColor="#ff8c8c8c" android:id="@id/zs8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.5dip" android:includeFontPadding="false" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="@dimen/ms" android:textColor="@color/black" android:id="@id/zso" android:background="@drawable/k3i" android:paddingLeft="@dimen/mp" android:paddingTop="@dimen/ng" android:paddingRight="@dimen/mp" android:paddingBottom="@dimen/ng" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ni" app:ap0="fic" app:ap9="@id/zsl" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

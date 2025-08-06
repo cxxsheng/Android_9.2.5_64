@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tipsBar="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.banner.TipsBar android:id="@id/5ln" android:layout_width="fill_parent" android:layout_height="44.0dip" tipsBar:a17="h0r" tipsBar:uf="@string/1fu" />
+</merge>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="horizontal" android:id="@id/2y7" android:layout_width="fill_parent" android:layout_height="60.0dip">
+        <TextView android:textSize="@dimen/mv" android:textColor="@color/al3" android:id="@id/2y5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="直播内容" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/2y6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/no2" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="@dimen/ms" android:textColor="#ff7d7db3" android:id="@id/ty8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="未选择" android:layout_toLeftOf="@id/2y6" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</RelativeLayout>

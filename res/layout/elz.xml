@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/aua" android:background="@drawable/qui_list_item_normal_bgc" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/au0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/uq_" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+    <RelativeLayout android:id="@id/a32" android:layout_width="@dimen/d_w" android:layout_height="@dimen/d_w" android:layout_marginLeft="7.0dip" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+        <FrameLayout android:layout_width="@dimen/ci7" android:layout_height="@dimen/ci7" android:layout_centerInParent="true">
+            <com.tencent.qqnt.chats.view.widget.RoundFrameLayout android:layout_gravity="center" android:id="@id/t8w" android:background="@color/ajr" android:layout_width="@dimen/nc" android:layout_height="@dimen/nc" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layerType="hardware">
+            <com.tencent.qqnt.chats.view.widget.RecentAvatarViewWrapper android:layout_gravity="center" android:id="@id/a39" android:focusable="true" android:clickable="true" android:layout_width="@dimen/ci7" android:layout_height="@dimen/ci7" />
+        </FrameLayout>
+    </RelativeLayout>
+</RelativeLayout>

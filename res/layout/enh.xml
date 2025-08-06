@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="696.0dip" android:layout_marginTop="5.0dip">
+        <com.tencent.mobileqq.guild.component.animator.ScanningLightView android:id="@id/vzu" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:src="@drawable/guild_loading_member_line" android:scaleType="fitStart" />
+    </FrameLayout>
+</FrameLayout>

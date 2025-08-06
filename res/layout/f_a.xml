@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxWidth="384.0dip" android:includeFontPadding="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/w1f" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoo="@id/w1h" app:aox="4uw" app:ap6="fic" app:ap_="fic">
+        <ImageView android:id="@id/yco" android:background="@drawable/guild_circle_bg_selector" android:padding="14.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/guild_blue_qq_icon" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="QQ好友" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" app:ap9="@id/yco" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/w1h" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoo="@id/w1g" app:ap5="@id/w1f" app:ap_="fic">
+        <ImageView android:background="@drawable/guild_circle_bg_selector" android:padding="14.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/guild_green_wechat_icon" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="微信好友" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" app:ap9="@id/yco" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/w1g" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoo="@id/6yc" app:ap5="@id/w1h" app:ap_="fic">
+        <ImageView android:background="@drawable/guild_circle_bg_selector" android:padding="14.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/guild_blue_qrcod_icon" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="二维码" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" app:ap9="@id/yco" />
+    </LinearLayout>
+    <View android:id="@id/6yc" android:background="@drawable/qui_divider_border_standard" android:layout_width="0.5dip" android:layout_height="28.0dip" android:layout_marginTop="12.0dip" app:aoo="@id/w1e" app:ap5="@id/w1g" app:ap_="fic" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/w1e" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aon="fic" app:ap5="@id/6yc" app:ap_="fic">
+        <ImageView android:background="@drawable/guild_circle_bg_selector" android:padding="14.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/guild_add_primary_icon" android:tint="@color/qui_common_icon_primary" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="添加成员" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" app:ap9="@id/yco" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

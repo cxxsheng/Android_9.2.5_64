@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="96.0dip" android:layout_height="40.0dip" android:layout_marginTop="130.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/08v" android:layout_width="96.0dip" android:layout_height="40.0dip" />
+    <TextView android:textSize="10.0sp" android:textColor="#fffff3c9" android:gravity="center" android:id="@id/08w" android:background="@color/ajr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="刷一刷已暂停\n还剩22秒" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+</RelativeLayout>

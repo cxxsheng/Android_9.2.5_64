@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/ch4" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/2ox" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:id="@id/2or" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/2os" android:padding="8.0dip" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/qui_close_icon_white" android:scaleType="centerCrop" />
+    <ImageView android:layout_gravity="right" android:id="@id/2oy" android:padding="8.0dip" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginRight="45.0dip" android:src="@drawable/qui_voice_high_icon_white" android:scaleType="centerCrop" />
+    <ImageView android:layout_gravity="right" android:id="@id/2ot" android:padding="8.0dip" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/qui_picture_in_picture_white" android:scaleType="centerCrop" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/2ow" android:padding="8.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nrt" android:scaleType="centerCrop" android:rotation="180.0" />
+    <ImageView android:layout_gravity="center|right" android:id="@id/2ou" android:padding="8.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/nrt" android:scaleType="centerCrop" />
+    <ImageView android:layout_gravity="center" android:id="@id/2ov" android:padding="8.0dip" android:layout_width="46.0dip" android:layout_height="46.0dip" android:src="@drawable/qui_pause_filled_white" android:scaleType="centerCrop" />
+</FrameLayout>

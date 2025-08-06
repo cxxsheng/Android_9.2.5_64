@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:layout_width="3.0dip" android:layout_height="3.0dip" android:src="@drawable/guild_green_dot" android:tint="@color/qui_common_text_secondary" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/x5x" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:text="日程自动生成帖子，组织活动更轻松" android:singleLine="true" />
+        <ImageView android:layout_gravity="center" android:layout_width="3.0dip" android:layout_height="3.0dip" android:src="@drawable/guild_green_dot" android:tint="@color/qui_common_text_secondary" />
+    </LinearLayout>
+    <ImageView android:id="@id/x5k" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="310.0dip" />
+</LinearLayout>

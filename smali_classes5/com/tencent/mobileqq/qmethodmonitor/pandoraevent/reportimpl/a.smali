@@ -1,0 +1,14 @@
+.class public interface abstract Lcom/tencent/mobileqq/qmethodmonitor/pandoraevent/reportimpl/a;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# virtual methods
+.method public abstract a(Ljava/lang/String;)V
+.end method
+
+.method public abstract b()V
+.end method
+
+.method public abstract c(Lfl2/b;Z)V
+.end method

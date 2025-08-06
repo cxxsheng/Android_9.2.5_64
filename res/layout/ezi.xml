@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/guild_screen_share_anchor_bar_bg" android:paddingLeft="@dimen/mw" android:paddingRight="@dimen/mw" android:paddingBottom="@dimen/mw" android:layout_width="fill_parent" android:layout_height="100.0dip" android:paddingHorizontal="@dimen/mw"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/aw3" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/x7f" android:background="@drawable/guild_audio_queue_number_no_border_bg" android:visibility="gone" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" android:layout_marginRight="@dimen/ng" android:text="1" android:maxLines="1" />
+        <FrameLayout android:clipChildren="false" android:layout_width="51.0dip" android:layout_height="41.0dip">
+            <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:layout_gravity="center" android:id="@id/w64" android:layout_width="30.0dip" android:layout_height="30.0dip" android:foreground="@drawable/guild_audio_aio_member_avatar_bg" android:contentDescription="@null" />
+            <View android:layout_gravity="center" android:id="@id/w69" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" />
+            <FrameLayout android:layout_gravity="center" android:id="@id/w5z" android:background="@drawable/guild_audio_phone_busy_bg" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip">
+                <ImageView android:layout_gravity="center" android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/guild_audio_phone_call" android:contentDescription="@string/0e6" />
+            </FrameLayout>
+        </FrameLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="16.0sp" android:textColor="#ffe8e9ea" android:ellipsize="end" android:id="@id/swo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:maxEms="7" />
+            <ImageView android:id="@id/0c1" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="4.0dip" />
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dip">
+                <com.tencent.mobileqq.guild.component.GuildRoleGroupTagView android:textSize="@dimen/nj" android:textColor="@color/al3" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/w3u" android:paddingLeft="4.0dip" android:paddingTop="2.0dip" android:paddingRight="4.0dip" android:paddingBottom="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1gw" android:maxLines="1" android:includeFontPadding="false" android:paddingHorizontal="4.0dip" android:paddingVertical="2.0dip" />
+            </LinearLayout>
+            <ImageView android:id="@id/z5c" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/guild_item_icon_mute_new_dark" android:layout_marginStart="7.0dip" />
+            <ImageView android:id="@id/z5b" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/guild_item_icon_mic_off_dark" android:layout_marginStart="7.0dip" />
+            <ImageView android:id="@id/z5d" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginStart="7.0dip" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center" android:id="@id/54t" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/guild_switch_orientation_icon" />
+        <ImageView android:id="@id/5pf" android:visibility="gone" android:layout_width="@dimen/n7" android:layout_height="@dimen/n7" android:src="@drawable/guild_screen_grid" />
+        <ImageView android:id="@id/voc" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/guild_live_video_full_icon" />
+    </LinearLayout>
+</FrameLayout>

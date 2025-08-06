@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/188" android:paddingTop="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.widgets.RoundImageView android:id="@id/186" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_marginStart="18.799988dip" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/187" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="达人共享广告标题" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="62.0dip" android:layout_marginEnd="16.0dip" />
+    <com.tencent.biz.qqcircle.widgets.QCircleAsyncTextView android:textSize="15.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/17y" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginBottom="6.0dip" android:text="达人共享广告描述达人共享广告描述达人共享广告描述达人共享广告描述达人共享广告描述达人共享广告描述" android:maxLines="2" android:includeFontPadding="false" android:layout_below="@id/187" android:layout_marginStart="62.0dip" android:layout_marginEnd="16.0dip" android:lineHeight="21.0dip" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/184" android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_marginTop="0.5dip" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true">
+        <TextView android:textSize="11.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="right" android:layout_gravity="center_vertical" android:id="@id/185" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="达人共享广告" android:includeFontPadding="false" android:layout_marginEnd="2.0dip" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/183" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/qui_chevron_down_text_secondary" android:scaleType="centerCrop" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/182" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6.0dip" android:layout_below="@id/17y" android:layout_marginStart="62.0dip">
+        <ImageView android:id="@id/17z" android:layout_width="88.0dip" android:layout_height="66.0dip" />
+        <ImageView android:id="@id/180" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginStart="2.0dip" />
+        <ImageView android:id="@id/181" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginStart="2.0dip" />
+    </LinearLayout>
+</RelativeLayout>

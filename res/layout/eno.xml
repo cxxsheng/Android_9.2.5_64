@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.component.multitouchimg.MultiTouchImageView android:layout_gravity="center" android:id="@id/wru" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:layout_gravity="center" android:id="@id/wrp" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" android:layout_marginTop="20.0dip" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/x0r" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/x0s" android:layout_width="80.0dip" android:layout_height="80.0dip" android:src="@drawable/qui_image_broken" android:scaleType="centerCrop" />
+        <TextView android:textSize="14.0dip" android:textColor="@android:color/white" android:id="@id/x0t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="加载失败" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.widgets.CornerURLImageView android:id="@id/2fb" android:layout_width="fill_parent" android:layout_height="100.0dip" android:scaleType="centerCrop" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/2fc" android:paddingLeft="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="61.0dip">
+        <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="17.0dip">
+            <ImageView android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/nqz" android:scaleType="centerCrop" />
+            <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/cj0" android:ellipsize="end" android:id="@id/2ff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" />
+        </LinearLayout>
+        <TextView android:textSize="12.0dip" android:textColor="@color/cj6" android:ellipsize="end" android:id="@id/2fd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:maxLines="1" android:includeFontPadding="false" />
+    </LinearLayout>
+</FrameLayout>

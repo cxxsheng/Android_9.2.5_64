@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/vwc" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="212.0dip" android:layout_marginStart="@dimen/mw" app:aoh="fic" app:ap6="fic" app:ap_="fic">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/vwe" android:background="@drawable/guild_media_gift_banner_charge_bg" android:layout_width="220.0dip" android:layout_height="@dimen/c8x" android:maxWidth="220.0dip" app:aoh="fic" app:ap_="fic">
+            <com.tencent.mobileqq.guild.media.widget.GCircleImageView android:id="@id/vwd" android:layout_width="@dimen/c8s" android:layout_height="@dimen/c8s" android:layout_marginStart="@dimen/nh" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+            <LinearLayout android:orientation="vertical" android:id="@id/vwf" android:layout_width="120.0dip" android:layout_height="wrap_content" android:maxWidth="120.0dip" android:layout_marginStart="@dimen/ng" android:layout_marginEnd="@dimen/mp" app:aoh="@id/vwe" app:ap1="@id/vwd" app:ap_="@id/vwe">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/aw3" android:textColor="#ff888888" android:ellipsize="end" android:id="@id/vwj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginEnd="@dimen/ms" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/aw3" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/vwi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginEnd="@dimen/ms" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.tencent.mobileqq.guild.gift.view.GiftBannerWipesAnimationView android:id="@id/yo8" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/vwe" app:ap0="@id/vwe" app:ap4="@id/vwe" app:ap_="@id/vwe" app:bn7="\#00FFFFFF,#91FFFFFF,#00FFFFFF" app:bn_="z2w" app:bna="0,0.5,1" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/vwg" android:layout_width="46.0dip" android:layout_height="46.0dip" android:scaleType="fitEnd" android:layout_marginStart="158.0dip" app:aoh="@id/vwe" app:aon="@id/vwe" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/n4" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/vwh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:paddingEnd="@dimen/ng" android:layout_marginStart="@dimen/ng" app:aoh="@id/vwe" app:ap1="@id/vwe" app:ap_="@id/vwe" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:ap6="fic">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/vwl" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

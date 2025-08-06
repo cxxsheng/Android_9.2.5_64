@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size android:height="16.0dip" android:width="16.0dip" />
+            <solid android:color="#ff0099ff" />
+        </shape>
+    </item>
+    <item android:gravity="center">
+        <inset android:drawable="@drawable/os8" android:insetLeft="3.5999756dip" android:insetRight="3.5999756dip" android:insetTop="5.0dip" android:insetBottom="5.0dip" />
+    </item>
+</layer-list>

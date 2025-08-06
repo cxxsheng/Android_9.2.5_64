@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/llv" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentEnd="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.qqnt.aio.at.widget.IndexBarTipsLayout android:id="@id/dji" android:layout_width="52.0dip" android:layout_height="fill_parent" android:layout_marginTop="36.0dip" android:layout_toLeftOf="@id/djh" app:qn="#ff3f51b5" app:qp="@android:color/white" app:qs="16.0sp" app:qu="@drawable/eqd" />
+    <com.tencent.qqnt.aio.at.widget.IndexBar android:id="@id/djh" android:layout_width="30.0dip" android:layout_height="wrap_content" android:layout_marginTop="56.0dip" android:layout_marginBottom="74.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" app:b8v="true" app:qo="15.0dip" app:qp="@color/qui_common_text_secondary" app:qq="@color/qui_common_brand_standard" app:qr="16.0dip" app:qs="12.0sp" app:qt="16.0sp" />
+</RelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.qqnt.emotion.SystemAndEmojiPanel android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/v07" android:paddingBottom="60.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerVertical="true" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/uci" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true">
+        <ImageButton android:id="@id/bfq" android:background="@drawable/jme" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="7.0dip" android:contentDescription="@string/ygk" android:layout_marginEnd="5.0dip" />
+        <TextView android:textColor="#ffffffff" android:gravity="center" android:id="@id/send_btn" android:background="@drawable/jmf" android:clickable="true" android:layout_width="60.0dip" android:layout_height="34.0dip" android:layout_marginBottom="7.0dip" android:text="Send" android:contentDescription="发送" android:textAllCaps="false" android:layout_marginEnd="5.0dip" />
+    </LinearLayout>
+</com.tencent.qqnt.emotion.SystemAndEmojiPanel>

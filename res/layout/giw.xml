@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/119" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/giv" />
+        <include android:id="@id/z2r" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="32.0dip" android:layout_marginBottom="-14.0dip" layout="@layout/giy" />
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="-14.0dip" layout="@layout/gih" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="32.0dip">
+            <com.tencent.biz.qqcircle.immersive.album.view.AlbumProductionListView android:id="@id/0lm" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <FrameLayout android:id="@id/loading" android:background="@drawable/qui_common_bg_bottom_light_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <ImageView android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/qvideo_skin_offline_skeleton_collecpage" />
+            </FrameLayout>
+            <FrameLayout android:gravity="center" android:layout_gravity="center" android:id="@id/ss5" android:background="@drawable/qui_common_bg_bottom_light_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </FrameLayout>
+    </LinearLayout>
+</RelativeLayout>

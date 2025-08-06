@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/uzt" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:background="@drawable/j7a" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.viewpager2.widget.ViewPager2 android:orientation="horizontal" android:id="@id/uz8" android:paddingBottom="36.0dip" android:clipChildren="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <RadioGroup android:orientation="horizontal" android:id="@id/uz5" android:background="@drawable/j7a" android:paddingTop="2.0dip" android:paddingBottom="3.0dip" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:layout_alignParentBottom="true">
+            <RadioButton android:textSize="0.0sp" android:gravity="center" android:id="@id/uyr" android:background="@drawable/jmj" android:paddingTop="4.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="15.0dip" android:checked="true" android:button="@null" android:drawableTop="@drawable/mte" android:layout_weight="1.0" />
+            <RadioButton android:gravity="center" android:id="@id/uyv" android:background="@drawable/jmj" android:paddingTop="4.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:layout_marginRight="15.0dip" android:button="@null" android:drawableTop="@drawable/mtd" android:layout_weight="1.0" />
+        </RadioGroup>
+    </RelativeLayout>
+</FrameLayout>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/7ji" android:background="@drawable/qui_common_bg_bottom_standard" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/title" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" app:ap_="fic">
+        <ImageView android:id="@id/az7" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:src="@drawable/qui_chevron_left" android:layout_marginStart="8.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+        <LinearLayout android:id="@id/jo9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n1" app:aoo="@id/z2v" app:aow="0.5" app:ap5="@id/az7" app:ap_="fic">
+            <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_nav_primary" android:id="@id/jq_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="全部任务" android:textFontWeight="500" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/jp6" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_down" android:layout_marginStart="4.0dip" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/mp" android:textColor="@color/qui_common_text_primary" android:id="@id/5lw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/n1" app:aon="@id/jo9" app:ap6="@id/jo9" app:ap9="@id/jo9" />
+        <TextView android:textSize="@dimen/c8f" android:textColor="@color/qui_common_text_nav_secondary" android:id="@id/z2v" android:padding="@dimen/nd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="管理" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/b9w" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap9="@id/title">
+        <com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout android:id="@id/4ry" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="16.0dip" app:ba4="true" app:ba8="false">
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/7if" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+                <FrameLayout android:id="@id/v1e" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            </FrameLayout>
+        </com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout>
+        <include android:id="@id/4q8" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/c91" layout="@layout/i4x" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/lff" android:background="@drawable/qui_common_bg_bottom_light_bg" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="56.0dip" app:aoh="fic">
+        <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/st8" android:visibility="visible" android:layout_width="24.0dip" android:layout_height="24.0dip" android:checked="false" android:layout_marginStart="@dimen/c8f" app:aoh="fic" app:ap6="fic" app:ap_="fic" style="@style/a6t" />
+        <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_secondary" android:id="@id/stk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="全选" android:layout_marginStart="6.0dip" app:aoh="fic" app:ap5="@id/st8" app:ap_="fic" />
+        <View android:id="@id/vev" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="0.5dip" android:layout_height="12.0dip" android:layout_marginStart="@dimen/mp" app:aoh="fic" app:aoo="@id/4i6" app:ap5="@id/stk" app:ap_="fic" />
+        <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_primary" android:id="@id/4i6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="已选择0个作品" android:layout_marginStart="@dimen/mp" app:aoh="fic" app:ap5="@id/vev" app:ap_="fic" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="14.0dip" android:gravity="center" android:id="@id/bfq" android:layout_width="84.0dip" android:layout_height="@dimen/n8" android:text="删除" android:layout_marginEnd="16.0dip" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:id="@id/5ne" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap9="@id/title">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/5ob" android:background="@drawable/qui_common_bg_bottom_standard" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap9="@id/title" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

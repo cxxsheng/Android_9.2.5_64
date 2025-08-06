@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.feed.widget.GuildBlockContainer android:id="@id/wiz" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/v7h" android:visibility="gone" android:layout="@layout/equ" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/v_e" android:visibility="gone" android:layout="@layout/et6" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <include android:id="@id/wiw" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/eqt" />
+</com.tencent.mobileqq.guild.feed.widget.GuildBlockContainer>

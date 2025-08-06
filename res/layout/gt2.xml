@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.qqnt.aio.audiopanel.ListenChangeVoicePanel android:id="@id/ebv" android:background="@drawable/qui_common_bg_nav_bottom_aio_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/eby" android:layout_width="fill_parent" android:layout_height="75.0dip" android:layout_alignParentBottom="true">
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0sp" android:textColor="@color/qui_button_text_secondary_default" android:gravity="center" android:id="@id/ebw" android:layout_width="0.0dip" android:layout_height="45.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="3.0dip" android:text="@string/j6l" android:layout_weight="1.0" app:a3u="4f5" style="@style/e2" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0sp" android:textColor="@color/qui_button_text_primary_default" android:gravity="center" android:id="@id/listen_panel_send_tv" android:layout_width="0.0dip" android:layout_height="45.0dip" android:layout_marginLeft="3.0dip" android:layout_marginRight="16.0dip" android:text="@string/qln" android:layout_weight="1.0" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/atf" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_above="@id/eby" android:layout_alignParentTop="true">
+        <com.tencent.widget.ListView android:id="@id/d_r" android:focusable="true" android:focusableInTouchMode="true" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@null" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</com.tencent.qqnt.aio.audiopanel.ListenChangeVoicePanel>

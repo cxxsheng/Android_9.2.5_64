@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/th9" android:background="@drawable/m14" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/thc" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/bj2" />
+    <LinearLayout android:gravity="bottom" android:orientation="vertical" android:id="@id/th5" android:paddingLeft="@dimen/bi_" android:paddingRight="@dimen/bi_" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <FrameLayout android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:layout_gravity="bottom|center" android:orientation="vertical" android:id="@id/tlr" android:paddingLeft="@dimen/bi_" android:paddingTop="@dimen/bin" android:paddingRight="@dimen/bi_" android:paddingBottom="@dimen/bj2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.mm.ui.widget.button.WeButton android:id="@id/tkq" android:layout_width="fill_parent" style="@style/99" />
+            <com.tencent.mm.ui.widget.button.WeButton android:id="@id/tkn" android:layout_width="fill_parent" android:layout_marginTop="@dimen/bi_" style="@style/97" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/tlq" android:paddingLeft="@dimen/bi_" android:paddingTop="@dimen/bin" android:paddingRight="@dimen/bi_" android:paddingBottom="@dimen/bj2" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.mm.ui.widget.button.WeButton android:id="@id/tko" android:layout_width="wrap_content" android:minWidth="@dimen/bgx" android:singleLine="true" style="@style/99" />
+            <com.tencent.mm.ui.widget.button.WeButton android:id="@id/tkp" android:layout_width="wrap_content" android:layout_marginLeft="@dimen/bhv" android:minWidth="@dimen/bgx" android:singleLine="true" style="@style/97" />
+            <com.tencent.mm.ui.widget.button.WeButton android:id="@id/tnp" style="@style/97" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/th6" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bgs" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/th8" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bhi" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:theme="@style/ae7" android:background="#ff1e1e1e" android:layout_width="72.0dip" android:layout_height="72.0dip" app:fk="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.component.animator.ScanningLightView android:id="@id/4a5" android:background="#ff1e1e1e" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitStart" app:aqk="#0cffffff" />
+</com.tencent.mobileqq.guild.widget.RadiusFrameLayout>

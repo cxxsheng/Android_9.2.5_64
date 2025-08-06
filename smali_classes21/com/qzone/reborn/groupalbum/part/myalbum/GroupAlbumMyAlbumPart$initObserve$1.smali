@@ -1,0 +1,119 @@
+.class final Lcom/qzone/reborn/groupalbum/part/myalbum/GroupAlbumMyAlbumPart$initObserve$1;
+.super Lkotlin/jvm/internal/Lambda;
+.source "P"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/qzone/reborn/groupalbum/part/myalbum/GroupAlbumMyAlbumPart;->j9()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Lcom/tencent/richframework/data/base/UIStateData<",
+        "Ljava/util/ArrayList<",
+        "Lcom/tencent/qqnt/kernel/nativeinterface/GetAllAlbumListItem;",
+        ">;>;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u001c\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u0010\u0000\u001a\u00020\u00012:\u0010\u0002\u001a6\u0012\u0014\u0012\u0012\u0012\u0004\u0012\u00020\u00050\u0004j\u0008\u0012\u0004\u0012\u00020\u0005`\u0006 \u0007*\u001a\u0012\u0014\u0012\u0012\u0012\u0004\u0012\u00020\u00050\u0004j\u0008\u0012\u0004\u0012\u00020\u0005`\u0006\u0018\u00010\u00030\u0003H\n\u00a2\u0006\u0002\u0008\u0008"
+    }
+    d2 = {
+        "<anonymous>",
+        "",
+        "it",
+        "Lcom/tencent/richframework/data/base/UIStateData;",
+        "Ljava/util/ArrayList;",
+        "Lcom/tencent/qqnt/kernel/nativeinterface/GetAllAlbumListItem;",
+        "Lkotlin/collections/ArrayList;",
+        "kotlin.jvm.PlatformType",
+        "invoke"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/qzone/reborn/groupalbum/part/myalbum/GroupAlbumMyAlbumPart;
+
+
+# direct methods
+.method constructor <init>(Lcom/qzone/reborn/groupalbum/part/myalbum/GroupAlbumMyAlbumPart;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/qzone/reborn/groupalbum/part/myalbum/GroupAlbumMyAlbumPart$initObserve$1;->this$0:Lcom/qzone/reborn/groupalbum/part/myalbum/GroupAlbumMyAlbumPart;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x1
+
+    .line 4
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcom/tencent/richframework/data/base/UIStateData;
+
+    invoke-virtual {p0, p1}, Lcom/qzone/reborn/groupalbum/part/myalbum/GroupAlbumMyAlbumPart$initObserve$1;->invoke(Lcom/tencent/richframework/data/base/UIStateData;)V
+
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p1
+.end method
+
+.method public final invoke(Lcom/tencent/richframework/data/base/UIStateData;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/tencent/richframework/data/base/UIStateData<",
+            "Ljava/util/ArrayList<",
+            "Lcom/tencent/qqnt/kernel/nativeinterface/GetAllAlbumListItem;",
+            ">;>;)V"
+        }
+    .end annotation
+
+    if-nez p1, :cond_0
+
+    return-void
+
+    .line 2
+    :cond_0
+    iget-object v0, p0, Lcom/qzone/reborn/groupalbum/part/myalbum/GroupAlbumMyAlbumPart$initObserve$1;->this$0:Lcom/qzone/reborn/groupalbum/part/myalbum/GroupAlbumMyAlbumPart;
+
+    invoke-static {v0, p1}, Lcom/qzone/reborn/groupalbum/part/myalbum/GroupAlbumMyAlbumPart;->Y8(Lcom/qzone/reborn/groupalbum/part/myalbum/GroupAlbumMyAlbumPart;Lcom/tencent/richframework/data/base/UIStateData;)V
+
+    return-void
+.end method

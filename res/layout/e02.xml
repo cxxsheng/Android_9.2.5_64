@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="@dimen/bin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/fuz" android:layout_width="@dimen/bfn" android:layout_height="@dimen/bfn" android:layout_marginLeft="@dimen/bpa" android:src="@raw/e5" android:layout_centerVertical="true" />
+    <TextView android:textSize="@dimen/bph" android:textColor="@color/cs7" android:id="@id/0fl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bdj" android:text="00:00" android:layout_toRightOf="@id/fuz" android:layout_centerVertical="true" />
+    <TextView android:textSize="@dimen/bph" android:textColor="@color/cs7" android:id="@id/0fq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/bkm" android:text="00:00" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/0fq" android:layout_toRightOf="@id/0fl" android:layout_centerVertical="true">
+        <ImageView android:layout_gravity="center|left" android:id="@id/0g7" android:background="@color/c7_" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="@dimen/bkm" android:layout_marginRight="@dimen/bkm" />
+        <ImageView android:layout_gravity="center|left" android:id="@id/0g8" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="@dimen/bkm" android:layout_marginRight="@dimen/bkm" />
+        <ImageView android:id="@id/0g_" android:paddingLeft="@dimen/bdj" android:paddingTop="@dimen/bdj" android:paddingRight="@dimen/bdj" android:paddingBottom="@dimen/bdj" android:layout_width="@dimen/bin" android:layout_height="@dimen/bin" android:layout_marginLeft="@dimen/bpa" android:src="@raw/e3" />
+    </FrameLayout>
+</RelativeLayout>

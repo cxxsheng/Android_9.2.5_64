@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/guild_skin_zone_item" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/ch5" android:textColor="@color/guild_skin_content_text" android:id="@id/ato" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/ia2" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/mrx" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

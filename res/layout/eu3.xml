@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/guild_media_game_dialog_bg" android:paddingBottom="62.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/xae" android:background="@drawable/guild_media_game_drag_popup_top_gray_layout" android:layout_width="40.0dip" android:layout_height="4.0dip" android:layout_marginTop="@dimen/ms" app:aon="fic" app:ap6="fic" app:ap_="@id/x92" />
+    <ImageView android:id="@id/wpz" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="@dimen/mw" android:src="@drawable/guild_media_wz_icon" app:aoi="@id/wvl" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayo" android:textColor="@color/al3" android:gravity="center_vertical" android:id="@id/x92" android:layout_width="wrap_content" android:layout_height="76.0dip" android:layout_marginLeft="@dimen/ms" android:text="@string/13v" app:ap5="@id/wpz" app:ap_="fic" />
+    <View android:id="@id/xad" android:background="#ff3b3d45" android:layout_width="fill_parent" android:layout_height="1.0dip" app:aon="fic" app:ap6="fic" app:ap_="@id/wvl" />
+    <LinearLayout android:gravity="center" android:id="@id/wvl" android:layout_width="fill_parent" android:layout_height="245.0dip" android:layout_marginLeft="@dimen/c8m" android:layout_marginRight="@dimen/c8m" android:layout_marginHorizontal="@dimen/c8m" app:ap9="@id/x92">
+        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/x2n" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" />
+    </LinearLayout>
+    <View android:id="@id/xaf" android:background="#ff3b3d45" android:layout_width="fill_parent" android:layout_height="1.0dip" app:aoh="@id/wvl" app:ap6="fic" />
+    <Button android:textSize="17.0sp" android:textColor="#ffffffff" android:id="@id/b7p" android:background="@drawable/guild_bottom_join_room_button_bg" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="13.0dip" android:layout_marginRight="16.0dip" android:text="发起车队" android:layout_centerHorizontal="true" android:layout_marginHorizontal="16.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/xaf" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/48d" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mw" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:aon="fic" app:ap6="fic" app:ap9="@id/b7p">
+        <CheckBox android:layout_gravity="center_vertical" android:id="@id/487" android:background="@drawable/guild_media_check_box" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="3.0dip" android:button="@null" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff8d9aad" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/13w" />
+        <TextView android:textSize="12.0dip" android:textColor="#ff0099ff" android:id="@id/48h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="语音开黑须知" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

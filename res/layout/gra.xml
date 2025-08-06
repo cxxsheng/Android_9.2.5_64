@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleRoundImageView android:id="@id/2px" android:layout_width="56.0dip" android:layout_height="74.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="11.0dip" android:textColor="@color/cj0" android:id="@id/2py" android:background="@drawable/kj1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/4km" android:includeFontPadding="false" android:paddingStart="1.0dip" android:paddingEnd="1.0dip" android:layout_marginEnd="2.0dip" app:aon="@id/2px" app:ap_="@id/2px" />
+    <com.tencent.biz.qqcircle.widgets.QCircleAsyncTextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/2q0" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:maxLines="1" android:layout_marginStart="12.0dip" app:aon="fic" app:ap5="@id/2px" app:ap_="fic" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/2pz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginStart="12.0dip" app:ap5="@id/2px" app:ap9="@id/2q0" />
+    <LinearLayout android:gravity="center" android:id="@id/2pu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginStart="12.0dip" app:ap5="@id/2px" app:ap9="@id/2pz">
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/2pw" android:layout_width="16.0dip" android:layout_height="16.0dip" app:8u="false" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/2pv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="200.0dip" android:maxLines="1" android:layout_marginStart="2.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/2pt" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="@id/2pu" app:aon="fic" app:ap_="@id/2pu">
+        <ImageView android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_video_collection" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3ze" android:includeFontPadding="false" android:layout_marginStart="2.0dip" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

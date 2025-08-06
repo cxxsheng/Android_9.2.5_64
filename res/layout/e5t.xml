@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/m14" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/ukb" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/bdm" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bi_" android:layout_marginTop="@dimen/bhv" android:layout_marginRight="@dimen/bi_" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bi_" android:layout_marginBottom="@dimen/bih">
+        <Button android:textColor="@color/b9c" android:id="@id/aou" android:layout_width="@dimen/bgx" android:layout_height="@dimen/bin" android:text="@string/xd" style="@style/a2d" />
+        <Button android:id="@id/fcw" android:layout_width="@dimen/bgx" android:layout_height="@dimen/bin" android:layout_marginLeft="@dimen/bhv" android:text="@string/xe" style="@style/a26" />
+        <Button android:id="@id/tnp" android:visibility="gone" android:layout_width="@dimen/bhk" android:layout_height="@dimen/bin" android:text="@string/xe" style="@style/a25" />
+    </LinearLayout>
+</LinearLayout>

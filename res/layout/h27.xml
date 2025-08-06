@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/siw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/ni0" android:scaleType="centerCrop" app:ap_="fic" />
+    <View android:background="#99000000" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ap_="fic" />
+    <RelativeLayout android:gravity="center" android:id="@id/sit" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic">
+        <ImageView android:id="@id/sis" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerInside" app:ap_="fic" />
+        <ImageView android:id="@id/siu" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/ni1" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:id="@id/kq3" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <RelativeLayout android:id="@id/tct" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/tcs" android:visibility="gone" android:layout_width="100.0dip" android:layout_height="100.0dip" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/sik" android:background="@drawable/ni2" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_margin="11.0dip" android:paddingStart="6.0dip" android:paddingEnd="6.0dip" app:aon="fic" app:ap_="fic">
+        <TextView android:textSize="11.0sp" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/56o" android:includeFontPadding="false" />
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="10.0dip" android:layout_height="10.0dip" android:src="@drawable/ni4" android:scaleType="centerCrop" android:layout_marginStart="2.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/kyl" android:layout_width="fill_parent" android:layout_height="53.0dip" app:aoh="fic">
+        <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/siz" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:maxLines="2" android:shadowColor="#88000000" android:shadowDy="2.0" android:shadowRadius="2.0" android:layout_weight="1.0" />
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:layout_gravity="right" android:orientation="horizontal" android:id="@id/siq" android:background="@drawable/kym" android:layout_width="wrap_content" android:layout_height="29.0dip" android:minWidth="88.0dip" android:paddingStart="18.0dip" android:paddingEnd="18.0dip" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip">
+                <ImageView android:id="@id/4rs" android:visibility="gone" android:layout_width="25.0dip" android:layout_height="25.0dip" />
+                <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/qui_button_text_primary_default" android:gravity="center" android:id="@id/sip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="bottom" android:id="@id/c0" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.qui.quiblurview.QQBlurView android:id="@id/kmg" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="50.0dip" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <ImageView android:textSize="15.0dip" android:id="@id/brr" android:background="@null" android:layout_width="wrap_content" android:layout_height="50.0dip" android:src="@drawable/j_" android:scaleType="centerInside" android:layout_weight="1.0" android:contentDescription="@string/b_f" />
+        <ImageView android:textSize="15.0dip" android:id="@id/brq" android:background="@null" android:layout_width="wrap_content" android:layout_height="50.0dip" android:src="@drawable/j5" android:scaleType="centerInside" android:layout_weight="1.0" android:contentDescription="@string/b_e" />
+        <ImageView android:textSize="15.0dip" android:id="@id/uvu" android:background="@null" android:layout_width="wrap_content" android:layout_height="50.0dip" android:src="@drawable/jit" android:scaleType="centerInside" android:layout_weight="1.0" android:contentDescription="@string/b60" />
+        <ImageView android:textSize="15.0dip" android:id="@id/brw" android:background="@null" android:layout_width="wrap_content" android:layout_height="50.0dip" android:src="@drawable/jz" android:scaleType="centerInside" android:layout_weight="1.0" android:contentDescription="@string/b_i" />
+        <ImageView android:textSize="15.0dip" android:id="@id/uvx" android:background="@null" android:layout_width="wrap_content" android:layout_height="50.0dip" android:src="@drawable/jgc" android:scaleType="centerInside" android:layout_weight="1.0" android:contentDescription="@string/01y" />
+        <ImageView android:textSize="15.0dip" android:id="@id/brp" android:background="@null" android:layout_width="wrap_content" android:layout_height="50.0dip" android:src="@drawable/ix" android:scaleType="centerInside" android:layout_weight="1.0" android:contentDescription="@string/b_d" />
+    </LinearLayout>
+</RelativeLayout>

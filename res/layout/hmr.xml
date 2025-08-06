@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.robot.aio.story.StoryBlurBgView android:id="@id/45c" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.robot.aio.story.StoryTransitionView android:id="@id/45h" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/45d" android:layout_width="0.0dip" android:layout_height="0.0dip" android:scaleType="centerCrop" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/45e" android:layout_width="130.0dip" android:layout_height="130.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/45f" android:layout_width="180.0dip" android:layout_height="300.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayo" android:textColor="#ffe8d8b9" android:id="@id/45g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="114.0dip" android:text="进入剧情中" android:drawablePadding="@dimen/nj" android:drawableStart="@drawable/nzw" android:drawableEnd="@drawable/nzx" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

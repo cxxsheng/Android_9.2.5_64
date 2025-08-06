@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:padding="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/0z6" android:background="@drawable/qui_common_bg_bottom_light_r4_selector" android:clipChildren="false" android:layout_width="92.0dip" android:layout_height="130.0dip" android:layout_marginLeft="1.0dip" android:layout_marginTop="1.0dip" android:layout_marginRight="1.0dip" android:layout_marginBottom="1.0dip">
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center" android:id="@id/0z4" android:layout_width="@dimen/d1x" android:layout_height="@dimen/d1x" android:layout_marginTop="10.0dip" app:8v="14.0dip" app:8y="14.0dip" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/0z5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:maxLines="1" android:maxEms="5" android:singleLine="true" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/qui_common_icon_secondary" android:layout_gravity="center" android:id="@id/0u_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:maxLines="1" android:maxEms="8" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/0z9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/qvideo_skin_icon_general_increase_primary" />
+            <TextView android:textSize="11.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/4sw" android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_marginLeft="2.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/0za" android:layout_width="26.0dip" android:layout_height="18.0dip" />
+</FrameLayout>

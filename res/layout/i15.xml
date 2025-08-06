@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.wink.aiavatar.view.WinkAvatarImageView android:id="@id/y4o" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.mobileqq.wink.aiavatar.view.WinkAvatarImageView android:id="@id/y4p" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.widget.LoadingView android:id="@id/6y0" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" app:aoh="@id/6xp" app:aon="@id/6xp" app:ap6="@id/6xp" app:ap_="@id/6xp" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/6y2" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" android:scaleType="fitXY" app:aoh="@id/6xp" app:aon="@id/6xp" app:ap6="@id/6xp" app:ap_="@id/6xp" app:ei="true" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/6y1" android:layout_width="0.0dip" android:layout_height="0.0dip" android:scaleType="fitXY" app:aoh="@id/6xp" app:aon="@id/6xp" app:ap6="@id/6xp" app:ap_="@id/6xp" />
+    <com.tencent.mobileqq.wink.aiavatar.view.WinkAvatarMaskView android:id="@id/6xp" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoi="@id/6xs" app:aom="1:1" app:aon="fic" app:ap6="fic" app:ap9="@id/6y7" />
+    <View android:id="@id/6y7" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoi="@id/6xp" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <View android:id="@id/6xs" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/6xp" />
+    <ImageView android:id="@id/y4q" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/ocd" app:aoh="@id/6xp" app:aon="@id/6xp" app:ap6="@id/6xp" app:ap9="@id/6xp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

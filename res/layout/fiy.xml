@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false" android:minHeight="@dimen/bkv"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/5o7" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:paddingTop="@dimen/bhv" android:paddingBottom="@dimen/bhv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="@dimen/bkv" android:layout_weight="1.0">
+            <LinearLayout android:gravity="center|left" android:orientation="horizontal" android:id="@id/5o_" android:paddingLeft="@dimen/bl8" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <View android:layout_gravity="center_vertical" android:id="@id/51c" android:background="@color/arb" android:visibility="gone" android:layout_width="@dimen/bj_" android:layout_height="1.0dip" android:layout_marginEnd="@dimen/bj_" style="@style/a0e" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@android:id/icon" android:layout_width="@dimen/bfn" android:layout_height="@dimen/bfn" android:layout_marginRight="@dimen/bdj" android:scaleType="fitCenter" />
+                <LinearLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:singleLine="false" style="@style/a1d" />
+                    <TextView android:textSize="@dimen/bph" android:textColor="@color/cx8" android:gravity="center" android:id="@id/5lg" android:padding="@dimen/bpa" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bdj" android:minWidth="40.0dip" android:singleLine="true" style="@style/a1e" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:gravity="left" android:id="@android:id/summary" android:paddingLeft="@dimen/bl8" android:paddingRight="@dimen/bl8" android:focusable="true" style="@style/a18" />
+        </LinearLayout>
+        <include android:gravity="center|right" layout="@layout/fim" />
+    </LinearLayout>
+</LinearLayout>

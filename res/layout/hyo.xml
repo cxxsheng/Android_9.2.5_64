@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/5sa" android:background="@drawable/qui_common_fill_standard_primary_bg" android:layout_width="98.099976dip" android:layout_height="98.099976dip" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_bubble_guest_text_primary" android:gravity="center_vertical" android:id="@id/juh" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginTop="8.0dip" android:maxWidth="98.099976dip" android:minWidth="80.0dip" android:text="第1届「动漫节嘉年华」" android:singleLine="true" android:layout_below="@id/5sa" android:layout_alignLeft="@id/5sa" />
+    <TextView android:textSize="@dimen/aw3" android:textColor="@color/qui_common_bubble_guest_text_secondary" android:gravity="center_vertical" android:id="@id/5sb" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_marginTop="2.0dip" android:maxWidth="98.099976dip" android:minWidth="60.0dip" android:text="附近COSer都在讨论" android:singleLine="true" android:layout_below="@id/juh" android:layout_alignLeft="@id/5sa" />
+</RelativeLayout>

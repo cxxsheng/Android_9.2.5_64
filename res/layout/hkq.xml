@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/3wu" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/3wo" android:layout="@layout/hks" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/3wp" android:layout="@layout/hkt" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</RelativeLayout>

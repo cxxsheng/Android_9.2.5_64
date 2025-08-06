@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/w82" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:aow="0.0" app:ap_="fic" app:apa="1.0">
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/ytb" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="44.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+            <com.tencent.mobileqq.guild.feed.publish.widget.GuildFeedPublishHorizontalScrollView android:orientation="horizontal" android:id="@id/5q6" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toLeftOf="@id/yw1">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/yc0" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="@dimen/nj" android:src="@drawable/guild_feed_publish_photo_icon_normal" android:stateListAnimator="@animator/n" />
+                    <ImageView android:id="@id/yfu" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="@dimen/nj" android:layout_marginRight="@dimen/nj" android:src="@drawable/guild_feed_publish_video_icon_normal" android:stateListAnimator="@animator/n" />
+                    <ImageView android:id="@id/y9p" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="@dimen/nj" android:layout_marginRight="@dimen/nj" android:src="@drawable/guild_feed_publish_font_icon_selector" android:stateListAnimator="@animator/n" />
+                    <ImageView android:id="@id/y_c" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="@dimen/nj" android:layout_marginRight="@dimen/nj" android:src="@drawable/guild_feed_publish_topic_icon_normal" android:stateListAnimator="@animator/n" />
+                    <ImageView android:id="@id/y6k" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="@dimen/nj" android:layout_marginRight="@dimen/nj" android:src="@drawable/guild_feed_publish_at_icon_normal" android:stateListAnimator="@animator/n" />
+                    <ImageView android:id="@id/yaj" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="@dimen/nj" android:layout_marginRight="@dimen/nj" android:src="@drawable/guild_feed_publish_link_icon_normal" android:stateListAnimator="@animator/n" />
+                    <ImageView android:id="@id/y90" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="@dimen/nj" android:layout_marginRight="@dimen/nj" android:src="@drawable/guild_feed_publish_emoji_icon_selector" android:stateListAnimator="@animator/n" />
+                </LinearLayout>
+            </com.tencent.mobileqq.guild.feed.publish.widget.GuildFeedPublishHorizontalScrollView>
+            <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:id="@id/yw1" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true">
+                <View android:id="@id/wkb" android:layout_width="0.5dip" android:layout_height="20.0dip" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:layout_marginEnd="18.0dip" />
+                <ImageView android:id="@id/dyq" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/guild_feed_publish_undo_icon_selector" android:layout_marginEnd="18.0dip" android:stateListAnimator="@animator/n" />
+                <ImageView android:id="@id/yd_" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/guild_feed_publish_redo_icon_selector" android:stateListAnimator="@animator/n" />
+            </LinearLayout>
+            <View android:id="@id/wkc" android:background="@drawable/guild_feed_publish_mask" android:layout_width="31.0dip" android:layout_height="fill_parent" android:layout_toStartOf="@id/yw1" />
+        </RelativeLayout>
+    </FrameLayout>
+    <View android:id="@id/wka" android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" app:aoi="@id/w82" />
+    <include android:layout_width="fill_parent" android:layout_height="44.0dip" app:aoi="@id/wka" layout="@layout/erl" />
+</androidx.constraintlayout.widget.ConstraintLayout>

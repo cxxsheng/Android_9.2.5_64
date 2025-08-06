@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/tuy" android:paddingTop="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.utils.widget.ImageFilterView android:id="@id/0ew" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="0.0dip" android:foreground="@drawable/k4r" android:scaleType="centerCrop" app:aom="1" app:aoo="@id/0ex" app:ap6="fic" app:ap_="fic" app:b5k="4.0dip" />
+    <androidx.constraintlayout.utils.widget.ImageFilterView android:id="@id/0ex" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="0.0dip" android:foreground="@drawable/k4r" android:scaleType="centerCrop" android:layout_marginStart="16.0dip" app:aom="1" app:aoo="@id/0ey" app:ap5="@id/0ew" app:ap_="@id/0ew" app:b5k="4.0dip" />
+    <androidx.constraintlayout.utils.widget.ImageFilterView android:id="@id/0ey" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="0.0dip" android:foreground="@drawable/k4r" android:scaleType="centerCrop" android:layout_marginStart="16.0dip" app:aom="1" app:aoo="@id/0ez" app:ap5="@id/0ex" app:ap_="@id/0ew" app:b5k="4.0dip" />
+    <androidx.constraintlayout.utils.widget.ImageFilterView android:id="@id/0ez" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="0.0dip" android:foreground="@drawable/k4r" android:scaleType="centerCrop" android:layout_marginStart="16.0dip" app:aom="1" app:aon="fic" app:ap5="@id/0ey" app:ap_="@id/0ew" app:b5k="4.0dip" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/wfw" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/wft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" app:aon="fic" app:ap_="fic">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wg3" android:paddingRight="@dimen/ni" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="40.0dip" android:paddingStart="@dimen/ni" android:stateListAnimator="@animator/n">
+            <FrameLayout android:id="@id/wg5" android:layout_width="24.0dip" android:layout_height="24.0dip">
+                <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:id="@id/wg4" android:layout_width="24.0dip" android:layout_height="24.0dip" android:tint="@color/qui_common_text_primary" app:ahl="@drawable/guild_vector_icon_remind_star" app:ahm="1.2" />
+            </FrameLayout>
+            <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_primary" android:id="@id/wg6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0q4" android:layout_marginStart="2.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wg0" android:layout_width="wrap_content" android:layout_height="40.0dip" android:paddingStart="@dimen/ni" android:paddingEnd="@dimen/ni">
+            <FrameLayout android:id="@id/wgc" android:layout_width="24.0dip" android:layout_height="24.0dip">
+                <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:id="@id/wgb" android:layout_width="24.0dip" android:layout_height="24.0dip" android:tint="@color/qui_common_text_primary" app:ahl="@drawable/guild_vector_icon_like" app:ahm="1.37" />
+                <com.airbnb.lottie.LottieAnimationView android:id="@id/wga" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+                <com.airbnb.lottie.LottieAnimationView android:id="@id/wh2" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+            </FrameLayout>
+            <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_primary" android:id="@id/wg1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wfq" android:paddingRight="@dimen/ni" android:layout_width="wrap_content" android:layout_height="40.0dip" android:paddingStart="@dimen/ni">
+            <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:id="@id/wfr" android:layout_width="24.0dip" android:layout_height="24.0dip" android:tint="@color/qui_common_text_primary" app:ahl="@drawable/guild_vector_icon_comment" app:ahm="1.37" />
+            <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_primary" android:id="@id/wfs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wg8" android:layout_width="wrap_content" android:layout_height="40.0dip" android:paddingStart="@dimen/ni">
+            <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:id="@id/wg7" android:layout_width="24.0dip" android:layout_height="24.0dip" android:tint="@color/qui_common_text_primary" app:ahl="@drawable/guild_vector_icon_share" app:ahm="1.37" />
+            <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_primary" android:id="@id/wg9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wfv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginEnd="4.0dip" app:aoh="@id/wft" app:aoo="@id/wft" app:ap6="fic" app:ap_="@id/wft">
+        <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_secondary_light" android:ellipsize="end" android:id="@id/whr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

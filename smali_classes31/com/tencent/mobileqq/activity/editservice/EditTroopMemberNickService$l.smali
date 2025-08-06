@@ -1,0 +1,209 @@
+.class Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService$l;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/mobileqq/vas/troopnick/shop/widget/ShopLayout$d;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;->W()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# static fields
+.field static $redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+
+# instance fields
+.field final synthetic a:Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;
+
+
+# direct methods
+.method constructor <init>(Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;)V
+    .locals 3
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService$l;->a:Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object v0, Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService$l;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 7
+    .line 8
+    if-eqz v0, :cond_0
+
+    .line 9
+    .line 10
+    const/4 v1, 0x1
+
+    .line 11
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v2
+
+    .line 15
+    if-eqz v2, :cond_0
+
+    .line 16
+    .line 17
+    invoke-interface {v0, v1, p0, p1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    :cond_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public hideInputMethod()V
+    .locals 3
+
+    .line 1
+    sget-object v0, Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService$l;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x2
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :cond_0
+    iget-object v0, p0, Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService$l;->a:Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;
+
+    .line 17
+    .line 18
+    iget-object v0, v0, Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;->R:Landroid/widget/RelativeLayout;
+
+    .line 19
+    .line 20
+    if-nez v0, :cond_1
+
+    .line 21
+    .line 22
+    return-void
+
+    .line 23
+    :cond_1
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+
+    .line 27
+    if-eqz v0, :cond_2
+
+    .line 28
+    .line 29
+    iget-object v0, p0, Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService$l;->a:Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;
+
+    .line 30
+    .line 31
+    invoke-static {v0}, Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;->r(Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;)Z
+
+    .line 32
+    .line 33
+    .line 34
+    move-result v0
+
+    .line 35
+    if-eqz v0, :cond_3
+
+    .line 36
+    .line 37
+    :cond_2
+    iget-object v0, p0, Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService$l;->a:Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;
+
+    .line 38
+    .line 39
+    invoke-static {v0}, Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;->s(Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;)Lcom/tencent/mobileqq/troop/activity/editinfo/a;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v0
+
+    .line 43
+    invoke-interface {v0}, Lcom/tencent/mobileqq/troop/activity/editinfo/a;->hideInputMethod()V
+
+    .line 44
+    .line 45
+    .line 46
+    iget-object v0, p0, Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService$l;->a:Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;
+
+    .line 47
+    .line 48
+    iget-object v0, v0, Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;->R:Landroid/widget/RelativeLayout;
+
+    .line 49
+    .line 50
+    const/16 v1, 0x8
+
+    .line 51
+    .line 52
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    .line 53
+    .line 54
+    .line 55
+    iget-object v0, p0, Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService$l;->a:Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;
+
+    .line 56
+    .line 57
+    iget-object v0, v0, Lcom/tencent/mobileqq/activity/editservice/EditTroopMemberNickService;->i:Landroid/widget/EditText;
+
+    .line 58
+    .line 59
+    const/4 v1, 0x0
+
+    .line 60
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setCursorVisible(Z)V
+
+    .line 61
+    .line 62
+    .line 63
+    :cond_3
+    return-void
+.end method

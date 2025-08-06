@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" style="@style/aig">
+        <ImageView android:id="@id/e7j" android:background="@null" android:padding="4.0dip" android:visibility="gone" android:layout_width="@dimen/bl7" android:layout_height="@dimen/bl7" android:layout_marginRight="@dimen/bdj" />
+        <TextView android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="@dimen/bpa" android:singleLine="true" style="@style/aii" />
+        <TextView android:id="@id/5fo" android:visibility="gone" android:text="@string/7ih" style="@style/aiw" />
+        <ImageView android:id="@id/xpc" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/m0w" />
+        <View android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+        <include android:gravity="center|right" layout="@layout/fim" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minHeight="0.0dip" style="@style/aig">
+        <TextView android:id="@id/j8_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="0.0dip" android:text="summary" style="@style/aih" />
+    </LinearLayout>
+</LinearLayout>

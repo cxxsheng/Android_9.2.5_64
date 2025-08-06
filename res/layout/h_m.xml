@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ysk" android:paddingBottom="@dimen/mp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:paddingStart="@dimen/n2" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <TextView android:textSize="@dimen/ms" android:textColor="@color/al3" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="39.0dip" android:text="涂抹范围" />
+        <com.tencent.mobileqq.wink.view.StartPointSeekBar android:layout_gravity="center_vertical" android:id="@id/4va" android:layout_width="fill_parent" android:layout_height="39.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" app:9z="@drawable/npn" app:a_n="@drawable/npo" app:av2="100.0" app:avt="0.0" app:b6g="@drawable/m2y" app:b6i="@drawable/m2z" app:b_c="false" app:bfp="false" app:bfr="@drawable/ocl" app:bfu="@drawable/ocm" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/4vr" android:background="@drawable/l5j" android:layout_width="fill_parent" android:layout_height="42.0dip" android:layout_marginLeft="@dimen/n4" android:layout_marginTop="@dimen/mp" android:layout_marginRight="@dimen/n4" android:layout_marginHorizontal="@dimen/n4" app:aon="fic" app:ap6="fic" app:ap9="@id/ysk">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/4vs" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/qui_ai_cleanup" />
+        <TextView android:textSize="@dimen/ayp" android:textColor="@color/qui_button_text_primary" android:gravity="center" android:id="@id/4vt" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginLeft="6.0dip" android:text="开始消除" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

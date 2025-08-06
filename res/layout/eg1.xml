@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="@dimen/cbn"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/yna" android:layout_width="wrap_content" android:layout_height="fill_parent" app:aoh="fic" app:ap0="fic" app:ap_="fic">
+        <ImageView android:layout_gravity="center|left" android:id="@id/e7d" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/guild_skin_left_arrow" android:layout_marginStart="10.0dip" />
+        <TextView android:textSize="10.0dip" android:textColor="#ff000000" android:gravity="center" android:layout_gravity="center|left" android:id="@id/kik" android:background="@drawable/guild_aio_title_unread_bg" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginLeft="26.0dip" android:minWidth="16.0dip" android:includeFontPadding="false" android:paddingHorizontal="5.0dip" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/4ob" android:paddingLeft="6.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="8.0dip" app:aod="true" app:aoh="fic" app:aow="0.0" app:ap1="@id/yna" app:ap3="@id/ia3" app:ap_="fic">
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/w6u" android:layout_width="26.0dip" android:layout_height="26.0dip" android:scaleType="centerCrop" app:om="4.0dip" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip">
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="16.0dip" android:textColor="@color/guild_api_color_222222_e8e9ea" android:ellipsize="end" android:id="@id/ato" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" app:aod="true" app:aoh="fic" app:ap0="fic" app:ap3="@id/udc" app:ap_="fic" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/udc" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:ap4="fic" app:ap_="fic">
+                    <TextView android:textSize="16.0dip" android:textColor="@color/guild_api_color_222222_e8e9ea" android:id="@id/eom" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="3.0dip" />
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/wza" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                <TextView android:textSize="11.0dip" android:textColor="#ff0099ff" android:ellipsize="end" android:id="@id/wz9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:drawableLeft="@drawable/guild_navigate_title_logo_blue" android:drawablePadding="1.0dip" app:aod="true" app:aoh="fic" app:ap0="fic" app:ap3="@id/4w7" app:ap_="fic" />
+                <ImageView android:id="@id/4w7" android:visibility="gone" android:layout_width="11.0dip" android:layout_height="11.0dip" android:layout_marginLeft="3.0dip" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ia3" android:layout_width="wrap_content" android:layout_height="@dimen/cbn" app:aoh="fic" app:ap3="@id/ygb" app:ap_="fic" />
+    <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/ygb" android:background="@drawable/guild_top_join_button_bg" android:visibility="gone" android:layout_width="80.0dip" android:layout_height="29.0dip" android:layout_marginRight="16.0dip" android:text="@string/0cd" android:includeFontPadding="false" app:aoh="fic" app:ap3="@id/3y9" app:ap_="fic" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/guild_api_color_222222_e8e9ea" android:layout_gravity="center_vertical" android:id="@id/3y9" android:paddingLeft="16.0dip" android:paddingTop="5.0dip" android:paddingRight="16.0dip" android:paddingBottom="5.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0cc" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:paddingHorizontal="16.0dip" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+</merge>

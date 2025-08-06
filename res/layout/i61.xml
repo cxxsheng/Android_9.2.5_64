@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/syn" android:background="@color/ags" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/bcm" android:textColor="@color/c5n" android:ellipsize="end" android:gravity="center" android:id="@id/sym" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="@dimen/bih" android:layout_marginEnd="@dimen/bih" app:aoc="true" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.mm.plugin.appbrand.ui.AppBrandCircleProgressView android:id="@id/u3h" android:layout_width="@dimen/bj2" android:layout_height="@dimen/bj2" android:layout_marginBottom="@dimen/bhv" app:aoi="@id/sym" app:aon="@id/sym" app:ap6="@id/sym" />
+    <ImageView android:id="@id/syk" android:layout_width="@dimen/bit" android:layout_height="@dimen/bit" android:scaleType="fitCenter" app:aoi="@id/u3h" app:aon="@id/u3h" app:ap6="@id/u3h" app:ap9="@id/u3h" />
+    <ViewStub android:id="@id/yiq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/sym" />
+    <ViewStub android:id="@id/t1x" android:layout="@layout/e0b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="32.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    <ViewStub android:id="@id/tgf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="48.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/diy" app:aoh="fic" app:aon="fic" app:ap6="fic">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/7lc" android:layout_width="wrap_content" android:layout_height="34.0dip" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/but" android:gravity="center" android:id="@id/7lb" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/26n" />
+    </LinearLayout>
+    <ViewStub android:id="@id/t1y" android:layout="@layout/dzt" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <FrameLayout android:id="@id/t0c" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

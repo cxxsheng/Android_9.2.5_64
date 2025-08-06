@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.widget.RoundImageView android:id="@id/t9z" android:layout_width="fill_parent" android:layout_height="132.0dip" android:src="@drawable/o8n" android:scaleType="centerCrop" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ynz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="21.0dip" android:layout_marginRight="13.0dip" android:layout_centerVertical="true">
+        <ImageView android:id="@id/3o0" android:layout_width="73.0dip" android:layout_height="73.0dip" />
+        <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="10.0dip" android:textColor="#ffc07228" android:id="@id/yo0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="0.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/umk" android:layout_width="fill_parent" android:layout_height="86.0dip" android:layout_marginLeft="-6.0dip" android:layout_toRightOf="@id/ynz">
+        <include android:id="@id/vco" layout="@layout/htg" />
+        <include android:id="@id/4eu" layout="@layout/htg" />
+        <include android:id="@id/5hv" layout="@layout/htg" />
+    </LinearLayout>
+    <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="12.0dip" android:textColor="@color/black" android:gravity="center" android:id="@id/0ht" android:layout_width="wrap_content" android:layout_height="46.0dip" android:layout_marginRight="16.0dip" android:includeFontPadding="false" android:layout_below="@id/umk" android:layout_alignParentRight="true" />
+    <TextView android:textSize="10.0dip" android:textColor="#66000000" android:gravity="center" android:id="@id/0hu" android:layout_width="wrap_content" android:layout_height="46.0dip" android:layout_marginLeft="30.0dip" android:layout_marginRight="4.0dip" android:text="@string/73j" android:includeFontPadding="false" android:layout_toLeftOf="@id/0ht" android:layout_below="@id/umk" />
+    <FrameLayout android:gravity="center_vertical" android:id="@id/45q" android:layout_width="wrap_content" android:layout_height="46.0dip" android:layout_marginLeft="6.0dip" android:layout_toRightOf="@id/xfu" android:layout_below="@id/umk">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/45u" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/black" android:gravity="center" android:id="@id/xft" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/73z" android:includeFontPadding="false" />
+    </FrameLayout>
+    <TextView android:textSize="10.0dip" android:textColor="#66000000" android:gravity="center" android:id="@id/xfu" android:layout_width="wrap_content" android:layout_height="46.0dip" android:layout_marginLeft="23.0dip" android:text="@string/73i" android:includeFontPadding="false" android:layout_toRightOf="@id/ynz" android:layout_below="@id/umk" />
+</merge>

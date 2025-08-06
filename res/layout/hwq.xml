@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/d9d" android:paddingRight="@dimen/d9d" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/d9d"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/day" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="@dimen/d9x" android:text="@string/i5w" />
+    <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:id="@id/5wd" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="4.25dip" android:layout_marginRight="4.25dip" android:layout_weight="1.0" android:layout_marginHorizontal="4.25dip" />
+    <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_secondary" android:id="@id/5we" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.25dip" android:layout_marginRight="4.25dip" android:text="@string/ui2" android:includeFontPadding="false" android:layout_marginHorizontal="4.25dip" />
+    <ImageView android:id="@id/5wc" android:layout_width="@dimen/d9o" android:layout_height="@dimen/d9n" android:layout_marginLeft="4.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:scaleType="centerCrop" />
+</LinearLayout>

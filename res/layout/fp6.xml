@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/cg7" android:focusable="false" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.image.URLImageView android:id="@id/dq3" android:focusable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="2.0dip" android:layout_marginRight="2.0dip" android:src="@drawable/hap" android:scaleType="centerCrop" android:adjustViewBounds="true" android:maxWidth="300.0dip" android:minWidth="50.0dip" />
+    <ImageView android:id="@id/dq4" android:background="#33000000" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" android:layout_alignLeft="@id/dq3" android:layout_alignTop="@id/dq3" android:layout_alignRight="@id/dq3" android:layout_alignBottom="@id/dq3" />
+    <FrameLayout android:id="@id/xz5" android:paddingTop="4.0dip" android:paddingBottom="27.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/dq3" android:paddingStart="27.0dip" android:paddingEnd="4.0dip" android:layout_alignEnd="@id/dq3">
+        <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/dpo" style="@style/a6x" />
+    </FrameLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/drh" android:background="@drawable/n62" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_margin="4.0dip" android:layout_alignBottom="@id/dq3" android:paddingStart="5.0dip" android:paddingEnd="5.0dip" android:layout_alignEnd="@id/dq3" />
+    <ImageView android:id="@id/xzk" android:background="@drawable/n61" android:padding="3.0dip" android:visibility="gone" android:layout_width="17.0dip" android:layout_height="17.0dip" android:layout_marginBottom="5.0dip" android:src="@drawable/qui_edit_icon_white" android:layout_alignParentBottom="true" android:layout_marginStart="5.0dip" android:layout_alignParentStart="true" />
+</RelativeLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/qui_common_fill_allblack_medium" />
+            <size android:height="16.669983dip" android:width="16.669983dip" />
+            <padding android:left="8.669983dip" android:top="8.669983dip" android:right="8.669983dip" android:bottom="8.669983dip" />
+        </shape>
+    </item>
+    <item>
+        <bitmap android:src="@drawable/qui_play_filled" android:tint="@color/qui_common_icon_allwhite_primary" />
+    </item>
+</layer-list>

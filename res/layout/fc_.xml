@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/vlx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <TextView android:textSize="12.0dip" android:textColor="@color/intimate_relationship_text_gray_color" android:id="@id/vm0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1z2" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/skin_forward_tips_blue" android:id="@id/vlz" android:paddingLeft="5.0dip" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1z1" />
+    </LinearLayout>
+</merge>

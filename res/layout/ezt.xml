@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.media.chat.widget.GuildMediaScreenShareContainer android:id="@id/e37" android:background="@drawable/guild_screen_share_anchor_content_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true" app:fk="@dimen/na">
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/svl" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="#80e8e9ea" android:gravity="center" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/1jw" android:drawableTop="@drawable/guild_screen_share_gray_icon" android:drawablePadding="14.0dip" />
+            <TextView android:textSize="16.0sp" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/u66" android:background="@drawable/guild_raise_hand_reject_bg" android:layout_width="140.0dip" android:layout_height="40.0dip" android:layout_marginTop="24.0dip" android:text="@string/1ju" android:includeFontPadding="false" />
+        </LinearLayout>
+        <com.tencent.mobileqq.guild.media.widget.zoom.ZoomLayout android:id="@id/t3x" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.tencent.mobileqq.guild.media.chat.widget.GuildMediaAnchorInfoBar android:layout_gravity="bottom" android:id="@id/svn" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </com.tencent.mobileqq.guild.media.chat.widget.GuildMediaScreenShareContainer>
+    <com.tencent.mobileqq.guild.media.widget.GuildMediaCountDownTimerView android:id="@id/wx5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms" android:layout_marginStart="@dimen/ms" />
+</FrameLayout>

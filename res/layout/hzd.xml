@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qui.profileskin.widget.QUILinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_middle_standard_bg" android:paddingBottom="22.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.tuxmeterqui.config.TuxFocusedScrollView android:id="@id/64i" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.biz.qui.profileskin.widget.QUIRelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.biz.qui.profileskin.widget.QUILinearLayout android:orientation="vertical" android:id="@id/64h" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <com.tencent.biz.qui.profileskin.widget.QUIRelativeLayout android:gravity="center" android:id="@id/63i" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:layout_below="@id/64h">
+                <com.tencent.biz.qui.profileskin.widget.QUIFrameLayout android:id="@id/63l" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                    <CheckBox android:id="@id/63k" android:layout_width="22.0dip" android:layout_height="22.0dip" android:button="@drawable/ly6" />
+                </com.tencent.biz.qui.profileskin.widget.QUIFrameLayout>
+                <com.tencent.biz.qui.profileskin.widget.QUITextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary_light" android:gravity="start" android:id="@id/63j" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="4.0dip" android:layout_toEndOf="@id/63l" />
+            </com.tencent.biz.qui.profileskin.widget.QUIRelativeLayout>
+            <com.tencent.biz.qui.profileskin.widget.QUILinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/659" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="12.0dip" android:layout_below="@id/63i" android:layout_centerHorizontal="true">
+                <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/658" android:layout_width="@dimen/d83" android:text="@string/7i3" style="@style/a66" />
+            </com.tencent.biz.qui.profileskin.widget.QUILinearLayout>
+        </com.tencent.biz.qui.profileskin.widget.QUIRelativeLayout>
+    </com.tencent.tuxmeterqui.config.TuxFocusedScrollView>
+</com.tencent.biz.qui.profileskin.widget.QUILinearLayout>

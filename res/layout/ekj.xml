@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_select_zone_card" android:paddingBottom="50.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_horizontal" android:background="@drawable/guild_dialog_center_gray_bar" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginTop="12.0dip" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="28.0dip">
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/guild_skin_content_text" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" />
+        <LinearLayout android:orientation="vertical" android:id="@id/dpq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" />
+        <RelativeLayout android:id="@id/45n" android:background="@drawable/guild_skin_zone_item" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/ch6">
+            <TextView android:textSize="@dimen/ch5" android:textColor="@color/guild_skin_content_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1kt" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/3xc" android:visibility="invisible" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/guild_right_arrow" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="@dimen/ch5" android:textColor="@color/guild_skin_form_text_gray" android:id="@id/46i" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:layout_toLeftOf="@id/3xc" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <Button android:textSize="@dimen/ch5" android:textColor="#ffffffff" android:id="@id/j6n" android:background="@drawable/guild_blue_button_bg" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="35.0dip" android:layout_marginRight="16.0dip" android:text="@string/a8j" />
+    </LinearLayout>
+</LinearLayout>

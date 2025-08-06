@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.home.views.widget.ScheduleRecyclerView android:id="@id/x60" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:childDivider="@null" android:divider="@null" android:overScrollMode="never" />
+    <com.tencent.mobileqq.guild.home.views.sticky.StickyHeadContainer android:id="@id/d35" android:background="@drawable/qui_common_bg_bottom_light_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include layout="@layout/f91" />
+    </com.tencent.mobileqq.guild.home.views.sticky.StickyHeadContainer>
+    <include android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginEnd="16.0dip" layout="@layout/evl" />
+    <com.tencent.mobileqq.guild.widget.ShadowFrameLayout android:layout_gravity="end|bottom|center" android:id="@id/uh7" android:layout_width="56.0dip" android:layout_height="59.0dip" android:layout_marginBottom="45.0dip" android:layout_marginEnd="18.0dip" app:dw="16.0dip" app:qd="#4d000000" app:qf="0.0dip" app:qg="1.0dip" app:qh="2.0dip">
+        <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:background="@drawable/qui_button_bg_primary_default_r4_selector" android:layout_width="56.0dip" android:layout_height="56.0dip" app:fk="16.0dip">
+            <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:layout_gravity="center" android:layout_width="26.0dip" android:layout_height="26.0dip" android:tint="@color/qui_common_icon_white" app:ahl="@drawable/guild_vector_icon_add_primary" app:ahm="1.7" />
+        </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+    </com.tencent.mobileqq.guild.widget.ShadowFrameLayout>
+    <com.tencent.mobileqq.guild.homev2.views.widget.GuildHomeVisitorJoinView android:layout_gravity="bottom|center" android:id="@id/xao" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</FrameLayout>

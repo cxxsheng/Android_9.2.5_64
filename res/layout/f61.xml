@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.flexbox.FlexboxLayout android:paddingBottom="16.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:7v="as_" app:af9="47w" app:ank="vhx" app:ao7="4za" app:apl="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.flexbox.FlexboxLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:7v="as_" app:af9="47w">
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/w6u" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/b9s" android:scaleType="centerCrop" app:apm="0.0" app:om="8.0dip" />
+        <com.google.android.flexbox.FlexboxLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dip" app:7v="vhx" app:af9="u7i">
+            <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center|left" android:id="@id/wz9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" app:ao7="t6t" app:apm="0.0" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center|left" android:id="@id/jmp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="正确回答问题后，即可加入本频道" android:singleLine="true" android:includeFontPadding="false" android:lineHeight="17.0dip" app:ao7="t6t" app:apm="0.0" />
+        </com.google.android.flexbox.FlexboxLayout>
+    </com.google.android.flexbox.FlexboxLayout>
+    <ImageView android:id="@id/3xl" android:layout_width="20.0dip" android:layout_height="24.0dip" android:layout_marginLeft="12.0dip" android:scaleType="centerInside" app:apl="1.0" />
+</com.google.android.flexbox.FlexboxLayout>

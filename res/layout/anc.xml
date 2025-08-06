@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/abw"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/i9" android:id="@id/txt" android:layout_width="fill_parent" android:layout_height="@dimen/i1" style="@style/a68" />
+</LinearLayout>

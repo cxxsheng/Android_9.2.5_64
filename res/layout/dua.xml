@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/bsl" android:background="@drawable/j4u" android:padding="16.0dip" android:paddingBottom="24.0dip" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:layout_above="@id/ahq" android:layout_alignParentTop="true">
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/darker_gray" android:id="@id/xdi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="头像" android:layout_centerHorizontal="true" />
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/t7s" android:layout_width="100.0dip" android:layout_height="100.0dip" android:layout_marginTop="16.0dip" android:layout_below="@id/xdi" android:layout_centerHorizontal="true" app:oi="50.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_brand_standard" android:gravity="center" android:id="@id/uhq" android:layout_width="60.0dip" android:layout_height="29.0dip" android:layout_marginTop="16.0dip" android:text="裁切" android:layout_below="@id/t7s" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/darker_gray" android:id="@id/umm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="形象图会用在聊天背景、资料卡和空间主页" android:layout_below="@id/uhq" android:layout_centerHorizontal="true" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="16.0dip" android:layout_above="@id/uhr" android:layout_below="@id/umm" android:layout_centerHorizontal="true">
+            <com.tencent.mobileqq.widget.RoundImageView android:id="@id/vnq" android:layout_width="0.0dip" android:layout_height="fill_parent" android:scaleType="centerCrop" android:layout_centerHorizontal="true" app:aoh="fic" app:aom="h,16:9" app:aon="fic" app:ap6="fic" app:ap_="fic" app:oi="8.0dip" />
+            <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_centerHorizontal="true" app:a2_="6.0dip" app:a2b="6.0dip" app:aoh="@id/vnq" app:aon="@id/vnq" app:ap6="@id/vnq" app:bi9="4.0dip" app:bia="4.0dip" app:bmv="0.97">
+                <com.tencent.mobileqq.guild.component.banner.BannerLayout android:id="@id/t_n" android:layout_width="fill_parent" android:layout_height="fill_parent" app:9d="true" app:9e="1500" />
+            </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_brand_standard" android:gravity="center" android:id="@id/uhr" android:layout_width="60.0dip" android:layout_height="29.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="8.0dip" android:text="裁切" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ahq" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginBottom="58.0dip" android:layout_alignParentBottom="true">
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_brand_standard" android:gravity="center" android:id="@id/txv" android:layout_width="0.0dip" android:layout_height="45.0dip" android:layout_marginRight="5.0dip" android:text="更改形象" android:layout_weight="1.0" android:fontFamily="PingFangSC-Medium" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:gravity="center" android:id="@id/6ul" android:layout_width="0.0dip" android:layout_height="45.0dip" android:text="使用" android:layout_weight="1.0" style="@style/a5z" />
+    </LinearLayout>
+</RelativeLayout>

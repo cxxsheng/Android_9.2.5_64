@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/09j" android:background="@color/c8x" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/adk" />
+    <ScrollView android:id="@id/0a0" android:paddingLeft="@dimen/cwb" android:paddingRight="@dimen/cwb" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:fillViewport="true" android:layout_below="@id/if4" android:paddingHorizontal="@dimen/cwb">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/09u" android:background="#ffffffff" android:paddingLeft="@dimen/cwb" android:paddingRight="@dimen/cwb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/cwb">
+                <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/0_z" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="50.0dip" android:text="@string/68q" />
+                <TextView android:textSize="15.0dip" android:textColor="#ff878b99" android:gravity="center" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="45.0dip" android:layout_marginTop="20.5dip" android:layout_marginRight="45.0dip" android:text="@string/q33" android:layout_centerHorizontal="true" android:lineSpacingExtra="7.0dip" android:layout_marginHorizontal="45.0dip" />
+                <EditText android:textSize="@dimen/ayp" android:textColor="@color/wq" android:textColorHint="#ffafb3c0" android:layout_gravity="center_horizontal" android:id="@id/0_y" android:background="@drawable/a4n" android:paddingLeft="13.5dip" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginTop="71.5dip" android:hint="@string/vmr" android:singleLine="true" android:maxLength="16" android:inputType="number" />
+                <Button android:enabled="false" android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/0_x" android:background="#ffedba6c" android:layout_width="179.0dip" android:layout_height="48.0dip" android:layout_marginTop="63.0dip" android:layout_marginBottom="56.0dip" android:text="@string/e4o" android:alpha="0.5" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/adi" />
+</RelativeLayout>

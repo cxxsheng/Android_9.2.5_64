@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/tt7" android:background="#fff8f8f8" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aom="335:264" app:aon="fic" app:ap6="fic" app:ap_="fic">
+            <FrameLayout android:id="@id/tt0" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <ImageView android:layout_gravity="center_horizontal" android:id="@id/tsw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" />
+                <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <FrameLayout android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aom="9:16" app:aon="fic" app:ap6="fic" app:ap_="fic">
+                        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/tts" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                        <ProgressBar android:layout_gravity="bottom|center" android:id="@id/ttt" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="2.0dip" android:progressDrawable="@drawable/jfw" style="@android:style/Widget.ProgressBar.Horizontal" />
+                    </FrameLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <ImageView android:layout_gravity="right" android:id="@id/ttv" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="15.0dip" android:src="@drawable/jfy" android:contentDescription="取消静音" android:layout_marginEnd="18.0dip" />
+                <FrameLayout android:layout_gravity="center" android:id="@id/tt5" android:background="@drawable/jfn" android:layout_width="50.0dip" android:layout_height="50.0dip">
+                    <ImageView android:layout_gravity="center" android:id="@id/tt4" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/jfq" />
+                </FrameLayout>
+            </FrameLayout>
+            <View android:layout_gravity="bottom" android:id="@id/tt2" android:background="@drawable/jfm" android:layout_width="wrap_content" android:layout_height="80.0dip" android:alpha="0.4" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:ellipsize="end" android:layout_gravity="bottom" android:id="@id/tsq" android:layout_width="132.0dip" android:layout_height="wrap_content" android:layout_marginBottom="7.0dip" android:maxLines="2" android:shadowColor="@color/bz" android:shadowDx="1.0" android:shadowDy="1.0" android:shadowRadius="3.0" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip" />
+            <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="48.0dip" android:layout_marginStart="12.0dip">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/tsu" android:layout_width="18.0dip" android:layout_height="18.0dip" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/tt3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxEms="20" android:singleLine="true" android:includeFontPadding="false" android:shadowColor="@color/bz" android:shadowDx="1.0" android:shadowDy="1.0" android:shadowRadius="3.0" android:layout_marginStart="4.0dip" android:layout_marginEnd="8.0dip" />
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/tsr" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="10.0sp" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/tst" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="广告" />
+                    <ImageView android:layout_gravity="center_vertical" android:id="@id/tss" android:layout_width="10.0dip" android:layout_height="10.0dip" android:src="@drawable/jfl" android:layout_marginStart="4.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+            <com.tencent.biz.qui.quibutton.QUIButton android:textStyle="bold" android:gravity="center" android:layout_gravity="bottom|center|right" android:id="@id/tsm" android:background="#ff0099ff" android:layout_width="wrap_content" android:layout_marginBottom="9.0dip" android:text="了解详情" android:singleLine="true" android:layout_marginEnd="9.0dip" style="@style/a6f" />
+            <com.tencent.mobileqq.ad.cardad.views.CardAdShakeView android:id="@id/ttp" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="60.0dip" android:layout_height="80.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.immersive.views.QFSRoundProgressView android:id="@id/2c_" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:a5l="#73ffffff" app:a5m="#ffffffff" app:co="16.0dip" app:a5p="3.0dip" app:sw="#ffffffff" app:t2="11.0dip" />
+    <ImageView android:id="@id/14y" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginLeft="44.0dip" android:layout_marginTop="4.0dip" android:src="@drawable/qui_close_secondary" android:scaleType="fitCenter" />
+</FrameLayout>

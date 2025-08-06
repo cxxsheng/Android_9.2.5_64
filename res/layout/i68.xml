@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/cyi" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.tabs.TabLayout android:layout_gravity="top" android:id="@id/j_o" android:layout_width="fill_parent" android:layout_height="wrap_content" app:bcm="@color/cyj" app:bd9="@color/cyh" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/kwk" android:background="@color/cyi" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <Button android:textColor="@color/cyh" android:id="@id/tps" android:background="@color/cyj" android:paddingTop="@dimen/djy" android:paddingBottom="@dimen/djy" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="关闭调试" />
+</LinearLayout>

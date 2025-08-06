@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/47_" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="146.0dip">
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/0lp" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <com.tencent.timi.game.profile.impl.view.ProfileUserInfoView android:id="@id/6v_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" />
+        <ImageView android:id="@id/az2" android:padding="16.0dip" android:layout_width="53.0dip" android:layout_height="53.0dip" android:src="@drawable/o5q" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <com.tencent.timi.game.profile.impl.view.ProfileItemInTeamView android:id="@id/0lq" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="54.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="12.0dip" />
+    <FrameLayout android:id="@id/45r" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="54.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="12.0dip">
+        <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="14.0dip" android:textColor="@color/black" android:layout_gravity="center_vertical" android:id="@id/45y" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="14.0dip" android:textColor="#ff999999" android:layout_gravity="end|center" android:id="@id/45x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@drawable/o5p" android:drawablePadding="4.0dip" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/vp5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="12.0dip">
+        <com.tencent.timi.game.profile.impl.view.record.ProfileSmobaRecordView android:id="@id/4s4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <FrameLayout android:id="@id/vp4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="140.0dip" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/043" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" />
+</LinearLayout>

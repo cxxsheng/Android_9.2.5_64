@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.flexbox.FlexboxLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:paddingBottom="16.669983dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:7v="as_" app:af9="u7i" app:ank="as_" app:ao7="4za"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.flexbox.FlexboxLayout android:paddingLeft="16.0dip" android:paddingTop="23.329987dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" app:7v="as_" app:af9="47w" app:ank="4to" app:ao7="4za">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/44u" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我的服务" android:includeFontPadding="false" android:lineHeight="14.0dip" app:ao7="t6t" app:apm="0.0" />
+    </com.google.android.flexbox.FlexboxLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/ebs" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.google.android.flexbox.FlexboxLayout android:id="@id/zke" android:paddingTop="3.3299866dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.329987dip" app:7v="as_" app:af9="47w" app:ank="as_" app:ao7="4za">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/zkf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="更多服务" android:includeFontPadding="false" android:lineHeight="14.0dip" app:ao7="t6t" app:apm="0.0" />
+        <ImageView android:id="@id/zkd" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginLeft="3.0dip" android:src="@drawable/qui_chevron_down_icon_secondary" app:apm="0.0" />
+    </com.google.android.flexbox.FlexboxLayout>
+</com.google.android.flexbox.FlexboxLayout>

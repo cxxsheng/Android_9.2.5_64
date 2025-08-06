@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/zx1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/ccn" android:contentDescription="banner封面" app:bi9="@dimen/cco">
+        <ImageView android:id="@id/zx0" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:contentDescription="banner封面" />
+    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+    <FrameLayout android:id="@id/06f" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="top" android:id="@id/06e" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:contentDescription="超出的banner封面" />
+    </FrameLayout>
+</merge>

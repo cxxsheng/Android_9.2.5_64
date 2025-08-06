@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/2ih" android:background="@drawable/l_n" android:layout_width="wrap_content" android:layout_height="18.0dip" android:layout_marginTop="6.0dip" android:layout_marginStart="6.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/2ig" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginStart="4.0dip" android:layout_marginEnd="-2.0dip" />
+    <com.tencent.biz.qqcircle.widgets.QCircleAsyncTextView android:textSize="10.0dip" android:textColor="@color/cis" android:ellipsize="end" android:id="@id/2ij" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" android:layout_marginHorizontal="4.0dip" />
+</LinearLayout>

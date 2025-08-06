@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/loj" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:quisecnavbar="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="wrap_content" quisecnavbar:a4_="存储空间" quisecnavbar:a4a="jfo" quisecnavbar:aqb="@drawable/qui_chevron_left" quisecnavbar:aqe="xoa" quisecnavbar:pl="" quisecnavbar:b58="jfo" />
+    <com.tencent.mobileqq.widget.BounceScrollView android:scrollbarThumbVertical="@drawable/b2n" android:id="@id/iig" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <FrameLayout android:id="@id/yk7" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <com.tencent.storage.view.pv.LoadingPercentProgressView android:layout_gravity="center_horizontal" android:id="@id/z1b" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </FrameLayout>
+            <include android:id="@id/yly" layout="@layout/hog" />
+            <include android:id="@id/ylz" layout="@layout/hoh" />
+        </FrameLayout>
+    </com.tencent.mobileqq.widget.BounceScrollView>
+</LinearLayout>

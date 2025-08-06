@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="bottom" android:orientation="vertical" android:id="@id/1tv" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="23.0dip">
+        <Button android:textSize="14.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/1tu" android:background="@drawable/knl" android:layout_width="0.0dip" android:layout_height="40.0dip" android:text="@string/47e" android:layout_weight="1.0" />
+        <Button android:textSize="14.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/1tt" android:background="@drawable/knk" android:layout_width="0.0dip" android:layout_height="40.0dip" android:layout_marginLeft="8.0dip" android:text="@string/47d" android:layout_weight="1.0" />
+        <com.tencent.biz.qqcircle.widgets.QFSFollowView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qvideo_skin_color_text_primary" android:gravity="center" android:id="@id/1ts" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="40.0dip" android:layout_marginLeft="8.0dip" android:text="@string/45c" android:layout_weight="1.0" app:b30="@drawable/qvideo_skin_bg_btn_primary_pressed" app:b31="@drawable/qvideo_skin_bg_btn_primary_disable" app:b32="@drawable/qvideo_skin_bg_btn_primary_pressed" app:b3e="true" app:b3k="@drawable/qvideo_skin_bg_btn_primary_normal" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/1u0" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/1yn" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="23.0dip" android:src="@drawable/n_w" />
+    </LinearLayout>
+</LinearLayout>

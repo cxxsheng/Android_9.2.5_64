@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/w7c" android:background="#80000000" android:visibility="gone" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/w7b" android:layout_width="27.0dip" android:layout_height="27.0dip" android:src="@drawable/guild_ban_white_tip" android:layout_centerInParent="true" />
+</RelativeLayout>

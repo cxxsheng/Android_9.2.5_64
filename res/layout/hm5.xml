@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/lji" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_primary" android:gravity="start|center" android:id="@id/0mm" android:layout_width="fill_parent" android:layout_height="@dimen/nc" android:text="剧情互动" android:drawablePadding="@dimen/ms" android:drawableStart="@drawable/qui_robot_story_icon_primary" android:paddingStart="@dimen/c8f" android:paddingEnd="@dimen/c8f" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/0ml" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/c8f" />
+</LinearLayout>

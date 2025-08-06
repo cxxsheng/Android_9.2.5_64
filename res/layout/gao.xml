@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.richframework.widget.RoundCorneredRelativeLayout android:id="@id/1ps" android:background="@drawable/qui_common_fill_light_secondary_bg_corner_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/1pp" android:layout_width="176.0dip" android:layout_height="224.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/1po" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" />
+        <ImageView android:id="@id/udb" android:layout_width="35.0dip" android:layout_height="15.0dip" android:layout_marginTop="8.0dip" android:src="@drawable/mia" android:layout_alignParentTop="true" android:layout_marginStart="8.0dip" android:layout_alignParentStart="true" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/yum" android:layout_width="176.0dip" android:layout_height="wrap_content" android:layout_below="@id/1pp">
+        <com.tencent.biz.qqcircle.widgets.QCircleAsyncTextView android:textSize="13.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="18.0dip" android:layout_marginLeft="8.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:maxLines="1" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="8.0dip" android:paddingEnd="8.0dip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/yx4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:layout_below="@id/kbs">
+                <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/4pw" android:layout_width="18.0dip" android:layout_height="18.0dip" app:8u="false" />
+                <TextView android:textSize="11.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/6nu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:maxWidth="86.0dip" android:maxLines="1" android:singleLine="true" android:layout_weight="1.0" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+</com.tencent.biz.qqcircle.richframework.widget.RoundCorneredRelativeLayout>

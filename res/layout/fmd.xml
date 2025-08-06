@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_vertical" android:id="@id/zu6" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="left" android:id="@id/ir2" android:layout_width="0.0dip" android:layout_height="32.0dip" android:layout_weight="1.0" app:ap6="fic" app:ap_="fic">
+        <ImageView android:id="@id/ir5" android:duplicateParentState="true" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_centerVertical="true" android:importantForAccessibility="no" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_vertical" android:id="@id/4mr" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:text="分享" android:singleLine="true" android:layout_centerVertical="true" android:importantForAccessibility="no" android:layout_toEndOf="@id/ir5" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:id="@id/e9g" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="32.0dip" app:aoo="@id/b3r" app:ap_="fic">
+        <FrameLayout android:id="@id/yob" android:clipChildren="false" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_centerVertical="true" android:importantForAccessibility="noHideDescendants" android:layout_marginStart="5.0dip">
+            <ImageView android:id="@id/e9j" android:duplicateParentState="true" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_centerVertical="true" android:importantForAccessibility="no" />
+            <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/wga" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+        </FrameLayout>
+        <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/e9p" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:minWidth="35.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_toRightOf="@id/yob" android:layout_centerVertical="true" android:importantForAccessibility="no" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/b3r" android:layout_width="wrap_content" android:layout_height="32.0dip" android:layout_marginLeft="24.0dip" app:aon="fic" app:ap_="fic">
+        <ImageView android:id="@id/b47" android:duplicateParentState="true" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="5.0dip" android:layout_centerVertical="true" android:importantForAccessibility="no" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/b51" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:singleLine="true" android:layout_toRightOf="@id/b47" android:layout_centerVertical="true" android:importantForAccessibility="no" />
+    </RelativeLayout>
+</merge>

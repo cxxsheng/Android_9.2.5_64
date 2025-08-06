@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="460.0dip" android:layout_height="266.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ze4" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/jzx" android:scaleType="fitXY" android:layout_marginEnd="18.0dip" />
+    <FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="8.0dip" android:layout_marginStart="34.0dip" android:layout_marginEnd="8.0dip">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff363636" android:layout_gravity="center_horizontal" android:id="@id/ze_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="50.0dip" />
+        <RelativeLayout android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dip">
+            <Button android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff363636" android:gravity="center" android:id="@id/ze8" android:background="@drawable/jzz" android:paddingLeft="13.0dip" android:paddingRight="13.0dip" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="继续下载领好礼" android:layout_centerInParent="true" android:paddingHorizontal="13.0dip" />
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ff363636" android:id="@id/ze9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:text="不了" android:layout_toRightOf="@id/ze8" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </FrameLayout>
+    <FrameLayout android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:id="@id/ze7" android:layout_width="fill_parent" android:layout_height="58.0dip" android:layout_marginEnd="8.0dip" />
+        <ImageView android:id="@id/ze5" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="12.0dip" android:layout_marginStart="34.0dip" android:layout_marginEnd="8.0dip" />
+    </FrameLayout>
+    <ImageView android:layout_gravity="end" android:id="@id/ze6" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/n2t" />
+</FrameLayout>

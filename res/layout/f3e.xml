@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/wvv" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="100.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="13.0dip">
+        <com.tencent.mobileqq.guild.widget.GuildUserAvatarViewWithPendant android:id="@id/z7b" android:layout_width="100.0dip" android:layout_height="100.0dip" />
+        <FrameLayout android:layout_gravity="center_vertical" android:id="@id/x1g" android:background="@drawable/guild_profile_mute_round_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:layout_alignBottom="@id/z7b" android:layout_marginEnd="10.0dip" android:layout_alignEnd="@id/z7b">
+            <ImageView android:layout_gravity="center" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_margin="1.0dip" android:src="@drawable/guild_icon_user_mute" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+        </FrameLayout>
+        <ImageView android:id="@id/x1f" android:padding="4.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginRight="20.0dip" android:src="@drawable/qui_more_icon_secondary_01" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <com.google.android.flexbox.FlexboxLayout android:id="@id/z76" android:paddingTop="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" app:7v="as_">
+        <TextView android:textSize="21.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/eos" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:fontFamily="PingFangSC-Semibold" app:apm="1.0" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/0mj" android:padding="4.0dip" android:visibility="gone" android:layout_width="61.299988dip" android:layout_height="24.0dip" android:scaleType="fitXY" android:layout_marginStart="5.0dip" app:apm="0.0" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/0n2" android:padding="4.0dip" android:visibility="gone" android:layout_width="61.299988dip" android:layout_height="24.0dip" android:scaleType="fitXY" android:layout_marginStart="5.0dip" app:apm="0.0" />
+        <ImageView android:id="@id/4pe" android:paddingLeft="2.0dip" android:paddingRight="2.0dip" android:visibility="gone" android:layout_width="27.0dip" android:layout_height="23.0dip" android:layout_marginLeft="5.0dip" android:scaleType="centerCrop" android:paddingHorizontal="2.0dip" app:apm="0.0" />
+        <com.tencent.mobileqq.guild.widget.FlowLayout android:id="@id/x1c" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dip" app:apm="0.0" />
+        <Space android:layout_width="wrap_content" android:layout_height="wrap_content" app:apl="1.0" app:apm="0.0" />
+        <FrameLayout android:id="@id/30q" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:apm="0.0">
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/guild_token_qq_icon" />
+            <ImageView android:layout_gravity="end|center" android:background="@drawable/qui_chevron_right_icon_secondary_01" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+        </FrameLayout>
+    </com.google.android.flexbox.FlexboxLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/0mc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/x14" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginRight="20.0dip" android:maxLines="2" android:includeFontPadding="false" />
+        <ViewStub android:id="@id/x19" android:layout="@layout/f3d" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/bn3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="18.0dip" android:layout_marginRight="20.0dip" android:src="@drawable/qui_common_border_standard_bg" />
+        <com.tencent.mobileqq.guild.widget.FlowLayout android:id="@id/468" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginRight="20.0dip" />
+    </LinearLayout>
+</LinearLayout>

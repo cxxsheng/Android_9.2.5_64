@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/by" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginStart="48.0dip" android:layout_marginEnd="48.0dip">
+            <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center" android:id="@id/dvu" android:layout_width="@dimen/d21" android:layout_height="@dimen/d21" app:8u="false" app:9h="1.5dip" />
+            <com.tencent.biz.qqcircle.widgets.QCircleAvatarDecorateView android:id="@id/ya0" android:layout_width="200.0dip" android:layout_height="200.0dip" app:a_h="0bq" />
+        </FrameLayout>
+        <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/6ae" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="28.5dip" android:layout_marginEnd="28.5dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/6ad" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginStart="28.5dip" android:layout_marginEnd="28.5dip" />
+        <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="24.0dip" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="54.0dip">
+            <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/k60" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/cancel" android:layout_weight="1.0" />
+            <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/6fz" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/494" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

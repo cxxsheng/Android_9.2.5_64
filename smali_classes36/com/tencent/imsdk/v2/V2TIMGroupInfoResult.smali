@@ -1,0 +1,132 @@
+.class public Lcom/tencent/imsdk/v2/V2TIMGroupInfoResult;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# instance fields
+.field private groupInfoGetResult:Lcom/tencent/imsdk/group/GroupInfoGetResult;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Lcom/tencent/imsdk/group/GroupInfoGetResult;
+
+    .line 5
+    .line 6
+    invoke-direct {v0}, Lcom/tencent/imsdk/group/GroupInfoGetResult;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lcom/tencent/imsdk/v2/V2TIMGroupInfoResult;->groupInfoGetResult:Lcom/tencent/imsdk/group/GroupInfoGetResult;
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method public getGroupInfo()Lcom/tencent/imsdk/v2/V2TIMGroupInfo;
+    .locals 2
+
+    .line 1
+    new-instance v0, Lcom/tencent/imsdk/v2/V2TIMGroupInfo;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/tencent/imsdk/v2/V2TIMGroupInfo;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v1, p0, Lcom/tencent/imsdk/v2/V2TIMGroupInfoResult;->groupInfoGetResult:Lcom/tencent/imsdk/group/GroupInfoGetResult;
+
+    .line 7
+    .line 8
+    invoke-virtual {v1}, Lcom/tencent/imsdk/group/GroupInfoGetResult;->getGroupInfo()Lcom/tencent/imsdk/group/GroupInfo;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
+
+    .line 12
+    invoke-virtual {v0, v1}, Lcom/tencent/imsdk/v2/V2TIMGroupInfo;->setGroupInfo(Lcom/tencent/imsdk/group/GroupInfo;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-object v0
+.end method
+
+.method getGroupInfoGetResult()Lcom/tencent/imsdk/group/GroupInfoGetResult;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/imsdk/v2/V2TIMGroupInfoResult;->groupInfoGetResult:Lcom/tencent/imsdk/group/GroupInfoGetResult;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public getResultCode()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/imsdk/v2/V2TIMGroupInfoResult;->groupInfoGetResult:Lcom/tencent/imsdk/group/GroupInfoGetResult;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/imsdk/group/GroupInfoGetResult;->getErrorCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public getResultMessage()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/imsdk/v2/V2TIMGroupInfoResult;->groupInfoGetResult:Lcom/tencent/imsdk/group/GroupInfoGetResult;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/tencent/imsdk/group/GroupInfoGetResult;->getErrorMessage()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method setGroupInfoGetResult(Lcom/tencent/imsdk/group/GroupInfoGetResult;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/imsdk/v2/V2TIMGroupInfoResult;->groupInfoGetResult:Lcom/tencent/imsdk/group/GroupInfoGetResult;
+
+    .line 2
+    .line 3
+    return-void
+.end method

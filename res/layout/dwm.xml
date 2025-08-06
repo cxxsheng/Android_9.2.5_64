@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/j8o" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:maxWidth="220.0dip" android:paddingStart="12.0dip" android:paddingEnd="12.0dip" android:layout_marginEnd="16.0dip" android:elevation="4.0dip" app:aoh="@id/ssy" app:aon="fic"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/aw3" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/sq1" android:layout_width="wrap_content" android:layout_height="33.0dip" android:lines="1" app:aoi="@id/sq0" app:aon="fic" app:aow="0.0" app:ap6="fic" app:ap_="fic" />
+    <View android:id="@id/sq0" android:background="@drawable/qui_divider_border_standard" android:layout_width="0.0dip" android:layout_height="0.5dip" app:aoi="@id/spz" app:aon="fic" app:ap6="fic" app:ap9="@id/sq1" />
+    <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/spz" android:layout_width="wrap_content" android:layout_height="@dimen/n_" android:lines="1" android:drawablePadding="@dimen/na" android:layout_marginEnd="@dimen/na" app:aoh="fic" app:aoo="@id/spy" app:aox="4uw" app:ap6="fic" app:ap9="@id/sq0" />
+    <ImageView android:id="@id/spy" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:src="@drawable/qui_chevron_right" app:aoh="@id/spz" app:aon="fic" app:ap5="@id/spz" app:ap_="@id/spz" />
+</androidx.constraintlayout.widget.ConstraintLayout>

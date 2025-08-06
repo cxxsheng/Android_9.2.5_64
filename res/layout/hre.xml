@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="@dimen/de0" android:layout_height="@dimen/ddy"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="@dimen/de0" android:layout_height="@dimen/ddy">
+        <com.tencent.image.URLImageView android:layout_gravity="center" android:id="@id/xjq" android:background="@null" android:layout_width="@dimen/ddz" android:layout_height="@dimen/ddz" android:src="@drawable/o61" android:scaleType="centerCrop" android:adjustViewBounds="false" />
+    </FrameLayout>
+</FrameLayout>

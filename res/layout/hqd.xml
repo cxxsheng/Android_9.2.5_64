@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="78.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.timi.game.ui.widget.rc.RCImageView android:id="@id/v6o" android:layout_width="54.0dip" android:layout_height="54.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="12.0dip" android:layout_centerVertical="true" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/v6j" android:layout_width="wrap_content" android:layout_height="78.0dip" android:layout_alignParentRight="true">
+        <ImageButton android:id="@id/v6k" android:background="@null" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginLeft="7.0dip" android:layout_marginRight="7.0dip" android:src="@drawable/o3w" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="14.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/v6i" android:background="@drawable/lq8" android:visibility="gone" android:layout_width="60.0dip" android:layout_height="28.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:text="添加" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/v6p" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/v6j" android:layout_toRightOf="@id/v6o" android:layout_centerVertical="true">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="8.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/v6s" android:background="#ffffb000" android:layout_width="40.0dip" android:layout_height="14.0dip" android:text="我创建的" />
+            <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="14.0sp" android:textColor="#ff000000" android:ellipsize="end" android:id="@id/v6q" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="SundaySong的粉丝群" android:maxLines="1" />
+        </LinearLayout>
+        <TextView android:textSize="14.0sp" android:textColor="#ffb0b3bf" android:gravity="center_vertical" android:id="@id/v6r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="8888" android:drawableLeft="@drawable/o40" android:drawablePadding="1.0dip" />
+    </LinearLayout>
+</RelativeLayout>

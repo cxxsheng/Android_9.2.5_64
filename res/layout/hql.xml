@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:paddingRight="4.0dip" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="64.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="#66ffffff" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/xul" android:background="@drawable/lsc" android:paddingLeft="12.0dip" android:layout_width="205.0dip" android:layout_height="36.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="12.0dip" android:text="说点什么..." android:layout_weight="1.0" />
+    <FrameLayout android:layout_gravity="center_vertical" android:id="@id/tgr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/zj6" android:background="@drawable/lth" android:padding="6.0dip" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/o52" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/5u_" android:background="@drawable/lth" android:padding="6.0dip" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/nle" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/uvh" android:background="@drawable/lth" android:padding="6.0dip" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/nlj" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/0ks" android:background="@drawable/lth" android:padding="6.0dip" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/o54" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/zab" android:background="@drawable/lth" android:padding="6.0dip" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/o51" />
+</merge>

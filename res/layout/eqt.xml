@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/wer" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ww4" android:background="@drawable/guild_msg_list_loading_animate_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="-500.0dip" android:layout_marginBottom="-500.0dip" android:rotation="45.0" />
+    <include android:id="@id/ww7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n7" layout="@layout/eqr" />
+    <View android:id="@id/ww5" android:background="@drawable/guild_feed_frame_loading_divider_bg" android:layout_width="fill_parent" android:layout_height="7.0dip" android:layout_below="@id/ww7" />
+    <include android:id="@id/ww8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/ww5" layout="@layout/eqs" />
+    <View android:id="@id/ww6" android:background="@drawable/guild_feed_frame_loading_divider_bg" android:layout_width="fill_parent" android:layout_height="7.0dip" android:layout_below="@id/ww8" />
+    <include android:id="@id/ww9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/ww6" layout="@layout/eqs" />
+</RelativeLayout>

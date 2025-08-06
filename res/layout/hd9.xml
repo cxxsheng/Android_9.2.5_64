@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/3am" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center" android:id="@id/3c4" android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/d_0" android:elevation="5.0dip" android:clipToOutline="false">
+        <View android:id="@id/3c0" android:background="@drawable/qui_video_float_border_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <View android:id="@id/3an" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <FrameLayout android:layout_gravity="center|left|top" android:id="@id/3c9" android:layout_width="54.0dip" android:layout_height="36.0dip">
+            <FrameLayout android:layout_gravity="center|left|top" android:background="@drawable/qui_common_fill_allblack_strong_bg_corner_10" android:layout_width="30.0dip" android:layout_height="20.0dip" android:layout_marginLeft="8.0dip" android:layout_marginTop="8.0dip">
+                <ImageView android:layout_gravity="center" android:id="@id/3c_" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_voice_high_icon_white_primary" />
+            </FrameLayout>
+        </FrameLayout>
+        <View android:layout_gravity="bottom" android:id="@id/3c1" android:background="@drawable/qui_video_float_bottom_grident_bg" android:layout_width="fill_parent" android:layout_height="42.0dip" android:elevation="0.0dip" />
+        <FrameLayout android:layout_gravity="bottom|center|left" android:id="@id/3c7" android:layout_width="40.0dip" android:layout_height="40.0dip">
+            <ImageView android:layout_gravity="bottom|center|left" android:id="@id/3c6" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="8.0dip" android:layout_marginBottom="8.0dip" android:src="@drawable/qui_play_filled_icon_white" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="bottom|center|right" android:id="@id/3c3" android:layout_width="40.0dip" android:layout_height="40.0dip">
+            <ImageView android:layout_gravity="bottom|center|right" android:id="@id/3c2" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip" android:src="@drawable/qui_close_icon_white" />
+        </FrameLayout>
+        <SeekBar android:layout_gravity="bottom" android:id="@id/3c8" android:paddingLeft="0.0dip" android:paddingRight="0.0dip" android:layout_width="fill_parent" android:layout_height="2.0dip" android:progress="50" android:progressDrawable="@drawable/qui_video_float_bottom_progress" android:thumb="@drawable/qui_common_transparent_bg" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" />
+        <View android:id="@id/3bz" android:background="@drawable/qui_common_fill_allblack_strong_bg_corner_4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.tencent.qui.quiblurview.QQBlurView android:id="@id/3c5" android:visibility="gone" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="center|left" android:id="@id/3b3" android:visibility="gone" android:clipChildren="false" android:layout_width="24.0dip" android:layout_height="@dimen/d9y" android:layout_marginLeft="@dimen/d_0" android:elevation="10.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/3b4" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/qui_pullup_icon_white" android:rotation="-90.0" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="center|right" android:id="@id/3bq" android:visibility="gone" android:clipChildren="false" android:layout_width="24.0dip" android:layout_height="@dimen/d9y" android:layout_marginRight="@dimen/d_0" android:elevation="10.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/3br" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/qui_pullup_icon_white" android:rotation="90.0" />
+    </FrameLayout>
+</FrameLayout>

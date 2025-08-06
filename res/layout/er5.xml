@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:id="@id/b8q" android:background="@drawable/guild_feed_detail_guild_info_background" android:paddingLeft="@dimen/mw" android:paddingTop="@dimen/c8f" android:paddingRight="@dimen/mw" android:paddingBottom="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/mw" android:paddingVertical="@dimen/c8f"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/yn7" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.guild.discover.widget.GuildRoundBoardImageView android:id="@id/w6u" android:layout_width="@dimen/c91" android:layout_height="@dimen/c91" />
+    </LinearLayout>
+    <RelativeLayout android:orientation="horizontal" android:id="@id/tww" android:layout_width="@dimen/c91" android:layout_height="@dimen/c91" android:layout_marginStart="@dimen/ms" android:layout_toStartOf="@id/3xu" android:layout_toEndOf="@id/yn7">
+        <TextView android:textSize="@dimen/ayo" android:textColor="@color/qui_common_text_primary" android:id="@id/wz9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:maxLines="2" android:includeFontPadding="false" />
+        <com.tencent.mobileqq.guild.feed.nativedetail.content.feedcomment.widget.CommentEllipsizeLayout android:orientation="horizontal" android:id="@id/e1p" android:layout_width="wrap_content" android:layout_height="@dimen/n0" android:layout_marginTop="6.0dip" android:layout_below="@id/wz9" android:layout_alignParentStart="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/3xu" android:layout_width="wrap_content" android:layout_height="@dimen/c91" android:layout_alignParentEnd="true">
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/aw5" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/ws_" android:layout_width="@dimen/c96" android:layout_height="@dimen/b95" android:text="@string/09r" android:layout_marginStart="@dimen/nd" android:textFontWeight="400" style="@style/a61" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/aw5" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/ws2" android:layout_width="@dimen/c96" android:layout_height="@dimen/b95" android:text="@string/0cd" android:layout_marginStart="@dimen/nd" android:textFontWeight="400" style="@style/a61" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/tg4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mv" android:layout_below="@id/yn7" android:layout_alignParentStart="true">
+        <View android:id="@id/75i" android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="@dimen/mo" />
+        <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/tg5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mv" android:maxLines="2" android:lineSpacingExtra="@dimen/n1" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/3oo" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/tg4" />
+</RelativeLayout>

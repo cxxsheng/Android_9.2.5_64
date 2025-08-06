@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/2rr" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/699" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/69_" android:layout_marginStart="5.0dip" />
+    </LinearLayout>
+    <com.tencent.widget.Switch android:layout_gravity="center|right" android:id="@id/3fg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
+</LinearLayout>

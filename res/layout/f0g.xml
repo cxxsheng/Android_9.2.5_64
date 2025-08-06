@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_media_raise_hand_dialog_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0sp" android:textColor="#ff5d6064" android:gravity="center" android:id="@id/3vf" android:paddingTop="19.0dip" android:paddingBottom="19.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="19.0dip" />
+    <View android:background="@drawable/guild_skin_audio_title_divider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:backgroundTint="#ff292a30" android:layout_marginHorizontal="10.0dip" />
+    <TextView android:textSize="24.0sp" android:textColor="#ffff5765" android:gravity="center" android:id="@id/3vd" android:paddingTop="19.0dip" android:paddingBottom="19.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="撤销" android:paddingVertical="19.0dip" />
+    <View android:background="@drawable/guild_raisehand_revoke_divider" android:layout_width="fill_parent" android:layout_height="12.0dip" />
+    <TextView android:textSize="24.0sp" android:textColor="#ffe8e9ea" android:gravity="center" android:id="@id/cancel" android:paddingTop="19.0dip" android:paddingBottom="19.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="取消" android:paddingVertical="19.0dip" />
+</LinearLayout>

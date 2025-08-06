@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.discovery.search.GuildSearchEntryView android:layout_gravity="center" android:id="@id/x6f" android:layout_width="0.0dip" android:layout_height="36.0dip" android:layout_marginLeft="15.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="15.0dip" android:layout_weight="1.0" android:layout_marginHorizontal="15.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <RelativeLayout android:id="@id/x6g" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="60.0dip" app:ap9="@id/x6f">
+        <com.tencent.mobileqq.guild.widget.OverScrollRecyclerViewWithHeaderFooter android:orientation="vertical" android:id="@id/3oy" android:layout_width="82.0dip" android:layout_height="fill_parent" />
+        <FrameLayout android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toEndOf="@id/3oy">
+            <com.tencent.biz.richframework.part.block.BlockContainer android:name="com.tencent.mobileqq.guild.discovery.guildblockdetail.newrecommend.GuildNewRecommendFragment" android:id="@id/i30" android:clipToPadding="false" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <com.tencent.mobileqq.guild.discovery.widget.GDiscoveryStatusView android:id="@id/4wx" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aro="@drawable/guild_recommend_cards_loading" />
+        </FrameLayout>
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

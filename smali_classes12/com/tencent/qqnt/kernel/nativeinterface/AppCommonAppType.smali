@@ -1,0 +1,43 @@
+.class public final Lcom/tencent/qqnt/kernel/nativeinterface/AppCommonAppType;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# static fields
+.field public static final TYPE_CAPSULE:I = 0x4
+
+.field public static final TYPE_DEFAULT:I = 0x0
+
+.field public static final TYPE_MINI_PROGRAM:I = 0x2
+
+.field public static final TYPE_PLATFORM:I = 0x1
+
+.field public static final TYPE_ROBOT:I = 0x3
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public toString()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    const-string/jumbo v0, "AppCommonAppType{}"
+
+    .line 2
+    .line 3
+    .line 4
+    return-object v0
+.end method

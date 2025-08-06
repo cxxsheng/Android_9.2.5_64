@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/b_1" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/iir" android:focusable="false" android:focusableInTouchMode="true" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/c92" app:ap0="fic" app:ap4="fic" app:ap_="fic" app:b6b="3cg" />
+    <include android:id="@id/skt" android:layout_width="fill_parent" android:layout_height="56.0dip" app:ap0="fic" app:ap4="fic" app:ap9="@id/iir" layout="@layout/fvj" />
+    <View android:id="@id/bn3" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="0.0dip" android:layout_height="12.0dip" app:ap0="fic" app:ap4="fic" app:ap9="@id/skt" />
+    <com.tencent.robot.discoveryv2.common.recommend.content.RecommendCategoryTabBar android:id="@id/tvp" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="0.0dip" android:layout_height="56.0dip" app:ap0="fic" app:ap4="fic" app:ap9="@id/bn3" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/b9z" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap9="@id/tvp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

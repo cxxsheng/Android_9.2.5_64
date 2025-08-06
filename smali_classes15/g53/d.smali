@@ -1,0 +1,424 @@
+.class public Lg53/d;
+.super Lcom/tencent/mobileqq/text/OffsetableImageSpan;
+.source "P"
+
+
+# instance fields
+.field public C:Z
+
+.field private d:Ljava/lang/String;
+
+.field private e:[F
+
+.field private f:Landroid/graphics/drawable/Drawable;
+
+.field private h:I
+
+.field private i:I
+
+.field private m:Landroid/graphics/Paint;
+
+
+# virtual methods
+.method public a()I
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, Landroid/text/style/DynamicDrawableSpan;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    iget-object v1, p0, Lg53/d;->m:Landroid/graphics/Paint;
+
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v1
+
+    .line 15
+    iget v0, v0, Landroid/graphics/Rect;->bottom:I
+
+    .line 16
+    .line 17
+    iget v2, v1, Landroid/graphics/Paint$FontMetricsInt;->top:I
+
+    .line 18
+    .line 19
+    neg-int v2, v2
+
+    .line 20
+    iget v1, v1, Landroid/graphics/Paint$FontMetricsInt;->bottom:I
+
+    .line 21
+    .line 22
+    add-int/2addr v2, v1
+
+    .line 23
+    invoke-static {v0, v2}, Ljava/lang/Math;->max(II)I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+
+    .line 27
+    iput v0, p0, Lg53/d;->i:I
+
+    .line 28
+    .line 29
+    return v0
+.end method
+
+.method public b()I
+    .locals 6
+
+    .line 1
+    iget-object v1, p0, Lg53/d;->m:Landroid/graphics/Paint;
+
+    .line 2
+    .line 3
+    iget-object v2, p0, Lg53/d;->d:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    const/4 v3, 0x0
+
+    .line 6
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v4
+
+    .line 10
+    iget-object v0, p0, Lg53/d;->m:Landroid/graphics/Paint;
+
+    .line 11
+    .line 12
+    invoke-virtual {v0}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v5
+
+    .line 16
+    move-object v0, p0
+
+    .line 17
+    invoke-virtual/range {v0 .. v5}, Lg53/d;->getSize(Landroid/graphics/Paint;Ljava/lang/CharSequence;IILandroid/graphics/Paint$FontMetricsInt;)I
+
+    .line 18
+    .line 19
+    .line 20
+    iget v0, p0, Lg53/d;->h:I
+
+    .line 21
+    .line 22
+    return v0
+.end method
+
+.method public draw(Landroid/graphics/Canvas;Ljava/lang/CharSequence;IIFIIILandroid/graphics/Paint;)V
+    .locals 5
+
+    .line 1
+    iget-boolean v0, p0, Lg53/d;->C:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lg53/d;->m:Landroid/graphics/Paint;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    iget v0, v0, Landroid/graphics/Paint$FontMetricsInt;->top:I
+
+    .line 12
+    .line 13
+    add-int/2addr v0, p7
+
+    .line 14
+    goto :goto_0
+
+    .line 15
+    :cond_0
+    move v0, p7
+
+    .line 16
+    :goto_0
+    iget v1, p0, Lg53/d;->h:I
+
+    .line 17
+    .line 18
+    if-lez v1, :cond_1
+
+    .line 19
+    .line 20
+    iget v2, p0, Lg53/d;->i:I
+
+    .line 21
+    .line 22
+    if-lez v2, :cond_1
+
+    .line 23
+    .line 24
+    iget-object v3, p0, Lg53/d;->f:Landroid/graphics/drawable/Drawable;
+
+    .line 25
+    .line 26
+    const/4 v4, 0x0
+
+    .line 27
+    add-int/2addr v2, v0
+
+    .line 28
+    invoke-virtual {v3, v4, v0, v1, v2}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+
+    .line 29
+    .line 30
+    .line 31
+    iget-object v0, p0, Lg53/d;->f:Landroid/graphics/drawable/Drawable;
+
+    .line 32
+    .line 33
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+
+    .line 34
+    .line 35
+    .line 36
+    :cond_1
+    invoke-super/range {p0 .. p9}, Lcom/tencent/mobileqq/text/OffsetableImageSpan;->draw(Landroid/graphics/Canvas;Ljava/lang/CharSequence;IIFIIILandroid/graphics/Paint;)V
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-virtual {p0}, Landroid/text/style/DynamicDrawableSpan;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object p2
+
+    .line 43
+    invoke-virtual {p2}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object p2
+
+    .line 47
+    iget p2, p2, Landroid/graphics/Rect;->right:I
+
+    .line 48
+    .line 49
+    int-to-float p2, p2
+
+    .line 50
+    add-float/2addr p5, p2
+
+    .line 51
+    iget-object p2, p0, Lg53/d;->m:Landroid/graphics/Paint;
+
+    .line 52
+    .line 53
+    invoke-virtual {p2}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object p2
+
+    .line 57
+    iget p2, p2, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    .line 58
+    .line 59
+    sub-int p2, p7, p2
+
+    .line 60
+    .line 61
+    iget-boolean p3, p0, Lg53/d;->C:Z
+
+    .line 62
+    .line 63
+    if-eqz p3, :cond_2
+
+    .line 64
+    .line 65
+    goto :goto_1
+
+    .line 66
+    :cond_2
+    move p7, p2
+
+    .line 67
+    :goto_1
+    iget-object p2, p0, Lg53/d;->d:Ljava/lang/String;
+
+    .line 68
+    .line 69
+    int-to-float p3, p7
+
+    .line 70
+    iget-object p4, p0, Lg53/d;->m:Landroid/graphics/Paint;
+
+    .line 71
+    .line 72
+    invoke-virtual {p1, p2, p5, p3, p4}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    .line 73
+    .line 74
+    .line 75
+    return-void
+.end method
+
+.method public getSize(Landroid/graphics/Paint;Ljava/lang/CharSequence;IILandroid/graphics/Paint$FontMetricsInt;)I
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Landroid/text/style/DynamicDrawableSpan;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p2
+
+    .line 5
+    invoke-virtual {p2}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p2
+
+    .line 9
+    iget-object p3, p0, Lg53/d;->m:Landroid/graphics/Paint;
+
+    .line 10
+    .line 11
+    iget-object p4, p0, Lg53/d;->d:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    iget-object p5, p0, Lg53/d;->e:[F
+
+    .line 14
+    .line 15
+    invoke-virtual {p3, p4, p5}, Landroid/graphics/Paint;->getTextWidths(Ljava/lang/String;[F)I
+
+    .line 16
+    .line 17
+    .line 18
+    iget p3, p2, Landroid/graphics/Rect;->right:I
+
+    .line 19
+    .line 20
+    iget-object p4, p0, Lg53/d;->e:[F
+
+    .line 21
+    .line 22
+    array-length p5, p4
+
+    .line 23
+    const/4 v0, 0x0
+
+    .line 24
+    :goto_0
+    if-ge v0, p5, :cond_0
+
+    .line 25
+    .line 26
+    aget v1, p4, v0
+
+    .line 27
+    .line 28
+    int-to-float p3, p3
+
+    .line 29
+    add-float/2addr p3, v1
+
+    .line 30
+    float-to-int p3, p3
+
+    .line 31
+    add-int/lit8 v0, v0, 0x1
+
+    .line 32
+    .line 33
+    goto :goto_0
+
+    .line 34
+    :cond_0
+    iput p3, p0, Lg53/d;->h:I
+
+    .line 35
+    .line 36
+    invoke-virtual {p1}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object p1
+
+    .line 40
+    iget p2, p2, Landroid/graphics/Rect;->bottom:I
+
+    .line 41
+    .line 42
+    iget p4, p1, Landroid/graphics/Paint$FontMetricsInt;->top:I
+
+    .line 43
+    .line 44
+    neg-int p4, p4
+
+    .line 45
+    iget p1, p1, Landroid/graphics/Paint$FontMetricsInt;->bottom:I
+
+    .line 46
+    .line 47
+    add-int/2addr p4, p1
+
+    .line 48
+    invoke-static {p2, p4}, Ljava/lang/Math;->max(II)I
+
+    .line 49
+    .line 50
+    .line 51
+    move-result p1
+
+    .line 52
+    iput p1, p0, Lg53/d;->i:I
+
+    .line 53
+    .line 54
+    return p3
+.end method

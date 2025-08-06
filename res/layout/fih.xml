@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="fill_parent" android:layout_height="@dimen/cwm" layout="@layout/fc5" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/05g" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mm.picker.base.view.WheelView android:id="@id/05c" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <com.tencent.mm.picker.base.view.WheelView android:id="@id/05d" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <com.tencent.mm.picker.base.view.WheelView android:id="@id/05e" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

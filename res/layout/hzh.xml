@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qui.profileskin.widget.QUILinearLayout android:orientation="vertical" android:id="@id/63g" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/64g" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" layout="@layout/hz6" />
+    <com.tencent.biz.qui.profileskin.widget.QUIRelativeLayout android:id="@id/64d" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+        <com.tencent.biz.qui.profileskin.widget.QUILinearLayout android:orientation="horizontal" android:id="@id/64e" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" />
+        <com.tencent.biz.qui.profileskin.widget.QUILinearLayout android:orientation="vertical" android:id="@id/64c" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/64e" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" />
+    </com.tencent.biz.qui.profileskin.widget.QUIRelativeLayout>
+    <com.tencent.biz.qui.profileskin.widget.QUIRelativeLayout android:id="@id/64b" android:paddingTop="20.0dip" android:paddingBottom="20.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <com.tencent.biz.qui.profileskin.widget.QUIView android:id="@id/64_" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.tencent.biz.qui.profileskin.widget.QUITextView android:textSize="13.0sp" android:gravity="center" android:id="@id/64a" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+    </com.tencent.biz.qui.profileskin.widget.QUIRelativeLayout>
+</com.tencent.biz.qui.profileskin.widget.QUILinearLayout>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ubo" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ucz" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:aoo="@id/y74" app:ap6="fic" app:ap_="fic">
+        <RelativeLayout android:layout_gravity="center_horizontal" android:background="@drawable/nfe" android:layout_width="144.0dip" android:layout_height="144.0dip" android:layout_marginTop="23.0dip">
+            <ImageView android:id="@id/yfw" android:layout_width="87.0dip" android:layout_height="87.0dip" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+            <ImageView android:background="@drawable/qui_common_fill_light_secondary_bg_oval" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginBottom="27.0dip" android:src="@drawable/brand_wechat" android:scaleType="center" android:layout_alignParentBottom="true" android:layout_marginEnd="17.0dip" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/yx9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-7.0dip" android:importantForAccessibility="yes">
+            <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/6og" android:layout_width="100.0dip" android:layout_height="wrap_content" android:singleLine="true" android:importantForAccessibility="no" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/6of" android:layout_width="100.0dip" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="@string/4w7" android:singleLine="true" android:importantForAccessibility="no" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/y74" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="83.0dip" android:src="@drawable/qui_transfer" android:scaleType="fitCenter" app:aoo="@id/uco" app:ap5="@id/ucz" app:ap_="fic" />
+    <LinearLayout android:orientation="vertical" android:id="@id/uco" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:aon="fic" app:ap5="@id/y74" app:ap_="fic">
+        <RelativeLayout android:layout_gravity="center_horizontal" android:background="@drawable/nfe" android:layout_width="144.0dip" android:layout_height="144.0dip" android:layout_marginTop="23.0dip">
+            <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/ycn" android:layout_width="87.0dip" android:layout_height="87.0dip" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+            <ImageView android:background="@drawable/qui_common_fill_light_secondary_bg_oval" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginBottom="27.0dip" android:src="@drawable/ofo" android:scaleType="center" android:layout_alignParentBottom="true" android:layout_marginEnd="17.0dip" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/yvr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-7.0dip" android:importantForAccessibility="yes">
+            <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/6ih" android:layout_width="100.0dip" android:layout_height="wrap_content" android:singleLine="true" android:importantForAccessibility="no" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/6if" android:layout_width="100.0dip" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:singleLine="true" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_link_selector" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/6me" android:paddingTop="3.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="90.0dip" android:text="@string/4vn" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" />
+    </LinearLayout>
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tjh" android:layout_width="168.0dip" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:text="@string/4tz" app:aoi="@id/tk7" app:aon="fic" app:ap6="fic" style="@style/a5z" />
+    <TextView android:textColor="@color/qui_common_text_link_selector" android:gravity="center" android:id="@id/tk7" android:layout_width="168.0dip" android:layout_height="45.0dip" android:layout_marginBottom="70.0dip" android:text="@string/4u6" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

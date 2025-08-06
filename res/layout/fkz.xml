@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/jo9" android:background="@drawable/b4w" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.widget.immersive.ImmersiveTitleBar2 android:id="@id/xrt" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    <RelativeLayout android:background="@drawable/b4w" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/nc">
+        <ImageView android:id="@id/t9s" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:src="@drawable/qui_chevron_left" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/aw6" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/f9d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/2n1" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/3xt" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:src="@drawable/qui_chat_settings" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/6sg" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="74.0dip" android:layout_marginTop="78.0dip" app:aoi="@id/4gk" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <com.tencent.robot.adelie.homepage.ugc.view.AdeliePagView android:id="@id/yyo" android:visibility="invisible" android:layout_width="40.0dip" android:layout_height="40.0dip" android:scaleType="fitXY" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/eff" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/j5o" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/yyx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:lineSpacingExtra="0.0sp" android:fontFamily="PingFangSC-Regular" />
+    </RelativeLayout>
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/0k8" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <View android:background="@drawable/j4j" android:layout_width="fill_parent" android:layout_height="155.0dip" app:aoi="@id/tly" />
+    <View android:id="@id/tly" android:background="#ff2b2b2b" android:layout_width="fill_parent" android:layout_height="95.0dip" app:aoh="fic" />
+    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/xle" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="106.66998dip" android:layout_marginBottom="20.0dip" app:aoi="@id/ahq" app:aon="fic" app:ap6="fic" />
+    <View android:orientation="horizontal" android:id="@id/4gk" android:background="@drawable/j5w" android:scrollbars="none" android:layout_width="68.0dip" android:layout_height="115.0dip" app:aoh="@id/xle" app:aon="fic" app:ap6="fic" app:ap_="@id/xle" />
+    <RelativeLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/yyg" android:visibility="invisible" android:layout_width="150.0dip" android:layout_height="128.0dip" android:layout_marginTop="78.0dip" app:aoi="@id/4gk" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <ImageView android:id="@id/v5p" android:layout_width="80.0dip" android:layout_height="80.0dip" android:src="@drawable/mil" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/yyf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-48.0dip" android:text="加载失败，请重试" android:layout_alignBottom="@id/v5p" android:layout_centerHorizontal="true" android:lineSpacingExtra="0.0sp" android:fontFamily="PingFangSC-Regular" />
+    </RelativeLayout>
+    <LinearLayout android:id="@id/ahq" android:layout_width="0.0dip" android:layout_height="45.0dip" android:layout_marginBottom="58.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic">
+        <com.tencent.biz.qui.quibutton.QUIButton android:enabled="false" android:layout_gravity="center" android:id="@id/toc" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="使用" style="@style/a66" />
+    </LinearLayout>
+    <CheckBox android:textColor="@color/adk" android:id="@id/4_g" android:visibility="invisible" android:layout_width="200.0dip" android:layout_height="25.0dip" android:layout_marginTop="100.0dip" android:text="open_save_template" android:layout_marginStart="32.0dip" app:ap6="fic" app:ap_="fic" />
+    <EditText android:textColor="@color/adk" android:id="@id/4_h" android:visibility="invisible" android:layout_width="200.0dip" android:layout_height="50.0dip" android:layout_marginTop="130.0dip" android:text="template_name" android:layout_marginStart="32.0dip" app:ap6="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

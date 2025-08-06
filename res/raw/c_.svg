@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="70px" height="70px" viewBox="0 0 70 70" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="页面-5" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="checkbox_selected_filled_test" fill-rule="nonzero">
+            <path d="M34.5679013,0 C54.3303704,0 70,15.6696296 70,35.4320987 C70,54.3303704 54.3303704,70 34.5679013,70 C15.6696296,70 0,54.3303704 0,35.4320987 C0,15.6696296 15.6696296,0 34.5679013,0 Z" id="形状" fill="#07C160"></path>
+            <path d="M52.0330086,23 L30.0918831,44.9411255 L20.1819805,35.0312229 L17,38.2132034 L27.9705627,49.1837662 C29.1421356,50.3553391 31.0416306,50.3553391 32.2132034,49.1837662 L55.2149891,26.1819805 L52.0330086,23 Z" id="形状-path" fill="#FFFFFF"></path>
+        </g>
+    </g>
+</svg>

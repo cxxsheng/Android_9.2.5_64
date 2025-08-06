@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.widgets.RoundFrameLayout android:background="@drawable/qui_common_bg_bottom_standard" android:layout_width="80.0dip" android:layout_height="80.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/dce" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/nq4" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="@string/2h0" />
+    </LinearLayout>
+</com.tencent.biz.qqcircle.widgets.RoundFrameLayout>

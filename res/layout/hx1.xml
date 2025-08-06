@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/d9d" android:paddingRight="@dimen/d9d" android:layout_width="fill_parent" android:layout_height="@dimen/d9x" android:paddingHorizontal="@dimen/d9d">
+        <TextView android:textSize="@dimen/ayp" android:textColor="@color/qui_common_text_primary" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="群头衔和标识管理" android:layout_weight="1.0" />
+        <ImageView android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:src="@drawable/qui_arrow_right_icon_secondary_01" />
+    </LinearLayout>
+</LinearLayout>

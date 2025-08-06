@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/t_2" android:layout_width="fill_parent" android:layout_height="376.0dip" android:src="@drawable/o2k" android:scaleType="fitXY" app:aoh="fic" />
+    <View android:id="@id/06_" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="1.0px" app:aoi="@id/t_2" app:aon="fic" app:ap6="fic" />
+    <com.google.android.material.imageview.ShapeableImageView android:id="@id/z_7" android:layout_width="68.0dip" android:layout_height="69.0dip" android:src="@drawable/o2j" android:scaleType="fitXY" app:aoh="@id/z_8" app:aon="@id/z_8" app:ap6="@id/z_8" app:ap_="@id/z_8" app:b7k="@style/a9n" />
+    <ImageView android:id="@id/z_8" android:layout_width="74.0dip" android:layout_height="75.0dip" android:layout_marginTop="45.0dip" android:src="@drawable/o2i" android:scaleType="fitXY" app:aon="fic" app:ap6="fic" app:ap9="@id/06_" />
+    <TextView android:textSize="14.0sp" android:textColor="#fff3662a" android:gravity="center" android:id="@id/z_9" android:paddingLeft="30.0dip" android:paddingRight="30.0dip" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginTop="8.0dip" android:text="王者荣耀" android:maxLines="1" android:paddingHorizontal="30.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/z_7" />
+    <TextView android:textSize="66.0sp" android:textStyle="bold" android:textColor="#fff32a2a" android:gravity="bottom" android:id="@id/tvd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dip" android:text="87.62" android:layout_marginEnd="5.0dip" app:aoo="@id/tve" app:aox="06p" app:ap6="fic" app:ap9="@id/z_9" app:apb="06p" />
+    <TextView android:textSize="21.0sp" android:textColor="#fff32a2a" android:id="@id/tve" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="元" android:includeFontPadding="false" android:layout_marginStart="5.0dip" app:aoh="@id/tvd" app:aon="fic" app:ap5="@id/tvd" />
+    <RelativeLayout android:gravity="center" android:id="@id/ubw" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="29.0dip" android:layout_marginStart="5.0dip" android:layout_marginEnd="5.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/tvd">
+        <ImageView android:id="@id/vy6" android:visibility="visible" android:layout_width="350.0dip" android:layout_height="60.0dip" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="34.0dip" android:layout_marginRight="31.0dip" android:layout_marginBottom="20.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true">
+            <TextView android:textSize="9.0sp" android:textColor="#fff54b3c" android:id="@id/u93" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+            <TextView android:textSize="9.0sp" android:textColor="#fff54b3c" android:id="@id/6zr" android:paddingLeft="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+            <TextView android:textSize="9.0sp" android:textColor="#fff54b3c" android:id="@id/0lk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="产品功能" android:includeFontPadding="false" />
+            <TextView android:textSize="9.0sp" android:textColor="#fff54b3c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" | " android:includeFontPadding="false" />
+            <TextView android:textSize="9.0sp" android:textColor="#fff54b3c" android:id="@id/0l7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="隐私政策" android:includeFontPadding="false" />
+            <TextView android:textSize="9.0sp" android:textColor="#fff54b3c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" | " android:includeFontPadding="false" />
+            <TextView android:textSize="9.0sp" android:textColor="#fff54b3c" android:id="@id/sxv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="应用权限" android:includeFontPadding="false" />
+        </LinearLayout>
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

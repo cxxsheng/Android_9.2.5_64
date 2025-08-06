@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/47g" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/5b1" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <com.tencent.mobileqq.widget.RoundCorneredRelativeLayout android:id="@id/5b2" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/lzw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:importantForAccessibility="no" />
+        </com.tencent.mobileqq.widget.RoundCorneredRelativeLayout>
+        <ProgressBar android:id="@id/lzx" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:indeterminateDrawable="@drawable/jr" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/4i9" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="6.0dip" android:layout_marginBottom="6.0dip" android:src="@drawable/okh" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+        <ImageView android:id="@id/imk" android:background="@drawable/la_" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_horizontal" android:id="@id/lzv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/lzt" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="10.0dip" android:layout_marginLeft="1.0dip" android:scaleType="centerCrop" />
+    </LinearLayout>
+</LinearLayout>

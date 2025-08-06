@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="@dimen/cfh" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/x0o" android:layout_width="@dimen/cfj" android:layout_height="77.69998dip">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/xk0" android:layout_width="48.0dip" android:layout_height="11.699982dip" android:src="@drawable/guild_icon_beta" />
+        <com.tencent.mobileqq.guild.mainframe.startpanel.leftbar.GuildLeftBarPersonalView android:layout_gravity="bottom" android:id="@id/x0n" android:layout_width="65.0dip" android:layout_height="58.0dip" />
+    </FrameLayout>
+    <com.tencent.mobileqq.guild.widget.TopFadingEdgeRecyclerView android:id="@id/xb2" android:paddingBottom="66.0dip" android:scrollbars="none" android:fadingEdgeLength="@dimen/cfi" android:clipChildren="false" android:clipToPadding="false" android:layout_width="@dimen/cfj" android:layout_height="0.0dip" android:layout_weight="1.0" android:requiresFadingEdge="vertical" />
+</LinearLayout>

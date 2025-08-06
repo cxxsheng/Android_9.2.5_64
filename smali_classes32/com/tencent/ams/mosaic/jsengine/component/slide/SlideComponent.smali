@@ -1,0 +1,37 @@
+.class public interface abstract Lcom/tencent/ams/mosaic/jsengine/component/slide/SlideComponent;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/ams/mosaic/jsengine/component/gesture/GestureComponent;
+
+
+# annotations
+.annotation runtime Lcom/tencent/ams/mosaic/jsengine/annotation/JSAgent;
+.end annotation
+
+
+# virtual methods
+.method public abstract setBottomPadding(F)V
+.end method
+
+.method public abstract setIconUrl(Ljava/lang/String;)V
+.end method
+
+.method public abstract setInteractListeners(Lcom/tencent/ams/hippo/quickjs/android/JSObject;)V
+.end method
+
+.method public abstract setSubTitle(Ljava/lang/String;)V
+.end method
+
+.method public abstract setSuccessVibrate(Z)V
+.end method
+
+.method public abstract setTitle(Ljava/lang/String;)V
+.end method
+
+.method public abstract start()V
+.end method
+
+.method public abstract stop()V
+.end method

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="@dimen/ccc" android:paddingBottom="@dimen/ccc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen/ccc"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/e_3" android:background="@drawable/guild_discover_loading_item_corner_3" android:layout_width="fill_parent" android:layout_height="16.0dip" android:layout_marginEnd="43.0dip" />
+    <View android:id="@id/e_4" android:background="@drawable/guild_discover_loading_item_corner_6" android:layout_width="fill_parent" android:layout_height="90.0dip" android:layout_marginTop="7.0dip" android:layout_below="@id/e_3" />
+    <View android:id="@id/yok" android:background="@drawable/guild_discover_loading_item_corner_3" android:layout_width="15.0dip" android:layout_height="15.0dip" android:layout_marginTop="7.0dip" android:layout_below="@id/e_4" />
+    <View android:background="@drawable/guild_discover_loading_item_corner_3" android:layout_width="64.0dip" android:layout_height="11.0dip" android:layout_marginTop="9.0dip" android:layout_below="@id/e_4" android:layout_marginStart="4.0dip" android:layout_toEndOf="@id/yok" />
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:paddingTop="10.0dip" android:paddingBottom="7.0dip" android:layout_width="239.0dip" android:layout_height="191.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.richframework.widget.RFWRoundImageView android:layout_gravity="center_horizontal" android:id="@id/w6u" android:layout_width="56.0dip" android:layout_height="56.0dip" app:a5u="8.0dip" app:a5v="8.0dip" app:a5w="8.0dip" app:a5x="8.0dip" app:a5y="false" />
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="68.0dip" android:layout_marginRight="5.0dip" android:layout_marginHorizontal="5.0dip">
+        <ImageView android:layout_gravity="start|center|top" android:id="@id/tyn" android:layout_width="20.0dip" android:layout_height="20.0dip" />
+        <TextView android:textSize="18.0dip" android:textColor="#ff0b0c0e" android:id="@id/ato" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" android:lineSpacingExtra="7.0dip" android:layout_marginStart="4.0dip" android:textFontWeight="600" />
+    </LinearLayout>
+    <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/ygc" android:background="@drawable/guild_share_to_wx_guild_home_join_button" android:layout_width="225.0dip" android:layout_height="36.0dip" android:textFontWeight="500" />
+</FrameLayout>

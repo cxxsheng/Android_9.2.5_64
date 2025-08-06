@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.qqnt.chats.view.shimmer.ShimmerFrameLayout android:id="@id/4n5" android:layout_width="fill_parent" android:layout_height="fill_parent" app:b7n="1.0" app:b7o="#ffffffff" app:b7q="true" app:b7s="0.2" app:b7t="1300" app:b7x="1.0" app:b7y="#408cbaff" app:b7z="0.3">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/4q3" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" />
+        </com.tencent.qqnt.chats.view.shimmer.ShimmerFrameLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/4q2" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" />
+    </FrameLayout>
+</LinearLayout>

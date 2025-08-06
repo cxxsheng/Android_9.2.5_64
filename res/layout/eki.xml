@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/xvt" android:layout_width="fill_parent" android:layout_height="40.0dip" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/guild_select_zone_card" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:layout_gravity="center_horizontal" android:background="@drawable/guild_dialog_center_gray_bar" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginTop="12.0dip" />
+        <LinearLayout android:orientation="vertical" android:id="@id/eln" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="28.0dip">
+            <RelativeLayout android:background="@drawable/guild_popup_drag_window_card_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+                <TextView android:textSize="@dimen/ch5" android:textColor="@color/guild_skin_content_text" android:id="@id/cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/guild_skin_content_text" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1kn" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/tys" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:layout_marginBottom="20.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

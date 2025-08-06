@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:background="@color/ajr" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+        <TextView android:textSize="@dimen/day" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/zid" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ni" android:layout_alignParentTop="true" android:textAlignment="center" android:lineHeight="24.0dip" android:textFontWeight="500" />
+        <TextView android:textSize="@dimen/aw3" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="bottom|center|left" android:id="@id/zib" android:paddingTop="@dimen/na" android:paddingBottom="@dimen/ni" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/c8u" android:layout_below="@id/zid" android:layout_alignLeft="@id/zid" android:textAlignment="textStart" android:lineHeight="@dimen/mz" />
+    </RelativeLayout>
+    <ImageView android:id="@id/4g3" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" android:src="@drawable/qui_check" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

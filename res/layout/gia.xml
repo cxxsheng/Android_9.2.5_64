@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/ch4" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.immersive.datacardcover.widget.QFSPersonalCoverSelectLayout android:id="@id/2i2" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="52.0dip">
+        <FrameLayout android:layout_gravity="center" android:id="@id/2oi" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.tencent.biz.qqcircle.immersive.views.QFSVideoView android:id="@id/2p8" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ImageView android:id="@id/2oj" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        </FrameLayout>
+        <com.tencent.biz.qqcircle.immersive.datacardcover.widget.QFSPersonalCoverBlurView android:id="@id/136" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.tencent.biz.qqcircle.immersive.datacardcover.widget.QFSPersonalCoverRegionView android:id="@id/2b4" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <include layout="@layout/gib" />
+    </com.tencent.biz.qqcircle.immersive.datacardcover.widget.QFSPersonalCoverSelectLayout>
+    <include layout="@layout/gic" />
+    <FrameLayout android:layout_gravity="bottom" android:background="@color/ch4" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/cj6" android:layout_gravity="start|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/42b" android:layout_marginStart="16.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/cj0" android:layout_gravity="end|center" android:id="@id/2lw" android:background="@drawable/l_j" android:paddingLeft="16.0dip" android:paddingTop="5.0dip" android:paddingRight="16.0dip" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ok" android:layout_marginEnd="16.0dip" android:paddingHorizontal="16.0dip" android:paddingVertical="5.0dip" />
+    </FrameLayout>
+</FrameLayout>

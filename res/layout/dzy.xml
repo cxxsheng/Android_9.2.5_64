@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/ags" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="@dimen/bhv" android:paddingEnd="@dimen/bhv"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/6w8" android:background="@color/ags" android:fadingEdge="vertical" android:fadingEdgeLength="@dimen/bcg" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/dzw" />
+</LinearLayout>

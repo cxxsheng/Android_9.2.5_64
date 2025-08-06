@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/title" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:id="@id/v9_" android:layout_width="fill_parent" android:layout_height="10.0dip" app:ap_="fic" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="@dimen/ne" app:ap9="@id/v9_">
+            <ImageView android:id="@id/t9p" android:layout_width="34.0dip" android:layout_height="@dimen/n4" android:layout_marginTop="18.0dip" android:src="@drawable/qui_chevron_left" android:paddingStart="@dimen/mp" app:ap6="fic" app:ap_="fic" />
+            <ImageView android:id="@id/xbq" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="6.0dip" android:layout_marginTop="14.0dip" android:src="@drawable/guild_topic_hashtag" app:ap1="@id/t9p" app:ap_="fic" />
+            <TextView android:textSize="@dimen/ayp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/jua" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginTop="10.0dip" android:maxLines="1" android:includeFontPadding="false" app:ap1="@id/xbq" app:ap_="fic" />
+            <TextView android:textSize="@dimen/ayi" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/5sh" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginLeft="6.0dip" android:maxLines="1" android:includeFontPadding="false" app:ap1="@id/t9p" app:ap9="@id/jua" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <RelativeLayout android:id="@id/3zz" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/title">
+        <com.tencent.mobileqq.guild.component.GuildQUIPageTabBar android:id="@id/5sq" android:layout_width="fill_parent" android:layout_height="45.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/5sf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" />
+        <View android:id="@id/bmt" android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="45.0dip" />
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/x9h" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/bmt" />
+    </RelativeLayout>
+    <FrameLayout android:orientation="vertical" android:id="@id/wk8" android:background="@drawable/qui_common_bg_middle_light_bg" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <View android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="@dimen/c8b" />
+        <com.tencent.mobileqq.guild.feed.feedsquare.widget.GuildPublishV2Layout android:id="@id/wk7" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/5so" android:background="@drawable/qui_common_bg_bottom_light_bg" android:focusable="true" android:fitsSystemWindows="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/5sp" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ap9="@id/v2x" />
+        <ImageView android:id="@id/v2x" android:paddingTop="@dimen/mp" android:paddingBottom="@dimen/mp" android:layout_width="34.0dip" android:layout_height="44.0dip" android:src="@drawable/qui_chevron_left" android:paddingStart="@dimen/mp" android:paddingEnd="@dimen/c8a" app:ap6="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ygk" android:layout_width="fill_parent" android:layout_height="100.0dip" android:layout_alignParentBottom="true">
+        <View android:background="@drawable/guild_home_visitor_join_btn" android:layout_width="fill_parent" android:layout_height="64.0dip" app:aoh="@id/ws1" app:ap_="fic" />
+        <View android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="36.0dip" app:aoh="fic" app:ap9="@id/ws1" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/d82" android:textColor="@color/qui_button_text_primary_default" android:id="@id/ws1" android:layout_width="280.0dip" android:layout_height="45.0dip" android:layout_marginBottom="36.0dip" android:text="@string/0q8" app:a3n="z66" app:a3u="0kp" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>

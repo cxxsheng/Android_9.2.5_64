@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:id="@id/unj" android:background="#66000000" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/vxf" android:background="@color/bx" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:layout_gravity="center" android:id="@id/b9r" android:background="@drawable/ls9" android:clipChildren="false" android:layout_width="296.0dip" android:layout_height="wrap_content">
+        <ImageView android:id="@id/vxh" android:layout_width="54.0dip" android:layout_height="54.0dip" android:layout_marginTop="18.0dip" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/vxl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:maxLines="1" android:layout_below="@id/vxh" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/bia" android:gravity="center" android:id="@id/vxg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="24.0dip" android:layout_below="@id/vxl" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="16.0dip" android:textColor="#ff000000" android:gravity="center" android:id="@id/vxj" android:background="@drawable/ltc" android:layout_width="114.0dip" android:layout_height="48.0dip" android:layout_marginLeft="28.0dip" android:layout_marginTop="24.0dip" android:text="@string/cancel" android:layout_below="@id/vxg" />
+        <TextView android:textSize="16.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/vxk" android:background="@drawable/ltd" android:layout_width="114.0dip" android:layout_height="48.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="28.0dip" android:layout_marginBottom="24.0dip" android:text="确定" android:layout_below="@id/vxg" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <com.tencent.timi.game.base.ui.TimiGamePageLoadingView android:id="@id/vxi" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

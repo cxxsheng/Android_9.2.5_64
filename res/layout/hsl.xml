@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/black" android:ellipsize="end" android:gravity="center" android:id="@id/6ve" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" app:ap0="fic" app:ap_="fic" />
+    <com.google.android.flexbox.FlexboxLayout android:orientation="horizontal" android:id="@id/zmw" android:layout_width="wrap_content" android:layout_height="wrap_content" app:7v="as_" app:af9="47w" app:af_="7ll" app:ank="vhx" app:ap0="fic" app:ap9="@id/6ve">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1ww" android:background="@drawable/lt0" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="4.0dip">
+            <ImageView android:id="@id/1s_" android:layout_width="12.0dip" android:layout_height="12.0dip" android:scaleType="fitCenter" android:layout_marginStart="4.0dip" />
+            <TextView android:textSize="10.0sp" android:textColor="#ff000000" android:gravity="center" android:id="@id/2mj" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="wangzherongyaoguanfangzhanghao" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="2.0dip" android:layout_marginEnd="4.0dip" />
+        </LinearLayout>
+        <ImageView android:id="@id/6va" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="16.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="4.0dip" />
+        <ImageView android:id="@id/v66" android:visibility="gone" android:layout_width="60.0dip" android:layout_height="16.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="4.0dip" android:scaleType="centerCrop" />
+        <FrameLayout android:id="@id/vul" android:background="@drawable/lt0" android:layout_width="20.0dip" android:layout_height="16.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="4.0dip">
+            <View android:layout_gravity="center" android:id="@id/vun" android:background="@drawable/o6j" android:layout_width="12.0dip" android:layout_height="12.0dip" />
+        </FrameLayout>
+        <TextView android:textSize="10.0sp" android:textColor="@color/qvideo_skin_color_text_secondary" android:gravity="center" android:id="@id/u3i" android:background="@drawable/lt0" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="4.0dip" android:minWidth="32.0dip" android:lines="1" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff555555" android:ellipsize="end" android:gravity="center" android:id="@id/6vc" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="16.0dip" android:layout_marginTop="4.0dip" android:maxLines="1" android:includeFontPadding="false" />
+    </com.google.android.flexbox.FlexboxLayout>
+    <View android:id="@id/4uq" android:background="@color/qvideo_skin_color_divider" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="12.0dip" app:ap9="@id/zmw" />
+</androidx.constraintlayout.widget.ConstraintLayout>

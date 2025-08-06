@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.plugin.appbrand.widget.dialog.AppBrandDialogContentView android:layout_gravity="center_horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:orientation="vertical" android:id="@id/t0g" android:background="@drawable/jbh" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="360.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dip">
+                <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/t0f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="17.0dip" android:src="@drawable/oeb" android:layout_centerVertical="true" android:contentDescription="@string/yxp" android:layout_alignParentStart="true" app:aki="@color/b7b" />
+                <TextView android:textSize="15.0dip" android:textStyle="bold" android:textColor="@color/c5n" android:layout_gravity="center_horizontal" android:id="@id/t0j" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/z37" android:layout_centerInParent="true" android:importantForAccessibility="yes" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dip">
+                <TextView android:textSize="14.0dip" android:textColor="@color/ben" android:id="@id/t0i" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="17.0dip" android:text="已发送至188****2496" android:layout_alignParentLeft="true" android:importantForAccessibility="yes" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/ben" android:gravity="center|left" android:layout_gravity="center_horizontal" android:id="@id/t0h" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="17.0dip" android:text="重发验证码" android:layout_alignParentRight="true" android:importantForAccessibility="yes" />
+            </RelativeLayout>
+            <com.tencent.mm.plugin.appbrand.widget.sms.EditVerifyCodeViewNew android:id="@id/t0k" android:layout_width="fill_parent" android:layout_height="@dimen/dgg" android:layout_margin="10.0dip" />
+        </LinearLayout>
+    </FrameLayout>
+</com.tencent.mm.plugin.appbrand.widget.dialog.AppBrandDialogContentView>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" app:a2_="7.0dip" app:a2b="7.0dip" app:bi9="8.0dip" app:bia="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="bottom" android:id="@id/xpk" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitEnd" />
+</com.tencent.mobileqq.guild.widget.RadiusFrameLayout>

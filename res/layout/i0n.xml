@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/aci" android:id="@android:id/background" android:layout_width="151.0dip" android:layout_height="151.0dip" style="@style/ajp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/zzs" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/noa" android:scaleType="fitXY" />
+    <RelativeLayout android:id="@id/zzu" android:layout_width="fill_parent" android:layout_height="38.0dip">
+        <ImageView android:id="@id/36y" android:background="@drawable/nof" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="12.0dip" android:layout_centerVertical="true" />
+        <TextView android:textSize="16.0sp" android:textColor="#ff4d4d4d" android:gravity="center_vertical" android:id="@id/36u" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="2.0dip" android:text="0" android:singleLine="true" android:layout_toRightOf="@id/36y" />
+        <TextView android:textSize="16.0sp" android:textColor="#ff4d4d4d" android:gravity="center_vertical" android:id="@id/36t" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="12.0dip" android:text="0" android:singleLine="true" android:layout_alignParentRight="true" />
+        <ImageView android:background="@drawable/nod" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginRight="2.0dip" android:layout_toLeftOf="@id/36t" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/36x" android:layout_width="120.0dip" android:layout_height="120.0dip" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    <RelativeLayout android:id="@id/36v" android:background="@drawable/noc" android:padding="6.0dip" android:visibility="invisible" android:layout_width="80.5dip" android:layout_height="53.0dip" android:layout_marginLeft="5.0dip" android:layout_marginTop="32.0dip">
+        <TextView android:textSize="11.0sp" android:textColor="#ff0099ff" android:id="@id/36w" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="主人，在吗？俺在打工呢～" android:maxLines="2" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="fill_parent" android:layout_height="@dimen/ddx"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.timi.game.profile.impl.view.SexAtView android:textSize="14.0dip" android:textColor="@color/black" android:gravity="center" android:id="@id/042" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    <View android:id="@id/048" android:background="#b4e1e1e1" android:layout_width="1.0dip" android:layout_height="fill_parent" android:layout_marginTop="15.0dip" android:layout_marginBottom="15.0dip" />
+    <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="14.0dip" android:textColor="@color/black" android:gravity="center" android:id="@id/047" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/73o" android:layout_weight="1.0" />
+    <View android:id="@id/049" android:background="#b4e1e1e1" android:layout_width="1.0dip" android:layout_height="fill_parent" android:layout_marginTop="15.0dip" android:layout_marginBottom="15.0dip" />
+    <FrameLayout android:id="@id/044" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="14.0dip" android:textColor="#fff5a300" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/73n" android:drawableLeft="@drawable/o8m" android:drawablePadding="4.0dip" />
+    </FrameLayout>
+</LinearLayout>

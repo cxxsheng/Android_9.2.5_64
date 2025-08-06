@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/guild_aio_title_bar_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/t9q" android:layout_width="@dimen/mp" android:layout_height="@dimen/mz" android:src="@drawable/guild_top_back_left_icon" android:layout_marginStart="@dimen/cbo" />
+    <com.tencent.mobileqq.widget.RoundImageView android:id="@id/w6u" android:layout_width="@dimen/cbl" android:layout_height="@dimen/cbl" android:src="@drawable/guild_aio_title_bar_avatar_default_icon" android:layout_marginStart="@dimen/cbk" app:oi="4.0dip" />
+    <TextView android:textSize="@dimen/cbp" android:textColor="@color/guild_aio_title_text" android:ellipsize="end" android:id="@id/ato" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/cbs" android:maxLines="1" android:layout_marginStart="@dimen/cbk" />
+    <include android:id="@id/v43" android:layout_width="70.0dip" android:layout_height="21.0dip" android:layout_marginLeft="7.0dip" layout="@layout/egr" />
+    <Space android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/umu" android:layout_width="29.0dip" android:layout_height="29.0dip" android:layout_marginLeft="2.0dip" android:layout_marginRight="14.0dip" android:src="@drawable/guild_skin_three_lines_setting" />
+</LinearLayout>

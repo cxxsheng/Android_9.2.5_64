@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/qui_common_bg_middle_light_bg" android:paddingTop="16.0dip" android:layout_width="wrap_content" android:layout_height="@dimen/cz8" android:paddingStart="12.0dip" android:paddingEnd="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.widgets.QFSPressEffectLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ytj" android:layout_width="wrap_content" android:layout_height="26.0dip" android:paddingStart="9.0dip" android:paddingEnd="9.0dip">
+        <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_commodity_brand_standard" android:contentDescription="@string/40z" />
+        <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/40z" android:includeFontPadding="false" android:layout_marginStart="4.0dip" />
+    </com.tencent.biz.qqcircle.widgets.QFSPressEffectLinearLayout>
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:id="@id/16j" android:layout_width="wrap_content" android:layout_height="26.0dip" android:text="@string/410" android:layout_marginStart="6.0dip" />
+</LinearLayout>

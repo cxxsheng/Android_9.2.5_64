@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.appbar.AppBarLayout android:theme="@style/afj" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/5q8" android:background="?a7i" android:layout_width="fill_parent" android:layout_height="?63" app:b19="@style/afl" />
+</com.google.android.material.appbar.AppBarLayout>

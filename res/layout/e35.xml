@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/iir" android:paddingTop="24.0dip" android:paddingBottom="24.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="20.0dip" android:paddingEnd="20.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic">
+        <ImageView android:id="@id/a43" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_marginEnd="10.0dip" />
+        <EditText android:textSize="17.0dip" android:textColor="@color/skin_input_theme_version2" android:ellipsize="none" android:id="@id/et_search_keyword" android:background="@drawable/skin_searchbar_input_theme_version2" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="36.0dip" android:hint="搜索" android:singleLine="true" android:drawablePadding="3.0dip" android:layout_centerVertical="true" android:inputType="textNoSuggestions" android:imeOptions="actionSearch" android:drawableStart="@drawable/skin_searchbar_icon_theme_version2" android:paddingStart="10.0dip" android:paddingEnd="30.0dip" android:layout_toEndOf="@id/a43" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/3qk" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="100.0dip" android:paddingStart="30.0dip" android:paddingEnd="20.0dip" app:ao6="androidx.recyclerview.widget.GridLayoutManager" app:ap9="@id/iir" />
+</androidx.constraintlayout.widget.ConstraintLayout>

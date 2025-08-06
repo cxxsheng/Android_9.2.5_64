@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/ags" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/vc8" android:layout_width="@dimen/bhn" android:layout_height="@dimen/bhn" android:layout_marginTop="@dimen/biy">
+        <FrameLayout android:id="@id/vc9" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/vc7" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/jeh" />
+            <ImageView android:layout_gravity="center" android:id="@id/vcb" android:layout_width="@dimen/bhe" android:layout_height="@dimen/bhe" android:scaleType="centerCrop" />
+        </FrameLayout>
+        <ProgressBar android:layout_gravity="center" android:id="@id/vca" android:layout_width="@dimen/bsq" android:layout_height="@dimen/bsp" style="@style/axf" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/bhw" android:textColor="@color/arq" android:gravity="center" android:id="@id/vc_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bc7" android:layout_marginTop="@dimen/bc_" android:layout_marginRight="@dimen/bc7" android:layout_marginBottom="@dimen/bce" android:text="" />
+</LinearLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/b_7" android:background="@drawable/guild_token_setting_round_rect_8_normal_white" android:padding="16.0dip" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="1.0dip">
+            <View android:layout_gravity="center" android:background="@drawable/guild_token_oral_icon_primary" android:layout_width="19.0dip" android:layout_height="19.0dip" />
+            <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/qui_common_icon_primary" android:layout_gravity="center" android:id="@id/05i" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+        </FrameLayout>
+        <com.tencent.mobileqq.widget.inputview.CharacterCountEditText android:textSize="18.0dip" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_tertiary" android:id="@id/48e" android:background="@null" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:maxLines="2" android:layout_weight="1.0" android:lineSpacingExtra="26.0dip" android:lineSpacingMultiplier="0.0" android:imeOptions="actionDone" android:textCursorDrawable="@drawable/qui_input_cursor" android:layout_marginHorizontal="8.0dip" />
+        <ImageView android:id="@id/um9" android:padding="2.0dip" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_delete_light" />
+    </LinearLayout>
+    <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="16.0dip" android:layout_marginStart="32.0dip" />
+    <com.tencent.mobileqq.guild.widget.EdgeTransparentView android:id="@id/uvq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginStart="32.0dip" app:wh="jsv|abp">
+        <com.tencent.mobileqq.widget.inputview.CharacterCountEditText android:scrollbarThumbVertical="@drawable/guild_rule_edit_scrollbar" android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_tertiary" android:id="@id/48_" android:background="@null" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="描述细则或举例 (选填)" android:maxLines="5" android:lineSpacingExtra="26.0dip" android:lineSpacingMultiplier="0.0" android:textCursorDrawable="@drawable/qui_input_cursor" />
+    </com.tencent.mobileqq.guild.widget.EdgeTransparentView>
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary_light" android:layout_gravity="end" android:id="@id/48a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/kvr" android:layout_width="fill_parent" android:layout_height="3.0dip">
+        <ImageView android:id="@id/u9a" android:background="@drawable/kv3" android:layout_width="fill_parent" android:layout_height="3.0dip" />
+    </LinearLayout>
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/u9_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+</LinearLayout>

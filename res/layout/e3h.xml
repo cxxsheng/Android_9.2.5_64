@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:lta="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/lxy" android:background="@drawable/jho" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="67.0dip" android:layout_marginRight="67.0dip">
+        <RelativeLayout android:id="@id/zxb" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:layout_centerVertical="true">
+            <com.tencent.mobileqq.widget.RoundImageView android:id="@id/lxw" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/ea0" android:scaleType="centerCrop" android:layout_centerInParent="true" lta:oi="23.0dip" />
+            <ImageView android:id="@id/zxc" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/ea0" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <com.tencent.mobileqq.colornote.layout.LargeTouchAreaButton android:id="@id/lxx" android:background="@drawable/mrh" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/ime" lta:w9="16.0dip" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_toLeftOf="@id/lxx" android:layout_toRightOf="@id/zxb" android:layout_alignTop="@id/zxb" android:layout_alignBottom="@id/zxb" android:layout_centerVertical="true">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/ly2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="199.0dip" android:singleLine="true" />
+                <ImageView android:id="@id/zxa" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:id="@id/ly1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:maxWidth="199.0dip" android:minWidth="147.0dip" android:singleLine="true" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

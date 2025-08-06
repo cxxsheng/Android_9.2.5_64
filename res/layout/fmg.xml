@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/du3" android:layout_width="20.0dip" android:layout_height="20.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/kbs" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginRight="8.0dip" android:maxLines="1" android:layout_marginStart="8.0dip" app:aoo="@id/yf4" app:ap5="@id/du3" app:ap_="fic" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/k6s" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:layout_marginBottom="10.0dip" android:maxLines="2" android:layout_marginStart="8.0dip" app:aoh="fic" app:aoo="@id/yf4" app:ap5="@id/du3" app:ap9="@id/kbs" app:aps="10.0dip" />
+    <View android:id="@id/vz5" android:background="@drawable/qui_common_fill_standard_second_bg" android:layout_width="20.0dip" android:layout_height="20.0dip" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    <ImageView android:id="@id/yf4" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginRight="3.0dip" android:scaleType="centerCrop" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

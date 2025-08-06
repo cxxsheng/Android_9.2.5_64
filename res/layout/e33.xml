@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/d35" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/c_y" layout="@layout/e24" />
+    </LinearLayout>
+    <com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout android:id="@id/3r5" android:layout_width="fill_parent" android:layout_height="fill_parent" app:b_j="true" app:b_k="true" app:b_s="false" app:ba0="true" app:ba3="true" app:ba4="true" app:ba8="false">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/van" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" />
+        </FrameLayout>
+    </com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout>
+    <FrameLayout android:id="@id/vd8" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

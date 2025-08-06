@@ -1,0 +1,93 @@
+.class public Lcom/tencent/mobileqq/onlinestatus/model/g;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# instance fields
+.field public a:Lmqq/app/AppRuntime$Status;
+
+.field public b:J
+
+.field public c:Lcom/tencent/mobileqq/DiyStatusEmoInfo;
+
+
+# direct methods
+.method public constructor <init>(Lmqq/app/AppRuntime$Status;J)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/tencent/mobileqq/onlinestatus/model/g;->a:Lmqq/app/AppRuntime$Status;
+
+    .line 5
+    .line 6
+    iput-wide p2, p0, Lcom/tencent/mobileqq/onlinestatus/model/g;->b:J
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/tencent/mobileqq/onlinestatus/model/g;)Z
+    .locals 5
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    if-nez p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    iget-wide v1, p0, Lcom/tencent/mobileqq/onlinestatus/model/g;->b:J
+
+    .line 6
+    .line 7
+    iget-wide v3, p1, Lcom/tencent/mobileqq/onlinestatus/model/g;->b:J
+
+    .line 8
+    .line 9
+    cmp-long v1, v1, v3
+
+    .line 10
+    .line 11
+    if-nez v1, :cond_1
+
+    .line 12
+    .line 13
+    iget-object v1, p0, Lcom/tencent/mobileqq/onlinestatus/model/g;->a:Lmqq/app/AppRuntime$Status;
+
+    .line 14
+    .line 15
+    iget-object p1, p1, Lcom/tencent/mobileqq/onlinestatus/model/g;->a:Lmqq/app/AppRuntime$Status;
+
+    .line 16
+    .line 17
+    invoke-static {v1, p1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p1
+
+    .line 21
+    if-eqz p1, :cond_1
+
+    .line 22
+    .line 23
+    const/4 v0, 0x1
+
+    .line 24
+    :cond_1
+    return v0
+.end method

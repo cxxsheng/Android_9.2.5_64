@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/2gl" android:background="@drawable/qui_common_fill_standard_brand_bg_corner_4" android:layout_width="32.0dip" android:layout_height="32.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/2gk" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_down" android:scaleType="centerCrop" />
+</FrameLayout>

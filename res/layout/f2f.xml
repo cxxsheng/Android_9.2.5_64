@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/e2a" android:background="@drawable/qui_common_fill_light_secondary_bg" android:layout_width="fill_parent" android:layout_height="98.0dip" android:layout_margin="0.5dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/dvu" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="18.0dip" app:aoi="@id/tv_name" app:aon="fic" app:ap6="fic" app:ap_="fic" app:apb="06p" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary_light" android:gravity="center_horizontal" android:id="@id/tv_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginHorizontal="12.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/dvu" />
+    <ImageView android:id="@id/y7o" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_margin="8.0dip" android:src="@drawable/qui_common_check_box_checked" app:aon="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.LoginFormItemRelativeLayout android:id="@id/30e" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="72.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/vi" android:background="@drawable/ktb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="center" android:layout_centerVertical="true" android:layout_marginStart="@dimen/is" />
+    <TextView android:textSize="@dimen/ayq" android:textColor="@color/qui_common_text_primary" android:id="@id/30h" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/4vg" android:singleLine="true" android:layout_centerVertical="true" android:paddingStart="@dimen/is" android:paddingEnd="@dimen/iu" android:layout_toStartOf="@id/dtx" android:layout_toEndOf="@id/vi" />
+    <ImageView android:id="@id/dtx" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:layout_centerVertical="true" android:contentDescription="@null" android:layout_marginEnd="@dimen/iu" android:layout_alignParentEnd="true" />
+</com.tencent.mobileqq.widget.LoginFormItemRelativeLayout>

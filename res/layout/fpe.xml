@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/root" android:background="@drawable/loz" android:paddingLeft="@dimen/bhv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minWidth="@dimen/bh3" android:minHeight="@dimen/bit"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/icon" android:layout_width="@dimen/bi_" android:layout_height="@dimen/bi_" android:layout_marginRight="@dimen/bj_" app:aki="@color/b22" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/blc" android:textColor="@color/cx8" android:gravity="center_vertical" android:id="@id/title" android:paddingTop="@dimen/bj_" android:paddingRight="@dimen/bhv" android:paddingBottom="@dimen/bj_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/bgv" android:minHeight="@dimen/bit" android:singleLine="true" />
+            <TextView android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:alpha="0.0" />
+            <com.tencent.mm.ui.widget.imageview.WeImageView android:layout_gravity="center|right" android:id="@id/5jw" android:visibility="invisible" android:layout_width="@dimen/bi_" android:layout_height="@dimen/bi_" android:layout_marginEnd="@dimen/bj_" app:aki="@color/ap6" />
+        </LinearLayout>
+        <ImageView android:id="@id/uq8" android:background="@color/beh" android:layout_width="fill_parent" android:layout_height="@dimen/bg6" />
+    </LinearLayout>
+</LinearLayout>

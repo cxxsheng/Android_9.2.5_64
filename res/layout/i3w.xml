@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root" android:background="@color/bbf" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoi="@id/7h_" app:ap_="fic" layout="@layout/i3v" />
+    <include android:layout_width="fill_parent" android:layout_height="48.0dip" app:ap_="fic" layout="@layout/i3z" />
+    <FrameLayout android:id="@id/7h_" android:background="@color/bbd" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="56.0dip" app:aoh="fic">
+        <com.tencent.biz.qui.quibutton.QUIButton android:layout_gravity="end|center" android:id="@id/z56" android:layout_marginRight="18.0dip" android:text="确定" app:aoh="fic" app:ap4="fic" app:ap_="fic" style="@style/a6f" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

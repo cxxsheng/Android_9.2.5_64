@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/vj5" android:background="@drawable/jnz" android:paddingLeft="8.0dip" android:paddingTop="4.0dip" android:paddingRight="8.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="8.0dip" android:paddingVertical="4.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/yfd" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_hashtag" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/juh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="添加话题" android:layout_marginStart="2.0dip" android:textFontWeight="400" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/5s9" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginLeft="4.0dip" android:src="@drawable/qui_close_icon_pressed" />
+</LinearLayout>

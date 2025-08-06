@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/1uj" android:background="@color/ch4" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:gravity="center_vertical" android:background="@drawable/l_m" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1uh" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="12.0dip">
+            <com.tencent.biz.qqcircle.widgets.QCircleAvatarListView android:id="@id/1uf" android:layout_width="wrap_content" android:layout_height="wrap_content" app:9i="@dimen/d12" app:9l="90" app:9m="@dimen/d12" app:b_5="0.6" />
+            <TextView android:textSize="13.0dip" android:textColor="@color/al3" android:id="@id/1ug" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:includeFontPadding="false" />
+        </LinearLayout>
+        <TextView android:textSize="13.0dip" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/1ui" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="还没有人为你助力，快去邀请好友推火箭吧" android:includeFontPadding="false" />
+        <ImageView android:layout_gravity="center|right" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/nqr" />
+    </FrameLayout>
+</FrameLayout>

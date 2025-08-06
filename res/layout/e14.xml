@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/tr7" android:background="#b3ebedf5" android:paddingTop="68.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:formItem="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <LinearLayout android:orientation="vertical" android:id="@id/tri" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <View android:id="@id/tr8" android:background="#ffebedf5" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/trh" android:layout_width="fill_parent" android:layout_height="@dimen/j2" formItem:b2="abp" formItem:s7="true" formItem:sb="@string/zlf" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/trf" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/tri">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/tre" android:clickable="true" android:layout_width="wrap_content" android:layout_height="36.0dip" android:src="@drawable/ne8" />
+        <android.support.v7.widget.RecyclerView android:id="@id/trg" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</RelativeLayout>

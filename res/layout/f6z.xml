@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/vol" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mr">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/6hy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="21.0dip" android:text="@string/1fl" android:layout_marginStart="@dimen/c8f" />
+        <com.tencent.mobileqq.guild.widget.OverScrollRecyclerViewWithHeaderFooter android:id="@id/vok" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ni" />
+    </LinearLayout>
+</merge>

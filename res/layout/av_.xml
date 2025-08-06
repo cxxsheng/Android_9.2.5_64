@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/5k0" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <RelativeLayout android:id="@id/jlk" android:visibility="visible" android:layout_width="275.0dip" android:layout_height="90.0dip" android:layout_marginTop="66.5dip" android:scaleType="fitCenter" android:layout_centerHorizontal="true">
+                <TextView android:textSize="27.0dip" android:textColor="#fffef2d7" android:gravity="center" android:id="@id/jlh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="23.0dip" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:layout_below="@id/jlh" android:layout_centerHorizontal="true">
+                    <TextView android:textSize="14.0dip" android:textColor="#fffef2d7" android:gravity="center" android:layout_width="wrap_content" android:layout_height="16.0dip" android:text="即将开始刷一刷红包雨" android:includeFontPadding="false" />
+                </LinearLayout>
+            </RelativeLayout>
+        </RelativeLayout>
+    </FrameLayout>
+</merge>

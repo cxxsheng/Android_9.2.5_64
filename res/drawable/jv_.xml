@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bitmap android:src="@drawable/mfn" android:tint="@color/qui_common_bg_bottom_light"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

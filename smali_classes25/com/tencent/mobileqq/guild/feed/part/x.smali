@@ -1,0 +1,49 @@
+.class public final synthetic Lcom/tencent/mobileqq/guild/feed/part/x;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/mobileqq/guild/feed/morepanel/impl/FeedMorePanelBusiImpl$OperationListProvider$h;
+
+
+# instance fields
+.field public final synthetic a:Liv1/b;
+
+
+# direct methods
+.method public synthetic constructor <init>(Liv1/b;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/tencent/mobileqq/guild/feed/part/x;->a:Liv1/b;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/String;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mobileqq/guild/feed/part/x;->a:Liv1/b;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p1}, Lcom/tencent/mobileqq/guild/feed/part/z;->U8(Liv1/b;Ljava/lang/String;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    return p1
+.end method

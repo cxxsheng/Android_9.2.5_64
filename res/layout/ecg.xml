@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/idg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="72.0dip">
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/dv9" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginLeft="16.0dip" android:layout_centerVertical="true" app:oi="26.0dip" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="60.0dip" android:layout_toRightOf="@id/dv9" android:layout_centerVertical="true">
+            <TextView android:textSize="17.0dip" android:textColor="@color/cdr" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="木哈哈哈哈木哈哈哈哈" android:maxEms="6" android:singleLine="true" />
+            <ImageView android:id="@id/ybn" android:background="@drawable/mwj" android:layout_width="13.0dip" android:layout_height="13.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="6.0dip" android:layout_toRightOf="@id/tv_name" android:layout_alignTop="@id/tv_name" />
+            <TextView android:textSize="10.0dip" android:textColor="#ff0099ff" android:ellipsize="end" android:id="@id/6gu" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="2.5dip" android:layout_marginTop="5.0dip" android:text="官方小秘书官" android:singleLine="true" android:layout_toRightOf="@id/ybn" android:layout_alignTop="@id/tv_name" />
+            <TextView android:textSize="14.0dip" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/k73" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="4.0dip" android:text="共回答16个问题，或得1008个赞" android:singleLine="true" android:layout_below="@id/tv_name" />
+        </RelativeLayout>
+        <ImageView android:id="@id/ye2" android:background="@drawable/mxg" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="14.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</RelativeLayout>

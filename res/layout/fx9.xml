@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/group_item_layout" android:background="@drawable/jj_" android:layout_width="fill_parent" android:layout_height="@dimen/j4"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/dv_" android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_marginLeft="16.0dip" android:src="@drawable/skin_indicator_expanded" android:scaleType="center" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center|left" android:layout_gravity="center_vertical" android:id="@id/group_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="34.0dip" android:layout_marginRight="34.0dip" android:maxLines="1" android:maxEms="11" android:includeFontPadding="false" />
+    <TextView android:textSize="10.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center|right" android:id="@id/contact_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:maxLines="1" android:includeFontPadding="false" />
+</FrameLayout>

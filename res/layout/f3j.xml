@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_secondary" android:id="@id/x9n" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:text="@string/1aq" android:includeFontPadding="false" />
+    <LinearLayout android:background="@drawable/guild_qui_common_fill_light_secondary_bg_top_round_8_selector" android:paddingLeft="16.0dip" android:paddingRight="12.0dip" android:clickable="false" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:layout_gravity="center_vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="@string/1ac" android:singleLine="true" android:layout_weight="1.0" />
+        <com.tencent.widget.Switch android:layout_gravity="center_vertical" android:id="@id/4o9" android:background="@drawable/lvz" android:focusable="true" android:layout_width="47.0dip" android:layout_height="26.0dip" android:checked="false" app:u5="@drawable/b57" app:ut="@drawable/b58" />
+    </LinearLayout>
+    <ImageView style="@style/awo" />
+    <LinearLayout android:id="@id/4oh" android:background="@drawable/guild_qui_common_fill_light_secondary_bg_bottom_round_8_selector" android:paddingLeft="16.0dip" android:paddingRight="12.0dip" android:clickable="false" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginBottom="14.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:layout_gravity="center_vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="@string/1nr" android:singleLine="true" android:layout_weight="1.0" />
+        <com.tencent.widget.Switch android:layout_gravity="center_vertical" android:id="@id/4og" android:background="@drawable/lvz" android:focusable="true" android:layout_width="47.0dip" android:layout_height="26.0dip" android:checked="false" app:u5="@drawable/b57" app:ut="@drawable/b58" />
+    </LinearLayout>
+</LinearLayout>

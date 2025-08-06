@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:background="@color/black" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/xi4" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="2.0dip" android:src="@drawable/nsc" app:ap0="fic" app:ap_="@id/yvm" />
+    <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:id="@id/jb7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" app:aoh="fic" app:ap1="@id/xi4" app:ap_="fic" />
+    <TextView android:textSize="12.0dip" android:textColor="#ffffffff" android:id="@id/bmt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="/" android:alpha="0.5" app:aoh="fic" app:ap1="@id/jb7" app:ap_="fic" />
+    <TextView android:textSize="12.0dip" android:textColor="#ffffffff" android:id="@id/0q2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" android:alpha="0.9" app:aoh="fic" app:ap1="@id/bmt" app:ap3="@id/yvm" app:ap_="fic" />
+    <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/yvm" android:background="@drawable/klo" android:visibility="gone" android:layout_width="92.0dip" android:layout_height="32.0dip" android:layout_marginRight="16.0dip" android:text="立即参与" android:includeFontPadding="false" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

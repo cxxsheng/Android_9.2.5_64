@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/z2p" android:background="@drawable/guild_notice_manage_item_bg_selector" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="72.0dip">
+        <ImageView android:id="@id/z2o" android:background="@drawable/guild_item_oval_icon_bg" android:layout_width="43.0dip" android:layout_height="43.0dip" android:scaleType="centerCrop" android:layout_marginStart="16.0dip" />
+        <LinearLayout android:orientation="vertical" android:id="@id/w4q" android:layout_width="0.0dip" android:layout_height="43.0dip" android:layout_weight="1.0" android:layout_marginStart="8.0dip">
+            <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/zy5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="系统消息" android:singleLine="true" android:includeFontPadding="false" android:layout_weight="1.0" />
+            <com.tencent.mobileqq.guild.main.view.GuildSummaryView android:id="@id/zya" android:layout_width="wrap_content" android:layout_height="wrap_content" app:bcd="14.0" />
+        </LinearLayout>
+        <com.tencent.mobileqq.guild.mainframe.view.GuildDragTextView android:id="@id/zyd" android:background="@drawable/skin_tips_newmessage_gray_small" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="99+" android:layout_marginEnd="2.0dip" style="@style/cg" />
+        <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:id="@id/zy9" android:layout_width="16.0dip" android:layout_height="16.0dip" android:tint="@color/qui_common_text_secondary_light" android:layout_marginEnd="16.0dip" app:ahl="@drawable/guild_vector_icon_next" app:ahm="1.5" />
+    </LinearLayout>
+    <View android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="@dimen/ms" />
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:clipChildren="true" android:clipToPadding="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/yef" android:layout_width="fill_parent" android:layout_height="8.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/ycw" android:layout_width="0.0dip" android:layout_height="8.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/y8l" android:background="@drawable/qui_common_fill_light_tertiary_bg" android:visibility="invisible" android:layout_width="1.0dip" android:layout_height="6.5dip" app:aoh="@id/yef" app:aon="@id/yef" app:aow="0.333" app:ap6="@id/yef" app:ap_="@id/yef" />
+    <ImageView android:id="@id/y8m" android:background="@drawable/qui_common_fill_light_tertiary_bg" android:visibility="invisible" android:layout_width="1.0dip" android:layout_height="6.5dip" app:aoh="@id/yef" app:aon="@id/yef" app:aow="0.667" app:ap6="@id/yef" app:ap_="@id/yef" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/yfm" android:visibility="gone" android:layout_width="100.0dip" android:layout_height="fill_parent" app:aoh="fic" app:aoo="@id/yf3" app:ap_="fic" />
+    <FrameLayout android:id="@id/y8o" android:background="@drawable/jv1" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="8.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic">
+        <ImageView android:id="@id/y8p" android:layout_width="373.0dip" android:layout_height="8.0dip" android:src="@drawable/jv0" />
+    </FrameLayout>
+    <ImageView android:id="@id/yf3" android:layout_width="20.0dip" android:layout_height="20.0dip" android:rotation="10.0" app:aoh="fic" app:aon="fic" app:aow="0.0" app:ap6="fic" app:ap_="fic" />
+</merge>

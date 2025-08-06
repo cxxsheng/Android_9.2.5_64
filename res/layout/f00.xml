@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.media.game.widget.GuildMediaGameTeamBar android:id="@id/wx7" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.mobileqq.guild.media.game.widget.GuildGameTeamCard android:id="@id/woc" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.tencent.mobileqq.guild.media.game.memberlist.GuildGameMemberView android:id="@id/wo_" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

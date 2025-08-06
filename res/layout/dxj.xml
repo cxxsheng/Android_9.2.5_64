@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:textColorLink="@color/qui_common_text_link" android:id="@id/vzg" android:paddingLeft="9.0dip" android:paddingRight="9.0dip" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="200.0dip" android:lineSpacingMultiplier="1.0" android:layout_marginStart="16.0dip" app:aoo="@id/vz6" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.mobileqq.qqui.widget.AutoBgImageView android:id="@id/vz6" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_close_filled_icon_secondary_01" android:layout_marginEnd="@dimen/ax" app:aoh="fic" app:aon="fic" app:ap1="@id/vzg" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

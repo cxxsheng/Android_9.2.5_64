@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.live.widget.GuildLiveSwipeBackLayout android:orientation="vertical" android:id="@id/yrt" android:focusable="true" android:focusableInTouchMode="true" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.live.widget.GuildLiveFixVideoTransView android:id="@id/53q" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:background="@color/bpf" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.guild.discover.widget.tab.TabLayout android:id="@id/j_o" android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_marginLeft="45.0dip" android:layout_marginRight="45.0dip" android:layout_marginHorizontal="45.0dip" app:ait="as_" app:aiv="@color/bpm" app:aiw="false" app:aix="abp" app:aiy="2.0dip" app:aiz="36.0dip" app:aj0="97.0dip" app:aj1="68.0dip" app:aj2="lhu" app:aj5="@android:color/transparent" app:aj6="@color/bpm" app:aj7="#ffe0e0e0" app:aj8="18.0sp" />
+        <FrameLayout android:id="@id/u61" android:layout_width="wrap_content" android:layout_height="38.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="-35.0dip" android:layout_below="@id/j_o">
+            <ImageView android:layout_width="33.0dip" android:layout_height="33.0dip" android:src="@drawable/guild_live_close" />
+        </FrameLayout>
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/kwk" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/j_o" />
+    </RelativeLayout>
+</com.tencent.mobileqq.guild.live.widget.GuildLiveSwipeBackLayout>

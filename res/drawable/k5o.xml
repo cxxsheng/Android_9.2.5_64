@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="100" android:drawable="@drawable/n4f" />
+    <item android:duration="100" android:drawable="@drawable/n4g" />
+    <item android:duration="100" android:drawable="@drawable/n4h" />
+    <item android:duration="100" android:drawable="@drawable/n4i" />
+    <item android:duration="100" android:drawable="@drawable/n4j" />
+    <item android:duration="100" android:drawable="@drawable/n4k" />
+    <item android:duration="100" android:drawable="@drawable/n4l" />
+    <item android:duration="100" android:drawable="@drawable/n4m" />
+    <item android:duration="100" android:drawable="@drawable/n4n" />
+    <item android:duration="100" android:drawable="@drawable/n4o" />
+    <item android:duration="100" android:drawable="@drawable/n4p" />
+    <item android:duration="100" android:drawable="@drawable/n4q" />
+    <item android:duration="100" android:drawable="@drawable/n4r" />
+    <item android:duration="100" android:drawable="@drawable/n4s" />
+    <item android:duration="100" android:drawable="@drawable/n4t" />
+</animation-list>

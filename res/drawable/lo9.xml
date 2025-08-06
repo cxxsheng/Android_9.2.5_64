@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <inset android:insetTop="8.0dip">
+            <shape android:shape="rectangle">
+                <solid android:color="@color/b7q" />
+                <corners android:topRightRadius="10.0dip" />
+                <stroke android:width="2.0dip" android:color="@color/ab3" />
+            </shape>
+        </inset>
+    </item>
+    <item>
+        <inset android:insetLeft="8.0dip" android:insetRight="8.0dip">
+            <shape android:shape="rectangle">
+                <solid android:color="@color/bie" />
+            </shape>
+        </inset>
+    </item>
+</layer-list>

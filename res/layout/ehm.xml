@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="13.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/0np" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:fontFamily="PingFangSC-Medium" />
+    <TextView android:textSize="11.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/g27" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:includeFontPadding="false" />
+    <com.tencent.mobileqq.guild.widget.GuildProgressView android:id="@id/g1o" android:layout_width="37.299988dip" android:layout_height="6.3299866dip" android:layout_marginLeft="5.0dip" app:a09="@drawable/guild_progress_bg_drawable" app:n6="@drawable/guild_progress_drawable" />
+</merge>

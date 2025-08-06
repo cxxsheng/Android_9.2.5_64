@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true" android:height="75.0dip" android:width="75.0dip">
+        <layer-list>
+            <item android:height="60.0dip" android:width="60.0dip" android:drawable="@drawable/o0c" android:left="7.5dip" android:top="7.5dip" />
+        </layer-list>
+    </item>
+    <item android:height="75.0dip" android:width="75.0dip">
+        <layer-list>
+            <item android:height="60.0dip" android:width="60.0dip" android:left="7.5dip" android:top="7.5dip">
+                <shape android:shape="oval">
+                    <solid android:color="@color/qui_common_overlay_light" />
+                    <size android:height="60.0dip" android:width="60.0dip" />
+                </shape>
+            </item>
+            <item android:gravity="center" android:height="28.0dip" android:width="28.0dip" android:drawable="@drawable/qui_aio_panel_close_primary" android:left="8.0dip" android:top="9.0dip" />
+        </layer-list>
+    </item>
+</selector>

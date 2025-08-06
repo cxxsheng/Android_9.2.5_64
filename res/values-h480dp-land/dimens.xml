@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="cqv">0.0dip</dimen>
+    <dimen name="cqx">22.0dip</dimen>
+    <dimen name="cqy">48.0dip</dimen>
+    <dimen name="cr2">48.0dip</dimen>
+    <dimen name="crd">168.0dip</dimen>
+    <dimen name="crf">0.0dip</dimen>
+</resources>

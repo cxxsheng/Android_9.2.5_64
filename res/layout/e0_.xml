@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/if5" android:background="@color/ags" android:layout_width="fill_parent" android:layout_height="240.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/uph" style="@style/1r" />
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <Button android:id="@id/jdw" android:background="@drawable/jbe" android:text="1" style="@style/1t" />
+        <View android:id="@id/upm" style="@style/1s" />
+        <Button android:id="@id/jdx" android:background="@drawable/jbe" android:text="2" style="@style/1t" />
+        <View android:id="@id/upn" style="@style/1s" />
+        <Button android:id="@id/jdy" android:background="@drawable/jbe" android:text="3" style="@style/1t" />
+    </LinearLayout>
+    <View android:id="@id/upo" style="@style/1r" />
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <Button android:id="@id/jdz" android:background="@drawable/jbe" android:text="4" style="@style/1t" />
+        <View android:id="@id/upp" style="@style/1s" />
+        <Button android:id="@id/je0" android:background="@drawable/jbe" android:text="5" style="@style/1t" />
+        <View android:id="@id/upq" style="@style/1s" />
+        <Button android:id="@id/je1" android:background="@drawable/jbe" android:text="6" style="@style/1t" />
+    </LinearLayout>
+    <View android:id="@id/upr" style="@style/1r" />
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <Button android:id="@id/je2" android:background="@drawable/jbe" android:text="7" style="@style/1t" />
+        <View android:id="@id/ups" style="@style/1s" />
+        <Button android:id="@id/je3" android:background="@drawable/jbe" android:text="8" style="@style/1t" />
+        <View android:id="@id/upt" style="@style/1s" />
+        <Button android:id="@id/je4" android:background="@drawable/jbe" android:text="9" style="@style/1t" />
+    </LinearLayout>
+    <View android:id="@id/upi" style="@style/1r" />
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <Button android:textSize="26.0dip" android:id="@id/je6" android:background="@drawable/lpl" android:text="" style="@style/1t" />
+        <View android:id="@id/upj" style="@style/1s" />
+        <Button android:id="@id/jdv" android:background="@drawable/jbe" android:text="0" style="@style/1t" />
+        <View android:id="@id/upk" style="@style/1s" />
+        <com.tencent.mm.plugin.appbrand.widget.input.RepeatKeyTouchImageButton android:id="@id/je5" android:background="@drawable/lpl" android:layout_width="0.0dip" android:layout_height="fill_parent" android:src="@drawable/lpr" android:scaleType="center" android:layout_weight="1.0" android:contentDescription="@string/26q" />
+    </LinearLayout>
+    <View android:id="@id/upl" style="@style/1r" />
+</LinearLayout>

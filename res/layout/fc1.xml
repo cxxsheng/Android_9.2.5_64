@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/xno" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:quisecnavbar="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="wrap_content" quisecnavbar:a4_="@string/1vd" quisecnavbar:a4a="jfo" quisecnavbar:aqe="xoa" />
+    <ImageView android:id="@id/xnl" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_marginTop="111.0dip" android:src="@drawable/mzq" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center_horizontal" android:id="@id/xnk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="41.0dip" android:text="@string/1vb" android:lineSpacingExtra="5.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center_horizontal" android:id="@id/xnp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/1vc" android:lineSpacingExtra="3.0dip" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:enabled="true" android:id="@id/xnn" android:layout_width="168.0dip" android:layout_marginTop="118.0dip" android:text="@string/fzq" android:contentDescription="同意协议" style="@style/a66" />
+    <RelativeLayout android:gravity="center_horizontal" android:id="@id/xnr" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="50.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="50.0dip">
+        <CheckBox android:id="@id/xnq" android:background="@drawable/qui_common_check_box" android:layout_width="16.0dip" android:layout_height="16.0dip" android:button="@null" android:layout_alignParentTop="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:id="@id/xns" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="16.0dip" android:text="@string/1vg" android:includeFontPadding="false" android:layout_alignParentTop="true" android:lineSpacingExtra="3.0dip" android:layout_marginStart="8.0dip" android:layout_toEndOf="@id/xnq" />
+    </RelativeLayout>
+    <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/mzr" android:contentDescription="@string/1vj" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/1vj" android:layout_marginStart="10.0dip" />
+    </LinearLayout>
+</LinearLayout>

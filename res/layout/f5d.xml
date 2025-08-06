@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/group_item_layout" android:background="@drawable/jj_" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/ibz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-23.0dip" android:layout_centerVertical="true">
+        <CheckBox android:id="@id/axa" android:background="@drawable/guild_add_checkbox_selector" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="23.0dip" android:layout_height="23.0dip" android:checked="false" android:button="@null" android:layout_alignParentStart="true" />
+    </RelativeLayout>
+    <com.tencent.mobileqq.widget.RoundImageView android:id="@id/a2o" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="12.0dip" android:layout_toRightOf="@id/ibz" android:layout_centerVertical="true" app:oi="40.0dip" />
+    <ImageView android:id="@id/wpt" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginTop="29.0dip" android:src="@drawable/joq" android:layout_toRightOf="@id/ibz" android:layout_marginStart="33.0dip" />
+    <ProgressBar android:id="@id/dx0" android:visibility="gone" android:layout_width="17.0dip" android:layout_height="17.0dip" android:layout_marginLeft="17.0dip" android:indeterminateDrawable="@drawable/jt" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_marginStart="17.0dip" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center|left" android:id="@id/w06" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:layout_marginRight="17.0dip" android:text="默认文本" android:maxLines="1" android:maxEms="11" android:singleLine="true" android:includeFontPadding="false" android:layout_toRightOf="@id/a2o" />
+</RelativeLayout>

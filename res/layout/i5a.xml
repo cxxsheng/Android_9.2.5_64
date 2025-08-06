@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:orientation="horizontal" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="44.0dip" app:ap_="fic">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/7jf" android:layout_width="@dimen/c8u" android:layout_height="@dimen/c8u" android:src="@drawable/qui_close" android:scaleType="center" android:contentDescription="@string/3h_" android:layout_marginStart="10.0dip" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center" android:id="@id/jq_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/7t5" android:textFontWeight="500" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="end" android:id="@id/zr3" android:layout_width="wrap_content" android:layout_height="fill_parent">
+            <com.tencent.mobileqq.quibadge.QUIBadge android:id="@id/i4v" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:layout_marginStart="20.0dip" app:aoh="@id/58e" app:ap6="@id/58e" />
+            <com.tencent.mobileqq.wink.aitaskbox.view.WinkAITaskBoxIconView android:id="@id/58e" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginEnd="16.0dip" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/7iz" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="@dimen/c91" app:aoh="fic" app:ap9="@id/title">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/7ix" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="11.0dip" android:paddingHorizontal="8.0dip" />
+            <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/7j3" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include android:id="@id/7j6" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="@dimen/c91" app:aoh="fic" app:ap0="fic" app:ap9="@id/title" layout="@layout/i5b" />
+</androidx.constraintlayout.widget.ConstraintLayout>

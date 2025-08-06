@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/v9q" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/wi3" android:layout="@layout/eqb" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/wh1" android:layout="@layout/eq3" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

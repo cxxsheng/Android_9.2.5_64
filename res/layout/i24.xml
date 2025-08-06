@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/7e_" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap0="fic" app:ap4="fic" app:ap_="fic" layout="@layout/i23" />
+    <RelativeLayout android:id="@id/7eh" android:background="@drawable/m2k" android:paddingRight="5.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="18.0dip" android:layout_marginTop="8.0dip" android:minWidth="30.0dip" android:paddingStart="5.0dip" android:layout_marginEnd="8.0dip" app:aon="@id/7e_" app:ap_="@id/7e_">
+        <TextView android:textSize="10.0sp" android:textColor="@color/qui_common_text_white" android:gravity="center" android:id="@id/7ei" android:layout_width="wrap_content" android:layout_height="18.0dip" android:text="限免" android:lines="1" android:layout_centerInParent="true" android:fontFamily="PingFangSC-Medium" android:textFontWeight="500" />
+    </RelativeLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="start" android:id="@id/7ek" android:layout_width="fill_parent" android:layout_height="22.0dip" android:layout_marginTop="2.0dip" android:maxLines="1" android:fontFamily="PingFangSC-Regular" android:textFontWeight="400" app:aoh="fic" app:ap6="@id/7e_" app:ap9="@id/7e_" />
+</androidx.constraintlayout.widget.ConstraintLayout>

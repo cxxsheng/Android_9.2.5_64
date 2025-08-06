@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/nf2" />
+    <item android:gravity="bottom|center|right" android:height="23.0dip" android:width="23.0dip" android:drawable="@drawable/qui_common_check_box_unchecked_bg_white" android:right="5.0dip" android:bottom="5.0dip" />
+</layer-list>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.widgets.QFSPressEffectLinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/128" android:background="@drawable/kjy" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginBottom="33.0dip" android:paddingStart="14.0dip" android:paddingEnd="10.0dip" android:layout_marginStart="14.0dip" android:layout_marginEnd="14.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="@dimen/cya" android:layout_height="@dimen/cya">
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center" android:id="@id/126" android:layout_width="@dimen/cy_" android:layout_height="@dimen/cy_" app:8u="false" app:9h="0.0dip" />
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarDecorateView android:layout_gravity="center" android:id="@id/129" android:layout_width="fill_parent" android:layout_height="fill_parent" app:a_h="0bq" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:layout_marginStart="8.0dip">
+        <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_allwhite_primary" android:id="@id/12a" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_allwhite_tertiary" android:id="@id/12_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+    </LinearLayout>
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_allwhite_primary" android:id="@id/127" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/kiv" />
+</com.tencent.biz.qqcircle.widgets.QFSPressEffectLinearLayout>

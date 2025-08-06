@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="e">true</bool>
+    <bool name="f">false</bool>
+    <bool name="g">true</bool>
+    <bool name="h">false</bool>
+    <bool name="a">false</bool>
+    <bool name="i">true</bool>
+    <bool name="j">true</bool>
+    <bool name="k">true</bool>
+</resources>

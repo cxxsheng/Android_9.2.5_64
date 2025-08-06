@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/1p2" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/1p1" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_chevron_left_icon_primary" android:layout_marginStart="16.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1p0" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginStart="48.0dip">
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/1oy" android:layout_width="@dimen/d0y" android:layout_height="@dimen/d0y" android:layout_marginStart="8.0dip" app:8u="false" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="8.0dip" android:layout_marginEnd="27.0dip">
+            <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/1p3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/1p4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="今天10:49" android:includeFontPadding="false" />
+        </LinearLayout>
+        <com.tencent.biz.qqcircle.widgets.QFSFollowView android:textSize="14.0dip" android:textStyle="bold" android:ellipsize="end" android:gravity="center" android:id="@id/1oz" android:layout_width="60.0dip" android:layout_height="29.0dip" android:maxLines="1" android:foregroundGravity="center" android:layout_marginEnd="16.0dip" app:b30="@drawable/qui_button_bg_secondary_disable_bg_corner_4_border_1" app:b31="@drawable/qui_button_bg_secondary_disable_bg_corner_4_border_1" app:b32="@drawable/qui_button_bg_secondary_default_bg_corner_4_border_1" app:b33="@color/qui_button_text_secondary_default" app:b3k="@drawable/qui_button_bg_primary_default_bg_corner_4" app:b3l="@color/qui_button_text_primary_default" />
+    </LinearLayout>
+</FrameLayout>

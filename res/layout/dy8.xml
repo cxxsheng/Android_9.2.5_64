@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.qqnt.aio.holder.template.TemplateLayout android:id="@id/0ns" android:paddingTop="@dimen/mp" android:paddingBottom="@dimen/mp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/f24" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.qqnt.aio.holder.template.BubbleLayoutCompatPress android:gravity="center" android:orientation="vertical" android:id="@id/zl9" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap9="@id/f24" />
+    <ViewStub android:id="@id/zls" android:layout="@layout/dwy" android:inflatedId="@id/zls" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aow="0.0" app:ap6="@id/zl9" app:ap9="@id/zl9" />
+</com.tencent.qqnt.aio.holder.template.TemplateLayout>

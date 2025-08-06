@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.aio.bottombar.c2c.view.BottomBarScrollView android:background="@drawable/qui_common_bg_nav_bottom_aio_bg" android:visibility="gone" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/5q5" android:paddingLeft="@dimen/ni" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="@dimen/nb" />
+</com.tencent.mobileqq.aio.bottombar.c2c.view.BottomBarScrollView>

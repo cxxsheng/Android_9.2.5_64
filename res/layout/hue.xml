@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="31.0dip" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/d_8" android:layout_width="31.0dip" android:layout_height="31.0dip">
+        <com.tencent.timi.game.ui.widget.TimiRoundImageView android:id="@id/a2o" android:layout_width="24.0dip" android:layout_height="24.0dip" android:scaleType="fitXY" android:layout_alignParentBottom="true" />
+        <ImageView android:id="@id/enc" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/o8q" android:layout_alignParentBottom="true" />
+        <ImageView android:id="@id/icon" android:layout_width="21.0dip" android:layout_height="16.0dip" android:layout_marginTop="-7.0dip" android:layout_marginRight="-7.0dip" android:layout_alignTop="@id/enc" android:layout_alignRight="@id/enc" />
+    </RelativeLayout>
+    <TextView android:textSize="8.0sp" android:textColor="#ccffffff" android:gravity="center" android:id="@id/yj6" android:visibility="visible" android:layout_width="24.0dip" android:layout_height="17.0dip" android:text="对抗路" android:maxLines="1" android:layout_below="@id/d_8" />
+</RelativeLayout>

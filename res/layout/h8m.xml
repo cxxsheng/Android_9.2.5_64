@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/al3" android:ellipsize="marquee" android:id="@id/6g2" android:background="@drawable/l4a" android:paddingLeft="@dimen/ni" android:paddingTop="@dimen/n6" android:paddingRight="@dimen/ni" android:paddingBottom="@dimen/n6" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/2r5" android:singleLine="true" android:drawableLeft="@drawable/nnq" android:drawableRight="@drawable/nnp" android:drawablePadding="@dimen/nd" android:marqueeRepeatLimit="marquee_forever">
+        <requestFocus />
+    </TextView>
+</LinearLayout>

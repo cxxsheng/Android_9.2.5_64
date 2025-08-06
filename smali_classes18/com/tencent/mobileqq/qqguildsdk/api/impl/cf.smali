@@ -1,0 +1,49 @@
+.class public final synthetic Lcom/tencent/mobileqq/qqguildsdk/api/impl/cf;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/qqnt/kernelgpro/nativeinterface/IGProFetchGuildWithChannelsCallback;
+
+
+# instance fields
+.field public final synthetic a:Lcom/tencent/mobileqq/qqguildsdk/api/impl/GPSServiceImpl;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/tencent/mobileqq/qqguildsdk/api/impl/GPSServiceImpl;Lzp2/aw;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/tencent/mobileqq/qqguildsdk/api/impl/cf;->a:Lcom/tencent/mobileqq/qqguildsdk/api/impl/GPSServiceImpl;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onResult(ILjava/lang/String;Lcom/tencent/qqnt/kernelgpro/nativeinterface/GProFetchGuildWithChannelsRsp;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mobileqq/qqguildsdk/api/impl/cf;->a:Lcom/tencent/mobileqq/qqguildsdk/api/impl/GPSServiceImpl;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-static {v0, v1, p1, p2, p3}, Lcom/tencent/mobileqq/qqguildsdk/api/impl/GPSServiceImpl;->e(Lcom/tencent/mobileqq/qqguildsdk/api/impl/GPSServiceImpl;Lzp2/aw;ILjava/lang/String;Lcom/tencent/qqnt/kernelgpro/nativeinterface/GProFetchGuildWithChannelsRsp;)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method

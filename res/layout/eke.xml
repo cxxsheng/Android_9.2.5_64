@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="9.0dip" android:textColor="#ffffa129" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/u4r" android:background="@drawable/guild_role_group_member_item_level_bg" android:paddingLeft="@dimen/na" android:paddingRight="@dimen/na" android:layout_width="wrap_content" android:layout_height="16.0dip" android:text="钻石II" android:includeFontPadding="false" android:paddingHorizontal="@dimen/na" android:textFontWeight="500" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/u4q" android:layout_width="16.0dip" android:layout_height="16.0dip" android:scaleType="fitXY" />
+</FrameLayout>

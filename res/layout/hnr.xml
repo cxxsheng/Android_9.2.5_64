@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@drawable/bg_texture" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n1" android:layout_marginRight="@dimen/n1" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/xhg" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ni" app:ap_="fic" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/xhh" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ni" app:ap9="@id/xhg" />
+        <LinearLayout android:orientation="vertical" android:id="@id/xhf" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" app:ap9="@id/xhh" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/tlp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" app:ap9="@id/xhf">
+            <Button android:id="@id/tnz" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n1" android:layout_marginRight="@dimen/n1" android:layout_weight="1.0" />
+            <Button android:id="@id/to0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n1" android:layout_marginRight="@dimen/n1" android:layout_weight="1.0" />
+        </LinearLayout>
+        <Button android:id="@id/ukw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n1" android:layout_marginTop="@dimen/mp" android:layout_marginRight="@dimen/n1" android:text="resetInfo" app:ap0="fic" app:ap9="@id/tlp" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/black" android:id="@id/beb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/na" android:layout_marginTop="@dimen/mp" android:layout_marginRight="@dimen/na" android:text="hahha" android:inputType="textMultiLine" app:ap9="@id/ukw" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

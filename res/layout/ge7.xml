@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/voa" android:background="@drawable/knq" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="175.0dip" app:ap0="fic" app:ap_="fic" />
+    <View android:id="@id/1l4" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="@dimen/dfm" app:aom="h,16:9" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <include android:id="@id/1vv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" app:aoi="@id/1l4" app:ap0="fic" app:ap4="fic" layout="@layout/gew" />
+    <android.widget.Space android:id="@id/4fj" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="7.0dip" app:ap6="fic" app:ap9="@id/1l4" />
+    <View android:id="@id/vo_" android:background="@drawable/knp" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="285.0dip" app:aoh="fic" app:ap0="fic" />
+    <include android:id="@id/1vu" android:layout_width="fill_parent" android:layout_height="90.0dip" app:aoh="@id/4fj" app:ap0="fic" app:ap4="fic" layout="@layout/ges" />
+    <include android:id="@id/1vf" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="55.0dip" android:layout_marginBottom="@dimen/dfl" app:aoh="fic" app:ap4="fic" layout="@layout/gdu" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="@dimen/b2l" android:layout_height="@dimen/b2l" android:layout_marginTop="20.0dip" app:ap0="fic" app:ap4="fic" app:ap9="@id/1l4">
+        <ImageView android:id="@id/6p7" android:layout_width="30.0dip" android:layout_height="30.0dip" />
+        <include android:id="@id/1vp" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/gec" />
+    </LinearLayout>
+    <ViewStub android:id="@id/1ii" android:layout="@layout/gqu" android:inflatedId="@id/1ii" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:layout_marginBottom="14.0dip" app:aoi="@id/1fg" app:ap4="fic" />
+    <ViewStub android:id="@id/1fg" android:layout="@layout/gqs" android:inflatedId="@id/1fg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dip" android:layout_marginBottom="10.0dip" app:aoi="@id/1jq" app:aon="fic" />
+    <ViewStub android:id="@id/1jq" android:visibility="gone" android:layout="@layout/gqv" android:inflatedId="@id/1jq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:layout_marginBottom="10.0dip" app:aoi="@id/6ox" app:aon="fic" />
+    <include android:id="@id/1ve" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="55.0dip" app:aoh="fic" layout="@layout/gdt" />
+    <android.widget.Space android:id="@id/6ox" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginBottom="90.0dip" app:aoh="fic" />
+    <ViewStub android:id="@id/1vg" android:layout="@layout/gdw" android:inflatedId="@id/1vg" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <ViewStub android:id="@id/6oy" android:layout="@layout/hzx" android:inflatedId="@id/6oy" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <com.tencent.mobileqq.tvideo.like.TVideoLikeAnimationView android:id="@id/uqw" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/1ja" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ViewStub android:id="@id/0g2" android:layout="@layout/gkw" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

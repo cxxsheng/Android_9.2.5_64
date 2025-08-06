@@ -1,0 +1,19 @@
+.class public interface abstract Lcom/tencent/mm/ui/widget/dialog/IConfirmDialog$IIOnDialogClick;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/mm/ui/widget/dialog/IConfirmDialog;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "IIOnDialogClick"
+.end annotation
+
+
+# virtual methods
+.method public abstract onDialogClick(ZLjava/lang/String;IZ)V
+.end method

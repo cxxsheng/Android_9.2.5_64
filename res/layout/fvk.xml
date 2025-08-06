@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout android:id="@id/3rm" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/i4m" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout>
+    <FrameLayout android:id="@id/073" android:background="@drawable/qui_common_fill_light_primary_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

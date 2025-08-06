@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/v80" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/v85" android:layout="@layout/er3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginRight="@dimen/c8f" android:layout_marginHorizontal="@dimen/c8f" />
+    <ViewStub android:id="@id/wj3" android:layout="@layout/er4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginRight="@dimen/c8f" android:layout_marginHorizontal="@dimen/c8f" />
+    <ViewStub android:id="@id/v8d" android:layout="@layout/er6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="12.0dip" android:layout_marginRight="@dimen/c8f" android:layout_marginHorizontal="@dimen/c8f" />
+</LinearLayout>

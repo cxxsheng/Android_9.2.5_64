@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/dpq" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/3n4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.robot.adelie.homepage.SquareRoundImageView android:id="@id/dvo" android:background="@drawable/qui_common_fill_light_secondary_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_alignParentTop="true" android:layout_centerInParent="true" app:om="8.0dip" />
+        <com.tencent.robot.adelie.homepage.category.section.AdelieHomeCardHotView android:id="@id/xip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignRight="@id/dvo" android:layout_alignBottom="@id/dvo" />
+        <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="22.0dip" android:layout_marginTop="8.0dip" android:maxLines="1" android:layout_below="@id/dvo" android:layout_alignParentLeft="true" android:fontFamily="DIN-Next-LT-Pro-Bold" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="left" android:id="@id/k73" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxLines="2" android:includeFontPadding="false" android:layout_below="@id/tv_name" android:layout_alignParentLeft="true" android:lineHeight="20.0dip" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/efa" android:background="@drawable/qui_common_fill_light_secondary_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

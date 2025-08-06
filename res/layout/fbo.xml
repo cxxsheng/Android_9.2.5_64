@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:paddingTop="@dimen/c8q" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qui.quibutton.QUIButton android:layout_gravity="bottom|center" android:id="@id/eew" android:layout_width="wrap_content" android:layout_height="@dimen/c8q" android:text="@string/23p" style="@style/a6h" />
+</FrameLayout>

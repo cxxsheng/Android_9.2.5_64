@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/5z2" android:paddingTop="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:id="@id/5z4" android:background="@drawable/common_strip_setting_bg" android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_marginTop="10.0dip" android:paddingStart="@dimen/n8" android:paddingEnd="@dimen/n8">
+        <ImageView android:id="@id/5z5" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/5z7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="共14个群" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/5z5" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/5z6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="昨日概况" android:layout_centerVertical="true" android:layout_toStartOf="@id/5z7" android:layout_alignParentStart="true" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/5z3" android:background="@drawable/common_strip_setting_bg" android:layout_width="fill_parent" android:layout_height="89.0dip" android:paddingStart="@dimen/n8" android:paddingEnd="@dimen/n8">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="88.0dip" android:layout_alignParentStart="true">
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="群成员总数" android:layout_marginStart="10.0dip" />
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/5z_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="-" android:layout_marginStart="10.0dip" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="88.0dip" android:layout_centerHorizontal="true">
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="群均成员数" android:layout_marginStart="10.0dip" />
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/5z8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="-" android:layout_marginStart="10.0dip" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="88.0dip" android:layout_alignParentEnd="true">
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="管理员总数" android:layout_marginStart="10.0dip" />
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/5z9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="-" android:layout_marginStart="10.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

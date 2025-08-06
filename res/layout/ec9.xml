@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto">
+    <com.tencent.widget.XListView android:id="@id/t3f" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@color/ajr" android:scrollingCache="false" android:cacheColorHint="@android:color/transparent" android:divider="@drawable/gamecenter_qa_article_listview_divider_color" android:dividerHeight="12.0dip" android:layout_centerInParent="true" />
+    <RelativeLayout android:id="@id/t3c" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:id="@id/t3a" android:layout_width="256.0dip" android:layout_height="192.0dip" android:src="@drawable/ofc" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/qqgame_strategy_article_empty_tips_color" android:id="@id/bwt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="17.0dip" android:text="还没有内容哦，试试推荐引用吧" android:layout_below="@id/t3a" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:lineHeight="24.0dip" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/gamecenter_article_empty_try_text_color" android:id="@id/yh8" android:background="@drawable/jpq" android:paddingLeft="16.0dip" android:paddingTop="4.5dip" android:paddingRight="16.0dip" android:paddingBottom="4.5dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:text="试一试" android:lines="1" android:layout_below="@id/bwt" android:layout_centerInParent="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <com.tencent.widget.LoadingView android:id="@id/efs" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" formItem:9b="true" formItem:ars="l2w" />
+</RelativeLayout>

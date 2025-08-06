@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:stateListAnimator="@animator/n"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/6vy" android:layout_width="57.299988dip" android:layout_height="57.299988dip" android:scaleType="centerCrop" android:layout_centerVertical="true" app:ap0="fic" app:ap_="fic" />
+    <TextView android:textSize="10.0dip" android:textColor="@color/bku" android:ellipsize="end" android:gravity="center" android:id="@id/km_" android:layout_width="57.299988dip" android:layout_height="14.0dip" android:layout_marginTop="9.299988dip" android:singleLine="true" android:includeFontPadding="false" app:ap0="@id/6vy" app:ap4="@id/6vy" app:ap9="@id/6vy" />
+</androidx.constraintlayout.widget.ConstraintLayout>

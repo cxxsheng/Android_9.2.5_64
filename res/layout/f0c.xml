@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/z61" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/wea" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+    <View android:id="@id/u4k" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/v7g" android:background="@drawable/guild_qcircle_mask_bg" android:paddingBottom="54.0dip" android:layout_width="fill_parent" android:layout_height="367.0dip" />
+    <FrameLayout android:layout_gravity="bottom|center" android:id="@id/s0" android:layout_width="237.0dip" android:layout_height="78.0dip" android:layout_marginBottom="200.0dip">
+        <ImageView android:id="@id/swt" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/wqs" android:paddingLeft="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="22.0dip">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/ysd" android:visibility="gone" android:layout_width="52.0dip" android:layout_height="24.0dip" android:layout_marginEnd="10.0dip" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/wm5" android:layout_width="61.0dip" android:layout_height="20.0dip" />
+        </LinearLayout>
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/cja" android:id="@id/v9g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/white" android:ellipsize="end" android:id="@id/v_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:singleLine="true" android:maxLength="20" />
+    </LinearLayout>
+</merge>

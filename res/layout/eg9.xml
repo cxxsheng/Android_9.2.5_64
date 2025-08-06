@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0dip" android:textColor="#ffb0aeb7" android:gravity="center" android:layout_gravity="center" android:id="@id/6lr" android:visibility="gone" android:layout_width="140.0dip" android:layout_height="240.0dip" android:src="@drawable/guild_aio_view_pic_default" />
+    <FrameLayout android:id="@id/fk6" android:background="@drawable/guild_aio_view_msg_media_progress_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ProgressBar android:id="@id/fk5" android:layout_width="36.0dip" android:layout_height="36.0dip" android:max="100" android:indeterminate="false" android:progressDrawable="@drawable/guild_aio_view_msg_media_progress" style="?android:progressBarStyleHorizontal" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/al3" android:layout_gravity="center" android:id="@id/6i2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+    </FrameLayout>
+    <ImageView android:layout_gravity="center" android:id="@id/ksk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/oav" />
+</FrameLayout>

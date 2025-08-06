@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/guild_home_visitor_join_btn" android:layout_width="fill_parent" android:layout_height="66.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.ShadowFrameLayout android:layout_gravity="center_horizontal" android:id="@id/4lj" android:layout_width="200.0dip" android:layout_height="45.0dip" android:layout_marginTop="9.0dip" android:layout_marginBottom="30.0dip" app:dw="5.0dip" app:qg="3.0dip" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:textSize="@dimen/d82" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_horizontal" android:id="@id/ws1" android:paddingLeft="@dimen/mo" android:paddingRight="@dimen/mo" android:layout_width="198.0dip" android:layout_height="45.0dip" android:layout_marginTop="9.0dip" android:layout_marginBottom="30.0dip" android:text="@string/0q8" android:paddingHorizontal="@dimen/mo" app:a3n="4rp" app:a3u="0kp" />
+</FrameLayout>

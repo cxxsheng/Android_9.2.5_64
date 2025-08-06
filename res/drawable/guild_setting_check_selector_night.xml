@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:state_checked="true" android:drawable="@drawable/guild_checkbox_selected_disable_night" />
+    <item android:state_enabled="false" android:drawable="@drawable/guild_checkbox_unselected_disable_night" />
+    <item android:state_checked="true" android:drawable="@drawable/guild_checkbox_selected" />
+    <item android:drawable="@drawable/guild_checkbox_unselected_night" />
+</selector>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center|right" android:orientation="horizontal" android:id="@id/3x9" android:layout_width="wrap_content" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/x5j" android:visibility="gone" android:layout_width="44.0dip" android:layout_height="22.0dip" android:layout_marginRight="16.0dip" android:text="今天" />
+    <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:layout_gravity="center|right" android:id="@id/x61" android:padding="2.0dip" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:tint="@color/qui_common_text_primary" app:ahl="@drawable/guild_vector_icon_calendar" app:ahm="1.5" />
+</LinearLayout>

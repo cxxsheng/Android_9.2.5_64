@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="19.0dip" android:paddingRight="19.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="21.0dip" app:aox="4uw" app:ap_="fic"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/uyw" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginBottom="31.0dip" app:aoi="@id/e_1" app:aoo="@id/uyx" app:aox="4uw" app:ap6="fic" />
+    <ImageView android:id="@id/uyx" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginBottom="31.0dip" app:aoi="@id/e_1" app:aoo="@id/uyy" app:aox="4uw" app:ap5="@id/uyw" />
+    <ImageView android:id="@id/uyy" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginBottom="31.0dip" app:aoi="@id/e_1" app:aoo="@id/uyz" app:aox="4uw" app:ap5="@id/uyx" />
+    <ImageView android:id="@id/uyz" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginBottom="31.0dip" app:aoi="@id/e_1" app:aoo="@id/uz0" app:aox="4uw" app:ap5="@id/uyy" />
+    <ImageView android:id="@id/uz0" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginBottom="31.0dip" app:aoi="@id/e_1" app:aoo="@id/uz1" app:aox="4uw" app:ap5="@id/uyz" />
+    <ImageView android:id="@id/uz1" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginBottom="31.0dip" app:aoi="@id/e_1" app:aoo="@id/uz2" app:aox="4uw" app:ap5="@id/uz0" />
+    <ImageView android:id="@id/uz2" android:background="@drawable/guild_aio_emoji_more_icon_primary" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginBottom="31.0dip" app:aoi="@id/e_1" app:aon="fic" app:aox="4uw" app:ap5="@id/uz1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

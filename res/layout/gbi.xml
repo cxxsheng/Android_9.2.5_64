@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="380.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/1ba" android:background="@drawable/kij" android:visibility="invisible" android:layout_width="234.0dip" android:layout_height="234.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <ImageView android:id="@id/1bd" android:layout_width="30.0dip" android:layout_height="30.0dip" android:scaleType="centerInside" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <ProgressBar android:id="@id/10l" android:layout_width="280.0dip" android:layout_height="280.0dip" android:max="100" android:progress="0" android:indeterminate="false" android:progressDrawable="@drawable/kih" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" style="?android:progressBarStyleHorizontal" />
+    <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/al3" android:id="@id/1bb" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:maxLines="1" android:maxEms="5" android:singleLine="true" android:includeFontPadding="false" app:ap0="fic" app:ap4="fic" app:ap9="@id/1bd" />
+    <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/1bc" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:maxLines="1" android:maxEms="14" android:singleLine="true" android:includeFontPadding="false" app:ap0="fic" app:ap4="fic" app:ap9="@id/1bb" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/idz" layout="@layout/is" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/dvu" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginTop="27.0dip" android:src="@drawable/mzs" />
+    <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_horizontal" android:id="@id/md_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginTop="25.0dip" android:layout_marginRight="32.0dip" android:text="@string/1vm" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/k73" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="32.0dip" android:text="@string/1vl" />
+    <View android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:enabled="true" android:layout_gravity="center_horizontal" android:id="@id/xnw" android:layout_width="168.0dip" android:layout_marginBottom="13.0dip" android:text="@string/1vk" style="@style/a66" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:enabled="true" android:layout_gravity="center_horizontal" android:id="@id/xnx" android:layout_width="168.0dip" android:layout_marginBottom="13.0dip" android:text="关闭" style="@style/a68" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:enabled="true" android:layout_gravity="center_horizontal" android:id="@id/xny" android:layout_width="168.0dip" android:text="@string/1vo" style="@style/a68" />
+    <Space android:layout_width="fill_parent" android:layout_height="180.5dip" />
+</LinearLayout>

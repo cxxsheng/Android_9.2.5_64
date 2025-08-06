@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/h9u" android:background="@drawable/lf1" android:paddingBottom="16.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="482.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/hhs" />
+    <ScrollView android:scrollbarStyle="outsideOverlay" android:id="@id/h9t" android:visibility="visible" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/fxf" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/kky" android:paddingTop="12.0dip" android:layout_width="wrap_content" android:layout_height="38.0dip" android:layout_marginLeft="32.0dip" android:text="@string/ibl" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center_horizontal" android:id="@id/xbp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="38.0dip" android:text="@string/6_a" android:contentDescription="@string/6_a" android:textAlignment="center" />
+                <com.qzone.homepage.ui.component.newpanel.SafeListViewEx android:orientation="vertical" android:id="@id/kkw" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:listSelector="#00000000" android:divider="@drawable/aps" android:dividerHeight="1.0px" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/ffx" android:paddingTop="12.0dip" android:layout_width="wrap_content" android:layout_height="38.0dip" android:layout_marginLeft="32.0dip" android:text="@string/cpv" />
+                <com.qzone.homepage.ui.component.newpanel.SafeListViewEx android:orientation="vertical" android:id="@id/ffv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:listSelector="#00000000" android:divider="@drawable/aps" android:dividerHeight="1.0px" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/xbo" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="38.0dip" android:text="@string/6__" android:contentDescription="@string/6__" android:textAlignment="center" />
+            </LinearLayout>
+        </FrameLayout>
+    </ScrollView>
+</LinearLayout>

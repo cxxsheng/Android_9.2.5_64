@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.quibadge.QUIBadgeDragLayout android:orientation="vertical" android:id="@id/evx" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout android:id="@id/3r5" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ba0="false" app:ba7="true">
+            <com.tencent.qqnt.chats.view.SkinnableRecycleView android:id="@id/u13" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" />
+        </com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout>
+    </LinearLayout>
+</com.tencent.mobileqq.quibadge.QUIBadgeDragLayout>

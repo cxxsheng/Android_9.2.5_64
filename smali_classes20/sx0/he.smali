@@ -1,0 +1,85 @@
+.class public final Lsx0/he;
+.super Lkotlin/jvm/internal/Lambda;
+.source "P"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Lpx0/bv;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final m:Lsx0/he;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lsx0/he;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lsx0/he;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lsx0/he;->m:Lsx0/he;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    invoke-direct {p0, v0}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    check-cast p1, Lpx0/bv;
+
+    .line 2
+    .line 3
+    sget-object v0, Lsx0/hd;->m:Lsx0/hd;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1, v0}, Lcom/tencent/kuikly/core/base/DeclarativeBaseView;->G(Lkotlin/jvm/functions/Function1;)V
+
+    .line 6
+    .line 7
+    .line 8
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 9
+    .line 10
+    return-object p1
+.end method

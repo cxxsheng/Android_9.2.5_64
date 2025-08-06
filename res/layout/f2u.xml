@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.ShadowFrameLayout android:layout_gravity="bottom" android:id="@id/wos" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="bottom" android:background="@drawable/guild_new_user_float_bar_bg" android:layout_width="fill_parent" android:layout_height="72.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wor" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms">
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/mv" android:layout_height="@dimen/mu" android:layout_marginLeft="@dimen/n0" android:layout_marginRight="@dimen/ng" android:src="@drawable/guild_title_logo_blue" android:scaleType="centerCrop" />
+            <TextView android:textSize="@dimen/mw" android:textColor="@color/guild_skin_color_222222_e8e9ea" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="欢迎来到腾讯频道" android:maxLines="1" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/wro" android:padding="@dimen/na" android:layout_width="@dimen/n3" android:layout_height="@dimen/n3" android:layout_marginLeft="@dimen/n6" android:src="@drawable/guild_guide_info" android:scaleType="centerCrop" android:foregroundGravity="center" />
+            <Space android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+        </LinearLayout>
+        <View android:background="@drawable/guild_new_user_float_divider_bg" android:layout_width="fill_parent" android:layout_height="@dimen/c8b" />
+    </FrameLayout>
+</com.tencent.mobileqq.guild.widget.ShadowFrameLayout>

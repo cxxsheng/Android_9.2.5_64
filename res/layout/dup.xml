@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="28.0dip" android:layout_height="28.0dip" android:foregroundGravity="center"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/yab" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/j6_" android:scaleType="centerInside" />
+    <ImageView android:id="@id/ye2" android:visibility="visible" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/mjn" android:scaleType="fitXY" />
+</FrameLayout>

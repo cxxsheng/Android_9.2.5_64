@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/1yx" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="36.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/gfm" />
+    <LinearLayout android:orientation="vertical" android:id="@id/yuw" android:background="@drawable/qui_common_bg_middle_light_bg_corner_8" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/d17" android:layout_marginEnd="@dimen/d17">
+        <ViewStub android:id="@id/79u" android:layout="@layout/gfl" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="vertical" android:id="@id/yuz" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/d16" android:layout_marginStart="@dimen/d14" android:layout_marginEnd="@dimen/d14">
+            <include layout="@layout/gfo" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

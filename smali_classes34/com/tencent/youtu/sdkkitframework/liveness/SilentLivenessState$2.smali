@@ -1,0 +1,158 @@
+.class public synthetic Lcom/tencent/youtu/sdkkitframework/liveness/SilentLivenessState$2;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/youtu/sdkkitframework/liveness/SilentLivenessState;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1009
+    name = null
+.end annotation
+
+
+# static fields
+.field public static final synthetic $SwitchMap$com$tencent$youtu$sdkkitframework$framework$YtSDKKitFramework$YtSDKKitFrameworkWorkMode:[I
+
+.field static $redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 4
+
+    .line 1
+    const/16 v0, 0x5258
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lcom/tencent/mobileqq/qfix/redirect/PatchRedirectCenter;->getRedirector(I)Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    sput-object v0, Lcom/tencent/youtu/sdkkitframework/liveness/SilentLivenessState$2;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 8
+    .line 9
+    const/4 v1, 0x1
+
+    .line 10
+    if-eqz v0, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v2
+
+    .line 16
+    if-eqz v2, :cond_0
+
+    .line 17
+    .line 18
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(S)Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
+
+    .line 22
+    :cond_0
+    invoke-static {}, Lcom/tencent/youtu/sdkkitframework/framework/YtSDKKitFramework$YtSDKKitFrameworkWorkMode;->values()[Lcom/tencent/youtu/sdkkitframework/framework/YtSDKKitFramework$YtSDKKitFrameworkWorkMode;
+
+    .line 23
+    .line 24
+    .line 25
+    const/16 v0, 0x8
+
+    .line 26
+    .line 27
+    new-array v0, v0, [I
+
+    .line 28
+    .line 29
+    sput-object v0, Lcom/tencent/youtu/sdkkitframework/liveness/SilentLivenessState$2;->$SwitchMap$com$tencent$youtu$sdkkitframework$framework$YtSDKKitFramework$YtSDKKitFrameworkWorkMode:[I
+
+    .line 30
+    .line 31
+    const/4 v2, 0x2
+
+    .line 32
+    :try_start_0
+    aput v1, v0, v2
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 33
+    .line 34
+    :catch_0
+    const/4 v0, 0x3
+
+    .line 35
+    :try_start_1
+    sget-object v1, Lcom/tencent/youtu/sdkkitframework/liveness/SilentLivenessState$2;->$SwitchMap$com$tencent$youtu$sdkkitframework$framework$YtSDKKitFramework$YtSDKKitFrameworkWorkMode:[I
+
+    .line 36
+    .line 37
+    sget-object v3, Lcom/tencent/youtu/sdkkitframework/framework/YtSDKKitFramework$YtSDKKitFrameworkWorkMode;->YT_FW_UNKNOWN:Lcom/tencent/youtu/sdkkitframework/framework/YtSDKKitFramework$YtSDKKitFrameworkWorkMode;
+
+    .line 38
+    .line 39
+    aput v2, v1, v0
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 40
+    .line 41
+    :catch_1
+    :try_start_2
+    sget-object v1, Lcom/tencent/youtu/sdkkitframework/liveness/SilentLivenessState$2;->$SwitchMap$com$tencent$youtu$sdkkitframework$framework$YtSDKKitFramework$YtSDKKitFrameworkWorkMode:[I
+
+    .line 42
+    .line 43
+    sget-object v2, Lcom/tencent/youtu/sdkkitframework/framework/YtSDKKitFramework$YtSDKKitFrameworkWorkMode;->YT_FW_UNKNOWN:Lcom/tencent/youtu/sdkkitframework/framework/YtSDKKitFramework$YtSDKKitFrameworkWorkMode;
+
+    .line 44
+    .line 45
+    const/4 v2, 0x5
+
+    .line 46
+    aput v0, v1, v2
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 47
+    .line 48
+    :catch_2
+    :try_start_3
+    sget-object v0, Lcom/tencent/youtu/sdkkitframework/liveness/SilentLivenessState$2;->$SwitchMap$com$tencent$youtu$sdkkitframework$framework$YtSDKKitFramework$YtSDKKitFrameworkWorkMode:[I
+
+    .line 49
+    .line 50
+    sget-object v1, Lcom/tencent/youtu/sdkkitframework/framework/YtSDKKitFramework$YtSDKKitFrameworkWorkMode;->YT_FW_UNKNOWN:Lcom/tencent/youtu/sdkkitframework/framework/YtSDKKitFramework$YtSDKKitFrameworkWorkMode;
+
+    .line 51
+    .line 52
+    const/4 v1, 0x4
+
+    .line 53
+    aput v1, v0, v1
+    :try_end_3
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+
+    .line 54
+    .line 55
+    :catch_3
+    return-void
+.end method

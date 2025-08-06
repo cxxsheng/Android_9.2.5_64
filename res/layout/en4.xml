@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.discoveryv2.content.refresh.MVPFeedsRefreshLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" app:bal="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.discoveryv2.content.refresh.DiscoveryV2RefreshHeader android:id="@id/3re" android:layout_width="fill_parent" android:layout_height="60.0dip" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/up0" android:paddingLeft="@dimen/cci" android:paddingRight="@dimen/cci" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/cci" />
+</com.tencent.mobileqq.guild.discoveryv2.content.refresh.MVPFeedsRefreshLayout>

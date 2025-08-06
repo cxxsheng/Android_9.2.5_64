@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/3ub" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.utils.QCircleAlbumSlidBottomView android:layout_gravity="end|center|top" android:orientation="vertical" android:id="@id/0y8" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" app:b2g="2" app:b2h="@dimen/d0r" app:b2i="100.0dip" app:b2j="56.0dip" app:b2k="true">
+        <include android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/gns" />
+    </com.tencent.biz.qqcircle.utils.QCircleAlbumSlidBottomView>
+</FrameLayout>

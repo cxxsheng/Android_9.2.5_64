@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/lt5" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.TabLayoutCompat android:id="@id/5mh" android:layout_width="fill_parent" android:layout_height="54.0dip" android:layout_marginRight="50.0dip" android:layout_marginEnd="50.0dip" app:ap_="fic" />
+    <View android:id="@id/3m5" android:background="@drawable/o7u" android:visibility="gone" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" android:layout_marginRight="15.0dip" android:alpha="0.5" android:layout_marginEnd="15.0dip" app:aoh="@id/5mh" app:aon="fic" app:ap_="@id/5mh" />
+    <View android:id="@id/5oq" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="1.0px" app:ap0="fic" app:ap9="@id/5mh" app:aps="54.0dip" />
+    <com.tencent.mobileqq.widget.ViewPagerCompat android:id="@id/55o" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="1.0px" app:aoh="fic" app:ap9="@id/5mh" />
+    <ImageView android:id="@id/t9d" android:padding="10.0dip" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:src="@drawable/guild_top_back_left_btn" app:ap0="fic" app:ap_="fic" />
+    <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/3m6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4ta" app:aoh="@id/t9d" app:aon="fic" app:ap6="fic" app:ap_="@id/t9d" />
+    <FrameLayout android:id="@id/3m4" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="20.0dip" app:aoh="fic" app:ap9="@id/3m6" />
+</androidx.constraintlayout.widget.ConstraintLayout>

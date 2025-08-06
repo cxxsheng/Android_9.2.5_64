@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/tuc" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/bmt" android:background="@drawable/qui_common_border_standard_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.5dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/d35" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap6="fic" app:ap_="fic">
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/jsv" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="15.0dip" app:aop="16.0dip" />
+        <com.tencent.mobileqq.search.searchdetail.content.view.QSearchShowHighlightTextView android:id="@id/title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" app:aoh="fic" app:aoo="@id/ezq" app:ap6="fic" app:ap9="@id/jsv" app:b8t="@color/qui_common_text_primary" app:b8u="16.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/ezq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:textFontWeight="400" app:aoh="fic" app:aoo="@id/yw" app:ap9="@id/jsv" />
+        <ImageView android:id="@id/yw" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" app:aoh="fic" app:aon="fic" app:ap9="@id/jsv" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View android:id="@id/acn" android:background="@drawable/qui_common_border_standard_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.5dip" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

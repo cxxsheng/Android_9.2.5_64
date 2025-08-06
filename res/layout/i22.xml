@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="50.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xgp" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginTop="2.0dip" android:foreground="@drawable/m2j" android:layout_marginEnd="2.0dip" app:aon="@id/xgq" app:ap6="fic" app:ap_="fic">
+        <com.tencent.mobileqq.widget.RoundFrameLayout android:id="@id/xgs" android:layout_width="wrap_content" android:layout_height="fill_parent" app:aon="fic" app:ap6="fic" app:ap_="fic">
+            <ImageView android:layout_gravity="start|center|top" android:id="@id/7eb" android:background="@drawable/qui_common_fill_standard_primary_bg" android:layout_width="48.0dip" android:layout_height="48.0dip" android:scaleType="centerCrop" android:toAlpha="1.0" />
+            <ImageView android:layout_gravity="start|center|top" android:id="@id/7en" android:background="@drawable/qui_common_fill_standard_primary_bg" android:visibility="gone" android:layout_width="48.0dip" android:layout_height="48.0dip" android:scaleType="centerCrop" android:toAlpha="1.0" android:layout_marginStart="48.0dip" />
+            <View android:layout_gravity="center" android:id="@id/j0s" android:background="#0a000000" android:visibility="gone" android:layout_width="1.0dip" android:layout_height="fill_parent" />
+        </com.tencent.mobileqq.widget.RoundFrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageView android:id="@id/xgq" android:focusableInTouchMode="true" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/ov4" app:aon="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

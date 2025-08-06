@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.widgets.RoundFrameLayout android:layout_gravity="bottom" android:id="@id/14c" android:background="@color/ch_" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/14d" android:background="@color/ch8" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/cj0" android:layout_gravity="center" android:id="@id/14b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="拍一下QQ好友，喊ta关注你" />
+</com.tencent.biz.qqcircle.widgets.RoundFrameLayout>

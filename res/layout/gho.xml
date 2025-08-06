@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="15.0dip" android:textColor="@color/cj0" android:gravity="center" android:id="@id/228" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="42.0dip" android:layout_marginBottom="9.0dip" android:text="拖至数值后\n松手可快捷推" />
+    <com.tencent.biz.qqcircle.push.QFSOverPushView android:id="@id/227" android:layout_width="151.0dip" android:layout_height="224.0dip" />
+</LinearLayout>

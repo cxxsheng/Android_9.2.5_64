@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.RoundRelativeLayout android:id="@id/ifh" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginRight="2.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.widget.FixRatioImageView android:id="@id/dkv" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <com.tencent.widget.media.QUIPlayIconView android:id="@id/dl0" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_centerInParent="true" app:b9e="4rp" />
+    <View android:id="@id/dkz" android:background="@drawable/qui_lock_text_primary" android:visibility="gone" android:layout_width="10.0dip" android:layout_height="12.0dip" android:layout_marginRight="6.0dip" android:layout_marginBottom="4.0dip" android:scaleType="centerInside" android:layout_alignRight="@id/dkv" android:layout_alignBottom="@id/dkv" />
+</com.tencent.mobileqq.widget.RoundRelativeLayout>

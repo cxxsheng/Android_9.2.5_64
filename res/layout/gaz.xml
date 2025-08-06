@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/20n" android:layout_width="fill_parent" android:layout_height="106.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/qvideo_skin_help_push_list_panel_bottom_bar_bg" android:layout_width="fill_parent" android:layout_height="48.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:background="@color/qvideo_skin_color_bg_default" android:layout_width="fill_parent" android:layout_height="58.0dip">
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qvideo_skin_color_text_primary" android:id="@id/20l" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginLeft="16.0dip" android:text="我也想参与推火箭开宝箱玩法" android:layout_weight="1.0" />
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/cj0" android:gravity="center" android:id="@id/20m" android:background="@drawable/l_j" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_marginRight="16.0dip" android:text="去试试" />
+    </LinearLayout>
+</LinearLayout>

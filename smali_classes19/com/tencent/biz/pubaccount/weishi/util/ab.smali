@@ -1,0 +1,766 @@
+.class public final Lcom/tencent/biz/pubaccount/weishi/util/ab;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\u0008\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0008\n\u0002\u0008\u0002\n\u0002\u0010\u000b\n\u0002\u0008\t\u0008\u00c6\u0002\u0018\u00002\u00020\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0013\u0010\u0014J\u0012\u0010\u0005\u001a\u00020\u00042\u0008\u0010\u0003\u001a\u0004\u0018\u00010\u0002H\u0002J\u0010\u0010\u0006\u001a\u00020\u00042\u0006\u0010\u0003\u001a\u00020\u0002H\u0002J\u0008\u0010\u0008\u001a\u00020\u0007H\u0002J\u0010\u0010\n\u001a\u00020\t2\u0008\u0010\u0003\u001a\u0004\u0018\u00010\u0002J\u0010\u0010\u000b\u001a\u00020\u00072\u0008\u0010\u0003\u001a\u0004\u0018\u00010\u0002R\u0016\u0010\u000e\u001a\u00020\u000c8\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008\u000b\u0010\rR\u0016\u0010\u0010\u001a\u00020\t8\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008\n\u0010\u000fR\u0016\u0010\u0012\u001a\u00020\u00078\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008\u0008\u0010\u0011\u00a8\u0006\u0015"
+    }
+    d2 = {
+        "Lcom/tencent/biz/pubaccount/weishi/util/ab;",
+        "",
+        "Landroid/content/Context;",
+        "context",
+        "",
+        "f",
+        "e",
+        "",
+        "d",
+        "",
+        "c",
+        "b",
+        "",
+        "Z",
+        "hasRegisterNetChangeReceiver",
+        "I",
+        "recentWifiIpAddress",
+        "Ljava/lang/String;",
+        "localAddress",
+        "<init>",
+        "()V",
+        "qqweishi_impl_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+.end annotation
+
+
+# static fields
+.field public static final a:Lcom/tencent/biz/pubaccount/weishi/util/ab;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private static b:Z
+
+.field private static c:I
+
+.field private static d:Ljava/lang/String;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/tencent/biz/pubaccount/weishi/util/ab;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/tencent/biz/pubaccount/weishi/util/ab;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcom/tencent/biz/pubaccount/weishi/util/ab;->a:Lcom/tencent/biz/pubaccount/weishi/util/ab;
+
+    .line 7
+    .line 8
+    const-string/jumbo v0, ""
+
+    .line 9
+    .line 10
+    .line 11
+    sput-object v0, Lcom/tencent/biz/pubaccount/weishi/util/ab;->d:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic a(Landroid/content/Context;Z)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Lcom/tencent/biz/pubaccount/weishi/util/ab;->g(Landroid/content/Context;Z)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method private final d()Ljava/lang/String;
+    .locals 11
+
+    .line 1
+    const-string/jumbo v0, ""
+
+    .line 2
+    .line 3
+    .line 4
+    :try_start_0
+    invoke-static {}, Lcom/tencent/qmethod/pandoraex/monitor/NetworkMonitor;->getNetworkInterfaces()Ljava/util/Enumeration;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object v1
+
+    .line 8
+    if-nez v1, :cond_0
+
+    .line 9
+    .line 10
+    return-object v0
+
+    .line 11
+    :cond_0
+    invoke-interface {v1}, Ljava/util/Enumeration;->hasMoreElements()Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v2
+
+    .line 15
+    if-nez v2, :cond_1
+
+    .line 16
+    .line 17
+    return-object v0
+
+    .line 18
+    :cond_1
+    invoke-interface {v1}, Ljava/util/Enumeration;->nextElement()Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v2
+
+    .line 22
+    instance-of v3, v2, Ljava/net/NetworkInterface;
+
+    .line 23
+    .line 24
+    if-eqz v3, :cond_2
+
+    .line 25
+    .line 26
+    check-cast v2, Ljava/net/NetworkInterface;
+
+    .line 27
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :cond_2
+    const/4 v2, 0x0
+
+    .line 30
+    :goto_0
+    if-eqz v2, :cond_0
+
+    .line 31
+    .line 32
+    invoke-static {v2}, Lcom/tencent/qmethod/pandoraex/monitor/NetworkMonitor;->getInetAddresses(Ljava/net/NetworkInterface;)Ljava/util/Enumeration;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v2
+
+    .line 36
+    const-string/jumbo v3, "networkInterface.inetAddresses"
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-static {v2, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 40
+    .line 41
+    .line 42
+    :cond_3
+    :goto_1
+    invoke-interface {v2}, Ljava/util/Enumeration;->hasMoreElements()Z
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v3
+
+    .line 46
+    if-eqz v3, :cond_0
+
+    .line 47
+    .line 48
+    invoke-interface {v2}, Ljava/util/Enumeration;->nextElement()Ljava/lang/Object;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v3
+
+    .line 52
+    const-string/jumbo v4, "null cannot be cast to non-null type java.net.InetAddress"
+
+    .line 53
+    .line 54
+    .line 55
+    invoke-static {v3, v4}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 56
+    .line 57
+    .line 58
+    check-cast v3, Ljava/net/InetAddress;
+    :try_end_0
+    .catch Ljava/net/SocketException; {:try_start_0 .. :try_end_0} :catch_1
+
+    .line 59
+    .line 60
+    :try_start_1
+    invoke-virtual {v3}, Ljava/net/InetAddress;->isLoopbackAddress()Z
+
+    .line 61
+    .line 62
+    .line 63
+    move-result v4
+
+    .line 64
+    if-nez v4, :cond_3
+
+    .line 65
+    .line 66
+    instance-of v4, v3, Ljava/net/Inet4Address;
+
+    .line 67
+    .line 68
+    if-eqz v4, :cond_3
+
+    .line 69
+    .line 70
+    invoke-virtual {v3}, Ljava/net/InetAddress;->getHostAddress()Ljava/lang/String;
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-object v4
+
+    .line 74
+    if-eqz v4, :cond_3
+
+    .line 75
+    .line 76
+    invoke-virtual {v3}, Ljava/net/InetAddress;->getHostAddress()Ljava/lang/String;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object v4
+
+    .line 80
+    const-string/jumbo v5, "null"
+
+    .line 81
+    .line 82
+    .line 83
+    invoke-static {v4, v5}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 84
+    .line 85
+    .line 86
+    move-result v4
+
+    .line 87
+    if-nez v4, :cond_3
+
+    .line 88
+    .line 89
+    invoke-virtual {v3}, Ljava/net/InetAddress;->getHostAddress()Ljava/lang/String;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v4
+
+    .line 93
+    invoke-static {v4}, Ljava/net/InetAddress;->getByName(Ljava/lang/String;)Ljava/net/InetAddress;
+
+    .line 94
+    .line 95
+    .line 96
+    move-result-object v4
+
+    .line 97
+    if-eqz v4, :cond_3
+
+    .line 98
+    .line 99
+    invoke-virtual {v3}, Ljava/net/InetAddress;->getHostAddress()Ljava/lang/String;
+
+    .line 100
+    .line 101
+    .line 102
+    move-result-object v3
+
+    .line 103
+    const-string/jumbo v4, "inetAddress.getHostAddress()"
+
+    .line 104
+    .line 105
+    .line 106
+    invoke-static {v3, v4}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 107
+    .line 108
+    .line 109
+    invoke-interface {v3}, Ljava/lang/CharSequence;->length()I
+
+    .line 110
+    .line 111
+    .line 112
+    move-result v4
+
+    .line 113
+    const/4 v5, 0x1
+
+    .line 114
+    sub-int/2addr v4, v5
+
+    .line 115
+    const/4 v6, 0x0
+
+    .line 116
+    move v7, v6
+
+    .line 117
+    move v8, v7
+
+    .line 118
+    :goto_2
+    if-gt v7, v4, :cond_9
+
+    .line 119
+    .line 120
+    if-nez v8, :cond_4
+
+    .line 121
+    .line 122
+    move v9, v7
+
+    .line 123
+    goto :goto_3
+
+    .line 124
+    :cond_4
+    move v9, v4
+
+    .line 125
+    :goto_3
+    invoke-interface {v3, v9}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 126
+    .line 127
+    .line 128
+    move-result v9
+
+    .line 129
+    const/16 v10, 0x20
+
+    .line 130
+    .line 131
+    invoke-static {v9, v10}, Lkotlin/jvm/internal/Intrinsics;->compare(II)I
+
+    .line 132
+    .line 133
+    .line 134
+    move-result v9
+
+    .line 135
+    if-gtz v9, :cond_5
+
+    .line 136
+    .line 137
+    move v9, v5
+
+    .line 138
+    goto :goto_4
+
+    .line 139
+    :cond_5
+    move v9, v6
+
+    .line 140
+    :goto_4
+    if-nez v8, :cond_7
+
+    .line 141
+    .line 142
+    if-nez v9, :cond_6
+
+    .line 143
+    .line 144
+    move v8, v5
+
+    .line 145
+    goto :goto_2
+
+    .line 146
+    :cond_6
+    add-int/lit8 v7, v7, 0x1
+
+    .line 147
+    .line 148
+    goto :goto_2
+
+    .line 149
+    :cond_7
+    if-nez v9, :cond_8
+
+    .line 150
+    .line 151
+    goto :goto_5
+
+    .line 152
+    :cond_8
+    add-int/lit8 v4, v4, -0x1
+
+    .line 153
+    .line 154
+    goto :goto_2
+
+    .line 155
+    :cond_9
+    :goto_5
+    add-int/lit8 v4, v4, 0x1
+
+    .line 156
+    .line 157
+    invoke-interface {v3, v7, v4}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
+
+    .line 158
+    .line 159
+    .line 160
+    move-result-object v3
+
+    .line 161
+    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 162
+    .line 163
+    .line 164
+    move-result-object v0
+    :try_end_1
+    .catch Ljava/net/UnknownHostException; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Ljava/net/SocketException; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 165
+    return-object v0
+
+    .line 166
+    :catch_0
+    move-exception v3
+
+    .line 167
+    :try_start_2
+    invoke-virtual {v3}, Ljava/lang/Throwable;->printStackTrace()V
+    :try_end_2
+    .catch Ljava/net/SocketException; {:try_start_2 .. :try_end_2} :catch_1
+
+    .line 168
+    .line 169
+    .line 170
+    goto :goto_1
+
+    .line 171
+    :catch_1
+    move-exception v1
+
+    .line 172
+    invoke-static {v1}, Lcom/tencent/ttpic/baseutils/log/LogUtils;->e(Ljava/lang/Throwable;)V
+
+    .line 173
+    .line 174
+    .line 175
+    return-object v0
+.end method
+
+.method private final e(Landroid/content/Context;)V
+    .locals 1
+
+    .line 1
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    const-string/jumbo v0, "wifi"
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
+
+    .line 12
+    const-string/jumbo v0, "null cannot be cast to non-null type android.net.wifi.WifiManager"
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 16
+    .line 17
+    .line 18
+    check-cast p1, Landroid/net/wifi/WifiManager;
+
+    .line 19
+    .line 20
+    invoke-static {p1}, Lcom/tencent/qmethod/pandoraex/monitor/LocationMonitor;->getConnectionInfo(Landroid/net/wifi/WifiManager;)Landroid/net/wifi/WifiInfo;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p1
+
+    .line 24
+    if-eqz p1, :cond_0
+
+    .line 25
+    .line 26
+    invoke-static {p1}, Lcom/tencent/qmethod/pandoraex/monitor/NetworkMonitor;->getIpAddress(Landroid/net/wifi/WifiInfo;)I
+
+    .line 27
+    .line 28
+    .line 29
+    move-result p1
+
+    .line 30
+    sput p1, Lcom/tencent/biz/pubaccount/weishi/util/ab;->c:I
+
+    .line 31
+    .line 32
+    :cond_0
+    return-void
+.end method
+
+.method private final f(Landroid/content/Context;)V
+    .locals 1
+
+    .line 1
+    if-eqz p1, :cond_1
+
+    .line 2
+    .line 3
+    sget-boolean v0, Lcom/tencent/biz/pubaccount/weishi/util/ab;->b:Z
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    goto :goto_0
+
+    .line 8
+    :cond_0
+    const/4 v0, 0x1
+
+    .line 9
+    sput-boolean v0, Lcom/tencent/biz/pubaccount/weishi/util/ab;->b:Z
+
+    .line 10
+    .line 11
+    new-instance v0, Lcom/tencent/biz/pubaccount/weishi/util/aa;
+
+    .line 12
+    .line 13
+    invoke-direct {v0, p1}, Lcom/tencent/biz/pubaccount/weishi/util/aa;-><init>(Landroid/content/Context;)V
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-static {p1, v0}, Lcom/tencent/mobileqq/msf/sdk/AppNetConnInfo;->registerNetChangeReceiver(Landroid/content/Context;Lcom/tencent/mobileqq/msf/sdk/handler/INetEventHandler;)V
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-direct {p0, p1}, Lcom/tencent/biz/pubaccount/weishi/util/ab;->e(Landroid/content/Context;)V
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-direct {p0}, Lcom/tencent/biz/pubaccount/weishi/util/ab;->d()Ljava/lang/String;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p1
+
+    .line 26
+    sput-object p1, Lcom/tencent/biz/pubaccount/weishi/util/ab;->d:Ljava/lang/String;
+
+    .line 27
+    .line 28
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method private static final g(Landroid/content/Context;Z)V
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    const-string/jumbo v1, "onNetChangeEvent isNetEffective:"
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    const-string/jumbo v1, "WSNetHelper"
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-static {v1, v0}, Lcom/tencent/biz/pubaccount/weishi/util/x;->f(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 23
+    .line 24
+    .line 25
+    if-eqz p1, :cond_0
+
+    .line 26
+    .line 27
+    sget-object p1, Lcom/tencent/biz/pubaccount/weishi/util/ab;->a:Lcom/tencent/biz/pubaccount/weishi/util/ab;
+
+    .line 28
+    .line 29
+    invoke-direct {p1, p0}, Lcom/tencent/biz/pubaccount/weishi/util/ab;->e(Landroid/content/Context;)V
+
+    .line 30
+    .line 31
+    .line 32
+    goto :goto_0
+
+    .line 33
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 34
+    sput p0, Lcom/tencent/biz/pubaccount/weishi/util/ab;->c:I
+
+    .line 35
+    .line 36
+    :goto_0
+    sget-object p0, Lcom/tencent/biz/pubaccount/weishi/util/ab;->a:Lcom/tencent/biz/pubaccount/weishi/util/ab;
+
+    .line 37
+    .line 38
+    invoke-direct {p0}, Lcom/tencent/biz/pubaccount/weishi/util/ab;->d()Ljava/lang/String;
+
+    .line 39
+    .line 40
+    .line 41
+    return-void
+.end method
+
+
+# virtual methods
+.method public final b(Landroid/content/Context;)Ljava/lang/String;
+    .locals 0
+    .param p1    # Landroid/content/Context;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    invoke-direct {p0, p1}, Lcom/tencent/biz/pubaccount/weishi/util/ab;->f(Landroid/content/Context;)V
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object p1, Lcom/tencent/biz/pubaccount/weishi/util/ab;->d:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    return-object p1
+.end method
+
+.method public final c(Landroid/content/Context;)I
+    .locals 0
+    .param p1    # Landroid/content/Context;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    .line 1
+    invoke-direct {p0, p1}, Lcom/tencent/biz/pubaccount/weishi/util/ab;->f(Landroid/content/Context;)V
+
+    .line 2
+    .line 3
+    .line 4
+    sget p1, Lcom/tencent/biz/pubaccount/weishi/util/ab;->c:I
+
+    .line 5
+    .line 6
+    return p1
+.end method

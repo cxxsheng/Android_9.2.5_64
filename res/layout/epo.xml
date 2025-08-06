@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/d4d" android:paddingBottom="@dimen/n6" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/aw5" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/wzf" android:layout_width="wrap_content" android:layout_height="@dimen/n0" android:text="频道名" android:includeFontPadding="false" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/0i_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/na">
+        <com.tencent.biz.richframework.widget.RFWRoundImageView android:id="@id/0i7" android:layout_width="@dimen/mv" android:layout_height="@dimen/mv" app:a5y="true" />
+        <TextView android:textSize="@dimen/aw3" android:textColor="@color/qui_common_text_secondary_light" android:gravity="center_vertical" android:id="@id/fxo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="用户名" android:includeFontPadding="false" android:layout_marginStart="@dimen/n1" />
+        <TextView android:textSize="@dimen/aw3" android:textColor="@color/qui_common_text_tertiary" android:gravity="center_vertical" android:id="@id/0ic" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="发布了" android:includeFontPadding="false" android:layout_marginStart="@dimen/nd" />
+    </LinearLayout>
+</LinearLayout>

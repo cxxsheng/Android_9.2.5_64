@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.tvideo.view.TVideoIntroScrollInterceptFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/v2l" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:id="@id/v2q" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="@dimen/dfm" app:aom="h,16:9" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+        <FrameLayout android:background="@color/black" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap9="@id/v2q">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="23.0dip">
+                <TextView android:textSize="13.0dip" android:textColor="#80ffffff" android:id="@id/v2p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/v2n" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="15.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="15.0dip" />
+            </LinearLayout>
+            <FrameLayout android:layout_gravity="center|right|top" android:id="@id/az7" android:paddingLeft="15.0dip" android:paddingTop="10.0dip" android:paddingRight="18.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true">
+                <ImageView android:layout_gravity="right" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/mrt" />
+            </FrameLayout>
+            <com.tencent.mobileqq.tvideo.view.TVideoLoadingView android:id="@id/efs" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <com.tencent.mobileqq.tvideo.view.TVideoErrorStatusView android:id="@id/byk" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.tencent.mobileqq.tvideo.view.TVideoIntroScrollInterceptFrameLayout>

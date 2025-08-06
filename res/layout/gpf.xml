@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/2eq" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/2dx" android:layout_width="fill_parent" android:layout_height="wrap_content" android:adjustViewBounds="true" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <View android:id="@id/2e1" android:layout_width="0.0dip" android:layout_height="36.0dip" app:aoh="@id/2dx" app:aon="fic" app:ap6="fic" />
+    <View android:id="@id/2dy" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aoo="@id/2e3" app:ap6="fic" app:ap9="@id/2dx" />
+    <View android:id="@id/2dz" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap5="@id/2e3" app:ap9="@id/2dx" />
+    <View android:id="@id/2e0" android:layout_width="0.0dip" android:layout_height="16.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginHorizontal="8.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    <LinearLayout android:orientation="vertical" android:id="@id/2e3" android:paddingTop="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="100.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" android:layout_marginHorizontal="8.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip">
+            <TextView android:textSize="18.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/2eg" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:layout_marginEnd="16.0dip" app:aoo="@id/2ec" app:ap6="fic" app:ap_="fic" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/2ed" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxLines="1" android:singleLine="true" app:aon="@id/2eg" app:ap6="@id/2eg" app:ap9="@id/2eg" />
+            <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/2eh" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="4.0dip" app:8u="false" app:9g="@color/qui_common_border_superlight" app:9h="1.0dip" app:9l="90" app:ap6="@id/2ed" app:ap9="@id/2ed" />
+            <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/2ei" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginStart="12.0dip" app:8u="false" app:9g="@color/qui_common_border_superlight" app:9h="1.0dip" app:9l="90" app:ap6="@id/2eh" app:ap_="@id/2eh" />
+            <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/2ej" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginStart="12.0dip" app:8u="false" app:9g="@color/qui_common_border_superlight" app:9h="1.0dip" app:9l="90" app:ap6="@id/2ei" app:ap_="@id/2eh" />
+            <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/2ek" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:layout_marginStart="4.0dip" app:aoh="@id/2eh" app:aon="@id/2eg" app:ap5="@id/2ej" app:ap_="@id/2eh" app:apr="24.0dip" />
+            <com.tencent.biz.qqcircle.immersive.views.search.game.union.widget.QFSSearchGameUnionButtonContainer android:id="@id/2ec" android:layout_width="64.0dip" android:layout_height="32.0dip" app:aon="fic" app:ap_="fic" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/2el" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/2ez" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="16.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4gm" />
+            <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="2.0dip" android:src="@drawable/qui_chevron_down_icon_secondary_01" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/2e4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="16.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4gn" />
+            <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="2.0dip" android:src="@drawable/qui_chevron_up_icon_secondary_01" />
+        </LinearLayout>
+        <com.tencent.widget.RoundRectImageView android:id="@id/2e2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:adjustViewBounds="true" />
+        <LinearLayout android:orientation="vertical" android:id="@id/2e5" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include layout="@layout/gpg" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/2ea" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" />
+        </LinearLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/2e6" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include android:id="@id/head" app:aon="fic" app:ap6="fic" app:ap_="fic" layout="@layout/gpg" />
+            <include android:id="@id/2e7" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" app:aoh="fic" app:aoo="@id/iz_" app:ap6="fic" app:ap9="@id/head" layout="@layout/gpd" />
+            <View android:id="@id/iz_" android:layout_width="8.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aoo="@id/2e8" app:ap5="@id/2e7" app:ap_="@id/2e7" />
+            <include android:id="@id/2e8" android:layout_width="0.0dip" android:layout_height="wrap_content" app:aoh="fic" app:aoo="@id/iza" app:ap5="@id/iz_" app:ap_="@id/2e7" layout="@layout/gpd" />
+            <View android:id="@id/iza" android:layout_width="8.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aoo="@id/2e9" app:ap5="@id/2e8" app:ap_="@id/2e7" />
+            <include android:id="@id/2e9" android:layout_width="0.0dip" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap5="@id/iza" app:ap_="@id/2e7" layout="@layout/gpd" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/2e_" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include layout="@layout/gpg" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/2ea" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

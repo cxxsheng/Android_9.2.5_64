@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/vj9" android:focusable="false" android:layout_width="fill_parent" android:layout_height="@dimen/c92" app:b6b="3ch" />
+    <com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout android:id="@id/4ry" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ba5="false">
+        <com.tencent.mobileqq.flock.widget.FlockListRefreshHeader android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/49u" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout>
+    <com.tencent.mobileqq.flock.widget.FlockBlankView android:id="@id/vii" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

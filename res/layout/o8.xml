@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.RoundFrameLayout android:id="@id/ifd" android:layout_width="fill_parent" android:layout_height="fill_parent" xmlns:quisecnavbar="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/qui_common_bg_primary_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/vl9" android:layout_width="fill_parent" android:layout_height="wrap_content" quisecnavbar:a4_="" quisecnavbar:a4a="jfo" quisecnavbar:aqe="xoa" quisecnavbar:pl="" quisecnavbar:b58="jfo" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.tencent.mobileqq.selectmember.SelectedAndSearchBar android:id="@id/imi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" />
+            <com.tencent.widget.SwipPinnedHeaderExpandableListView android:id="@id/ec1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="@null" android:divider="@null" android:layout_below="@id/imi" android:contentDescription=" " />
+            <FrameLayout android:id="@id/result_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="-12.0dip" android:layout_below="@id/imi" />
+        </RelativeLayout>
+    </LinearLayout>
+</com.tencent.mobileqq.widget.RoundFrameLayout>

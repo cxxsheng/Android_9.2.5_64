@@ -1,0 +1,100 @@
+.class public Lcom/tencent/luggage/wxa/r4/f$h;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/mm/libmmwebrtc/delegate/LoadDelegate$ILoadLibrary;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/luggage/wxa/r4/f;->b0()Z
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Ljava/lang/String;
+
+.field public final synthetic b:Lcom/tencent/luggage/wxa/r4/f;
+
+
+# direct methods
+.method public constructor <init>(Lcom/tencent/luggage/wxa/r4/f;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/luggage/wxa/r4/f$h;->b:Lcom/tencent/luggage/wxa/r4/f;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/tencent/luggage/wxa/r4/f$h;->a:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public loadLibrary(Ljava/lang/String;)V
+    .locals 2
+
+    const-string/jumbo v0, "mmwebrtc"
+
+    .line 1
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 p1, 0x1
+
+    new-array p1, p1, [Ljava/lang/Object;
+
+    .line 2
+    iget-object v0, p0, Lcom/tencent/luggage/wxa/r4/f$h;->a:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    aput-object v0, p1, v1
+
+    const-string/jumbo v0, "Luggage.BaseAppBrandServiceLogic"
+
+    const-string/jumbo v1, "load libmmwebrtc.so by path: %s"
+
+    invoke-static {v0, v1, p1}, Lcom/tencent/luggage/wxa/un/w;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 3
+    iget-object p1, p0, Lcom/tencent/luggage/wxa/r4/f$h;->a:Ljava/lang/String;
+
+    invoke-static {p1}, Ljava/lang/System;->load(Ljava/lang/String;)V
+
+    goto :goto_0
+
+    .line 4
+    :cond_0
+    invoke-static {p1}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public loadLibrary(Ljava/lang/String;Ljava/lang/ClassLoader;)V
+    .locals 0
+
+    .line 5
+    invoke-static {p1}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+
+    return-void
+.end method

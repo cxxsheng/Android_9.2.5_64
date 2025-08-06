@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.flashtransfer.transferfileway.TransferFileWaySelectionItemRelativeLayout android:id="@id/5tt" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="72.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/icon" android:background="@drawable/lvx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="center" android:layout_centerVertical="true" android:layout_marginStart="@dimen/is" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_toStartOf="@id/yw" android:layout_toEndOf="@id/icon">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/title_container" android:layout_width="fill_parent" android:layout_height="20.0dip" android:layout_marginBottom="4.0dip">
+            <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginEnd="2.0dip" />
+            <com.tencent.biz.qui.quitagview.QUITagView android:gravity="center_vertical" android:id="@id/ja3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary_light" android:id="@id/bg6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/01p" />
+    </LinearLayout>
+    <ImageView android:id="@id/yw" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:layout_centerVertical="true" android:contentDescription="@null" android:layout_marginEnd="@dimen/iu" android:layout_alignParentEnd="true" />
+</com.tencent.mobileqq.flashtransfer.transferfileway.TransferFileWaySelectionItemRelativeLayout>

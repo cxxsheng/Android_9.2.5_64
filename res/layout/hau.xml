@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/7i_" android:background="@drawable/l5r" android:layout_width="fill_parent" android:layout_height="fill_parent" app:a1g="true" app:ao_="@string/zfy"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/5nh" android:background="@drawable/m4k" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginTop="4.0dip" android:contentDescription="小灰条" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/7ia" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" app:ap0="fic" app:ap9="@id/5nh">
+        <com.tencent.mobileqq.wink.editor.music.view.WinkMusicTab android:id="@id/j_o" android:layout_width="105.0dip" android:layout_height="32.0dip" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/7hz" android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/nrk" android:layout_marginEnd="4.0dip" app:aoh="fic" app:ap3="@id/7i0" app:ap_="fic" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/cj0" android:id="@id/7i0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="曲库" android:layout_marginEnd="10.0dip" app:aoh="fic" app:ap3="@id/7hm" app:ap_="fic" />
+            <ImageView android:id="@id/7hm" android:background="#7fffffff" android:layout_width="0.30000007dip" android:layout_height="9.0dip" android:layout_marginEnd="4.0dip" app:aoh="fic" app:ap3="@id/7ib" app:ap_="fic" />
+            <ImageView android:id="@id/7ib" android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/nrn" android:layout_marginEnd="4.0dip" app:aoh="fic" app:ap3="@id/7ic" app:ap_="fic" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/cj0" android:id="@id/7ic" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="搜索" android:layout_marginEnd="26.0dip" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <androidx.viewpager.widget.ViewPager android:id="@id/kwk" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoi="@id/7i8" app:ap9="@id/7ia" app:apa="1.0" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/7i8" android:background="@color/cgp" android:layout_width="fill_parent" android:layout_height="90.0dip" app:aoh="fic">
+        <com.tencent.biz.qui.quicheckbox.QUICheckBox android:layout_gravity="end" android:id="@id/7i6" android:clickable="true" android:layout_marginTop="23.0dip" android:checked="false" android:layout_marginStart="26.0dip" app:ap0="fic" app:ap_="fic" style="@style/a6y" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/cj0" android:id="@id/7i7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="原声" android:layout_marginStart="8.0dip" app:aoh="@id/7i6" app:ap1="@id/7i6" app:ap_="@id/7i6" />
+        <com.tencent.biz.qui.quicheckbox.QUICheckBox android:layout_gravity="end" android:id="@id/7i4" android:clickable="true" android:layout_marginTop="23.0dip" android:checked="false" android:layout_marginStart="23.0dip" app:ap1="@id/7i7" app:ap_="fic" app:apr="26.0dip" style="@style/a6y" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/cj0" android:id="@id/7i5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="配乐" app:aoh="@id/7i4" app:ap1="@id/7i4" app:ap_="@id/7i4" />
+        <ImageView android:id="@id/7i2" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/nrm" android:layout_marginEnd="4.0dip" app:aoh="@id/7i3" app:ap3="@id/7i3" app:ap_="@id/7i3" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/cj0" android:id="@id/7i3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="歌词" android:layout_marginEnd="18.0dip" app:aoh="@id/7id" app:ap3="@id/7id" app:ap_="@id/7id" />
+        <ImageView android:id="@id/7id" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/nrq" android:layout_marginEnd="4.0dip" app:aoh="@id/7ie" app:ap3="@id/7ie" app:ap_="@id/7ie" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/cj0" android:id="@id/7ie" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="21.0dip" android:text="音量" android:layout_marginEnd="26.0dip" app:ap4="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

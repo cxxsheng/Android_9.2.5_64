@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="107.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.qqui.RoundRectImageView android:id="@id/422" android:layout_width="52.0dip" android:layout_height="52.0dip" android:scaleType="centerCrop" app:aoi="@id/6k3" app:ap0="fic" app:ap4="fic" app:ap_="fic" app:apb="06p" />
+    <ImageView android:id="@id/427" android:visibility="gone" android:layout_width="9.0dip" android:layout_height="9.0dip" android:layout_marginTop="@dimen/na" android:layout_marginRight="@dimen/na" android:src="@drawable/skin_tips_dot" android:layout_alignParentRight="true" app:ap4="@id/422" app:ap_="@id/422" />
+    <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/6k3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="4.0dip" android:maxLines="1" android:layout_marginHorizontal="4.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap9="@id/422" />
+</androidx.constraintlayout.widget.ConstraintLayout>

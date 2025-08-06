@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:background="@drawable/kcs" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/up7" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="16.0dip" android:src="@drawable/kca" android:scaleType="fitCenter" android:contentDescription="@string/e2i" app:ap6="fic" app:ap_="fic" />
+        <ImageView android:id="@id/t35" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="16.0dip" android:src="@drawable/a3h" android:scaleType="fitCenter" android:contentDescription="@string/e2i" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/jqb" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_marginBottom="15.0dip" android:text="@string/e4c" android:layout_centerHorizontal="true" app:aon="fic" app:ap6="fic" />
+    </RelativeLayout>
+    <TextView android:textSize="14.0sp" android:textColor="#ff777777" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/0ln" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="20.0dip" android:maxLines="1" android:includeFontPadding="false" app:ap9="@id/jo9" />
+    <RelativeLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/fz0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="20.0dip" app:ap9="@id/0ln">
+        <TextView android:textSize="45.0sp" android:textColor="@color/tr" android:gravity="center_vertical" android:id="@id/fz1" android:paddingTop="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.00" android:singleLine="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="25.0sp" android:textStyle="bold" android:textColor="@color/tr" android:paddingTop="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="¥" android:includeFontPadding="false" android:layout_toLeftOf="@id/fz1" />
+    </RelativeLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/3qc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" app:aoc="true" app:aoi="@id/08z" app:ap9="@id/fz0">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/095" android:layout_width="fill_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+    </androidx.core.widget.NestedScrollView>
+    <Button android:textSize="@dimen/ayp" android:textColor="@color/al3" android:id="@id/08z" android:background="@drawable/kc_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/65q" app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/ak3" />
+</androidx.constraintlayout.widget.ConstraintLayout>

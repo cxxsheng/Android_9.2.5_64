@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="77.0dip" android:layout_height="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.timi.game.ui.widget.rc.RCImageView android:id="@id/vwk" android:layout_width="77.0dip" android:layout_height="16.0dip" android:src="@drawable/o6f" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/vwn" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="3.7999878dip" />
+    <TextView android:textSize="8.0sp" android:textStyle="bold|italic" android:textColor="#ffffffff" android:id="@id/vwt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="3.0dip" android:text="x10" android:layout_toRightOf="@id/vwn" android:layout_centerVertical="true" />
+    <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="9.0sp" android:textColor="#ffffffff" android:id="@id/vwm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="专车" android:layout_toRightOf="@id/vwt" android:layout_centerVertical="true" />
+</RelativeLayout>

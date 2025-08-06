@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/bb4" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/vec" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aoi="@id/z8p" app:ap_="fic" />
+    <FrameLayout android:background="@drawable/ocn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:translationY="-18.0dip" app:ap_="@id/z8p" />
+    <LinearLayout android:orientation="vertical" android:id="@id/z8p" android:background="@color/bb7" android:layout_width="fill_parent" android:layout_height="270.0dip" app:aoh="fic">
+        <RelativeLayout android:id="@id/z1u" android:layout_width="fill_parent" android:layout_height="60.0dip">
+            <ImageView android:id="@id/aoo" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="20.0dip" android:src="@drawable/m4b" android:layout_alignParentLeft="true" />
+            <ImageView android:id="@id/u_g" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="20.0dip" android:src="@drawable/m4a" android:layout_alignParentRight="true" />
+            <ImageView android:id="@id/0fx" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="20.0dip" android:src="@drawable/op5" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="121.0dip">
+            <LinearLayout android:gravity="center_horizontal" android:id="@id/ysq" android:layout_width="fill_parent" android:layout_height="@dimen/n2">
+                <TextView android:textSize="@dimen/ayk" android:textColor="#8cffffff" android:id="@id/6n3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/7o7" />
+            </LinearLayout>
+            <com.tencent.mobileqq.wink.editor.view.WinkSegClipView android:id="@id/4fn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/ysq" app:axu="true" app:b8l="false" />
+        </RelativeLayout>
+        <include android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="26.0dip" android:layout_marginTop="20.0dip" layout="@layout/i5p" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

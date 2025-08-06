@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/lql" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:id="@id/jg8" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+        <include android:visibility="visible" layout="@layout/ccl" />
+        <com.tencent.mobileqq.banner.TipsBar android:id="@id/lkb" android:layout_width="fill_parent" android:layout_height="wrap_content" app:qj="true" />
+        <com.tencent.mobileqq.qwallet.hb.send.view.impl.ViewPagerTabLayout2 android:id="@id/j_o" android:layout_width="fill_parent" android:layout_height="56.0dip" />
+        <androidx.viewpager.widget.ViewPager android:id="@id/meu" android:visibility="visible" android:persistentDrawingCache="animation" android:layout_width="fill_parent" android:layout_height="fill_parent" android:flipInterval="30" android:overScrollMode="never" />
+    </LinearLayout>
+</RelativeLayout>

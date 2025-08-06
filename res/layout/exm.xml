@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="horizontal" android:background="@drawable/guild_setting_common_bg_selector" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="8.0dip" app:ahl="@drawable/guild_vector_icon_add_primary" app:ahm="1.37" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/guild_skin_content_text" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="新建身份组" />
+    </LinearLayout>
+</FrameLayout>

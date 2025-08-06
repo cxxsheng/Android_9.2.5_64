@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/c8f"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/ayw" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_horizontal" android:id="@id/7qm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mo" android:text="@string/2t9" android:includeFontPadding="false" />
+    <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_horizontal" android:id="@id/7qh" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ng" android:layout_marginBottom="@dimen/c8m" android:text="@string/2sj" android:includeFontPadding="false" />
+    <com.tencent.mobileqq.widget.RoundRelativeLayout android:id="@id/7qn" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/7qo" android:layout_width="fill_parent" android:layout_height="260.0dip" android:src="@drawable/n5w" android:scaleType="fitCenter" />
+    </com.tencent.mobileqq.widget.RoundRelativeLayout>
+    <com.tencent.biz.qui.quibutton.QUIButton android:layout_gravity="center_horizontal" android:id="@id/7oi" android:layout_width="188.0dip" android:layout_marginTop="@dimen/n4" android:layout_marginBottom="@dimen/ne" android:scaleType="center" android:text="@string/2sy" android:includeFontPadding="false" style="@style/a5z" />
+</LinearLayout>

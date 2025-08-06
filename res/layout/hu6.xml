@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="vertical" android:id="@id/5_u" android:background="@drawable/ltn" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="98.0dip" android:layout_alignParentBottom="true">
+        <RelativeLayout android:id="@id/5m8" android:layout_width="fill_parent" android:layout_height="49.0dip">
+            <TextView android:textSize="@dimen/ayo" android:textStyle="bold" android:textColor="#ff1a1a1a" android:id="@id/5_w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/749" android:layout_centerInParent="true" />
+            <ImageView android:id="@id/5_q" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/o9_" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:id="@id/5_t" android:background="@drawable/ltj" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="31.0dip" android:text="@string/735" android:layout_alignParentBottom="true" />
+        <com.tencent.timi.game.team.impl.setting.ui.VerticalNestedScrollView android:id="@id/ud9" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/5_t" android:layout_below="@id/5m8">
+            <com.tencent.timi.game.team.impl.setting.ui.TeamConfigContainerView android:id="@id/58t" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+        </com.tencent.timi.game.team.impl.setting.ui.VerticalNestedScrollView>
+        <com.tencent.timi.game.base.ui.TimiGamePageLoadingView android:id="@id/5_v" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </RelativeLayout>
+</RelativeLayout>

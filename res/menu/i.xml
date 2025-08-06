@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/odr" android:id="@id/z8s" android:title="@string/7um" app:b8_="suh" />
+    <item android:id="@id/z8y" android:title="@string/7up" app:b8_="suh" />
+</menu>

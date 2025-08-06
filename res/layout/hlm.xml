@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.appbar.AppBarLayout android:theme="@style/ack" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="wrap_content" app:acn="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.CollapsingToolbarLayout android:layout_width="fill_parent" android:layout_height="wrap_content" app:aq2="ii8|4sr" app:bgn="false">
+        <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/tvm" android:layout_width="fill_parent" android:layout_height="137.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="5.0dip" app:fk="6.0dip">
+            <com.tencent.mobileqq.guild.component.banner.BannerLayout android:id="@id/tvl" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" app:9d="true">
+                <com.tencent.mobileqq.guild.component.banner.indicator.SimpleBannerIndicator android:layout_gravity="bottom|center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" app:al_="@drawable/lj_" app:ala="8.0dip" app:alb="8.0dip" app:ald="8.0dip" app:ale="8.0dip" app:alf="8.0dip" />
+            </com.tencent.mobileqq.guild.component.banner.BannerLayout>
+        </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+    </com.google.android.material.appbar.CollapsingToolbarLayout>
+</com.google.android.material.appbar.AppBarLayout>

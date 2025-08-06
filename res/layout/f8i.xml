@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/b_7" android:background="@drawable/guild_token_setting_round_rect_8_normal_white" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="56.0dip" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="24.0dip" android:layout_height="24.0dip">
+        <View android:layout_gravity="center" android:background="@drawable/guild_token_oral_icon_primary" android:layout_width="18.0dip" android:layout_height="18.0dip" />
+        <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/qui_common_icon_primary" android:layout_gravity="center" android:id="@id/05i" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+    </FrameLayout>
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/48e" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:singleLine="true" android:layout_weight="1.0" android:layout_marginHorizontal="8.0dip" />
+    <ImageView android:layout_gravity="end|center" android:id="@id/4ta" android:padding="2.0dip" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/guild_qui_chat_settings_secondary" />
+</LinearLayout>

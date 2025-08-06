@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.wink.view.RoundCorneredRelativeLayout android:background="@drawable/qvideo_skin_qqwink_editor_template_holder_background" android:layout_width="64.0dip" android:layout_height="64.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/dq8" android:background="@drawable/guild_setting_common_bg_selector" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="51.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/b_7" android:layout_width="fill_parent" android:layout_height="51.0dip" android:layout_alignParentTop="true">
+        <CheckBox android:id="@id/4g3" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="16.0dip" style="@style/av2" />
+        <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/xyu" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginLeft="16.0dip" android:scaleType="centerCrop" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/guild_skin_content_text" android:ellipsize="end" android:gravity="center" android:id="@id/y2f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:maxWidth="200.0dip" android:minWidth="24.0dip" android:text="成员名字" android:singleLine="true" android:includeFontPadding="false" />
+        <ImageView android:gravity="center_vertical" android:id="@id/x44" android:layout_width="wrap_content" android:layout_height="14.0dip" android:adjustViewBounds="true" android:layout_marginStart="@dimen/na" />
+        <com.tencent.mobileqq.guild.client.widget.GuildClientIdentityView android:layout_gravity="center_vertical" android:id="@id/y1o" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginLeft="4.0dip" />
+    </LinearLayout>
+    <ImageView android:gravity="center" android:id="@id/bfq" android:background="@drawable/guild_member_delete" android:focusable="false" android:clickable="true" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

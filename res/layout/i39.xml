@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/7g8" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:orientation="horizontal" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" app:ap_="fic">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/7jf" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:src="@drawable/qui_close" android:layout_marginStart="8.0dip" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="bottom|center" android:id="@id/jq_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" android:text="@string/7ug" />
+    </FrameLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/7fs" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="@dimen/c91" app:aoh="fic" app:ap9="@id/title">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/7g7" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <include android:id="@id/7ft" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/i38" />
+            <include android:id="@id/7fy" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/i32" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include android:id="@id/7jr" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="@dimen/c91" app:aoh="fic" app:ap0="fic" app:ap9="@id/title" layout="@layout/i5l" />
+</androidx.constraintlayout.widget.ConstraintLayout>

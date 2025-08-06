@@ -1,0 +1,19 @@
+.class public interface abstract Lcom/tencent/hippy/qq/view/tkd/common/HippyTKDSkinHandler$HippyQBCommonSkin;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/hippy/qq/view/tkd/common/HippyTKDSkinHandler;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "HippyQBCommonSkin"
+.end annotation
+
+
+# virtual methods
+.method public abstract hippySwitchSkin()V
+.end method

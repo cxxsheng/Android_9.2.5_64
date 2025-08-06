@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="72.0" android:viewportHeight="72.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ff07c160" android:pathData="M28.5,65.055L28.5,45.471L46.963,63.934C43.567,65.268 39.869,66 36,66C33.41,66 30.897,65.672 28.5,65.055L28.5,65.055Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#ff91d300" android:pathData="M24,63.504C18.196,60.968 13.35,56.649 10.154,51.24L24,37.393L24,63.504L24,63.504Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffc300" android:pathData="M8.066,46.963C6.732,43.567 6,39.869 6,36C6,33.41 6.328,30.897 6.945,28.5L26.529,28.5L8.066,46.963L8.066,46.963Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#fffa9d3b" android:pathData="M8.496,24C11.032,18.196 15.351,13.35 20.76,10.154L34.607,24L8.496,24Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#fffa5151" android:pathData="M36,6C38.59,6 41.103,6.328 43.5,6.945L43.5,26.529L25.037,8.066C28.433,6.732 32.131,6 36,6Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#ff6467f0" android:pathData="M48,8.496C53.804,11.032 58.65,15.351 61.846,20.76L48,34.607L48,8.496Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#ff1485ee" android:pathData="M63.934,25.037C65.268,28.433 66,32.131 66,36C66,38.59 65.672,41.103 65.055,43.5L45.471,43.5L63.934,25.037L63.934,25.037Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#ff10aeff" android:pathData="M63.504,48C60.968,53.804 56.649,58.65 51.24,61.846L37.393,48L63.504,48L63.504,48Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+</vector>

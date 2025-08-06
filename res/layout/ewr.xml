@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/4e2" android:layout_width="fill_parent" android:layout_height="fill_parent" app:b6b="3ch" />
+    <ImageView android:id="@id/a43" android:visibility="gone" android:layout_width="@dimen/n_" android:layout_height="fill_parent" android:src="@drawable/qui_chevron_left_selector" android:contentDescription="@string/u3" android:paddingStart="@dimen/ng" android:paddingEnd="@dimen/ng" android:layout_marginStart="@dimen/ng" />
+</merge>

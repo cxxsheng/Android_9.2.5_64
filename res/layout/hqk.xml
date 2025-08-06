@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="28.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/vcn" android:layout_width="wrap_content" android:layout_height="28.0dip" android:layout_marginRight="6.0dip">
+        <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:layout_gravity="center_horizontal" android:id="@id/t7q" android:layout_width="26.0dip" android:layout_height="26.0dip" />
+        <TextView android:textSize="7.0dip" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/4bb" android:background="@drawable/lqq" android:layout_width="wrap_content" android:layout_height="10.0dip" android:minWidth="24.0dip" android:maxLines="1" android:singleLine="true" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/4et" android:layout_width="wrap_content" android:layout_height="28.0dip" android:layout_marginRight="6.0dip">
+        <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:layout_gravity="center_horizontal" android:id="@id/t7v" android:layout_width="26.0dip" android:layout_height="26.0dip" />
+        <TextView android:textSize="7.0dip" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/4bc" android:background="@drawable/lqr" android:layout_width="wrap_content" android:layout_height="10.0dip" android:minWidth="24.0dip" android:maxLines="1" android:singleLine="true" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/5hu" android:layout_width="wrap_content" android:layout_height="28.0dip" android:layout_marginRight="6.0dip">
+        <com.tencent.timi.game.userinfo.api.view.AvatarRoundImageView android:layout_gravity="center_horizontal" android:id="@id/t7x" android:layout_width="26.0dip" android:layout_height="26.0dip" />
+        <TextView android:textSize="7.0dip" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/4bd" android:background="@drawable/lqs" android:layout_width="wrap_content" android:layout_height="10.0dip" android:minWidth="24.0dip" android:maxLines="1" android:singleLine="true" />
+    </FrameLayout>
+    <TextView android:textSize="9.0dip" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/5sw" android:background="@drawable/lqt" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginLeft="2.0dip" android:minWidth="28.0dip" />
+</LinearLayout>

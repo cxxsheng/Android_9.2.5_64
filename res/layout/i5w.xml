@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:layout_width="124.0dip" android:layout_height="124.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="#fff5f5f5" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:layout_gravity="end|center|top" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/qvideo_skin_checkbox_image_add_disable" android:layout_marginEnd="6.0dip" />
+</FrameLayout>

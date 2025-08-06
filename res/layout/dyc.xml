@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/lqn" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/jo4" android:layout_width="fill_parent" android:layout_height="56.0dip" android:text="@string/yx1" app:aon="fic" app:ap_="fic" />
+    <ImageView android:id="@id/yqg" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/o6a" android:layout_marginEnd="21.0dip" app:aoh="@id/4ur" app:aon="fic" app:ap_="fic" />
+    <View android:id="@id/4ur" android:background="#1fffffff" android:layout_width="fill_parent" android:layout_height="1.0dip" app:ap9="@id/jo4" />
+    <LinearLayout android:orientation="vertical" android:id="@id/yqh" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap9="@id/4ur">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="40.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center_vertical" android:id="@id/jfs" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="@string/yx3" android:layout_marginStart="16.0dip" android:textFontWeight="600" />
+            <ImageView android:id="@id/ztr" android:layout_width="7.0dip" android:layout_height="7.0dip" android:src="@drawable/o4q" android:layout_centerVertical="true" android:layout_marginEnd="60.0dip" android:layout_alignParentEnd="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/zts" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/yx2" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" android:textFontWeight="600" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="40.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="@string/yxb" android:layout_marginStart="16.0dip" android:textFontWeight="600" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/6tv" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" android:textFontWeight="600" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="40.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="@string/ywz" android:layout_marginStart="16.0dip" android:textFontWeight="600" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/481" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" android:textFontWeight="600" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="40.0dip">
+            <RelativeLayout android:id="@id/6tw" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="@string/yxa" android:layout_marginStart="16.0dip" android:textFontWeight="600" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/black" android:gravity="center" android:background="@drawable/lua" android:layout_width="28.0dip" android:layout_height="16.0dip" android:text="@string/yxd" android:layout_centerVertical="true" android:layout_marginStart="68.0dip" android:textFontWeight="500" />
+            </RelativeLayout>
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/6ty" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="40.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="@string/ywx" android:layout_marginStart="16.0dip" android:textFontWeight="600" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/ugj" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" android:textFontWeight="600" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="40.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="@string/ywy" android:layout_marginStart="16.0dip" android:textFontWeight="600" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/z81" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" android:textFontWeight="600" />
+        </RelativeLayout>
+    </LinearLayout>
+    <TextView android:textSize="14.0sp" android:textColor="#ff00a3ff" android:id="@id/yqi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="44.0dip" android:text="@string/yx0" app:aoh="fic" app:aon="fic" app:ap0="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

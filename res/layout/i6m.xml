@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.multicard.MultiCardCustomLayout android:id="@id/if5" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/a87" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitStart" />
+    <RelativeLayout android:id="@id/a39" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" />
+    <com.tencent.mobileqq.activity.aio.zplan.ZPlanIntimateContentItemFriendInfoView android:id="@id/7pp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/jqb" />
+    <RelativeLayout android:orientation="horizontal" android:id="@id/4af" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/a39" android:layout_centerHorizontal="true" />
+    <com.tencent.mobileqq.activity.aio.zplan.ZPlanCoupleScrollView android:id="@id/iig" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:layout_gravity="right" android:id="@id/5rf" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="480.0dip" />
+            <include layout="@layout/fcm" />
+        </LinearLayout>
+    </com.tencent.mobileqq.activity.aio.zplan.ZPlanCoupleScrollView>
+    <include layout="@layout/m1" />
+</com.tencent.mobileqq.multicard.MultiCardCustomLayout>

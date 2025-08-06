@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/lws" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/na" android:layout_marginRight="@dimen/na" android:layout_marginBottom="@dimen/ni" android:layout_marginHorizontal="@dimen/na"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/4k5" android:visibility="gone" android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:layout_marginTop="@dimen/ni" android:layout_alignParentTop="true" android:layout_marginEnd="@dimen/ni" android:layout_alignParentEnd="true" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingTop="@dimen/mv" android:layout_width="wrap_content" android:layout_height="104.0dip" android:layout_centerInParent="true">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/5xi" android:layout_width="@dimen/nc" android:layout_height="@dimen/nc" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_horizontal" android:id="@id/5xk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/na" android:text="嘻嘻哈哈" android:lineHeight="@dimen/mz" />
+        <TextView android:textSize="@dimen/aw2" android:textColor="@color/qui_common_brand_standard" android:id="@id/4k3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="已佩戴" />
+    </LinearLayout>
+</RelativeLayout>

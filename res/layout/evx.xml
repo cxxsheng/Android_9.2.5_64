@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/4pk" android:layout_width="fill_parent" android:layout_height="16.0dip" android:layout_marginTop="2.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/4pj" android:layout_width="12.0dip" android:layout_height="12.0dip" android:scaleType="centerInside" app:om="6.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary_light" android:ellipsize="end" android:gravity="center|left" android:id="@id/4pl" android:layout_width="fill_parent" android:layout_height="16.0dip" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.ui.widget.RoundCornerLinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/b0r" android:layout_width="wrap_content" android:layout_height="wrap_content" app:dw="@dimen/bsn"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/bdr" android:textColor="@color/b0s" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/jsg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bsr" android:layout_marginTop="@dimen/bss" android:layout_marginRight="@dimen/bsr" android:layout_marginBottom="@dimen/bss" android:maxWidth="@dimen/bsu" android:maxLines="5" />
+</com.tencent.mm.ui.widget.RoundCornerLinearLayout>

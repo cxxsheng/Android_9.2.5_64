@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="start|center" android:id="@id/tyr" android:background="@drawable/guild_hash_tag_item_background_theme_version2_token" android:layout_width="fill_parent" android:layout_height="@dimen/c91" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.richframework.widget.RFWRoundImageView android:id="@id/txu" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="16.0dip" android:layout_marginStart="16.0dip" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center|left" android:id="@id/ato" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="16.0dip" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" android:layout_weight="1.0" />
+    <ImageView android:gravity="center_vertical" android:id="@id/tz6" android:background="@drawable/qui_tick_brand_standard" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="16.0dip" />
+</LinearLayout>

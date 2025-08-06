@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="bottom" android:orientation="vertical" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="53.329987dip" android:layout_height="42.329987dip" android:src="@drawable/guild_no_join_hi_icon" android:layout_above="@id/7dv" android:layout_marginEnd="39.0dip" android:layout_alignParentEnd="true" />
+    <TextView android:textSize="30.0dip" android:textColor="@color/black" android:id="@id/7dv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="17.0dip" android:text="欢迎来到腾讯频道" android:layout_above="@id/xpk" android:fontFamily="PingFangSC-Semibold" android:layout_marginEnd="35.0dip" android:layout_alignParentEnd="true" />
+    <ImageView android:id="@id/xpk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="23.0dip" android:layout_marginBottom="132.0dip" android:scaleType="fitEnd" android:layout_alignParentBottom="true" android:layout_marginEnd="25.599976dip" android:layout_alignParentEnd="true" />
+</RelativeLayout>

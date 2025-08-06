@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.widgets.RoundFrameLayout android:id="@id/144" android:background="@color/qvideo_skin_color_btn_primary_normal" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="32.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="13.0dip" android:textColor="@color/cj0" android:layout_gravity="center" android:id="@id/143" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textFontWeight="500" />
+    <ViewFlipper android:id="@id/145" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:measureAllChildren="false" android:inAnimation="@anim/t4" android:outAnimation="@anim/t6" android:flipInterval="3000">
+        <TextView android:textSize="13.0dip" android:textColor="@color/cj0" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3zw" android:textFontWeight="500" />
+        <TextView android:textSize="13.0dip" android:textColor="@color/cj0" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3zx" android:textFontWeight="500" />
+        <TextView android:textSize="13.0dip" android:textColor="@color/cj0" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3zy" android:textFontWeight="500" />
+    </ViewFlipper>
+</com.tencent.biz.qqcircle.widgets.RoundFrameLayout>

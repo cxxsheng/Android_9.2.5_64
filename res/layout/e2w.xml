@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/bg_texture" android:layout_width="fill_parent" android:layout_height="fill_parent" formItem:qw="contact_list_bg"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:tencent="http://schemas.android.com/apk/res/com.tencent.mobileqq"
+  xmlns:formItem="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/tmo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/d7d" formItem:b2="jsv" formItem:ih="@string/zl2" formItem:qi="true" />
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/tn2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/al0" formItem:b2="abp" formItem:ih="@string/zkq" formItem:qi="true" />
+        <TextView android:paddingLeft="@dimen/aes" android:paddingRight="@dimen/aes" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/zje" style="@style/azf" />
+    </LinearLayout>
+</RelativeLayout>

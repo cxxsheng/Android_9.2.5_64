@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/knd" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:mobileqq="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/jp4" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/bwi" />
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/6zi" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:id="@id/kes" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="32.0dip" />
+        <com.tencent.mobileqq.widget.VerifyCodeView android:id="@id/6zk" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginTop="44.0dip" android:layout_marginStart="32.0dip" mobileqq:a1p="40.0dip" mobileqq:a1r="40.0dip" mobileqq:blz="@color/qui_common_text_primary" mobileqq:bm0="@color/qui_common_feedback_error" mobileqq:bm2="10.0dip" mobileqq:bm3="29.0" mobileqq:bm4="6" />
+        <TextView android:enabled="false" android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_link" android:ellipsize="middle" android:gravity="center" android:id="@id/aji" android:clickable="false" android:layout_width="wrap_content" android:layout_height="19.0dip" android:layout_marginLeft="32.0dip" android:layout_marginTop="14.5dip" android:layout_marginRight="32.0dip" android:singleLine="true" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/lcz" android:layout_width="fill_parent" android:layout_height="56.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="17.0sp" android:textColor="@color/qwallet_black_fit_night_mode_color" android:id="@id/3ey" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <RelativeLayout android:id="@id/3f0" android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@drawable/fs6" app:aoh="fic" app:aoo="@id/3ez" app:ap_="fic" />
+    <ImageView android:id="@id/3ez" android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@drawable/fs6" app:aoh="fic" app:aoo="@id/3f1" app:ap_="fic" />
+    <TextView android:textSize="14.0sp" android:textColor="#ff999999" android:gravity="center" android:id="@id/3f1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:paddingStart="4.0dip" android:paddingEnd="8.0dip" app:aoh="fic" app:aoo="@id/3ew" app:ap_="fic" />
+    <ImageView android:id="@id/3ew" android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@drawable/kd1" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    <View android:id="@id/3ex" android:background="@drawable/qui_common_border_standard_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0px" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

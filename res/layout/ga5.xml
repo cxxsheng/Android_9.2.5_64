@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="top" android:id="@id/1n5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleAsyncTextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/1n4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="7.0dip" android:maxLines="2" android:layout_toLeftOf="@id/1n2" android:layout_alignParentLeft="true" />
+    <ImageView android:id="@id/1n3" android:background="@drawable/mi3" android:visibility="gone" android:layout_width="38.0dip" android:layout_height="17.0dip" android:layout_marginTop="2.0dip" android:layout_below="@id/1n4" />
+    <FrameLayout android:id="@id/1n2" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginLeft="12.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true">
+        <ImageView android:layout_gravity="center_horizontal" android:layout_width="23.0dip" android:layout_height="23.0dip" android:src="@drawable/nsj" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1mz" android:background="@drawable/kfc" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_below="@id/1n4">
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/1ne" android:layout_width="@dimen/d0m" android:layout_height="@dimen/d0m" android:layout_marginLeft="8.0dip" android:layout_marginRight="4.0dip" app:8u="false" app:9l="90" />
+        <com.tencent.biz.qqcircle.widgets.QFSVipNickNameAndIconView android:textSize="14.0sp" android:textColor="@color/cj0" android:ellipsize="end" android:id="@id/1n0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="180.0dip" android:singleLine="true" android:layout_marginEnd="12.0dip" app:akl="8.0dip" app:ami="true" app:ay6="@color/cj0" app:bls="16.0dip" app:bmb="15.0dip" />
+        <com.tencent.biz.qqcircle.widgets.QFSAdFollowView android:textSize="14.0dip" android:id="@id/1my" android:visibility="gone" android:layout_marginRight="8.0dip" android:layout_marginEnd="8.0dip" style="@style/ayg" />
+    </LinearLayout>
+</RelativeLayout>

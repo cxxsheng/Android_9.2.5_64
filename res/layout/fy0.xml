@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:paddingBottom="@dimen/df0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/5xe" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:id="@id/skc" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/dez">
+        <com.tencent.mobileqq.widget.inputview.QUISingleLineInputView android:textSize="17.0sp" android:id="@id/5x8" android:background="@drawable/qui_common_bg_bottom_light_bg_corner_12" android:layout_width="fill_parent" android:layout_height="@dimen/df2" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:maxLines="1" android:singleLine="true" android:textAlignment="center" android:layout_marginHorizontal="16.0dip" app:b42="输入文本" app:b45="10" app:b47="false" app:b48="true" app:b49="3az" />
+    </LinearLayout>
+</FrameLayout>

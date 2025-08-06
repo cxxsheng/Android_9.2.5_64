@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/ug6" android:layout_width="fill_parent" android:layout_height="@dimen/di8" android:layout_marginBottom="@dimen/di9">
+        <ImageView android:id="@id/696" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="16.0dip" android:src="@drawable/qui_chevron_left" android:layout_centerVertical="true" />
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="编辑封面" android:layout_centerInParent="true" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="14.0sp" android:textStyle="bold" android:gravity="center" android:id="@id/6_q" android:layout_width="64.0dip" android:layout_height="32.0dip" android:layout_marginRight="16.0dip" android:text="保存" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/a6f" />
+    </RelativeLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/0g5" android:background="@color/qvideo_skin_color_bg_default" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_above="@id/yt8" android:layout_below="@id/ug6">
+        <FrameLayout android:layout_gravity="center" android:id="@id/71q" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+        <ImageView android:layout_gravity="center" android:id="@id/71o" android:layout_width="274.0dip" android:layout_height="fill_parent" android:scaleType="centerCrop" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+        <com.tencent.mobileqq.wink.editor.view.BorderCoverView android:layout_gravity="center" android:id="@id/71n" android:background="@drawable/kf1" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="@id/71q" app:ap0="@id/71q" app:ap4="@id/71q" app:ap_="@id/71q" />
+        <com.tencent.mobileqq.wink.view.WinkStickerFrameLayout android:layout_gravity="center" android:id="@id/71p" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="@id/71q" app:ap0="@id/71q" app:ap4="@id/71q" app:ap_="@id/71q" />
+        <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary_light" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/6qz" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="使用双指缩放" android:shadowColor="#4d000000" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="2.0" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ufz" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginBottom="13.0dip" android:layout_alignParentBottom="true">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/757" android:background="@drawable/qvideo_skin_wink_publish_cover_bottom_btn_bg" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="7.5dip" android:layout_weight="1.0" android:layout_centerVertical="true">
+            <ImageView android:background="@drawable/qui_image" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="6.0dip" android:layout_toLeftOf="@id/ufz" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="@dimen/b5y" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="封面模板" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/74x" android:background="@drawable/qvideo_skin_wink_publish_cover_bottom_btn_bg" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginLeft="7.5dip" android:layout_marginRight="16.0dip" android:layout_weight="1.0" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <ImageView android:background="@drawable/qui_edit_imgviewer" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="6.0dip" android:layout_toLeftOf="@id/ufz" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="@dimen/b5y" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="添加文字" android:layout_centerInParent="true" />
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/yt8" android:layout_width="fill_parent" android:layout_height="186.0dip" android:layout_marginTop="16.0dip" android:layout_above="@id/ufz">
+        <LinearLayout android:orientation="horizontal" android:id="@id/6ku" android:layout_width="fill_parent" android:layout_height="40.0dip">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/b5y" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/56d" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="视频帧" android:layout_centerInParent="true" />
+                <View android:id="@id/56f" android:background="@drawable/jkf" android:layout_width="15.0dip" android:layout_height="2.0dip" android:layout_marginTop="38.0dip" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/b5y" android:textStyle="bold" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/564" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="相册导入" android:layout_centerInParent="true" />
+                <View android:id="@id/565" android:background="@drawable/jkf" android:visibility="gone" android:layout_width="15.0dip" android:layout_height="2.0dip" android:layout_marginTop="38.0dip" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <View android:background="@drawable/l7a" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="40.0dip" />
+        <RelativeLayout android:id="@id/6kr" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/6ku" android:layout_centerHorizontal="true">
+            <RelativeLayout android:id="@id/6ko" android:background="@drawable/m38" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+                <ImageView android:background="@drawable/l77" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="11.0dip" android:layout_centerInParent="true" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/6ks" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+                <com.tencent.biz.qqstory.storyHome.discover.RoundCornerImageView android:id="@id/6_x" android:layout_width="64.0dip" android:layout_height="64.0dip" android:scaleType="centerCrop" android:layout_centerVertical="true" app:pw="4.0dip" />
+                <com.tencent.biz.qqstory.storyHome.discover.RoundCornerImageView android:layout_width="64.0dip" android:layout_height="64.0dip" android:src="#80000000" android:scaleType="centerCrop" android:layout_centerVertical="true" app:pw="4.0dip" />
+                <ImageView android:layout_width="33.0dip" android:layout_height="33.0dip" android:src="@drawable/ohg" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary_light" android:id="@id/6kt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="108.0dip" android:text="点击上传图片" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/56e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/6ku">
+            <com.tencent.mobileqq.wink.editor.clipping.timeline.widget.panel.TimelinePanel android:id="@id/75x" android:layout_width="fill_parent" android:layout_height="54.0dip" android:layout_marginTop="24.0dip" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary_light" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_marginTop="23.0dip" android:text="拖动选择视频帧" android:layout_below="@id/75x" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <com.tencent.mobileqq.wink.pubcover.WinkCoverBgSelectListView android:id="@id/71m" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="32.0dip" android:layout_marginRight="32.0dip" android:layout_marginBottom="28.0dip" android:layout_above="@id/yt8" />
+    <ViewStub android:id="@id/ufr" android:layout="@layout/h_k" android:layout_width="fill_parent" android:layout_height="290.0dip" android:layout_alignParentBottom="true" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    <ViewStub android:id="@id/ufs" android:layout="@layout/hbr" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentBottom="true" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    <ViewStub android:id="@id/ufq" android:layout="@layout/hbr" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+</RelativeLayout>

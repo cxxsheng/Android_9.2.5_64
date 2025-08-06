@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="bottom" android:id="@id/1ry" android:background="@drawable/qvideo_skin_shape_default_bg_top_r8" android:layout_width="fill_parent" android:layout_height="342.0dip" />
+    <View android:id="@id/1sh" android:background="@drawable/qvideo_skin_shape_default_bg_top_r8" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="38.0dip" android:layout_marginEnd="180.0dip" />
+    <ImageView android:layout_gravity="end" android:id="@id/y_v" android:layout_width="201.0dip" android:layout_height="126.0dip" />
+    <LinearLayout android:orientation="vertical" android:paddingTop="18.0dip" android:paddingBottom="28.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="41.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" android:layout_marginStart="8.0dip">
+            <ImageView android:id="@id/21v" android:layout_width="100.0dip" android:layout_height="32.0dip" />
+            <TextView android:textSize="24.0dip" android:textStyle="bold" android:textColor="@color/qvideo_skin_color_text_primary" android:id="@id/2kp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="是什么" />
+        </LinearLayout>
+        <com.tencent.biz.qqcircle.immersive.views.banner.QFSImageBanner android:id="@id/1rk" android:layout_width="fill_parent" android:layout_height="191.0dip" />
+        <com.tencent.biz.qqcircle.immersive.views.QFSBannerPointIndicator android:layout_gravity="center" android:id="@id/1zh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="20.0dip" />
+        <com.tencent.biz.qqcircle.widgets.QFSPressEffectTextView android:textSize="17.0dip" android:textColor="@color/cj0" android:gravity="center" android:id="@id/18d" android:background="@drawable/kjc" android:layout_width="fill_parent" android:layout_height="45.0dip" android:text="@string/43z" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="end" android:id="@id/1m1" android:padding="16.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginTop="42.0dip" android:src="@drawable/qvideo_skin_icon_general_close_primary" />
+</FrameLayout>

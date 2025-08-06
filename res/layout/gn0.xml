@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.utils.QCircleSlidBottomView android:id="@id/2_9" android:background="@drawable/qvideo_skin_feed_bottomsheet_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/2_5" android:background="@drawable/qvideo_skin_shape_default_bg_top_r8" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="17.0dip" android:layout_marginTop="17.0dip">
+                <TextView android:textStyle="bold" android:textColor="@color/qvideo_skin_color_icon_primary" android:layout_gravity="center" android:id="@id/2__" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="来做任务赢得更多火箭吧！" />
+                <ImageView android:layout_gravity="right" android:id="@id/2_4" android:layout_width="17.0dip" android:layout_height="17.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/qvideo_skin_icon_general_close_primary" />
+            </FrameLayout>
+            <com.tencent.biz.qqcircle.fragments.QCircleBlockContainer android:id="@id/2_8" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="56.0dip" />
+            <com.tencent.biz.qqcircle.widgets.QCircleStatusView android:layout_gravity="center_horizontal" android:id="@id/2_6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="100.0dip" />
+            <com.tencent.biz.qqcircle.widgets.QCirclePanelLoadingView android:layout_gravity="center_horizontal" android:id="@id/2_7" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="200.0dip" />
+        </FrameLayout>
+    </com.tencent.biz.qqcircle.utils.QCircleSlidBottomView>
+</FrameLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/guild_robot_list_container_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/nb">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/42a" android:layout_width="12.0dip" android:layout_height="@dimen/n4" android:src="@drawable/guild_robot_back_icon" android:layout_marginStart="16.0dip" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/guild_feed_text_black" android:gravity="center" android:id="@id/45k" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/1fg" android:layout_weight="1.0" android:layout_marginEnd="28.0dip" />
+    </LinearLayout>
+    <LinearLayout android:background="@drawable/guild_robot_list_gray_tip_bg" android:layout_width="fill_parent" android:layout_height="49.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/guild_robot_list_label_text_color" android:layout_gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="17.0dip" android:text="@string/1fh" android:layout_marginStart="16.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/v_m" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <FrameLayout android:id="@id/43_" android:layout_width="fill_parent" android:layout_height="72.0dip">
+            <TextView android:textSize="17.0sp" android:textColor="@color/guild_feed_text_black" android:layout_gravity="start|center|top" android:layout_width="35.0dip" android:layout_height="20.0dip" android:layout_marginTop="@dimen/n0" android:text="@string/1ff" android:layout_marginStart="@dimen/c8f" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/guild_robot_list_label_text_color" android:layout_gravity="start|bottom|center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_marginBottom="@dimen/mu" android:text="@string/1fi" android:layout_marginStart="@dimen/c8f" />
+            <ImageView android:layout_gravity="end|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/guild_robot_feedback_to_icon" android:layout_marginEnd="16.0dip" />
+        </FrameLayout>
+        <View android:background="@drawable/guild_robot_list_bottom_line_bg" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginStart="@dimen/c8f" />
+        <FrameLayout android:id="@id/42l" android:layout_width="fill_parent" android:layout_height="72.0dip">
+            <TextView android:textSize="17.0sp" android:textColor="@color/guild_feed_text_black" android:layout_gravity="start|center|top" android:layout_width="35.0dip" android:layout_height="20.0dip" android:layout_marginTop="@dimen/n0" android:text="@string/1eq" android:layout_marginStart="@dimen/c8f" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/guild_robot_list_label_text_color" android:layout_gravity="start|bottom|center" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_marginBottom="@dimen/mu" android:text="@string/1er" android:layout_marginStart="@dimen/c8f" />
+            <ImageView android:layout_gravity="end|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/guild_robot_feedback_to_icon" android:layout_marginEnd="16.0dip" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

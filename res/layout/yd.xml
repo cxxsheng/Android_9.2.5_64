@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/m13" android:background="@drawable/d_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/0rp" android:background="@color/c7x" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:id="@id/0s6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="70.0dip" android:layout_centerHorizontal="true">
+        <FrameLayout android:id="@id/g_y" android:background="@drawable/k_5" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginLeft="13.0dip" android:layout_centerVertical="true" android:onClick="BtnOnClick">
+            <ImageView android:layout_gravity="center" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_arrow_left_icon_white" android:scaleType="centerCrop" android:contentDescription="@string/dax" />
+        </FrameLayout>
+        <TextView android:textSize="18.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/g7s" android:clickable="true" android:layout_width="wrap_content" android:layout_height="26.0dip" android:singleLine="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/bxq" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:id="@id/gau" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="80.0dip" android:layout_below="@id/0s6">
+        <com.tencent.av.ui.MultiMembersAudioUI android:id="@id/bxr" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/g8f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_below="@id/0s6" android:layout_centerHorizontal="true">
+        <ProgressBar android:layout_gravity="center_vertical" android:id="@id/g8e" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="10.0dip" style="@style/eo" />
+        <TextView android:layout_gravity="center_vertical" android:id="@id/g8g" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <View android:id="@id/fuk" android:layout_width="220.0dip" android:layout_height="1.0px" android:layout_marginBottom="16.0dip" android:layout_alignParentBottom="true" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="36.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <com.tencent.biz.qui.quibutton.QUIButton android:gravity="center" android:id="@id/g8a" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:text="@string/db5" android:layout_weight="1.0" android:onClick="BtnOnClick" android:contentDescription="@string/db5" style="@style/a5y" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:gravity="center" android:id="@id/g8h" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:text="@string/db9" android:layout_weight="1.0" android:onClick="BtnOnClick" android:contentDescription="@string/daf" style="@style/a5z" />
+    </LinearLayout>
+</RelativeLayout>

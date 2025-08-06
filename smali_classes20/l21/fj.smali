@@ -1,0 +1,529 @@
+.class public final Ll21/fj;
+.super Lkotlin/jvm/internal/Lambda;
+.source "P"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function3;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function3<",
+        "Lcom/tencent/ntcompose/foundation/layout/b;",
+        "Landroidx/compose/runtime/Composer;",
+        "Ljava/lang/Integer;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic C:Ljava/lang/Float;
+
+.field public final synthetic m:Ljava/lang/Boolean;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Boolean;Ljava/lang/Float;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Ll21/fj;->m:Ljava/lang/Boolean;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Ll21/fj;->C:Ljava/lang/Float;
+
+    .line 4
+    .line 5
+    const/4 p1, 0x3
+
+    .line 6
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 30
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    move-object/from16 v1, p1
+
+    .line 4
+    .line 5
+    check-cast v1, Lcom/tencent/ntcompose/foundation/layout/b;
+
+    .line 6
+    .line 7
+    move-object/from16 v15, p2
+
+    .line 8
+    .line 9
+    check-cast v15, Landroidx/compose/runtime/Composer;
+
+    .line 10
+    .line 11
+    move-object/from16 v2, p3
+
+    .line 12
+    .line 13
+    check-cast v2, Ljava/lang/Number;
+
+    .line 14
+    .line 15
+    invoke-virtual {v2}, Ljava/lang/Number;->intValue()I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v2
+
+    .line 19
+    and-int/lit8 v3, v2, 0xe
+
+    .line 20
+    .line 21
+    if-nez v3, :cond_1
+
+    .line 22
+    .line 23
+    invoke-interface {v15, v1}, Landroidx/compose/runtime/Composer;->changed(Ljava/lang/Object;)Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v3
+
+    .line 27
+    if-eqz v3, :cond_0
+
+    .line 28
+    .line 29
+    const/4 v3, 0x4
+
+    .line 30
+    goto :goto_0
+
+    .line 31
+    :cond_0
+    const/4 v3, 0x2
+
+    .line 32
+    :goto_0
+    or-int/2addr v3, v2
+
+    .line 33
+    goto :goto_1
+
+    .line 34
+    :cond_1
+    move v3, v2
+
+    .line 35
+    :goto_1
+    and-int/lit8 v3, v3, 0x5b
+
+    .line 36
+    .line 37
+    const/16 v4, 0x12
+
+    .line 38
+    .line 39
+    if-ne v3, v4, :cond_3
+
+    .line 40
+    .line 41
+    invoke-interface {v15}, Landroidx/compose/runtime/Composer;->getSkipping()Z
+
+    .line 42
+    .line 43
+    .line 44
+    move-result v3
+
+    .line 45
+    if-nez v3, :cond_2
+
+    .line 46
+    .line 47
+    goto :goto_2
+
+    .line 48
+    :cond_2
+    invoke-interface {v15}, Landroidx/compose/runtime/Composer;->skipToGroupEnd()V
+
+    .line 49
+    .line 50
+    .line 51
+    goto/16 :goto_5
+
+    .line 52
+    .line 53
+    :cond_3
+    :goto_2
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    .line 54
+    .line 55
+    .line 56
+    move-result v3
+
+    .line 57
+    if-eqz v3, :cond_4
+
+    .line 58
+    .line 59
+    const/4 v3, -0x1
+
+    .line 60
+    const-string/jumbo v4, "com.tencent.hippykotlin.demo.pages.qqflash_transfer.views.fileStatusProcess.<anonymous> (QQFTFileItemView.kt:324)"
+
+    .line 61
+    .line 62
+    .line 63
+    const v5, -0x30a14365    # -3.7369024E9f
+
+    .line 64
+    .line 65
+    .line 66
+    invoke-static {v5, v2, v3, v4}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    .line 67
+    .line 68
+    .line 69
+    :cond_4
+    iget-object v2, v0, Ll21/fj;->m:Ljava/lang/Boolean;
+
+    .line 70
+    .line 71
+    sget-object v3, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 72
+    .line 73
+    invoke-static {v2, v3}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 74
+    .line 75
+    .line 76
+    move-result v2
+
+    .line 77
+    if-eqz v2, :cond_5
+
+    .line 78
+    .line 79
+    const v2, -0x7472d85c
+
+    .line 80
+    .line 81
+    .line 82
+    invoke-interface {v15, v2}, Landroidx/compose/runtime/Composer;->startReplaceableGroup(I)V
+
+    .line 83
+    .line 84
+    .line 85
+    sget-object v2, Lcom/tencent/ntcompose/core/i;->a:Lcom/tencent/ntcompose/core/i$a;
+
+    .line 86
+    .line 87
+    const/high16 v3, 0x41600000    # 14.0f
+
+    .line 88
+    .line 89
+    invoke-static {v2, v3}, Lcom/tencent/ntcompose/foundation/layout/ComposeLayoutPropUpdaterKt;->y(Lcom/tencent/ntcompose/core/i;F)Lcom/tencent/ntcompose/core/i;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v2
+
+    .line 93
+    sget-object v3, Lcom/tencent/ntcompose/foundation/layout/base/Alignment;->Center:Lcom/tencent/ntcompose/foundation/layout/base/Alignment;
+
+    .line 94
+    .line 95
+    invoke-interface {v1, v2, v3}, Lcom/tencent/ntcompose/foundation/layout/b;->a(Lcom/tencent/ntcompose/core/i;Lcom/tencent/ntcompose/foundation/layout/base/Alignment;)Lcom/tencent/ntcompose/core/i;
+
+    .line 96
+    .line 97
+    .line 98
+    move-result-object v8
+
+    .line 99
+    sget-object v1, Lcom/tencent/hippykotlin/demo/pages/foundation/qui_token/d;->a:Lcom/tencent/hippykotlin/demo/pages/foundation/qui_token/d;
+
+    .line 100
+    .line 101
+    sget-object v2, Lcom/tencent/hippykotlin/demo/pages/foundation/qui_token/a;->a:Lcom/tencent/hippykotlin/demo/pages/foundation/qui_token/a;
+
+    .line 102
+    .line 103
+    invoke-virtual {v2}, Lcom/tencent/hippykotlin/demo/pages/foundation/qui_token/a;->w0()Lcom/tencent/kuikly/core/base/h;
+
+    .line 104
+    .line 105
+    .line 106
+    move-result-object v2
+
+    .line 107
+    const-string/jumbo v3, "time"
+
+    .line 108
+    .line 109
+    .line 110
+    invoke-virtual {v1, v3, v2}, Lcom/tencent/hippykotlin/demo/pages/foundation/qui_token/d;->d(Ljava/lang/String;Lcom/tencent/kuikly/core/base/h;)Ljava/lang/String;
+
+    .line 111
+    .line 112
+    .line 113
+    move-result-object v2
+
+    .line 114
+    const/4 v3, 0x0
+
+    .line 115
+    const/4 v4, 0x0
+
+    .line 116
+    const/4 v5, 0x0
+
+    .line 117
+    const/4 v6, 0x0
+
+    .line 118
+    const/4 v7, 0x0
+
+    .line 119
+    const/4 v9, 0x0
+
+    .line 120
+    const/4 v10, 0x0
+
+    .line 121
+    const/4 v11, 0x0
+
+    .line 122
+    const/4 v12, 0x0
+
+    .line 123
+    const/4 v13, 0x0
+
+    .line 124
+    const/4 v14, 0x0
+
+    .line 125
+    const/4 v1, 0x0
+
+    .line 126
+    move-object/from16 p1, v15
+
+    .line 127
+    .line 128
+    move-object v15, v1
+
+    .line 129
+    const/16 v16, 0x0
+
+    .line 130
+    .line 131
+    const/16 v17, 0x0
+
+    .line 132
+    .line 133
+    const/16 v18, 0x0
+
+    .line 134
+    .line 135
+    const/16 v19, 0x0
+
+    .line 136
+    .line 137
+    const/16 v20, 0x0
+
+    .line 138
+    .line 139
+    const/16 v21, 0x0
+
+    .line 140
+    .line 141
+    const/16 v22, 0x0
+
+    .line 142
+    .line 143
+    const/16 v23, 0x0
+
+    .line 144
+    .line 145
+    const/16 v24, 0x0
+
+    .line 146
+    .line 147
+    const/high16 v26, 0x200000
+
+    .line 148
+    .line 149
+    const/16 v27, 0x0
+
+    .line 150
+    .line 151
+    const/16 v28, 0x0
+
+    .line 152
+    .line 153
+    const v29, 0x7fffbe
+
+    .line 154
+    .line 155
+    .line 156
+    move-object/from16 v25, p1
+
+    .line 157
+    .line 158
+    invoke-static/range {v2 .. v29}, Lcom/tencent/ntcompose/material/ImageKt;->b(Ljava/lang/String;[BLjava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Ljava/lang/String;Lcom/tencent/ntcompose/core/i;Lcom/tencent/ntcompose/material/c;ILjava/lang/Float;Ljava/lang/Float;Lcom/tencent/ntcompose/ui/graphics/b;Ljava/lang/String;Lcom/tencent/kuikly/core/base/attr/f;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/Float;Lcom/tencent/ntcompose/material/ac;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lcom/tencent/kuikly/core/base/h;Ljava/util/Map;Landroidx/compose/runtime/Composer;IIII)V
+
+    .line 159
+    .line 160
+    .line 161
+    invoke-interface/range {p1 .. p1}, Landroidx/compose/runtime/Composer;->endReplaceableGroup()V
+
+    .line 162
+    .line 163
+    .line 164
+    goto :goto_4
+
+    .line 165
+    :cond_5
+    move-object/from16 p1, v15
+
+    .line 166
+    .line 167
+    const v1, -0x7472d79b
+
+    .line 168
+    .line 169
+    .line 170
+    move-object/from16 v11, p1
+
+    .line 171
+    .line 172
+    invoke-interface {v11, v1}, Landroidx/compose/runtime/Composer;->startReplaceableGroup(I)V
+
+    .line 173
+    .line 174
+    .line 175
+    iget-object v1, v0, Ll21/fj;->C:Ljava/lang/Float;
+
+    .line 176
+    .line 177
+    if-eqz v1, :cond_6
+
+    .line 178
+    .line 179
+    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
+
+    .line 180
+    .line 181
+    .line 182
+    move-result v1
+
+    .line 183
+    goto :goto_3
+
+    .line 184
+    :cond_6
+    const/4 v1, 0x0
+
+    .line 185
+    :goto_3
+    move v2, v1
+
+    .line 186
+    sget-object v1, Lcom/tencent/hippykotlin/demo/pages/foundation/qui_token/a;->a:Lcom/tencent/hippykotlin/demo/pages/foundation/qui_token/a;
+
+    .line 187
+    .line 188
+    invoke-virtual {v1}, Lcom/tencent/hippykotlin/demo/pages/foundation/qui_token/a;->w0()Lcom/tencent/kuikly/core/base/h;
+
+    .line 189
+    .line 190
+    .line 191
+    move-result-object v5
+
+    .line 192
+    invoke-virtual {v1}, Lcom/tencent/hippykotlin/demo/pages/foundation/qui_token/a;->w0()Lcom/tencent/kuikly/core/base/h;
+
+    .line 193
+    .line 194
+    .line 195
+    move-result-object v4
+
+    .line 196
+    const/high16 v3, 0x41400000    # 12.0f
+
+    .line 197
+    .line 198
+    const/4 v6, 0x0
+
+    .line 199
+    const/4 v7, 0x0
+
+    .line 200
+    const/16 v9, 0x1230
+
+    .line 201
+    .line 202
+    const/16 v10, 0x30
+
+    .line 203
+    .line 204
+    move-object v8, v11
+
+    .line 205
+    invoke-static/range {v2 .. v10}, Ll21/fe;->a(FFLcom/tencent/kuikly/core/base/h;Lcom/tencent/kuikly/core/base/h;FLcom/tencent/ntcompose/core/i;Landroidx/compose/runtime/Composer;II)V
+
+    .line 206
+    .line 207
+    .line 208
+    invoke-interface {v11}, Landroidx/compose/runtime/Composer;->endReplaceableGroup()V
+
+    .line 209
+    .line 210
+    .line 211
+    :goto_4
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    .line 212
+    .line 213
+    .line 214
+    move-result v1
+
+    .line 215
+    if-eqz v1, :cond_7
+
+    .line 216
+    .line 217
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    .line 218
+    .line 219
+    .line 220
+    :cond_7
+    :goto_5
+    sget-object v1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 221
+    .line 222
+    return-object v1
+.end method

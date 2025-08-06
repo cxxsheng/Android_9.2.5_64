@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="59.0dip" android:layout_height="69.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.richframework.widget.RoundCornerImageView android:layout_gravity="center" android:id="@id/2l5" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/op7" android:scaleType="centerCrop" />
+    <TextView android:textSize="11.0dip" android:textColor="#ff000000" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/2l6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxWidth="55.0dip" android:text="@string/44u" android:maxLines="1" android:fontFamily="PingFangSC-Medium" />
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/41b" android:background="@drawable/n2e" android:visibility="visible" android:layout_width="85.0dip" android:layout_height="29.0dip">
+        <ImageView android:id="@id/ya8" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="8.0dip" android:src="@drawable/n2c" android:layout_centerVertical="true" />
+        <TextView android:textSize="8.0sp" android:textColor="#ff000000" android:id="@id/6j_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="录制" android:layout_toRightOf="@id/ya8" android:layout_centerVertical="true" />
+        <FrameLayout android:id="@id/ydc" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toRightOf="@id/6j_" android:layout_centerVertical="true">
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="7.0dip" android:src="@drawable/n2b" />
+        </FrameLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/414" android:background="@drawable/n2e" android:visibility="gone" android:layout_width="70.0dip" android:layout_height="29.0dip">
+        <FrameLayout android:id="@id/veo" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="11.0dip" android:layout_centerVertical="true">
+            <ImageView android:layout_gravity="center" android:layout_width="7.0dip" android:layout_height="7.0dip" android:src="@drawable/n2r" />
+            <com.tencent.qqmini.minigame.ui.CircularProgressView android:id="@id/yd3" android:layout_width="18.0dip" android:layout_height="18.0dip" app:9x="#ffffc1c1" app:9y="2.0dip" app:b1y="#ffff0000" app:b21="2.0dip" xmlns:app="http://schemas.android.com/apk/res-auto" />
+        </FrameLayout>
+        <TextView android:textSize="8.0sp" android:textColor="#ffff0000" android:id="@id/6mv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="01:33" android:layout_toRightOf="@id/veo" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/3zs" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:layout_width="35.0dip" android:layout_height="35.0dip" android:src="@drawable/n2d" />
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/n2c" android:layout_centerInParent="true" />
+    </FrameLayout>
+</RelativeLayout>

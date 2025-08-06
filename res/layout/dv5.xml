@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/uhe" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/0ny" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/yop" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/qvideo_skin_color_text_light" android:id="@id/0nx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="23.0dip" app:aon="fic" app:ap_="fic" />
+        <View android:id="@id/0nw" android:layout_width="fill_parent" android:layout_height="150.0dip" android:layout_marginTop="10.0dip" app:ap9="@id/0ny" app:apa="0.0" app:apb="06p" />
+        <com.tencent.mobileqq.wink.text2image.WinkText2ImageActionDoneEditText android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_secondary" android:gravity="start|center|top" android:id="@id/0nv" android:background="@null" android:layout_width="0.0dip" android:layout_height="85.0dip" android:lineSpacingMultiplier="1.2" app:aoi="@id/584" app:aon="@id/0nw" app:ap6="@id/0nw" app:ap_="@id/0nw" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/584" android:clipToPadding="false" android:layout_width="0.0dip" android:layout_height="57.0dip" app:aoh="@id/0nw" app:aon="@id/0nw" app:ap6="@id/0nw" />
+        <ImageView android:id="@id/54f" android:layout_width="28.0dip" android:layout_height="57.0dip" app:aoh="@id/0nw" app:aon="@id/0nw" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/50v" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:text="@string/yod" app:aoi="@id/50s" app:ap6="fic" app:ap9="@id/0nw" />
+        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/50s" android:layout_width="fill_parent" android:layout_height="225.0dip" android:layout_marginTop="8.0dip" app:ap9="@id/50v" />
+        <com.tencent.mobileqq.wink.text2image.WinkText2ImageNextButton android:id="@id/zvd" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="80.0dip" android:layout_marginTop="25.0dip" app:ap9="@id/50s" />
+        <FrameLayout android:id="@id/yya" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap_="fic">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/loading" android:background="@drawable/qui_common_bg_bottom_light_bg" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <com.tencent.mobileqq.vas.ui.VasPagView android:id="@id/yxu" android:layout_width="132.0dip" android:layout_height="80.0dip" />
+                <ImageView android:layout_width="96.0dip" android:layout_height="12.0dip" android:layout_marginTop="20.0dip" android:src="@drawable/ojx" android:scaleType="centerInside" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/bw1" android:background="@drawable/qui_common_bg_bottom_light_bg" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <FrameLayout android:id="@id/v0i" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/g41" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="16.0dip" android:text="@string/yok" />
+                <com.tencent.biz.qui.quibutton.QUIButton android:textSize="16.0sp" android:gravity="center" android:id="@id/v0g" android:layout_width="190.0dip" android:layout_height="45.0dip" android:text="@string/edi" style="@style/a66" />
+            </LinearLayout>
+            <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/bdl" android:gravity="center" android:id="@id/uh1" android:background="@drawable/qvideo_skin_qqwink_editor_next_btn_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="clear" app:aoh="fic" app:ap6="fic" />
+        </FrameLayout>
+        <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/bdl" android:gravity="center" android:id="@id/uf1" android:background="@drawable/qvideo_skin_qqwink_editor_next_btn_bg" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="40.0dip" android:text="0 次" app:aoh="fic" app:ap0="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

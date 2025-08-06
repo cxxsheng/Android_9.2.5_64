@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_media_raise_hand_dialog_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/jt0" android:layout_width="fill_parent" android:layout_height="80.0dip">
+        <View android:background="@drawable/guild_dialog_center_gray_bar" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginTop="12.0dip" android:layout_centerHorizontal="true" android:backgroundTint="#ff3b3b3f" />
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ffe8e9ea" android:id="@id/3a3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="27.0dip" android:text="@string/0e1" />
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ff5d6064" android:id="@id/3a2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="排麦开放中" android:layout_below="@id/3a3" android:layout_alignLeft="@id/3a3" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/zah" android:background="@drawable/guild_media_channel_item_invite_btn_bg" android:layout_width="88.0dip" android:layout_height="29.0dip" android:layout_marginTop="31.0dip" android:text="@string/0db" android:layout_alignParentRight="true" android:layout_marginEnd="@dimen/mz" />
+    </RelativeLayout>
+    <View android:background="#ff444444" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="17.0dip" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="460.0dip">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/eap" android:paddingBottom="170.0dip" android:scrollbars="none" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minHeight="100.0dip" android:overScrollMode="never" />
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/bww" android:visibility="gone" android:layout_width="186.0dip" android:layout_height="338.0dip">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/v0u" android:layout_width="186.0dip" android:layout_height="162.0dip" />
+            <TextView android:textSize="18.0sp" android:textColor="#ffe8e9ea" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="当前队列为空" />
+            <TextView android:textSize="14.0sp" android:textColor="#ff5d6064" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="排麦即可发言哦～" />
+        </LinearLayout>
+        <View android:layout_gravity="bottom" android:background="@drawable/guild_audio_queue_list_bottom" android:layout_width="fill_parent" android:layout_height="113.0dip" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffe8e9ea" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/zaf" android:background="@drawable/guild_media_channel_item_invite_btn_bg" android:layout_width="168.0dip" android:layout_height="39.0dip" android:layout_marginTop="18.0dip" android:layout_marginBottom="48.0dip" android:text="@string/0f0" />
+    </FrameLayout>
+</LinearLayout>

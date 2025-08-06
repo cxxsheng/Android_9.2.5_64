@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:id="@id/wj1" android:background="@drawable/guild_feed_message_capsule_selector" android:paddingLeft="@dimen/n2" android:paddingRight="@dimen/n2" android:layout_width="wrap_content" android:layout_height="@dimen/n_" android:layout_marginBottom="@dimen/na"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dip">
+        <RelativeLayout android:id="@id/whf" android:background="@drawable/guild_feed_message_capsule_avatar_bg" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="@dimen/mw">
+            <com.tencent.mobileqq.widget.RoundImageView android:id="@id/whc" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="@dimen/mo" android:src="@drawable/coo" android:layout_marginStart="@dimen/mo" app:oi="18.0dip" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/whe" android:background="@drawable/guild_feed_message_capsule_avatar_bg" android:layout_width="20.0dip" android:layout_height="20.0dip">
+            <com.tencent.mobileqq.widget.RoundImageView android:id="@id/whb" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="@dimen/mo" android:src="@drawable/coo" android:layout_marginStart="@dimen/mo" app:oi="18.0dip" />
+        </RelativeLayout>
+    </FrameLayout>
+    <TextView android:textSize="@dimen/aw5" android:textColor="#ffffffff" android:id="@id/wi2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:fontFamily="PingFangSC-Regular" />
+</LinearLayout>

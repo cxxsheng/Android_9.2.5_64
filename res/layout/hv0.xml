@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/l_k" android:layout_width="40.0dip" android:layout_height="40.0dip" />
+    <ImageView android:id="@id/d_k" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="28.0dip" android:layout_marginTop="26.0dip" android:src="@drawable/okk" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textAppearance="@android:style/TextAppearance.Material.Notification.Title" android:textStyle="bold" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="48.0dip" android:maxLines="1" />
+        <TextView android:textAppearance="@android:style/TextAppearance.Material.Notification" android:id="@id/content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="48.0dip" android:maxLines="1" />
+        <TextView android:textAppearance="@android:style/TextAppearance.Material.Notification" android:id="@id/udq" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="48.0dip" />
+    </LinearLayout>
+</FrameLayout>

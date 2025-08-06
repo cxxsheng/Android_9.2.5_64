@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/guild_media_channel_user_item_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/6wi" android:visibility="gone" android:layout_width="134.0dip" android:layout_height="114.0dip">
+        <ImageView android:id="@id/6wh" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <com.airbnb.lottie.LottieAnimationView android:layout_gravity="bottom|center" android:id="@id/6wg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ec="false" app:eg="@string/0hz" app:ei="false" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/6wm" android:layout_width="70.0dip" android:layout_height="70.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/6wk" android:background="@drawable/guild_media_channel_item_invite_icon_bg" android:padding="@dimen/c8f" android:layout_width="70.0dip" android:layout_height="70.0dip" android:src="@drawable/guild_media_channel_item_invite_icon" />
+        <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/6wl" android:background="@drawable/guild_media_channel_item_invite_icon_bg" android:padding="@dimen/c8f" android:visibility="gone" android:layout_width="70.0dip" android:layout_height="70.0dip" app:ei="true" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/c8f" android:textColor="#ffffffff" android:id="@id/6wn" android:paddingTop="@dimen/c8f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/13l" />
+    <TextView android:textSize="@dimen/c8f" android:textColor="@color/al3" android:gravity="center" android:id="@id/6wj" android:background="@drawable/guild_media_channel_item_invite_btn_bg" android:visibility="gone" android:layout_width="140.0dip" android:layout_height="40.0dip" android:layout_marginTop="@dimen/n4" android:text="@string/13l" />
+</LinearLayout>

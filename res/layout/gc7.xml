@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/1ic" android:background="@color/cgx" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/1ib" android:layout_width="200.0dip" android:layout_height="188.0dip" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/cj0" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="82.0dip" android:text="@string/4c4" />
+</FrameLayout>

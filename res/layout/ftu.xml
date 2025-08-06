@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/kax" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_width="fill_parent" android:layout_height="48.0dip" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.widget.pull2refresh.XRecyclerView android:orientation="vertical" android:id="@id/7mw" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <include android:id="@id/xh9" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/acb" />
+        <include android:id="@id/eep" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/acc" />
+        <FrameLayout android:id="@id/y0j" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</LinearLayout>

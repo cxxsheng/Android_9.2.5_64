@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/aym" android:textColor="#ff000000" android:id="@id/595" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="26.0dip" android:text="@string/739" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="@dimen/ayk" android:textColor="#66000000" android:id="@id/594" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="@string/73g" app:aoh="@id/595" app:ap5="@id/595" app:ap_="@id/595" />
+    <com.tencent.timi.game.team.impl.main.TeamSelectView android:id="@id/593" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="42.0dip" android:layout_marginTop="14.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/595" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/21n" android:background="@color/c1" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:gravity="center" android:layout_gravity="center|left" android:id="@id/2a5" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dip" android:layout_marginBottom="20.0dip">
+        <com.tencent.biz.qqcircle.widgets.QFSPagAnimView android:layout_gravity="center|top" android:id="@id/2a4" android:layout_width="84.0dip" android:layout_height="84.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/2a8" android:layout_width="100.0dip" android:layout_height="wrap_content" android:layout_marginTop="94.0dip" android:text="@string/4ca" android:includeFontPadding="false" />
+    </FrameLayout>
+    <FrameLayout android:gravity="center" android:layout_gravity="center" android:id="@id/2a6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip">
+        <com.tencent.biz.qqcircle.widgets.QFSPagAnimView android:layout_gravity="center|top" android:id="@id/2a7" android:layout_width="62.0dip" android:layout_height="96.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:layout_gravity="bottom|center" android:id="@id/2a9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="100.0dip" android:text="@string/4cy" android:includeFontPadding="false" />
+    </FrameLayout>
+</FrameLayout>

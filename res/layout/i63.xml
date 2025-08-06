@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/m7n" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="@dimen/bh3" android:layout_height="@dimen/bh3">
+        <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/7n4" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/axf" />
+        <com.tencent.mm.ui.widget.loading.MMProgressLoading android:layout_gravity="center_horizontal" android:id="@id/7n6" android:visibility="gone" android:layout_width="48.0dip" android:layout_height="48.0dip" style="@style/axf" />
+        <TextView android:textSize="@dimen/bdr" android:textColor="@color/cx8" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/7n5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bha" android:layout_marginTop="@dimen/bha" android:layout_marginRight="@dimen/bha" android:maxLines="2" />
+    </LinearLayout>
+</LinearLayout>

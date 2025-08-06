@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/qui_button_bg_ghost_pressed" />
+            <corners android:radius="35.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/ajr" />
+            <stroke android:width="0.70000005dip" android:color="@color/qui_common_border_light" />
+            <corners android:radius="35.0dip" />
+        </shape>
+    </item>
+</selector>

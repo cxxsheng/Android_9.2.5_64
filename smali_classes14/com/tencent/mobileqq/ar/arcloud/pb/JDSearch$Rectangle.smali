@@ -1,0 +1,245 @@
+.class public final Lcom/tencent/mobileqq/ar/arcloud/pb/JDSearch$Rectangle;
+.super Lcom/tencent/mobileqq/pb/MessageMicro;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/tencent/mobileqq/pb/MessageMicro<",
+        "Lcom/tencent/mobileqq/ar/arcloud/pb/JDSearch$Rectangle;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field static final __fieldMap__:Lcom/tencent/mobileqq/pb/MessageMicro$FieldMap;
+
+
+# instance fields
+.field public final bottom:Lcom/tencent/mobileqq/pb/PBFloatField;
+
+.field public final is_user_rectangle:Lcom/tencent/mobileqq/pb/PBInt32Field;
+
+.field public final left:Lcom/tencent/mobileqq/pb/PBFloatField;
+
+.field public final right:Lcom/tencent/mobileqq/pb/PBFloatField;
+
+.field public final top:Lcom/tencent/mobileqq/pb/PBFloatField;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 7
+
+    .line 1
+    const/4 v0, 0x5
+
+    .line 2
+    new-array v1, v0, [I
+
+    .line 3
+    .line 4
+    fill-array-data v1, :array_0
+
+    .line 5
+    .line 6
+    .line 7
+    const-string/jumbo v2, "right"
+
+    .line 8
+    .line 9
+    .line 10
+    const-string/jumbo v3, "top"
+
+    .line 11
+    .line 12
+    .line 13
+    const-string/jumbo v4, "bottom"
+
+    .line 14
+    .line 15
+    .line 16
+    const-string/jumbo v5, "is_user_rectangle"
+
+    .line 17
+    .line 18
+    .line 19
+    const-string/jumbo v6, "left"
+
+    .line 20
+    .line 21
+    .line 22
+    filled-new-array {v4, v5, v6, v2, v3}, [Ljava/lang/String;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v2
+
+    .line 26
+    new-array v0, v0, [Ljava/lang/Object;
+
+    .line 27
+    .line 28
+    const/4 v3, 0x0
+
+    .line 29
+    invoke-static {v3}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v3
+
+    .line 33
+    const/4 v4, 0x0
+
+    .line 34
+    aput-object v3, v0, v4
+
+    .line 35
+    .line 36
+    const/4 v5, 0x1
+
+    .line 37
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v4
+
+    .line 41
+    aput-object v4, v0, v5
+
+    .line 42
+    .line 43
+    const/4 v4, 0x2
+
+    .line 44
+    aput-object v3, v0, v4
+
+    .line 45
+    .line 46
+    const/4 v4, 0x3
+
+    .line 47
+    aput-object v3, v0, v4
+
+    .line 48
+    .line 49
+    const/4 v4, 0x4
+
+    .line 50
+    aput-object v3, v0, v4
+
+    .line 51
+    .line 52
+    const-class v3, Lcom/tencent/mobileqq/ar/arcloud/pb/JDSearch$Rectangle;
+
+    .line 53
+    .line 54
+    invoke-static {v1, v2, v0, v3}, Lcom/tencent/mobileqq/pb/MessageMicro;->initFieldMap([I[Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Class;)Lcom/tencent/mobileqq/pb/MessageMicro$FieldMap;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object v0
+
+    .line 58
+    sput-object v0, Lcom/tencent/mobileqq/ar/arcloud/pb/JDSearch$Rectangle;->__fieldMap__:Lcom/tencent/mobileqq/pb/MessageMicro$FieldMap;
+
+    .line 59
+    .line 60
+    return-void
+
+    .line 61
+    :array_0
+    .array-data 4
+        0xd
+        0x10
+        0x1d
+        0x25
+        0x2d
+    .end array-data
+.end method
+
+.method public constructor <init>()V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Lcom/tencent/mobileqq/pb/MessageMicro;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x0
+
+    .line 5
+    invoke-static {v0}, Lcom/tencent/mobileqq/pb/PBField;->initFloat(F)Lcom/tencent/mobileqq/pb/PBFloatField;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    iput-object v1, p0, Lcom/tencent/mobileqq/ar/arcloud/pb/JDSearch$Rectangle;->bottom:Lcom/tencent/mobileqq/pb/PBFloatField;
+
+    .line 10
+    .line 11
+    const/4 v1, 0x0
+
+    .line 12
+    invoke-static {v1}, Lcom/tencent/mobileqq/pb/PBField;->initInt32(I)Lcom/tencent/mobileqq/pb/PBInt32Field;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v1
+
+    .line 16
+    iput-object v1, p0, Lcom/tencent/mobileqq/ar/arcloud/pb/JDSearch$Rectangle;->is_user_rectangle:Lcom/tencent/mobileqq/pb/PBInt32Field;
+
+    .line 17
+    .line 18
+    invoke-static {v0}, Lcom/tencent/mobileqq/pb/PBField;->initFloat(F)Lcom/tencent/mobileqq/pb/PBFloatField;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v1
+
+    .line 22
+    iput-object v1, p0, Lcom/tencent/mobileqq/ar/arcloud/pb/JDSearch$Rectangle;->left:Lcom/tencent/mobileqq/pb/PBFloatField;
+
+    .line 23
+    .line 24
+    invoke-static {v0}, Lcom/tencent/mobileqq/pb/PBField;->initFloat(F)Lcom/tencent/mobileqq/pb/PBFloatField;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v1
+
+    .line 28
+    iput-object v1, p0, Lcom/tencent/mobileqq/ar/arcloud/pb/JDSearch$Rectangle;->right:Lcom/tencent/mobileqq/pb/PBFloatField;
+
+    .line 29
+    .line 30
+    invoke-static {v0}, Lcom/tencent/mobileqq/pb/PBField;->initFloat(F)Lcom/tencent/mobileqq/pb/PBFloatField;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v0
+
+    .line 34
+    iput-object v0, p0, Lcom/tencent/mobileqq/ar/arcloud/pb/JDSearch$Rectangle;->top:Lcom/tencent/mobileqq/pb/PBFloatField;
+
+    .line 35
+    .line 36
+    return-void
+.end method

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ff05001f" android:layout_width="fill_parent" android:layout_height="208.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="24.0dip" android:layout_marginTop="24.0dip">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="120.0dip" android:layout_height="fill_parent" android:layout_centerHorizontal="true">
+            <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/h" />
+            <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/2jt" />
+        </LinearLayout>
+        <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:layout_gravity="center" android:id="@id/znl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/2jw" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="112.0dip" android:layout_marginBottom="24.0dip" android:layout_alignParentBottom="true" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip">
+        <include android:id="@id/znp" layout="@layout/h8_" />
+        <include android:id="@id/zns" layout="@layout/h8_" />
+        <include android:id="@id/znq" layout="@layout/h8_" />
+        <include android:id="@id/znr" layout="@layout/h8_" />
+    </LinearLayout>
+</RelativeLayout>

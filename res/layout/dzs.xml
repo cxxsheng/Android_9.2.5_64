@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/4oq" android:background="@drawable/jb7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/bh3" android:minHeight="@dimen/bh3"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/g1f" android:layout_width="40.0dip" android:layout_height="40.0dip" style="@style/axf" />
+    <ImageView android:id="@id/dvu" android:layout_width="41.0dip" android:layout_height="41.0dip" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/cx8" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bdj" android:layout_marginTop="@dimen/bkm" android:layout_marginRight="@dimen/bdj" android:layout_marginBottom="18.0dip" android:maxLines="2" />
+</LinearLayout>

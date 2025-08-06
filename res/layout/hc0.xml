@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ee7" android:background="@drawable/l5g" android:layout_width="65.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/ayl" android:textStyle="normal" android:textColor="@color/al3" android:gravity="center" android:id="@id/6oa" android:layout_width="fill_parent" android:layout_height="35.0dip" android:text="0.5x" />
+    <View android:background="#33ffffff" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <TextView android:textSize="@dimen/ayl" android:textStyle="normal" android:textColor="@color/al3" android:gravity="center" android:id="@id/6lj" android:layout_width="fill_parent" android:layout_height="35.0dip" android:text="0.75x" />
+    <View android:background="#33ffffff" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <TextView android:textSize="@dimen/ayl" android:textStyle="normal" android:textColor="@color/al3" android:gravity="center" android:id="@id/6lo" android:layout_width="fill_parent" android:layout_height="35.0dip" android:text="1.0x" />
+    <View android:background="#33ffffff" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <TextView android:textSize="@dimen/ayl" android:textStyle="normal" android:textColor="@color/al3" android:gravity="center" android:id="@id/68t" android:layout_width="fill_parent" android:layout_height="35.0dip" android:text="1.25x" />
+    <View android:background="#33ffffff" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <TextView android:textSize="@dimen/ayl" android:textStyle="normal" android:textColor="@color/al3" android:gravity="center" android:id="@id/6it" android:layout_width="fill_parent" android:layout_height="35.0dip" android:text="1.5x" />
+    <View android:background="#33ffffff" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <TextView android:textSize="@dimen/ayl" android:textStyle="normal" android:textColor="@color/al3" android:gravity="center" android:id="@id/6o_" android:layout_width="fill_parent" android:layout_height="35.0dip" android:text="2.0x" />
+    <View android:background="#33ffffff" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <TextView android:textSize="@dimen/ayl" android:textStyle="normal" android:textColor="@color/al3" android:gravity="center" android:id="@id/6o9" android:layout_width="fill_parent" android:layout_height="35.0dip" android:text="3.0x" />
+</LinearLayout>

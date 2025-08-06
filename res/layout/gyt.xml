@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:id="@id/z5s" android:focusable="true" android:visibility="gone" android:clickable="true" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:paddingStart="64.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/z5t" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_toStartOf="@id/z5e">
+        <include android:layout_width="48.0dip" android:layout_height="48.0dip" layout="@layout/gyu" />
+        <include android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginStart="2.0dip" layout="@layout/gyu" />
+        <include android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginStart="2.0dip" layout="@layout/gyu" />
+        <include android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginStart="2.0dip" layout="@layout/gyu" />
+        <include android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginStart="2.0dip" layout="@layout/gyu" />
+    </LinearLayout>
+    <com.tencent.widget.FixSizeImageView android:id="@id/z5e" android:duplicateParentState="false" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_arrow_right_icon_secondary_01" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

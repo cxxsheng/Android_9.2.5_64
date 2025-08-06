@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/5qm" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/t_x" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@drawable/nrv" android:scaleType="centerCrop" android:layout_marginStart="20.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/taa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="开启「仅显示人像」，快速找图。" android:lines="1" android:layout_marginStart="8.0dip" app:aoh="fic" app:ap5="@id/t_x" app:ap_="fic" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_link" android:ellipsize="end" android:id="@id/ta_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="设置" android:lines="1" android:layout_marginEnd="8.0dip" app:aoh="fic" app:ap3="@id/t_s" app:ap_="fic" />
+    <ImageView android:id="@id/t_s" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_close" android:layout_marginEnd="16.0dip" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

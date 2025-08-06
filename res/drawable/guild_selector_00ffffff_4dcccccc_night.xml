@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true" android:drawable="@drawable/guild_993d3d3d_stroke_ff3d3d3d" />
+    <item android:state_pressed="false" android:drawable="@drawable/guild_00ffffff_stroke_ff3d3d3d" />
+</selector>

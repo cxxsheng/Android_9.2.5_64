@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/w51" android:layout_width="@dimen/cav" android:layout_height="@dimen/cav" android:src="@drawable/qui_add_circle_aio_oversized_selector" android:scaleType="fitXY" />
+</merge>

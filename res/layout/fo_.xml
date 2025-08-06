@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/55u" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="2.0dip" android:scaleType="centerCrop" android:layout_centerVertical="true" />
+    <FrameLayout android:id="@id/55w" android:background="@drawable/j98" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <ImageView android:layout_gravity="center" android:id="@id/55v" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="2.0dip" android:scaleType="centerCrop" />
+    </FrameLayout>
+    <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:id="@id/3qw" android:background="@drawable/j9a" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginTop="-3.0dip" android:minWidth="16.0dip" android:maxLines="1" android:includeFontPadding="false" android:layout_alignTop="@id/55u" android:fontFamily="DIN-NextLT-Pro-QQ" android:layout_alignEnd="@id/55u" android:paddingHorizontal="4.0dip" />
+    <View android:id="@id/3qu" android:background="@drawable/j9_" android:visibility="gone" android:layout_width="9.0dip" android:layout_height="9.0dip" android:layout_marginTop="-3.0dip" android:layout_marginRight="-5.0dip" android:layout_alignTop="@id/55u" android:layout_alignRight="@id/55u" />
+</merge>

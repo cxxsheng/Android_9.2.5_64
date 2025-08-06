@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="120.0dip" android:width="120.0dip" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/qui_button_bg_primary_default" android:pathData="M24,24m-23,0a23,23 0,1 1,46 0a23,23 0,1 1,-46 0" android:strokeColor="@color/qui_common_icon_white" android:strokeWidth="2.0" />
+    <path android:fillColor="@color/qui_button_text_primary_default" android:pathData="M34.7487,14L37.5772,16.8284L22.7279,31.6777L21.3137,33.0919C20.9848,33.4207 20.57,33.6111 20.1415,33.6631L19.9803,33.676L19.9803,33.676L19.8187,33.676C19.3341,33.6566 18.8553,33.4619 18.4853,33.0919L10,24.6066L12.8284,21.7782L19.899,28.849L34.7487,14Z" />
+</vector>

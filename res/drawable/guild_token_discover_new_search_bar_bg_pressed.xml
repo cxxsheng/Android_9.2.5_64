@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/guild_token_discover_search_box_bg" />
+    <item>
+        <shape>
+            <corners android:radius="4.0dip" />
+            <solid android:color="@color/qui_common_overlay_standard_primary" />
+        </shape>
+    </item>
+</layer-list>

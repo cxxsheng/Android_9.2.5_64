@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/su3" android:background="#fff6fbff" android:paddingLeft="@dimen/mp" android:paddingTop="@dimen/mp" android:paddingRight="@dimen/mp" android:paddingBottom="@dimen/mp" android:layout_width="110.0dip" android:layout_height="150.0dip" android:layout_marginStart="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/su5" android:background="@drawable/niy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerInside" />
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/alw" android:ellipsize="end" android:id="@id/su4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="敏感性皮肤特征" android:maxLines="3" android:layout_below="@id/su5" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/k8" android:id="@id/su1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="徐国梅 副主任医生" android:layout_below="@id/su4" />
+    <TextView android:textSize="12.0sp" android:textColor="#ff3890ff" android:id="@id/su2" android:background="@drawable/l1f" android:paddingLeft="10.0dip" android:paddingTop="5.0dip" android:paddingRight="10.0dip" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="26.0dip" android:text="立即查看" android:layout_alignParentBottom="true" />
+</RelativeLayout>

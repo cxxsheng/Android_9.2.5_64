@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/z94" android:title="退出" />
+    <item android:id="@id/z95" android:title="退出收离线消息" />
+</menu>

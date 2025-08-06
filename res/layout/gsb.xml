@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/0zm" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/0zn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="类型（必填）" android:maxEms="15" android:singleLine="true" app:ap0="fic" app:ap_="fic" />
+    <ImageView android:id="@id/0y9" android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@drawable/ntd" app:aoh="@id/0zn" app:ap1="@id/0zn" app:ap_="@id/0zn" />
+    <LinearLayout android:gravity="center" android:id="@id/0w_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" app:aoh="@id/0zn" app:ap3="@id/0y_" app:ap_="@id/0zn">
+        <ImageView android:id="@id/0wa" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qvideo_skin_checkbox_general_normal" />
+        <TextView android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="自制" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:id="@id/0y_" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="@id/0zn" app:ap4="fic" app:ap_="@id/0zn">
+        <ImageView android:id="@id/0ya" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qvideo_skin_checkbox_general_normal" />
+        <TextView android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="转载" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

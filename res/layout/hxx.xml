@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/qui_common_fill_light_primary_bg" android:paddingTop="16.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="0.0dip" android:layout_height="@dimen/c8b" android:layout_weight="1.0" android:layout_marginStart="16.0dip" />
+    <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:text="以下是历史通知" android:layout_marginHorizontal="8.0dip" />
+    <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="0.0dip" android:layout_height="@dimen/c8b" android:layout_weight="1.0" android:layout_marginEnd="16.0dip" />
+</LinearLayout>

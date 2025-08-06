@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root" android:background="@color/bbf" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/7hc" android:layout_width="fill_parent" android:layout_height="48.0dip" app:ap_="fic" layout="@layout/i3z" />
+    <FrameLayout android:id="@id/0je" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoi="@id/abw" app:ap0="fic" app:ap9="@id/7hc">
+        <com.tencent.image.URLImageView android:id="@id/0kk" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.tencent.image.URLImageView android:id="@id/vl1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:alpha="0.6" />
+        <com.tencent.mobileqq.wink.picker.qcircle.sticker.RouteTraceView android:id="@id/thu" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/abw" android:background="@color/bb5" android:layout_width="fill_parent" android:layout_height="77.0dip" app:aoh="fic">
+        <com.tencent.widget.Switch android:gravity="center" android:id="@id/3sp" android:layout_width="36.0dip" android:layout_height="20.0dip" android:layout_marginLeft="16.0dip" android:checked="false" app:aoh="fic" app:ap0="fic" app:ap_="fic" app:u5="@drawable/l82" app:ut="@drawable/l7z" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/3so" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="@string/7ns" android:layout_centerVertical="true" app:aoh="fic" app:ap1="@id/3sp" app:ap_="fic" />
+        <Button android:textSize="14.0dip" android:textColor="@color/gg" android:id="@id/b7n" android:background="@drawable/qvideo_skin_qqwink_editor_next_btn_bg" android:layout_width="64.0dip" android:layout_height="32.0dip" android:layout_marginRight="18.0dip" android:text="确定" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

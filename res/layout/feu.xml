@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.tab.TabFrameLayout android:id="@id/560" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.activity.recent.cur.DragFrameLayout android:id="@id/b9o" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/56i" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.tencent.qui.quiblurview.QQBlurViewWrapper android:layout_gravity="bottom" android:id="@id/kmr" android:layout_width="fill_parent" android:layout_height="54.0dip" android:importantForAccessibility="no" />
+        <com.tencent.mobileqq.widget.QQTabLayout android:theme="@style/ack" android:layout_gravity="bottom" android:id="@id/55z" android:background="@drawable/skin_bottom_bar_background_theme_version2" android:layout_width="fill_parent" android:layout_height="wrap_content" app:sh="0.0dip" style="@style/a3o" />
+        <include android:layout_gravity="center|left|top" android:id="@id/e3u" android:layout_width="wrap_content" android:layout_height="@dimen/title_bar_height" layout="@layout/ati" />
+        <ImageView android:id="@id/wr" android:visibility="gone" android:layout_width="660.0dip" android:layout_height="60.0dip" android:layout_marginLeft="-230.0dip" android:layout_marginTop="24.0dip" />
+    </com.tencent.mobileqq.activity.recent.cur.DragFrameLayout>
+    <FrameLayout android:id="@id/01t" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</com.tencent.mobileqq.tab.TabFrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/0wi" android:layout_width="fill_parent" android:layout_height="88.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center_vertical" android:id="@id/0wf" android:layout_width="@dimen/d1m" android:layout_height="@dimen/d1m" android:layout_marginLeft="16.0dip" app:8u="false" />
+    <LinearLayout android:orientation="vertical" android:id="@id/0wj" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="17.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/0wk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="180.0dip" android:singleLine="true" android:includeFontPadding="true" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/0wg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:maxWidth="180.0dip" android:singleLine="true" android:includeFontPadding="true" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/0wn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:maxWidth="180.0dip" android:singleLine="true" android:includeFontPadding="true" />
+    </LinearLayout>
+    <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_button_text_primary_default" android:gravity="center" android:layout_gravity="end|center" android:id="@id/6ns" android:background="@drawable/qui_button_bg_primary_default_r4_selector" android:layout_width="64.0dip" android:layout_height="32.0dip" android:layout_marginRight="20.0dip" />
+</LinearLayout>

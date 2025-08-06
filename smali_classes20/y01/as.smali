@@ -1,0 +1,63 @@
+.class public final Ly01/as;
+.super Lm01/a;
+.source "P"
+
+
+# instance fields
+.field public final u:Ljava/lang/String;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 0
+    .param p1    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    invoke-direct {p0}, Lm01/a;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Ly01/as;->u:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final G2()Lkotlin/jvm/functions/Function1;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lkotlin/jvm/functions/Function1<",
+            "Lcom/tencent/kuikly/core/base/ViewContainer<",
+            "**>;",
+            "Lkotlin/Unit;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    new-instance v0, Ly01/as$a;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Ly01/as$a;-><init>(Ly01/as;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method

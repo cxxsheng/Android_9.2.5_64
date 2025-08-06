@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/title_container" android:background="@drawable/qui_common_bg_nav_secondary_bg" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="@dimen/nb" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <com.tencent.biz.qui.profileskin.widget.QUIImageButton android:id="@id/xjb" android:background="@null" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_chevron_left_icon_nav_secondary" android:layout_centerVertical="true" android:contentDescription="关闭" />
+        <LinearLayout android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_centerInParent="true">
+            <TextView android:textSize="@dimen/day" android:textColor="@color/qui_common_text_nav_secondary" android:ellipsize="end" android:gravity="center" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" />
+            <com.tencent.biz.qui.profileskin.widget.QUIImageButton android:id="@id/xje" android:background="@drawable/qui_unlink_selector" android:padding="2.0dip" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="4.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+    <FrameLayout android:id="@id/content" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/title_container" />
+</androidx.constraintlayout.widget.ConstraintLayout>

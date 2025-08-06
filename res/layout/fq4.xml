@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:formItem="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <LinearLayout android:orientation="vertical" android:id="@id/0bf" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/y2v" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" formItem:b2="jsv" formItem:ih="@string/336" />
+        <com.tencent.mobileqq.widget.FormSimpleItem android:id="@id/y2t" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="abp" formItem:ih="@string/335" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/3h5" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" android:text="@string/339" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/y2s" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="jsv" formItem:s7="false" formItem:sb="@string/337" />
+        <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/y2u" android:layout_width="fill_parent" android:layout_height="wrap_content" formItem:b2="abp" formItem:s7="false" formItem:sb="@string/338" />
+    </LinearLayout>
+</LinearLayout>

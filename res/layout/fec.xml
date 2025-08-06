@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="bottom" android:layout_width="fill_parent" android:layout_height="44.0dip" android:text="@string/7xh" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8f">
+        <com.tencent.widget.RoundRectImageView android:id="@id/7n0" android:layout_width="52.0dip" android:layout_height="52.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/7n1" android:layout_width="180.0dip" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="微信昵称头像" android:singleLine="true" android:layout_marginStart="12.0dip" app:aoi="@id/jfq" app:ap5="@id/7n0" app:ap_="@id/7n0" app:apb="06p" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/jfq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:text="微信昵称头像" android:layout_marginStart="12.0dip" app:aoh="@id/7n0" app:ap5="@id/7n0" app:ap9="@id/7n1" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_link" android:id="@id/vyn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="切换授权账号" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <Button android:textSize="@dimen/day" android:textColor="@color/qui_button_text_primary_default" android:layout_gravity="center" android:id="@id/u7p" android:background="@drawable/qui_button_bg_primary_default_bg_corner_12" android:layout_width="168.0dip" android:layout_height="40.0dip" android:layout_marginTop="32.0dip" android:text="我知道了" android:fontFamily="PingFangSC-Medium" />
+</LinearLayout>

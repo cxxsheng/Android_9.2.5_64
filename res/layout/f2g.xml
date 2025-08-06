@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/wzg" android:paddingBottom="3.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="106.0dip" android:layout_marginLeft="13.0dip" android:layout_marginRight="13.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.flexbox.FlexboxLayout android:layout_width="fill_parent" android:layout_height="wrap_content" app:7v="as_" app:af9="47w" app:ank="4to">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/wdd" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/guild_featured_title_icon_for_little_world_author" />
+            <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/wdg" android:layout_width="wrap_content" android:layout_height="24.0dip" android:text="精选频道" android:includeFontPadding="false" />
+        </LinearLayout>
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/wdf" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="2 位已入驻" android:includeFontPadding="false" />
+    </com.google.android.flexbox.FlexboxLayout>
+    <com.tencent.mobileqq.guild.discoveryv2.content.navigation.view.GuildNavUserGuildsLinearLayout android:id="@id/wde" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="72.0dip" android:layout_marginTop="10.0dip" />
+</LinearLayout>

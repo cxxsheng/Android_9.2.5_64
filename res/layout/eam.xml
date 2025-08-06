@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/qui_common_bg_middle_standard_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/0au" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip" android:text="@string/cancel" android:layout_alignParentLeft="true" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/ziv" android:layout_weight="1.0" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/0av" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginRight="16.0dip" android:text="@string/6op" android:layout_alignParentRight="true" />
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/4gz" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_gray2_theme_version2" android:id="@id/k8u" android:paddingLeft="15.0dip" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:focusable="true" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <RelativeLayout android:id="@id/icx" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/axa" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_marginLeft="15.0dip" android:checked="false" android:layout_alignParentLeft="true" android:layout_centerVertical="true" style="@style/a6t" />
+        <FrameLayout android:gravity="center_vertical" android:id="@id/head" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="6.0dip" android:layout_toRightOf="@id/axa">
+            <com.tencent.widget.ThemeImageView android:id="@id/icon" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" android:contentDescription="@null" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/k8l" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+        <TextView android:textSize="12.0sp" android:textColor="@color/skin_gray3_item" android:ellipsize="end" android:id="@id/k_1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="32.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <LinearLayout android:orientation="vertical" android:id="@id/ed3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="35.0dip" android:layout_toLeftOf="@id/k_1" android:layout_toRightOf="@id/head" android:layout_centerVertical="true">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="16.0sp" android:textColor="@color/skin_black_theme_version2" android:ellipsize="end" android:id="@id/f5e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+                <ImageView android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/kab" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/qq_troop_bot_icon" android:layout_toRightOf="@id/f5e" android:contentDescription="BOT" android:layout_marginStart="5.0dip" />
+            </RelativeLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.tencent.widget.ThemeURLImageView android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/6m9" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginRight="2.0dip" android:layout_toLeftOf="@id/k9z" android:contentDescription="BOT" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/skin_gray3_item" android:ellipsize="end" android:id="@id/k9z" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:id="@id/bll" android:background="#80ffffff" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </RelativeLayout>
+</FrameLayout>

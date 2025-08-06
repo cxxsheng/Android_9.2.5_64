@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/w5l" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/v5v" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    <RelativeLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_below="@id/v5v" android:layout_marginStart="@dimen/cbo" android:layout_marginEnd="@dimen/cbo">
+        <ImageView android:layout_gravity="center|left" android:id="@id/w9p" android:layout_width="30.0dip" android:layout_height="20.0dip" android:src="@drawable/guild_skin_left_arrow" android:paddingEnd="10.0dip" />
+        <TextView android:textSize="@dimen/cbp" android:textColor="@color/qui_common_text_primary" android:id="@id/w9q" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/w9n" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/guild_articlemsg_more_icon" android:layout_alignParentRight="true" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:id="@id/w9o" android:paddingLeft="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</RelativeLayout>

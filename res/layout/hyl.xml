@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="start|center" android:orientation="horizontal" android:id="@id/si2" android:background="@drawable/lxn" android:paddingLeft="10.0dip" android:paddingTop="6.0dip" android:paddingRight="10.0dip" android:paddingBottom="6.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="32.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.utils.widget.ImageFilterView android:id="@id/vi" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_microphone_on" android:scaleType="centerCrop" app:b5k="@dimen/na" />
+    <TextView android:textSize="14.0sp" android:gravity="center|left" android:id="@id/w0" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginLeft="4.0dip" android:text="Ai圣疗" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+    <ImageView android:id="@id/xkv" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginLeft="4.0dip" android:src="@drawable/lxm" />
+</LinearLayout>

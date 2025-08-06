@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/zly" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/zlz" android:visibility="gone" android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" />
+        <TextView android:textSize="@dimen/aw4" android:textColor="@color/qui_common_feedback_error" android:id="@id/zlw" android:paddingLeft="2.1999817dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0bk" />
+    </LinearLayout>
+</LinearLayout>

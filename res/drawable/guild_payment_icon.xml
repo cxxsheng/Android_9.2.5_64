@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dip" android:width="48.0dip" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M24,0C37.2548,0 48,10.7452 48,24C48,37.2548 37.2548,48 24,48C10.7452,48 0,37.2548 0,24C0,10.7452 10.7452,0 24,0Z" />
+    <path android:fillColor="@color/qui_common_icon_primary" android:pathData="M24,12A12,12 0 1,1 24,36A12,12 0 1,1 24,12Z M24,13.5A10.5,10.5 0 1,0 24,34.5A10.5,10.5 0 1,0 24,13.5Z" android:fillType="evenOdd" />
+    <path android:fillColor="@color/qui_common_icon_primary" android:pathData="M22.1473 17.5508L24 20.6831L25.8527 17.551L27.2298 18.3656L24.9825 22.1648H29V23.7648H24.8V25.6648H29V27.2648H24.8V30.2648H23.2V27.2648H19V25.6648H23.2V23.7648H19V22.1648H23.0175L20.7702 18.3653L22.1473 17.5508Z" android:fillType="evenOdd" />
+</vector>

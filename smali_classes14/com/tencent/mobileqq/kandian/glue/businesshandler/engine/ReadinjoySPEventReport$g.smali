@@ -1,0 +1,42 @@
+.class public Lcom/tencent/mobileqq/kandian/glue/businesshandler/engine/ReadinjoySPEventReport$g;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/mobileqq/kandian/glue/businesshandler/engine/ReadinjoySPEventReport;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "g"
+.end annotation
+
+
+# instance fields
+.field a:I
+
+.field b:J
+
+.field c:J
+
+.field d:I
+
+.field e:I
+
+.field f:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method

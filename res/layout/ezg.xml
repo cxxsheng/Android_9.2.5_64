@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.live.widget.GuildLiveSwipeBackLayout android:id="@id/wx2" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:id="@id/wwz" android:background="@drawable/guild_media_aio_bg_gradient" android:layout_width="fill_parent" android:layout_height="@dimen/cfp" app:ap_="fic" />
+        <View android:background="#f2171718" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:ap9="@id/wwz" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.tencent.mobileqq.guild.live.widget.GuildLiveSwipeBackLayout>

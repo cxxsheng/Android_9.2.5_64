@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <ImageView android:layout_gravity="center|left" android:id="@id/2_x" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="16.0dip" android:src="@drawable/qui_chevron_left_text_primary" />
+        <TextView android:textSize="15.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center" android:id="@id/2_z" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/46g" />
+        <TextView android:textColor="@color/qui_button_text_primary_pressed" android:gravity="center" android:layout_gravity="center|right" android:id="@id/2_y" android:background="@drawable/kk0" android:layout_width="54.0dip" android:layout_height="24.0dip" android:layout_marginRight="24.0dip" />
+    </FrameLayout>
+    <include layout="@layout/go0" />
+</LinearLayout>

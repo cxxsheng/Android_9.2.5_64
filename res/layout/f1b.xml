@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:background="@drawable/guild_media_raise_hand_dialog_bg" android:layout_width="fill_parent" android:layout_height="58.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textColor="#ff5d6064" android:gravity="center_horizontal" android:id="@id/4jl" android:layout_width="@dimen/n2" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="xxx" android:maxLines="1" android:layout_centerVertical="true" />
+    <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:layout_gravity="center" android:id="@id/xdu" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_centerVertical="true" android:contentDescription="@null" android:layout_marginStart="17.0dip" android:layout_marginEnd="10.0dip" android:layout_toEndOf="@id/4jl" />
+    <TextView android:textSize="16.0sp" android:textColor="#ffe8e9ea" android:ellipsize="end" android:id="@id/6vd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:maxLines="1" android:maxEms="8" android:includeFontPadding="false" android:layout_toRightOf="@id/xdu" android:layout_centerVertical="true" />
+    <TextView android:textSize="12.0sp" android:textColor="#ffe8e9ea" android:ellipsize="end" android:id="@id/6xi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:maxLines="1" android:maxEms="8" android:includeFontPadding="false" android:layout_toEndOf="@id/6vd" />
+    <LinearLayout android:id="@id/3xh" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true">
+        <FrameLayout android:id="@id/4kh" android:background="@drawable/guild_media_channel_set_top_btn" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginEnd="10.0dip" android:stateListAnimator="@animator/n">
+            <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/4ki" android:background="@drawable/guild_mic_sequence_set_top" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/bfq" android:background="@drawable/guild_media_channel_set_top_btn" android:layout_width="36.0dip" android:layout_height="36.0dip" android:stateListAnimator="@animator/n">
+            <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/um5" android:background="@drawable/guild_mic_sequence_delete" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+        </FrameLayout>
+    </LinearLayout>
+</RelativeLayout>

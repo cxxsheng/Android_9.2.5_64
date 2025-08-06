@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/3j0" style="@style/ays"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/3iz" android:src="@drawable/qui_eye_on" style="@style/ayv" />
+    <TextView android:id="@id/3j3" android:text="@string/6a_" style="@style/ayt" />
+    <TextView android:id="@id/3iv" android:maxWidth="170.0dip" android:text="@string/s5j" style="@style/ayx" />
+    <ImageView style="@style/ayy" />
+</FrameLayout>

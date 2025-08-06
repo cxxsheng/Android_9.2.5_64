@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/6w5" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_centerHorizontal="true" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/y1m" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="" android:singleLine="true" android:layout_weight="1.0" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <FrameLayout android:id="@id/y1l" android:background="@drawable/lwv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="18.0dip">
+                <TextView android:textSize="10.0dip" android:textColor="#ffff8d40" android:gravity="center" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="群主" android:layout_marginStart="6.0dip" android:layout_marginEnd="6.0dip" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/y1k" android:background="@drawable/lwt" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="18.0dip">
+                <TextView android:textSize="10.0dip" android:textColor="#ff0099ff" android:gravity="center" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="管理员" android:layout_marginStart="6.0dip" android:layout_marginEnd="6.0dip" />
+            </FrameLayout>
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/y1j" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:text="" android:singleLine="true" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.tencent.biz.qui.quicheckbox.QUICheckBox android:enabled="true" android:layout_gravity="center_vertical" android:id="@id/xz4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" style="@style/a6v" />
+</LinearLayout>

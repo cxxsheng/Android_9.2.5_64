@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qui.profileskin.widget.QUIConstraintLayout android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/652" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aon="fic" app:ap6="fic" app:ap_="fic" layout="@layout/hz6" />
+    <com.tencent.biz.qui.profileskin.widget.QUIEditText android:textSize="13.0sp" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_tertiary" android:gravity="start|center" android:id="@id/651" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_8" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:minHeight="46.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:ap9="@id/652" />
+    <com.tencent.biz.qui.profileskin.widget.QUIRelativeLayout android:id="@id/650" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/651">
+        <CheckBox android:id="@id/64y" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@drawable/ly6" android:layout_centerVertical="true" />
+        <com.tencent.biz.qui.profileskin.widget.QUITextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/64z" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="4.0dip" android:layout_toEndOf="@id/64y" />
+    </com.tencent.biz.qui.profileskin.widget.QUIRelativeLayout>
+</com.tencent.biz.qui.profileskin.widget.QUIConstraintLayout>

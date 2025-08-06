@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.image.URLImageView android:id="@id/5_e" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="16.0dip" android:src="@drawable/o9s" android:layout_centerVertical="true" android:elevation="10.0dip" android:outlineSpotShadowColor="#ffefefef" />
+    <com.tencent.image.URLImageView android:id="@id/5_d" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="12.0dip" android:src="@drawable/o9r" android:layout_centerVertical="true" android:elevation="10.0dip" android:outlineSpotShadowColor="#ffefefef" />
+    <com.tencent.timi.game.team.impl.operate.TeamActionBtnView android:gravity="center" android:id="@id/5_c" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_weight="1.0" android:layout_centerInParent="true" />
+    <com.tencent.timi.game.team.impl.operate.TeamSpeakerView android:id="@id/5_h" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/o_2" android:elevation="10.0dip" android:outlineSpotShadowColor="#ffefefef" />
+    <com.tencent.timi.game.team.impl.operate.TeamMicView android:id="@id/5_g" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/o9p" android:elevation="10.0dip" android:outlineSpotShadowColor="#ffefefef" />
+</merge>

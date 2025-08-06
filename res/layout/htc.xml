@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/umk" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="9.0dip" android:minHeight="70.0dip">
+        <ImageView android:id="@id/3o0" android:layout_width="47.0dip" android:layout_height="47.0dip" />
+        <include android:id="@id/vco" layout="@layout/htb" />
+        <include android:id="@id/4eu" layout="@layout/htb" />
+        <include android:id="@id/5hv" layout="@layout/htb" />
+    </LinearLayout>
+    <TextView android:textSize="10.0dip" android:textColor="#ffa2a4a9" android:gravity="center" android:id="@id/xfu" android:layout_width="wrap_content" android:layout_height="@dimen/ddv" android:text="@string/73i" android:includeFontPadding="false" android:layout_below="@id/umk" />
+    <FrameLayout android:gravity="center_vertical" android:id="@id/45q" android:layout_width="wrap_content" android:layout_height="@dimen/ddv" android:layout_marginLeft="5.0dip" android:layout_toRightOf="@id/xfu" android:layout_below="@id/umk">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/45u" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+        <TextView android:textSize="10.0dip" android:textColor="#ff29190a" android:gravity="center" android:id="@id/xft" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/73z" android:includeFontPadding="false" />
+    </FrameLayout>
+    <TextView android:textSize="10.0dip" android:textColor="#ff29190a" android:gravity="center" android:id="@id/0ht" android:layout_width="wrap_content" android:layout_height="@dimen/ddv" android:includeFontPadding="false" android:layout_below="@id/umk" android:layout_alignParentRight="true" />
+    <TextView android:textSize="10.0dip" android:textColor="#ffa2a4a9" android:gravity="center" android:id="@id/0hu" android:layout_width="wrap_content" android:layout_height="@dimen/ddv" android:layout_marginRight="4.0dip" android:text="@string/73j" android:includeFontPadding="false" android:layout_toLeftOf="@id/0ht" android:layout_below="@id/umk" />
+</merge>

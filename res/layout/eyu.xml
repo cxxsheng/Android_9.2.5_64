@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@null" android:paddingTop="3.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.GuildAIOTitleBar android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="44.0dip" app:axz="true" app:bgx="5mv" />
+</FrameLayout>

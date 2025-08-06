@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/jr8" android:layout_width="fill_parent" android:layout_height="53.0dip" android:minHeight="53.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/xqe" android:background="@drawable/fr" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginLeft="14.0dip" android:src="@drawable/com" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/xl0" android:layout_width="7.0dip" android:layout_height="7.0dip" android:layout_marginLeft="42.0dip" android:layout_marginTop="8.0dip" android:src="@drawable/jqp" android:layout_alignParentLeft="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_toRightOf="@id/xqe" android:layout_centerVertical="true">
+        <TextView android:textSize="15.0sp" android:textColor="@color/gamecenter_strategy_expert_item_name" android:ellipsize="end" android:id="@id/ke8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="250.0dip" android:text="不会起名但聪明" android:maxLines="1" android:includeFontPadding="false" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/guild_guide_dialog_bottom_hint_text_color" android:id="@id/6q4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="共回答23个问题，获得3023个赞" android:includeFontPadding="false" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/qui_common_overlay_dark" />
+            <corners android:radius="@dimen/n_" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/qui_common_fill_allblack_weak" />
+            <corners android:radius="@dimen/n_" />
+        </shape>
+    </item>
+</selector>

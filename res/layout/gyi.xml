@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="192.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.profilecard.widget.ProfileEditPickerView android:id="@id/lzh" android:focusable="false" android:layout_width="fill_parent" android:layout_height="192.0dip" android:layout_marginTop="1.0dip" android:layout_marginBottom="1.0dip" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:id="@id/e_x" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="74.0dip" />
+        <View android:id="@id/e_b" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="44.0dip" android:layout_below="@id/e_x" />
+    </RelativeLayout>
+</FrameLayout>

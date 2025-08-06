@@ -1,0 +1,1515 @@
+.class public final Lcom/tencent/mobileqq/weather/data/g;
+.super Lcom/tencent/mobileqq/weather/data/k;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/tencent/mobileqq/weather/data/g$a;
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000N\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u0008\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u000e\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0011\u0018\u0000 \u00192\u00020\u0001:\u0001(B\u0017\u0012\u0006\u0010\u0003\u001a\u00020\u0002\u0012\u0006\u0010%\u001a\u00020\u0006\u00a2\u0006\u0004\u0008&\u0010\'J\u0010\u0010\u0005\u001a\u00020\u00042\u0006\u0010\u0003\u001a\u00020\u0002H\u0002J\u0018\u0010\u000b\u001a\u00020\n2\u0006\u0010\u0007\u001a\u00020\u00062\u0006\u0010\t\u001a\u00020\u0008H\u0002J\u0010\u0010\u000c\u001a\u00020\n2\u0006\u0010\t\u001a\u00020\u0008H\u0003J\u0010\u0010\u000f\u001a\u00020\n2\u0006\u0010\u000e\u001a\u00020\rH\u0002J\u0010\u0010\u0010\u001a\u00020\u00082\u0006\u0010\u0007\u001a\u00020\u0006H\u0002J\u0008\u0010\u0012\u001a\u00020\u0011H\u0016J\u0012\u0010\u0015\u001a\u00020\u00142\u0008\u0010\u0013\u001a\u0004\u0018\u00010\u0001H\u0016J\u0016\u0010\u0019\u001a\u0012\u0012\u0004\u0012\u00020\u00170\u0016j\u0008\u0012\u0004\u0012\u00020\u0017`\u0018J\u0006\u0010\u001a\u001a\u00020\nJ\u0006\u0010\u001b\u001a\u00020\nJ\u0006\u0010\u001c\u001a\u00020\nR\u0016\u0010\u001e\u001a\u00020\u00088\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008\u0012\u0010\u001dR&\u0010 \u001a\u0012\u0012\u0004\u0012\u00020\u00170\u0016j\u0008\u0012\u0004\u0012\u00020\u0017`\u00188\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008\u0015\u0010\u001fR\u0016\u0010\"\u001a\u00020\n8\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008\u000b\u0010!R\u0016\u0010#\u001a\u00020\n8\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008\u000c\u0010!R\u0016\u0010$\u001a\u00020\n8\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008\u000f\u0010!\u00a8\u0006)"
+    }
+    d2 = {
+        "Lcom/tencent/mobileqq/weather/data/g;",
+        "Lcom/tencent/mobileqq/weather/data/k;",
+        "Lcom/tencent/jungle/weather/proto/weather$GetConcernWeatherReply;",
+        "reply",
+        "",
+        "m",
+        "",
+        "day",
+        "",
+        "time",
+        "",
+        "e",
+        "f",
+        "Ljava/util/Date;",
+        "date",
+        "g",
+        "j",
+        "Lcom/tencent/mobileqq/weather/util/WeatherMainConstant$MainScene;",
+        "c",
+        "bean",
+        "",
+        "d",
+        "Ljava/util/ArrayList;",
+        "Lcom/tencent/mobileqq/weather/data/h;",
+        "Lkotlin/collections/ArrayList;",
+        "h",
+        "k",
+        "l",
+        "i",
+        "J",
+        "mCurrentTimeMs",
+        "Ljava/util/ArrayList;",
+        "mData",
+        "Ljava/lang/String;",
+        "mTitle",
+        "mTitleDesc",
+        "mJumpUrl",
+        "pagePos",
+        "<init>",
+        "(Lcom/tencent/jungle/weather/proto/weather$GetConcernWeatherReply;I)V",
+        "a",
+        "qq-weather-impl_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+.end annotation
+
+
+# static fields
+.field static $redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+.field public static final h:Lcom/tencent/mobileqq/weather/data/g$a;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# instance fields
+.field private c:J
+
+.field private d:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lcom/tencent/mobileqq/weather/data/h;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private e:Ljava/lang/String;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private f:Ljava/lang/String;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private g:Ljava/lang/String;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    const/16 v0, 0x567d
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lcom/tencent/mobileqq/qfix/redirect/PatchRedirectCenter;->getRedirector(I)Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    sput-object v0, Lcom/tencent/mobileqq/weather/data/g;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    const/16 v1, 0x8
+
+    .line 12
+    .line 13
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v2
+
+    .line 17
+    if-eqz v2, :cond_0
+
+    .line 18
+    .line 19
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(S)Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+
+    .line 23
+    :cond_0
+    new-instance v0, Lcom/tencent/mobileqq/weather/data/g$a;
+
+    .line 24
+    .line 25
+    const/4 v1, 0x0
+
+    .line 26
+    invoke-direct {v0, v1}, Lcom/tencent/mobileqq/weather/data/g$a;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v0, Lcom/tencent/mobileqq/weather/data/g;->h:Lcom/tencent/mobileqq/weather/data/g$a;
+
+    .line 30
+    .line 31
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/tencent/jungle/weather/proto/weather$GetConcernWeatherReply;I)V
+    .locals 3
+    .param p1    # Lcom/tencent/jungle/weather/proto/weather$GetConcernWeatherReply;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string/jumbo v0, "reply"
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-direct {p0, p1, p2}, Lcom/tencent/mobileqq/weather/data/k;-><init>(Lcom/tencent/jungle/weather/proto/weather$GetConcernWeatherReply;I)V
+
+    .line 8
+    .line 9
+    .line 10
+    sget-object v0, Lcom/tencent/mobileqq/weather/data/g;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 11
+    .line 12
+    if-eqz v0, :cond_0
+
+    .line 13
+    .line 14
+    const/4 v1, 0x1
+
+    .line 15
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v2
+
+    .line 19
+    if-eqz v2, :cond_0
+
+    .line 20
+    .line 21
+    invoke-interface {v0, v1, p0, p1, p2}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;Ljava/lang/Object;I)Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    .line 24
+    return-void
+
+    .line 25
+    :cond_0
+    new-instance p2, Ljava/util/ArrayList;
+
+    .line 26
+    .line 27
+    invoke-direct {p2}, Ljava/util/ArrayList;-><init>()V
+
+    .line 28
+    .line 29
+    .line 30
+    iput-object p2, p0, Lcom/tencent/mobileqq/weather/data/g;->d:Ljava/util/ArrayList;
+
+    .line 31
+    .line 32
+    const-string/jumbo p2, "7\u5929\u9884\u62a5"
+
+    .line 33
+    .line 34
+    .line 35
+    iput-object p2, p0, Lcom/tencent/mobileqq/weather/data/g;->e:Ljava/lang/String;
+
+    .line 36
+    .line 37
+    const-string/jumbo p2, "\u66f4\u591a"
+
+    .line 38
+    .line 39
+    .line 40
+    iput-object p2, p0, Lcom/tencent/mobileqq/weather/data/g;->f:Ljava/lang/String;
+
+    .line 41
+    .line 42
+    const-string/jumbo p2, ""
+
+    .line 43
+    .line 44
+    .line 45
+    iput-object p2, p0, Lcom/tencent/mobileqq/weather/data/g;->g:Ljava/lang/String;
+
+    .line 46
+    .line 47
+    invoke-direct {p0, p1}, Lcom/tencent/mobileqq/weather/data/g;->m(Lcom/tencent/jungle/weather/proto/weather$GetConcernWeatherReply;)V
+
+    .line 48
+    .line 49
+    .line 50
+    return-void
+.end method
+
+.method private final e(IJ)Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    if-eqz p1, :cond_1
+
+    .line 2
+    .line 3
+    const/4 v0, 0x1
+
+    .line 4
+    if-eq p1, v0, :cond_0
+
+    .line 5
+    .line 6
+    new-instance p1, Ljava/util/Date;
+
+    .line 7
+    .line 8
+    invoke-direct {p1, p2, p3}, Ljava/util/Date;-><init>(J)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-direct {p0, p1}, Lcom/tencent/mobileqq/weather/data/g;->g(Ljava/util/Date;)Ljava/lang/String;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    const-string/jumbo p1, "\u4eca\u5929"
+
+    .line 17
+    .line 18
+    .line 19
+    goto :goto_0
+
+    .line 20
+    :cond_1
+    const-string/jumbo p1, "\u6628\u5929"
+
+    .line 21
+    .line 22
+    .line 23
+    :goto_0
+    return-object p1
+.end method
+
+.method private final f(J)Ljava/lang/String;
+    .locals 2
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "SimpleDateFormat"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Ljava/text/SimpleDateFormat;
+
+    .line 2
+    .line 3
+    const-string/jumbo v1, "MM/dd"
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {v0, v1}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;)V
+
+    .line 7
+    .line 8
+    .line 9
+    new-instance v1, Ljava/util/Date;
+
+    .line 10
+    .line 11
+    invoke-direct {v1, p1, p2}, Ljava/util/Date;-><init>(J)V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v0, v1}, Ljava/text/DateFormat;->format(Ljava/util/Date;)Ljava/lang/String;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p1
+
+    .line 18
+    const-string/jumbo p2, "formatter.format(Date(time))"
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 22
+    .line 23
+    .line 24
+    return-object p1
+.end method
+
+.method private final g(Ljava/util/Date;)Ljava/lang/String;
+    .locals 7
+
+    .line 1
+    invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0, p1}, Ljava/util/Calendar;->setTime(Ljava/util/Date;)V
+
+    .line 6
+    .line 7
+    .line 8
+    const/4 p1, 0x7
+
+    .line 9
+    invoke-virtual {v0, p1}, Ljava/util/Calendar;->get(I)I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    const-string/jumbo v0, "\u5468\u65e5"
+
+    .line 14
+    .line 15
+    .line 16
+    const-string/jumbo v1, "\u5468\u4e00"
+
+    .line 17
+    .line 18
+    .line 19
+    const-string/jumbo v2, "\u5468\u4e8c"
+
+    .line 20
+    .line 21
+    .line 22
+    const-string/jumbo v3, "\u5468\u4e09"
+
+    .line 23
+    .line 24
+    .line 25
+    const-string/jumbo v4, "\u5468\u56db"
+
+    .line 26
+    .line 27
+    .line 28
+    const-string/jumbo v5, "\u5468\u4e94"
+
+    .line 29
+    .line 30
+    .line 31
+    const-string/jumbo v6, "\u5468\u516d"
+
+    .line 32
+    .line 33
+    .line 34
+    filled-new-array/range {v0 .. v6}, [Ljava/lang/String;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v0
+
+    .line 38
+    add-int/lit8 p1, p1, -0x1
+
+    .line 39
+    .line 40
+    aget-object p1, v0, p1
+
+    .line 41
+    .line 42
+    return-object p1
+.end method
+
+.method private final j(I)J
+    .locals 3
+
+    .line 1
+    invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-wide v1, p0, Lcom/tencent/mobileqq/weather/data/g;->c:J
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, v1, v2}, Ljava/util/Calendar;->setTimeInMillis(J)V
+
+    .line 8
+    .line 9
+    .line 10
+    const/4 v1, 0x5
+
+    .line 11
+    invoke-virtual {v0, v1}, Ljava/util/Calendar;->get(I)I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v2
+
+    .line 15
+    add-int/2addr v2, p1
+
+    .line 16
+    add-int/lit8 v2, v2, -0x1
+
+    .line 17
+    .line 18
+    invoke-virtual {v0, v1, v2}, Ljava/util/Calendar;->set(II)V
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-virtual {v0}, Ljava/util/Calendar;->getTimeInMillis()J
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-wide v0
+
+    .line 25
+    return-wide v0
+.end method
+
+.method private final m(Lcom/tencent/jungle/weather/proto/weather$GetConcernWeatherReply;)V
+    .locals 14
+
+    .line 1
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-wide v0
+
+    .line 5
+    iput-wide v0, p0, Lcom/tencent/mobileqq/weather/data/g;->c:J
+
+    .line 6
+    .line 7
+    iget-object v0, p1, Lcom/tencent/jungle/weather/proto/weather$GetConcernWeatherReply;->weather:Lcom/tencent/jungle/weather/proto/WeatherInfo$Weather;
+
+    .line 8
+    .line 9
+    iget-object v0, v0, Lcom/tencent/jungle/weather/proto/WeatherInfo$Weather;->forecast_list:Lcom/tencent/jungle/weather/proto/WeatherReportStore$WeatherForecastList;
+
+    .line 10
+    .line 11
+    invoke-virtual {v0}, Lcom/tencent/mobileqq/pb/MessageMicro;->get()Lcom/tencent/mobileqq/pb/MessageMicro;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    const-string/jumbo v1, "reply.weather.forecast_list.get()"
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    check-cast v0, Lcom/tencent/jungle/weather/proto/WeatherReportStore$WeatherForecastList;
+
+    .line 22
+    .line 23
+    iget-object v1, v0, Lcom/tencent/jungle/weather/proto/WeatherReportStore$WeatherForecastList;->weeklyPrompt:Lcom/tencent/mobileqq/pb/PBStringField;
+
+    .line 24
+    .line 25
+    invoke-virtual {v1}, Lcom/tencent/mobileqq/pb/PBStringField;->get()Ljava/lang/String;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v1
+
+    .line 29
+    const-string/jumbo v2, "dayForecastTitle"
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 33
+    .line 34
+    .line 35
+    invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v2
+
+    .line 39
+    if-lez v2, :cond_0
+
+    .line 40
+    .line 41
+    const/4 v2, 0x1
+
+    .line 42
+    goto :goto_0
+
+    .line 43
+    :cond_0
+    const/4 v2, 0x0
+
+    .line 44
+    :goto_0
+    if-eqz v2, :cond_1
+
+    .line 45
+    .line 46
+    iput-object v1, p0, Lcom/tencent/mobileqq/weather/data/g;->e:Ljava/lang/String;
+
+    .line 47
+    .line 48
+    :cond_1
+    sget-object v1, Lcom/tencent/mobileqq/weather/config/a;->a:Lcom/tencent/mobileqq/weather/config/a;
+
+    .line 49
+    .line 50
+    invoke-virtual {v1}, Lcom/tencent/mobileqq/weather/config/a;->g()Z
+
+    .line 51
+    .line 52
+    .line 53
+    move-result v2
+
+    .line 54
+    if-eqz v2, :cond_2
+
+    .line 55
+    .line 56
+    invoke-virtual {v1}, Lcom/tencent/mobileqq/weather/config/a;->b()Ljava/lang/String;
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-object v2
+
+    .line 60
+    iput-object v2, p0, Lcom/tencent/mobileqq/weather/data/g;->f:Ljava/lang/String;
+
+    .line 61
+    .line 62
+    invoke-virtual {v1}, Lcom/tencent/mobileqq/weather/config/a;->e()Ljava/lang/String;
+
+    .line 63
+    .line 64
+    .line 65
+    move-result-object v1
+
+    .line 66
+    iput-object v1, p0, Lcom/tencent/mobileqq/weather/data/g;->g:Ljava/lang/String;
+
+    .line 67
+    .line 68
+    goto :goto_2
+
+    .line 69
+    :cond_2
+    iget-object v1, p1, Lcom/tencent/jungle/weather/proto/weather$GetConcernWeatherReply;->config:Lcom/tencent/jungle/weather/proto/weather$Config;
+
+    .line 70
+    .line 71
+    iget-object v1, v1, Lcom/tencent/jungle/weather/proto/weather$Config;->jumpWeatherWebStyle:Lcom/tencent/mobileqq/pb/PBEnumField;
+
+    .line 72
+    .line 73
+    invoke-virtual {v1}, Lcom/tencent/mobileqq/pb/PBEnumField;->get()I
+
+    .line 74
+    .line 75
+    .line 76
+    move-result v1
+
+    .line 77
+    const/4 v2, 0x2
+
+    .line 78
+    if-ne v1, v2, :cond_3
+
+    .line 79
+    .line 80
+    const-string/jumbo v1, "\u53bb\u5929\u6c14\u7f51"
+
+    .line 81
+    .line 82
+    .line 83
+    goto :goto_1
+
+    .line 84
+    :cond_3
+    const-string/jumbo v1, "\u66f4\u591a"
+
+    .line 85
+    .line 86
+    .line 87
+    :goto_1
+    iput-object v1, p0, Lcom/tencent/mobileqq/weather/data/g;->f:Ljava/lang/String;
+
+    .line 88
+    .line 89
+    const-string/jumbo v1, "https://qq.weather.com.cn/mweather15d/"
+
+    .line 90
+    .line 91
+    .line 92
+    iput-object v1, p0, Lcom/tencent/mobileqq/weather/data/g;->g:Ljava/lang/String;
+
+    .line 93
+    .line 94
+    :goto_2
+    new-instance v1, Ljava/util/ArrayList;
+
+    .line 95
+    .line 96
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 97
+    .line 98
+    .line 99
+    iget-object v0, v0, Lcom/tencent/jungle/weather/proto/WeatherReportStore$WeatherForecastList;->weatherForecast:Lcom/tencent/mobileqq/pb/PBRepeatMessageField;
+
+    .line 100
+    .line 101
+    invoke-virtual {v0}, Lcom/tencent/mobileqq/pb/PBRepeatMessageField;->get()Ljava/util/List;
+
+    .line 102
+    .line 103
+    .line 104
+    move-result-object v0
+
+    .line 105
+    new-instance v2, Ljava/util/HashMap;
+
+    .line 106
+    .line 107
+    invoke-direct {v2}, Ljava/util/HashMap;-><init>()V
+
+    .line 108
+    .line 109
+    .line 110
+    iget-object p1, p1, Lcom/tencent/jungle/weather/proto/weather$GetConcernWeatherReply;->festivals:Lcom/tencent/mobileqq/pb/PBRepeatMessageField;
+
+    .line 111
+    .line 112
+    invoke-virtual {p1}, Lcom/tencent/mobileqq/pb/PBRepeatMessageField;->get()Ljava/util/List;
+
+    .line 113
+    .line 114
+    .line 115
+    move-result-object p1
+
+    .line 116
+    if-eqz p1, :cond_4
+
+    .line 117
+    .line 118
+    const-string/jumbo v3, "get()"
+
+    .line 119
+    .line 120
+    .line 121
+    invoke-static {p1, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 122
+    .line 123
+    .line 124
+    check-cast p1, Ljava/lang/Iterable;
+
+    .line 125
+    .line 126
+    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 127
+    .line 128
+    .line 129
+    move-result-object p1
+
+    .line 130
+    :goto_3
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 131
+    .line 132
+    .line 133
+    move-result v3
+
+    .line 134
+    if-eqz v3, :cond_4
+
+    .line 135
+    .line 136
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 137
+    .line 138
+    .line 139
+    move-result-object v3
+
+    .line 140
+    check-cast v3, Lcom/tencent/jungle/weather/proto/Festival$FestivalDate;
+
+    .line 141
+    .line 142
+    iget-object v4, v3, Lcom/tencent/jungle/weather/proto/Festival$FestivalDate;->date:Lcom/tencent/mobileqq/pb/PBUInt64Field;
+
+    .line 143
+    .line 144
+    invoke-virtual {v4}, Lcom/tencent/mobileqq/pb/PBUInt64Field;->get()J
+
+    .line 145
+    .line 146
+    .line 147
+    move-result-wide v4
+
+    .line 148
+    const-wide/16 v6, 0x3e8
+
+    .line 149
+    .line 150
+    mul-long/2addr v4, v6
+
+    .line 151
+    invoke-direct {p0, v4, v5}, Lcom/tencent/mobileqq/weather/data/g;->f(J)Ljava/lang/String;
+
+    .line 152
+    .line 153
+    .line 154
+    move-result-object v4
+
+    .line 155
+    iget-object v3, v3, Lcom/tencent/jungle/weather/proto/Festival$FestivalDate;->icon:Lcom/tencent/mobileqq/pb/PBStringField;
+
+    .line 156
+    .line 157
+    invoke-virtual {v3}, Lcom/tencent/mobileqq/pb/PBStringField;->get()Ljava/lang/String;
+
+    .line 158
+    .line 159
+    .line 160
+    move-result-object v3
+
+    .line 161
+    invoke-virtual {v2, v4, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 162
+    .line 163
+    .line 164
+    goto :goto_3
+
+    .line 165
+    :cond_4
+    const-string/jumbo p1, "forecastDataList"
+
+    .line 166
+    .line 167
+    .line 168
+    invoke-static {v0, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 169
+    .line 170
+    .line 171
+    check-cast v0, Ljava/lang/Iterable;
+
+    .line 172
+    .line 173
+    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 174
+    .line 175
+    .line 176
+    move-result-object p1
+
+    .line 177
+    :goto_4
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 178
+    .line 179
+    .line 180
+    move-result v0
+
+    .line 181
+    if-eqz v0, :cond_6
+
+    .line 182
+    .line 183
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 184
+    .line 185
+    .line 186
+    move-result-object v0
+
+    .line 187
+    check-cast v0, Lcom/tencent/jungle/weather/proto/WeatherReportStore$WeatherForecast;
+
+    .line 188
+    .line 189
+    iget-object v3, v0, Lcom/tencent/jungle/weather/proto/WeatherReportStore$WeatherForecast;->day:Lcom/tencent/mobileqq/pb/PBUInt32Field;
+
+    .line 190
+    .line 191
+    invoke-virtual {v3}, Lcom/tencent/mobileqq/pb/PBUInt32Field;->get()I
+
+    .line 192
+    .line 193
+    .line 194
+    move-result v3
+
+    .line 195
+    invoke-direct {p0, v3}, Lcom/tencent/mobileqq/weather/data/g;->j(I)J
+
+    .line 196
+    .line 197
+    .line 198
+    move-result-wide v3
+
+    .line 199
+    invoke-direct {p0, v3, v4}, Lcom/tencent/mobileqq/weather/data/g;->f(J)Ljava/lang/String;
+
+    .line 200
+    .line 201
+    .line 202
+    move-result-object v7
+
+    .line 203
+    new-instance v13, Lcom/tencent/mobileqq/weather/data/h;
+
+    .line 204
+    .line 205
+    iget-object v5, v0, Lcom/tencent/jungle/weather/proto/WeatherReportStore$WeatherForecast;->day:Lcom/tencent/mobileqq/pb/PBUInt32Field;
+
+    .line 206
+    .line 207
+    invoke-virtual {v5}, Lcom/tencent/mobileqq/pb/PBUInt32Field;->get()I
+
+    .line 208
+    .line 209
+    .line 210
+    move-result v5
+
+    .line 211
+    invoke-direct {p0, v5, v3, v4}, Lcom/tencent/mobileqq/weather/data/g;->e(IJ)Ljava/lang/String;
+
+    .line 212
+    .line 213
+    .line 214
+    move-result-object v6
+
+    .line 215
+    sget-object v3, Lcom/tencent/mobileqq/weather/util/g;->a:Lcom/tencent/mobileqq/weather/util/g;
+
+    .line 216
+    .line 217
+    iget-object v4, v0, Lcom/tencent/jungle/weather/proto/WeatherReportStore$WeatherForecast;->day_type_id_new:Lcom/tencent/mobileqq/pb/PBEnumField;
+
+    .line 218
+    .line 219
+    invoke-virtual {v4}, Lcom/tencent/mobileqq/pb/PBEnumField;->get()I
+
+    .line 220
+    .line 221
+    .line 222
+    move-result v4
+
+    .line 223
+    invoke-virtual {v3, v4}, Lcom/tencent/mobileqq/weather/util/g;->p(I)Ljava/lang/String;
+
+    .line 224
+    .line 225
+    .line 226
+    move-result-object v8
+
+    .line 227
+    invoke-virtual {v2, v7}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 228
+    .line 229
+    .line 230
+    move-result-object v3
+
+    .line 231
+    check-cast v3, Ljava/lang/String;
+
+    .line 232
+    .line 233
+    if-nez v3, :cond_5
+
+    .line 234
+    .line 235
+    const-string/jumbo v3, ""
+
+    .line 236
+    .line 237
+    .line 238
+    :cond_5
+    move-object v9, v3
+
+    .line 239
+    const-string/jumbo v3, "dateFestivalMap[date] ?: \"\""
+
+    .line 240
+    .line 241
+    .line 242
+    invoke-static {v9, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 243
+    .line 244
+    .line 245
+    iget-object v3, v0, Lcom/tencent/jungle/weather/proto/WeatherReportStore$WeatherForecast;->day_weather:Lcom/tencent/mobileqq/pb/PBStringField;
+
+    .line 246
+    .line 247
+    invoke-virtual {v3}, Lcom/tencent/mobileqq/pb/PBStringField;->get()Ljava/lang/String;
+
+    .line 248
+    .line 249
+    .line 250
+    move-result-object v10
+
+    .line 251
+    const-string/jumbo v3, "forecast.day_weather.get()"
+
+    .line 252
+    .line 253
+    .line 254
+    invoke-static {v10, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 255
+    .line 256
+    .line 257
+    iget-object v3, v0, Lcom/tencent/jungle/weather/proto/WeatherReportStore$WeatherForecast;->day_temper:Lcom/tencent/mobileqq/pb/PBStringField;
+
+    .line 258
+    .line 259
+    invoke-virtual {v3}, Lcom/tencent/mobileqq/pb/PBStringField;->get()Ljava/lang/String;
+
+    .line 260
+    .line 261
+    .line 262
+    move-result-object v3
+
+    .line 263
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 264
+    .line 265
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 266
+    .line 267
+    .line 268
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 269
+    .line 270
+    .line 271
+    const-string/jumbo v3, "\u00b0"
+
+    .line 272
+    .line 273
+    .line 274
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 275
+    .line 276
+    .line 277
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 278
+    .line 279
+    .line 280
+    move-result-object v11
+
+    .line 281
+    iget-object v0, v0, Lcom/tencent/jungle/weather/proto/WeatherReportStore$WeatherForecast;->night_temper:Lcom/tencent/mobileqq/pb/PBStringField;
+
+    .line 282
+    .line 283
+    invoke-virtual {v0}, Lcom/tencent/mobileqq/pb/PBStringField;->get()Ljava/lang/String;
+
+    .line 284
+    .line 285
+    .line 286
+    move-result-object v0
+
+    .line 287
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 288
+    .line 289
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 290
+    .line 291
+    .line 292
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 293
+    .line 294
+    .line 295
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 296
+    .line 297
+    .line 298
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 299
+    .line 300
+    .line 301
+    move-result-object v12
+
+    .line 302
+    move-object v5, v13
+
+    .line 303
+    invoke-direct/range {v5 .. v12}, Lcom/tencent/mobileqq/weather/data/h;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 304
+    .line 305
+    .line 306
+    invoke-virtual {v1, v13}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 307
+    .line 308
+    .line 309
+    goto/16 :goto_4
+
+    .line 310
+    .line 311
+    :cond_6
+    iput-object v1, p0, Lcom/tencent/mobileqq/weather/data/g;->d:Ljava/util/ArrayList;
+
+    .line 312
+    .line 313
+    return-void
+.end method
+
+
+# virtual methods
+.method public c()Lcom/tencent/mobileqq/weather/util/WeatherMainConstant$MainScene;
+    .locals 3
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/tencent/mobileqq/weather/data/g;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x2
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    check-cast v0, Lcom/tencent/mobileqq/weather/util/WeatherMainConstant$MainScene;
+
+    .line 17
+    .line 18
+    return-object v0
+
+    .line 19
+    :cond_0
+    sget-object v0, Lcom/tencent/mobileqq/weather/util/WeatherMainConstant$MainScene;->DAY:Lcom/tencent/mobileqq/weather/util/WeatherMainConstant$MainScene;
+
+    .line 20
+    .line 21
+    return-object v0
+.end method
+
+.method public d(Lcom/tencent/mobileqq/weather/data/k;)Z
+    .locals 3
+    .param p1    # Lcom/tencent/mobileqq/weather/data/k;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    .line 1
+    sget-object v0, Lcom/tencent/mobileqq/weather/data/g;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x3
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0, p1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    check-cast p1, Ljava/lang/Boolean;
+
+    .line 17
+    .line 18
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p1
+
+    .line 22
+    return p1
+
+    .line 23
+    :cond_0
+    instance-of v0, p1, Lcom/tencent/mobileqq/weather/data/g;
+
+    .line 24
+    .line 25
+    const/4 v1, 0x0
+
+    .line 26
+    if-nez v0, :cond_1
+
+    .line 27
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :cond_1
+    iget-object v0, p0, Lcom/tencent/mobileqq/weather/data/g;->d:Ljava/util/ArrayList;
+
+    .line 30
+    .line 31
+    check-cast p1, Lcom/tencent/mobileqq/weather/data/g;
+
+    .line 32
+    .line 33
+    iget-object p1, p1, Lcom/tencent/mobileqq/weather/data/g;->d:Ljava/util/ArrayList;
+
+    .line 34
+    .line 35
+    if-ne v0, p1, :cond_2
+
+    .line 36
+    .line 37
+    const/4 v1, 0x1
+
+    .line 38
+    :cond_2
+    :goto_0
+    return v1
+.end method
+
+.method public final h()Ljava/util/ArrayList;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/ArrayList<",
+            "Lcom/tencent/mobileqq/weather/data/h;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/tencent/mobileqq/weather/data/g;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x4
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    check-cast v0, Ljava/util/ArrayList;
+
+    .line 17
+    .line 18
+    return-object v0
+
+    .line 19
+    :cond_0
+    iget-object v0, p0, Lcom/tencent/mobileqq/weather/data/g;->d:Ljava/util/ArrayList;
+
+    .line 20
+    .line 21
+    return-object v0
+.end method
+
+.method public final i()Ljava/lang/String;
+    .locals 3
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/tencent/mobileqq/weather/data/g;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x7
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    check-cast v0, Ljava/lang/String;
+
+    .line 17
+    .line 18
+    return-object v0
+
+    .line 19
+    :cond_0
+    iget-object v0, p0, Lcom/tencent/mobileqq/weather/data/g;->g:Ljava/lang/String;
+
+    .line 20
+    .line 21
+    return-object v0
+.end method
+
+.method public final k()Ljava/lang/String;
+    .locals 3
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/tencent/mobileqq/weather/data/g;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x5
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    check-cast v0, Ljava/lang/String;
+
+    .line 17
+    .line 18
+    return-object v0
+
+    .line 19
+    :cond_0
+    iget-object v0, p0, Lcom/tencent/mobileqq/weather/data/g;->e:Ljava/lang/String;
+
+    .line 20
+    .line 21
+    return-object v0
+.end method
+
+.method public final l()Ljava/lang/String;
+    .locals 3
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/tencent/mobileqq/weather/data/g;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x6
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    check-cast v0, Ljava/lang/String;
+
+    .line 17
+    .line 18
+    return-object v0
+
+    .line 19
+    :cond_0
+    iget-object v0, p0, Lcom/tencent/mobileqq/weather/data/g;->f:Ljava/lang/String;
+
+    .line 20
+    .line 21
+    return-object v0
+.end method

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom|center|right" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.widgets.QFSPushRocketFireworksView android:layout_gravity="bottom" android:id="@id/28n" android:layout_width="321.0dip" android:layout_height="274.0dip">
+        <ImageView android:id="@id/29v" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.biz.qqcircle.widgets.QFSPushRocketFireworksView>
+    <LinearLayout android:layout_gravity="bottom|center|right" android:orientation="vertical" android:id="@id/1f2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="55.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/cj0" android:background="@drawable/kgh" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我感受到了你悄悄的喜欢" />
+        <ImageView android:layout_gravity="right" android:layout_width="11.0dip" android:layout_height="6.0dip" android:layout_marginTop="-1.0dip" android:layout_marginRight="18.0dip" android:src="@drawable/nsy" />
+    </LinearLayout>
+</FrameLayout>

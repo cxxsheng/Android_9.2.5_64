@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="101.0dip" android:layout_height="96.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/233" android:layout_width="64.0dip" android:layout_height="64.0dip" android:elevation="5.0dip" android:outlineProvider="bounds" android:clipToOutline="true" app:8u="false" app:9g="@color/qui_common_border_standard" app:9h="0.5dip" app:9l="90" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.biz.qqcircle.immersive.views.QFSPlusFollowView android:id="@id/234" android:layout_width="26.0dip" android:layout_height="20.0dip" android:layout_marginTop="52.0dip" android:translationZ="10.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/235" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:maxLines="1" android:textFontWeight="500" app:aon="fic" app:ap6="fic" app:ap9="@id/233" />
+</androidx.constraintlayout.widget.ConstraintLayout>

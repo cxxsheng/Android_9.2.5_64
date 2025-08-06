@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_qui_common_bg_middle_standard_bg_cornor_8" android:paddingBottom="30.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/ws0" android:layout_width="wrap_content" android:layout_height="@dimen/cbz" android:src="@drawable/qui_halfscreen_default_header_drag_icon" android:scaleType="center" />
+    <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="31.0dip" android:layout_marginTop="12.0dip" android:text="@string/1aa" android:includeFontPadding="false" android:layout_toRightOf="@id/wr_" />
+    <RelativeLayout android:id="@id/wyb" android:background="@drawable/guild_token_setting_top_round_rect_8_normal_white" android:layout_marginTop="@dimen/ms" style="@style/awn">
+        <TextView android:textSize="@dimen/mz" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/nh" android:text="@string/13e" android:maxLines="1" android:includeFontPadding="false" android:layout_toLeftOf="@id/waj" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <com.tencent.widget.Switch android:enabled="true" android:id="@id/waj" android:background="@drawable/lvz" android:focusable="true" android:layout_width="47.0dip" android:layout_height="26.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:am4="false" app:u5="@drawable/b57" app:ut="@drawable/b58" />
+        <ImageView android:id="@id/x6o" style="@style/aw9" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/wqd" android:background="@drawable/guild_token_setting_bottom_round_rect_8_selector" style="@style/awn">
+        <TextView android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="start" android:id="@id/wqe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/11v" android:layout_marginStart="0.0dip" android:layout_toStartOf="@id/wqf" android:layout_alignParentStart="true" style="@style/avx" />
+        <ImageView android:id="@id/wyx" android:layout_marginRight="0.0dip" android:layout_marginEnd="0.0dip" style="@style/avw" />
+        <TextView android:textColor="@color/qui_common_text_secondary" android:id="@id/wqf" android:layout_marginEnd="8.0dip" android:layout_toStartOf="@id/wyx" android:layout_alignParentEnd="false" style="@style/aw0" />
+    </RelativeLayout>
+</LinearLayout>

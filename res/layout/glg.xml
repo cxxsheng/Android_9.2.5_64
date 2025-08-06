@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/jod" android:background="@drawable/qui_status_bar_bg" android:layout_width="fill_parent" android:layout_height="@dimen/d2l">
+        <ImageView android:id="@id/a4a" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_chevron_left_icon_nav_secondary" android:layout_centerVertical="true" android:layout_marginStart="13.0dip" />
+        <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_nav_secondary" android:id="@id/jq2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/26k" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="96.0dip">
+        <TextView android:textSize="22.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_horizontal" android:id="@id/26n" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/40g" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/26o" android:layout_width="365.0dip" android:layout_height="274.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_horizontal" android:id="@id/26m" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="短视频产品升级调整，历史作品资产将迁移保存至空间相册" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="bottom" android:id="@id/26j" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="74.0dip" android:layout_marginBottom="4.0dip">
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/26h" android:background="@drawable/kit" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/46w" android:layout_weight="1.0" style="@style/a61" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/26i" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/472" android:layout_weight="1.0" android:layout_marginStart="6.0dip" style="@style/a5z" />
+    </LinearLayout>
+</FrameLayout>

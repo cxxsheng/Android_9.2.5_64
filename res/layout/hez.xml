@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="49.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/t_9" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_centerVertical="true" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/black" android:id="@id/t__" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="8.0dip" android:layout_toEndOf="@id/t_9" />
+    <TextView android:textSize="14.0sp" android:textColor="#fff74c30" android:id="@id/t_a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="3.0dip" android:layout_toStartOf="@id/t_b" />
+    <ImageView android:id="@id/t_b" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/fto" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

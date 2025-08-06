@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.setting.guildmanage.speak.threshold.view.FormSwitchWithSubTitle android:id="@id/yg9" android:layout_width="fill_parent" android:layout_height="56.0dip" app:b2="evy" app:a6i="true" app:aqs="@drawable/guild_drawable_rect_ffffff_1d1d20" app:sb="@string/1p7" />
+    <com.tencent.mobileqq.guild.setting.guildmanage.speak.threshold.view.WheelViewWrapper android:id="@id/yg_" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</merge>

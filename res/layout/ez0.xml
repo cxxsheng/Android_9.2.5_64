@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout android:id="@id/3rh" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.guild.main.channellist.view.RefreshHeader android:id="@id/3re" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/tys" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout>
+    <ViewStub android:layout_gravity="center_horizontal" android:id="@id/4zq" android:layout="@layout/ej9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:layout_marginBottom="81.0dip" />
+    <ViewStub android:id="@id/4zl" android:visibility="gone" android:layout="@layout/ej8" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.fragment.app.FragmentContainerView android:id="@id/uow" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</merge>

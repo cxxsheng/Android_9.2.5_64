@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/3le" style="@style/ays"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/3ld" style="@style/ayu" />
+    <ImageView android:id="@id/3lc" android:src="@drawable/qui_alarm_clock" style="@style/ayv" />
+    <TextView android:id="@id/3lf" android:text="@string/s56" style="@style/ayt" />
+    <TextView android:id="@id/3lg" android:text="@string/s6l" style="@style/ayx" />
+    <ImageView style="@style/ayy" />
+</FrameLayout>

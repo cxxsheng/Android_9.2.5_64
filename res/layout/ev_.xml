@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/guild_home_navigator_item_bg" android:layout_width="wrap_content" android:layout_height="32.0dip" android:paddingStart="20.0dip" android:paddingEnd="22.0dip" android:stateListAnimator="@animator/n"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/zs2" android:layout_width="20.0dip" android:layout_height="20.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/zs4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:maxLines="1" android:singleLine="true" />
+</LinearLayout>

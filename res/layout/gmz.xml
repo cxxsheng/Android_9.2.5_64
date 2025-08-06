@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginBottom="12.0dip">
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qvideo_skin_color_text_primary" android:id="@id/2_3" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="每日任务" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:id="@id/2_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="每次火箭" />
+    </LinearLayout>
+    <com.tencent.biz.qqcircle.widgets.RoundFrameLayout android:layout_gravity="center|right" android:id="@id/29z" android:layout_width="62.0dip" android:layout_height="30.0dip" android:layout_marginRight="16.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/2_0" android:background="@color/qvideo_skin_color_btn_primary_normal" android:layout_width="62.0dip" android:layout_height="30.0dip" />
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/cj0" android:layout_gravity="center" android:id="@id/2_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去完成" />
+    </com.tencent.biz.qqcircle.widgets.RoundFrameLayout>
+</FrameLayout>

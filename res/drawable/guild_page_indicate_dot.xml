@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape android:shape="oval">
+            <solid android:color="@color/guild_color_999999_e6e6e6" />
+            <size android:height="6.0dip" android:width="6.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/guild_skin_color_e6e6e6_999999" />
+            <size android:height="6.0dip" android:width="6.0dip" />
+        </shape>
+    </item>
+</selector>

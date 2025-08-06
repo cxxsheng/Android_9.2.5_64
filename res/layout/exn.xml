@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="7.5dip" android:layout_marginRight="7.5dip" android:layout_marginHorizontal="7.5dip" app:fk="8.0dip">
+        <ImageView android:id="@id/image" android:background="@color/ab3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+</FrameLayout>

@@ -1,0 +1,228 @@
+.class final Lcom/tencent/mobileqq/guild/feed/morepanel/handler/FeedManageActionHandlerFactory$newFeedDislikeHandler$1$realHandle$1$1;
+.super Lkotlin/jvm/internal/Lambda;
+.source "P"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/mobileqq/guild/feed/morepanel/handler/FeedManageActionHandlerFactory$newFeedDislikeHandler$1;->e(Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;Z)Z
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0008\n\u0000\n\u0002\u0010\u0002\n\u0000\u0010\u0000\u001a\u00020\u0001H\n\u00a2\u0006\u0002\u0008\u0002"
+    }
+    d2 = {
+        "<anonymous>",
+        "",
+        "invoke"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field final synthetic $errMsg:Ljava/lang/String;
+
+.field final synthetic $feedId:Ljava/lang/String;
+
+.field final synthetic $isForCancel:Z
+
+.field final synthetic $result:I
+
+
+# direct methods
+.method constructor <init>(ILjava/lang/String;ZLjava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/FeedManageActionHandlerFactory$newFeedDislikeHandler$1$realHandle$1$1;->$result:I
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/FeedManageActionHandlerFactory$newFeedDislikeHandler$1$realHandle$1$1;->$errMsg:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    iput-boolean p3, p0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/FeedManageActionHandlerFactory$newFeedDislikeHandler$1$realHandle$1$1;->$isForCancel:Z
+
+    .line 6
+    .line 7
+    iput-object p4, p0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/FeedManageActionHandlerFactory$newFeedDislikeHandler$1$realHandle$1$1;->$feedId:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    const/4 p1, 0x0
+
+    .line 10
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/FeedManageActionHandlerFactory$newFeedDislikeHandler$1$realHandle$1$1;->invoke()V
+
+    sget-object v0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object v0
+.end method
+
+.method public final invoke()V
+    .locals 13
+
+    .line 2
+    iget v0, p0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/FeedManageActionHandlerFactory$newFeedDislikeHandler$1$realHandle$1$1;->$result:I
+
+    const-string/jumbo v1, "FeedManageActionHandlerFactory"
+
+    const/4 v2, 0x1
+
+    if-eqz v0, :cond_0
+
+    .line 3
+    iget-object v3, p0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/FeedManageActionHandlerFactory$newFeedDislikeHandler$1$realHandle$1$1;->$errMsg:Ljava/lang/String;
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string/jumbo v5, "setFeedDislikes failed, result = "
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string/jumbo v0, ", errMsg = "
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v2, v0}, Lcom/tencent/qphone/base/util/QLog;->e(Ljava/lang/String;ILjava/lang/String;)V
+
+    const/4 v0, 0x0
+
+    const v1, 0x7f121500
+
+    .line 4
+    invoke-static {v0, v1}, Lcom/tencent/mobileqq/guild/feed/nativedetail/util/o;->G(ZI)V
+
+    return-void
+
+    .line 5
+    :cond_0
+    iget-boolean v0, p0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/FeedManageActionHandlerFactory$newFeedDislikeHandler$1$realHandle$1$1;->$isForCancel:Z
+
+    if-eqz v0, :cond_1
+
+    const v0, 0x7f1214ee
+
+    .line 6
+    invoke-static {v2, v0}, Lcom/tencent/mobileqq/guild/feed/nativedetail/util/o;->G(ZI)V
+
+    goto :goto_0
+
+    :cond_1
+    const v0, 0x7f121501
+
+    .line 7
+    invoke-static {v2, v0}, Lcom/tencent/mobileqq/guild/feed/nativedetail/util/o;->G(ZI)V
+
+    .line 8
+    :goto_0
+    iget-object v0, p0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/FeedManageActionHandlerFactory$newFeedDislikeHandler$1$realHandle$1$1;->$errMsg:Ljava/lang/String;
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string/jumbo v4, "setFeedDislikes success, result = 0, errMsg = "
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v2, v0}, Lcom/tencent/qphone/base/util/QLog;->i(Ljava/lang/String;ILjava/lang/String;)V
+
+    .line 9
+    invoke-static {}, Lcom/tencent/biz/richframework/eventbus/SimpleEventBus;->getInstance()Lcom/tencent/biz/richframework/eventbus/SimpleEventBus;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/tencent/mobileqq/guild/feed/event/InteractiveDataModifyEvent;
+
+    .line 10
+    iget-object v4, p0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/FeedManageActionHandlerFactory$newFeedDislikeHandler$1$realHandle$1$1;->$feedId:Ljava/lang/String;
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x0
+
+    .line 11
+    iget-boolean v3, p0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/FeedManageActionHandlerFactory$newFeedDislikeHandler$1$realHandle$1$1;->$isForCancel:Z
+
+    xor-int/2addr v2, v3
+
+    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v10
+
+    const/16 v11, 0x3e
+
+    const/4 v12, 0x0
+
+    move-object v3, v1
+
+    .line 12
+    invoke-direct/range {v3 .. v12}, Lcom/tencent/mobileqq/guild/feed/event/InteractiveDataModifyEvent;-><init>(Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Boolean;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    invoke-virtual {v0, v1}, Lcom/tencent/biz/richframework/eventbus/SimpleEventBus;->dispatchEvent(Lcom/tencent/biz/richframework/eventbus/SimpleBaseEvent;)V
+
+    return-void
+.end method

@@ -1,0 +1,268 @@
+.class public final Lcom/tencent/qqnt/aio/helper/dt$b;
+.super Lcom/tencent/mobileqq/troop/onlinepush/api/b;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/qqnt/aio/helper/dt;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0017\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\u0008\u0002*\u0001\u0000\u0008\n\u0018\u00002\u00020\u0001J\u0012\u0010\u0005\u001a\u00020\u00042\u0008\u0010\u0003\u001a\u0004\u0018\u00010\u0002H\u0014\u00a8\u0006\u0006"
+    }
+    d2 = {
+        "com/tencent/qqnt/aio/helper/dt$b",
+        "Lcom/tencent/mobileqq/troop/onlinepush/api/b;",
+        "Lcom/tencent/mobileqq/troop/entereffect/e;",
+        "data",
+        "",
+        "onPushTroopEnterEffect",
+        "base_proj_nt_ext_impl_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic d:Lcom/tencent/qqnt/aio/helper/dt;
+
+
+# direct methods
+.method constructor <init>(Lcom/tencent/qqnt/aio/helper/dt;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/qqnt/aio/helper/dt$b;->d:Lcom/tencent/qqnt/aio/helper/dt;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Lcom/tencent/mobileqq/troop/onlinepush/api/b;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method protected onPushTroopEnterEffect(Lcom/tencent/mobileqq/troop/entereffect/e;)V
+    .locals 5
+    .param p1    # Lcom/tencent/mobileqq/troop/entereffect/e;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    .line 1
+    invoke-static {}, Lcom/tencent/qphone/base/util/QLog;->isColorLevel()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const-string/jumbo v1, "onPushTroopEnterEffect: troopUin = "
+
+    .line 6
+    .line 7
+    .line 8
+    const/4 v2, 0x2
+
+    .line 9
+    const-string/jumbo v3, "TroopEffectHelper"
+
+    .line 10
+    .line 11
+    .line 12
+    if-eqz v0, :cond_0
+
+    .line 13
+    .line 14
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object v0, p1, Lcom/tencent/mobileqq/troop/entereffect/e;->c:Ljava/lang/String;
+
+    .line 18
+    .line 19
+    iget p1, p1, Lcom/tencent/mobileqq/troop/entereffect/e;->a:I
+
+    .line 20
+    .line 21
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 22
+    .line 23
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 30
+    .line 31
+    .line 32
+    const-string/jumbo v0, ", data.id = "
+
+    .line 33
+    .line 34
+    .line 35
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p1
+
+    .line 45
+    invoke-static {v3, v2, p1}, Lcom/tencent/qphone/base/util/QLog;->d(Ljava/lang/String;ILjava/lang/String;)V
+
+    .line 46
+    .line 47
+    .line 48
+    :cond_0
+    invoke-static {}, Lcom/tencent/biz/anonymous/a;->h()Lcom/tencent/biz/anonymous/a;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object p1
+
+    .line 52
+    iget-object v0, p0, Lcom/tencent/qqnt/aio/helper/dt$b;->d:Lcom/tencent/qqnt/aio/helper/dt;
+
+    .line 53
+    .line 54
+    invoke-static {v0}, Lcom/tencent/qqnt/aio/helper/dt;->b(Lcom/tencent/qqnt/aio/helper/dt;)Ljava/lang/String;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object v0
+
+    .line 58
+    invoke-virtual {p1, v0}, Lcom/tencent/biz/anonymous/a;->d(Ljava/lang/String;)Z
+
+    .line 59
+    .line 60
+    .line 61
+    move-result p1
+
+    .line 62
+    if-eqz p1, :cond_2
+
+    .line 63
+    .line 64
+    invoke-static {}, Lcom/tencent/qphone/base/util/QLog;->isColorLevel()Z
+
+    .line 65
+    .line 66
+    .line 67
+    move-result p1
+
+    .line 68
+    if-eqz p1, :cond_1
+
+    .line 69
+    .line 70
+    iget-object p1, p0, Lcom/tencent/qqnt/aio/helper/dt$b;->d:Lcom/tencent/qqnt/aio/helper/dt;
+
+    .line 71
+    .line 72
+    invoke-static {p1}, Lcom/tencent/qqnt/aio/helper/dt;->b(Lcom/tencent/qqnt/aio/helper/dt;)Ljava/lang/String;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object p1
+
+    .line 76
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 77
+    .line 78
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 79
+    .line 80
+    .line 81
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 82
+    .line 83
+    .line 84
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 85
+    .line 86
+    .line 87
+    const-string/jumbo p1, " isAnonymous"
+
+    .line 88
+    .line 89
+    .line 90
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 91
+    .line 92
+    .line 93
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 94
+    .line 95
+    .line 96
+    move-result-object p1
+
+    .line 97
+    invoke-static {v3, v2, p1}, Lcom/tencent/qphone/base/util/QLog;->d(Ljava/lang/String;ILjava/lang/String;)V
+
+    .line 98
+    .line 99
+    .line 100
+    :cond_1
+    return-void
+
+    .line 101
+    :cond_2
+    iget-object p1, p0, Lcom/tencent/qqnt/aio/helper/dt$b;->d:Lcom/tencent/qqnt/aio/helper/dt;
+
+    .line 102
+    .line 103
+    invoke-static {p1}, Lcom/tencent/qqnt/aio/helper/dt;->c(Lcom/tencent/qqnt/aio/helper/dt;)V
+
+    .line 104
+    .line 105
+    .line 106
+    return-void
+.end method

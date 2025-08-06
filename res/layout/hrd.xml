@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/4by" android:layout_width="fill_parent" android:layout_height="60.0dip">
+        <LinearLayout android:gravity="center" android:id="@id/4c6" android:background="@drawable/lrw" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_centerVertical="true">
+            <TextView android:textSize="16.0dip" android:textColor="#ffb0b3bf" android:id="@id/4c9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="搜索表情" android:drawableLeft="@drawable/ml_" android:drawablePadding="6.0dip" android:drawableStart="@drawable/ml_" />
+        </LinearLayout>
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/4cb" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_alignParentBottom="true">
+            <TextView android:textSize="16.0dip" android:textColor="@color/skin_color_btn_blue_v2" android:gravity="center" android:id="@id/ts0" android:layout_width="60.0dip" android:layout_height="fill_parent" android:text="@string/yrx" android:singleLine="true" android:layout_alignParentRight="true" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/4c1" android:background="@drawable/lrw" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="16.0dip" android:layout_toLeftOf="@id/ts0" android:layout_centerVertical="true" android:layout_marginStart="16.0dip">
+                <TextView android:textSize="16.0sp" android:textColor="#ff03081a" android:ellipsize="end" android:gravity="center|left" android:id="@id/4cf" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="19.0dip" android:lines="1" android:singleLine="true" android:drawableLeft="@drawable/ml_" android:drawablePadding="5.0dip" android:layout_toLeftOf="@id/u42" android:layout_centerVertical="true" android:drawableStart="@drawable/ml_" android:layout_marginStart="19.0dip" android:layout_toStartOf="@id/u42" />
+                <ImageView android:id="@id/u42" android:background="@drawable/common_input_box_clear" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="10.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/yrj" android:layout_marginEnd="10.0dip" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+    <com.tencent.timi.game.emo.ui.comm.LabelLayout android:id="@id/4ce" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="-8.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="18.0dip" />
+    <FrameLayout android:id="@id/0de" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="12.0dip" android:textColor="#ff878b99" android:layout_gravity="center" android:id="@id/zwh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="没有搜到相关表情" />
+        <View android:layout_gravity="center" android:id="@id/yxs" android:background="@drawable/common_loading6" android:layout_width="34.0dip" android:layout_height="34.0dip" />
+        <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/3v1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+    </FrameLayout>
+</LinearLayout>

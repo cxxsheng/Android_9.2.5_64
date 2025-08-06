@@ -1,0 +1,49 @@
+.class public final synthetic Lmc1/c;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# instance fields
+.field public final synthetic d:Lcom/tencent/luggage/wxa/i8/e;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/tencent/luggage/wxa/i8/e;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lmc1/c;->d:Lcom/tencent/luggage/wxa/i8/e;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lmc1/c;->d:Lcom/tencent/luggage/wxa/i8/e;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lcom/tencent/luggage/wxa/i8/e;->H(Lcom/tencent/luggage/wxa/i8/e;)Lcom/tencent/luggage/wxa/yd/d;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method

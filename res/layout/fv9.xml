@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/0ss" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:clickable="true" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:importantForAccessibility="no"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/5oa" android:layout_width="fill_parent" android:layout_height="24.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+    <RelativeLayout android:id="@id/tuw" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/tqi" android:layout_below="@id/5oa" />
+    <RelativeLayout android:orientation="horizontal" android:id="@id/tqi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="45.0dip" android:layout_alignParentBottom="true" />
+    <include android:id="@id/4md" android:clipChildren="false" android:layout_width="348.0dip" android:layout_height="wrap_content" android:layout_marginBottom="-608.0dip" android:layout_alignParentBottom="true" android:layout_marginEnd="-348.0dip" android:layout_alignParentEnd="true" layout="@layout/fv_" />
+    <include android:id="@id/4ly" android:clipChildren="false" android:layout_width="348.0dip" android:layout_height="90.0dip" android:layout_marginBottom="-90.0dip" android:layout_alignParentBottom="true" android:layout_marginEnd="-348.0dip" android:layout_alignParentEnd="true" layout="@layout/fv8" />
+</RelativeLayout>

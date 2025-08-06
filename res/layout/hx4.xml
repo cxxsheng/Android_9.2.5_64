@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/5yx" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/5xn" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms" android:layout_marginBottom="@dimen/ni" android:paddingHorizontal="@dimen/c8f">
+            <TextView android:textSize="@dimen/day" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="群头衔" android:layout_centerVertical="true" android:layout_alignParentStart="true" android:lineHeight="@dimen/n4" android:textFontWeight="400" />
+            <ImageView android:id="@id/kyu" android:layout_width="43.0dip" android:layout_height="@dimen/c8f" android:layout_toLeftOf="@id/5n_" android:layout_centerVertical="true" />
+            <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_secondary" android:id="@id/5n_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/na" android:text="更多专属样式" android:layout_toLeftOf="@id/5mp" android:layout_centerVertical="true" android:lineHeight="@dimen/n2" android:textFontWeight="400" />
+            <ImageView android:id="@id/5mp" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="@dimen/na" android:src="@drawable/qui_arrow_right_icon_secondary_01" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="@dimen/c8b" android:layout_marginLeft="@dimen/c8f" android:layout_marginRight="@dimen/c8f" android:layout_marginHorizontal="@dimen/c8f" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/5xx" android:focusable="false" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/mr" android:layout_marginTop="@dimen/c8f" android:layout_marginRight="@dimen/mr" android:layout_marginBottom="@dimen/ni" android:overScrollMode="never" android:nestedScrollingEnabled="false" android:layout_marginHorizontal="@dimen/mr" />
+        <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/fy_" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/mv" android:textColor="@color/qui_common_text_link" android:id="@id/z77" android:paddingLeft="@dimen/c8f" android:paddingTop="@dimen/ng" android:paddingRight="@dimen/c8f" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="群等级成长详情" android:paddingHorizontal="@dimen/c8f" android:lineHeight="@dimen/n2" android:textFontWeight="400" />
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/wfc" android:background="@drawable/guild_feed_gallery_header_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="horizontal" android:paddingTop="@dimen/mv" android:paddingBottom="@dimen/mv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/na" android:paddingEnd="@dimen/c8f" android:paddingVertical="@dimen/mv">
+        <LinearLayout android:gravity="center" android:id="@id/wf6" android:layout_width="@dimen/n7" android:layout_height="@dimen/n7" android:layout_alignParentStart="true">
+            <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:tint="#ffffffff" android:layout_centerVertical="true" android:stateListAnimator="@animator/n" app:ahl="@drawable/guild_vector_icon_back" app:ahm="1.5" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/day" android:textStyle="bold" android:textColor="#ffffffff" android:id="@id/wf7" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3/5" android:includeFontPadding="false" android:layout_centerInParent="true" />
+        <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:id="@id/wf8" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:tint="#ffffffff" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:stateListAnimator="@animator/n" app:ahl="@drawable/guild_vector_icon_more" app:ahm="1.5" />
+    </RelativeLayout>
+</LinearLayout>

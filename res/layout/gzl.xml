@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="44.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/435" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/42z" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="16.0dip" android:src="@drawable/guild_robot_default_avatar" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary_light" android:layout_gravity="center_vertical" android:id="@id/430" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="@null" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/432" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary_light" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/433" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dip" android:text="@null" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/431" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+        <com.tencent.widget.Switch android:enabled="true" android:layout_gravity="center_vertical" android:id="@id/434" android:layout_width="47.0dip" android:layout_height="@dimen/c8o" android:layout_marginLeft="8.0dip" android:layout_marginRight="16.0dip" android:checked="false" />
+    </LinearLayout>
+    <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+</LinearLayout>

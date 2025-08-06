@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:quisecnavbar="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="wrap_content" quisecnavbar:a4_="@string/im5" quisecnavbar:a4a="jfo" quisecnavbar:aqe="xoa" quisecnavbar:b58="xoa" />
+    <com.tencent.mobileqq.widget.listitem.QUISettingsRecyclerView android:id="@id/61k" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/jo9" />
+    <com.tencent.qui.quiblurview.QQBlurView android:id="@id/ac8" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="68.0dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

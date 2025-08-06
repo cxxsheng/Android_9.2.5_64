@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:paddingTop="44.0dip" android:focusable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.quicksearch.searchbox.GuildInnerSearchBar android:id="@id/x1z" android:focusable="true" android:layout_width="fill_parent" android:layout_height="60.0dip" />
+    <FrameLayout android:id="@id/wan" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ViewStub android:id="@id/4dd" android:layout="@layout/f4w" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <androidx.fragment.app.FragmentContainerView android:id="@id/4dr" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</LinearLayout>

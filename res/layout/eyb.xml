@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="bottom" android:layout_gravity="right" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:background="@drawable/guild_live_land_fade" android:layout_width="fill_parent" android:layout_height="263.0dip" android:layout_alignParentBottom="true" />
+    <LinearLayout android:gravity="center|right" android:orientation="vertical" android:paddingRight="38.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/wv9" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/guild_live_topbar_scale_icon_land" android:stateListAnimator="@animator/n" />
+        <ImageView android:id="@id/xa_" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginTop="@dimen/n2" android:src="@drawable/guild_vertical_to_horizontal_land" android:stateListAnimator="@animator/n" />
+        <ImageView android:gravity="center" android:id="@id/wvd" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginTop="@dimen/n2" android:src="@drawable/guild_live_danmu_enable" />
+    </LinearLayout>
+</RelativeLayout>

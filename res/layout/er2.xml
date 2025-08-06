@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_feed_option_first_selector" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/n8">
+        <View android:layout_gravity="center" android:background="@drawable/guild_dialog_center_gray_bar" android:layout_width="36.0dip" android:layout_height="5.0dip" android:backgroundTint="@color/k8" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/u8h" android:background="@drawable/guild_feed_option_item_selector" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <ImageView android:id="@id/u8i" android:layout_width="@dimen/d9i" android:layout_height="@dimen/d9i" android:src="@drawable/qui_set_top" android:layout_marginStart="12.0dip" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/u8j" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1l5" android:layout_marginStart="12.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/u87" android:background="@drawable/guild_feed_option_item_selector" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <ImageView android:layout_width="@dimen/d9i" android:layout_height="@dimen/d9i" android:src="@drawable/qui_set_top_off" android:layout_marginStart="12.0dip" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0g2" android:layout_marginStart="12.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/u88" android:background="@drawable/guild_feed_option_item_selector" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <ImageView android:id="@id/u89" android:layout_width="@dimen/d9i" android:layout_height="@dimen/d9i" android:src="@drawable/qui_copy" android:layout_marginStart="12.0dip" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/u8_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/aep" android:layout_marginStart="12.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/u8d" android:background="@drawable/guild_feed_option_item_selector" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <ImageView android:id="@id/icon" android:layout_width="@dimen/d9i" android:layout_height="@dimen/d9i" android:src="@drawable/qui_reply" android:layout_marginStart="12.0dip" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/jfb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/29k" android:layout_marginStart="12.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/u8a" android:background="@drawable/guild_feed_option_item_selector" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <ImageView android:id="@id/u8b" android:layout_width="@dimen/d9i" android:layout_height="@dimen/d9i" android:src="@drawable/qui_delete" android:layout_marginStart="12.0dip" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/u8c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ajx" android:layout_marginStart="12.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/u8e" android:background="@drawable/guild_feed_option_item_selector" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <ImageView android:id="@id/u8f" android:layout_width="@dimen/d9i" android:layout_height="@dimen/d9i" android:src="@drawable/qui_complaint" android:layout_marginStart="12.0dip" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/u8g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0bq" android:layout_marginStart="12.0dip" />
+    </LinearLayout>
+    <View android:background="@drawable/guild_feed_option_item_selector" android:layout_width="wrap_content" android:layout_height="@dimen/c8f" />
+</LinearLayout>

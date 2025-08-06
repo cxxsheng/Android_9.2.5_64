@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_fill_light_secondary_bg_corner_8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:minHeight="78.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="@dimen/c8f" android:layout_marginRight="16.0dip" android:minHeight="@dimen/n2">
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/6_i" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginRight="@dimen/c8f" android:text="指令" android:maxLines="1" android:maxEms="12" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/y81" android:background="@drawable/guild_robot_summary_instruct_send" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+    </LinearLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/6_f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="@dimen/c8f" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip" android:minHeight="@dimen/mv" android:text="指令描述" android:maxLines="1" android:maxEms="10" />
+</LinearLayout>

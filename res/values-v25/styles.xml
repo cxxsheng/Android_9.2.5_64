@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="a3z" parent="@style/b0d" />
+    <style name="a40" parent="@style/b0e" />
+    <style name="b0d" parent="@android:style/Theme.Material.NoActionBar" />
+    <style name="b0e" parent="@android:style/Theme.Material.Light.NoActionBar" />
+</resources>

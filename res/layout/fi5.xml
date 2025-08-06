@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/lky" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/w18" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/5fe" android:paddingTop="@dimen/bha" android:paddingBottom="@dimen/bha" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bc4" android:layout_marginRight="@dimen/bc4" android:minHeight="@dimen/c4f" android:layout_centerInParent="true">
+            <TextView android:textSize="@dimen/c4h" android:textColor="@color/ar6" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pb" android:layout_centerInParent="true" />
+            <RelativeLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/c4g" android:textColor="@color/ar_" android:id="@id/bg6" android:paddingLeft="@dimen/bbs" android:paddingRight="@dimen/bbs" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/pb" android:lineSpacingMultiplier="1.2" />
+                <TextView android:id="@id/5od" android:visibility="gone" android:layout_toRightOf="@id/bg6" android:layout_centerVertical="true" style="@style/aiz" />
+            </RelativeLayout>
+        </LinearLayout>
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:layout_gravity="center_vertical" android:id="@id/icon" android:visibility="gone" android:layout_width="@dimen/c4e" android:layout_height="@dimen/c4e" android:src="@drawable/oef" android:scaleType="fitCenter" android:layout_toLeftOf="@id/5fe" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/bj_" />
+        <TextView android:id="@id/zv6" android:visibility="gone" android:layout_centerVertical="true" android:layout_marginStart="4.0dip" android:layout_toEndOf="@id/5fe" style="@style/a3l" />
+        <TextView android:id="@id/i4v" android:visibility="gone" android:layout_centerVertical="true" android:layout_marginStart="4.0dip" android:layout_toEndOf="@id/5fe" style="@style/aiz" />
+    </RelativeLayout>
+    <ImageView android:layout_gravity="bottom" android:id="@id/bmt" style="@style/a0e" />
+</LinearLayout>

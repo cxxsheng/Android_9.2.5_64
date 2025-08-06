@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/ier" android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.component.multitouchimg.MultiTouchImageView android:id="@id/w6y" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/afx" android:visibility="visible" android:layout_width="200.0dip" android:layout_height="48.0dip" android:layout_marginBottom="40.0dip" android:text="更换头像" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="@style/a66" />
+    <ImageView android:id="@id/ivTitleBtnLeft" android:background="@drawable/guild_cover_setting_back_left" android:layout_width="12.0dip" android:layout_height="24.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="5.0dip" android:layout_alignParentLeft="true" />
+</RelativeLayout>

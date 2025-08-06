@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/nn4" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="horizontal" android:id="@id/yrf" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="20.0dip">
+        <ImageView android:id="@id/yqy" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/nm5" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/yre" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="28.0dip" android:layout_below="@id/yrf">
+        <TextView android:textSize="@dimen/mz" android:textColor="@color/al3" android:id="@id/yrd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="直播已结束" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0dip" android:textColor="#ff7d7db3" android:id="@id/yr1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="时长：--" android:layout_below="@id/yrd" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/yr0" android:background="@drawable/l3m" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="83.0dip" android:layout_marginRight="16.0dip" android:layout_below="@id/yre">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ms" android:layout_marginTop="103.0dip" android:layout_marginRight="@dimen/ms">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_weight="1.0">
+                    <LinearLayout android:id="@id/yr5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                        <TextView android:textSize="16.0dip" android:textColor="#ff8a8aff" android:id="@id/yr4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+                        <TextView android:textSize="12.0dip" android:textColor="#ff8a8aff" android:id="@id/yr6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="Q米" />
+                    </LinearLayout>
+                    <TextView android:textSize="12.0dip" android:textColor="#ff7d7db3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="收礼价值" android:layout_below="@id/yr5" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+                <RelativeLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_weight="1.0">
+                    <TextView android:textSize="16.0dip" android:textColor="#ff8a8aff" android:id="@id/yr2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:layout_centerHorizontal="true" />
+                    <TextView android:textSize="12.0dip" android:textColor="#ff7d7db3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="新增粉丝" android:layout_below="@id/yr2" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+                <RelativeLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_weight="1.0">
+                    <TextView android:textSize="16.0dip" android:textColor="#ff8a8aff" android:id="@id/yr_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:layout_centerHorizontal="true" />
+                    <TextView android:textSize="12.0dip" android:textColor="#ff7d7db3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="观看人次" android:layout_below="@id/yr_" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_marginBottom="28.0dip">
+                <RelativeLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_weight="1.0">
+                    <TextView android:textSize="16.0dip" android:textColor="#ff8a8aff" android:id="@id/yqz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:layout_centerHorizontal="true" />
+                    <TextView android:textSize="12.0dip" android:textColor="#ff7d7db3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="评论条数" android:layout_below="@id/yqz" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+                <RelativeLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_weight="1.0">
+                    <TextView android:textSize="16.0dip" android:textColor="#ff8a8aff" android:id="@id/yr3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:layout_centerHorizontal="true" />
+                    <TextView android:textSize="12.0dip" android:textColor="#ff7d7db3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="送礼人数" android:layout_below="@id/yr3" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+                <RelativeLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp" android:layout_weight="1.0">
+                    <TextView android:textSize="16.0dip" android:textColor="#ff8a8aff" android:id="@id/yra" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:layout_centerHorizontal="true" />
+                    <TextView android:textSize="12.0dip" android:textColor="#ff7d7db3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="点赞次数" android:layout_below="@id/yra" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <com.tencent.mobileqq.widget.RoundRelativeLayout android:id="@id/yr8" android:layout_width="96.0dip" android:layout_height="96.0dip" android:layout_marginTop="35.0dip" android:layout_below="@id/yre" android:layout_centerHorizontal="true">
+        <com.tencent.image.URLImageView android:id="@id/yr7" android:layout_width="96.0dip" android:layout_height="96.0dip" android:src="@drawable/nma" />
+    </com.tencent.mobileqq.widget.RoundRelativeLayout>
+    <TextView android:textSize="17.0dip" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/yr9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="--" android:singleLine="true" android:layout_below="@id/yr8" android:layout_centerHorizontal="true" />
+    <FrameLayout android:id="@id/yrg" android:background="@drawable/l3m" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="160.0dip" android:layout_marginTop="24.0dip" android:layout_below="@id/yr0" android:layout_alignLeft="@id/yr0" android:layout_alignRight="@id/yr0">
+        <TextView android:textSize="16.0sp" android:textColor="@color/al3" android:layout_gravity="center|left|top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="19.0dip" android:text="带货数据" />
+        <FrameLayout android:layout_gravity="center|right|top" android:id="@id/yqx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="21.0dip" android:layout_marginRight="16.0dip">
+            <TextView android:textSize="12.0sp" android:textColor="#ff7d7db3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:text="带货中心" />
+            <ImageView android:layout_gravity="right" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginLeft="8.0dip" android:src="@drawable/nn6" android:paddingVertical="3.0dip" />
+        </FrameLayout>
+        <View android:background="@color/al7" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="56.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip" />
+        <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="104.0dip" android:weightSum="3.0">
+            <FrameLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <TextView android:textSize="16.0sp" android:textColor="#ff8a8aff" android:layout_gravity="center_horizontal" android:id="@id/yrc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" />
+                <TextView android:textSize="12.0sp" android:textColor="#ff7d7db3" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="54.0dip" android:text="下单人数" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <TextView android:textSize="16.0sp" android:textColor="#ff8a8aff" android:layout_gravity="center_horizontal" android:id="@id/yrb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" />
+                <TextView android:textSize="12.0sp" android:textColor="#ff7d7db3" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="54.0dip" android:text="下单金额" />
+            </FrameLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <TextView android:textSize="10.0sp" android:textColor="#ff7d7db3" android:id="@id/v1r" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="18.0dip" android:layout_below="@id/yrg" />
+</RelativeLayout>

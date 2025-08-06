@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.guild.aio.panel.plus.PlusAppItemLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="98.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.image.URLImageView android:id="@id/dcf" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginBottom="9.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/textView1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TextView" android:singleLine="true" android:layout_below="@id/dcf" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/flag_new" android:visibility="gone" android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/guild_new_setting_red_dot" android:layout_alignTop="@id/dcf" android:layout_alignRight="@id/dcf" />
+    <ImageView android:id="@id/45j" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginRight="-7.0dip" android:layout_marginBottom="-2.0dip" android:layout_alignRight="@id/dcf" android:layout_alignBottom="@id/dcf" />
+</com.tencent.guild.aio.panel.plus.PlusAppItemLayout>

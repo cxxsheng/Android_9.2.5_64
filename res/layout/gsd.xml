@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/2sd" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/2sg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4l9" />
+    <FrameLayout android:id="@id/2sf" android:descendantFocusability="blocksDescendants" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <CheckBox android:layout_gravity="end" android:id="@id/2se" android:focusable="false" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:contentDescription="@string/3pd" />
+        <com.tencent.mobileqq.vas.ui.VasPagView android:layout_gravity="end" android:id="@id/tny" android:layout_width="30.0dip" android:layout_height="30.0dip" />
+    </FrameLayout>
+</LinearLayout>

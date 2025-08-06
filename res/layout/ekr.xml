@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.setting.member.view.DispatchDrawSwipListView android:id="@id/u7c" android:clipChildren="false" android:clipToPadding="false" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@android:color/transparent" android:divider="@null"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

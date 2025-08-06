@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="60.0dip" android:width="60.0dip" android:state_activated="true">
+        <layer-list android:state_pressed="true">
+            <item android:height="60.0dip" android:width="60.0dip" android:drawable="@drawable/mok" />
+        </layer-list>
+    </item>
+    <item android:height="60.0dip" android:width="60.0dip">
+        <layer-list>
+            <item android:height="60.0dip" android:width="60.0dip" android:drawable="@drawable/mol" />
+        </layer-list>
+    </item>
+</selector>

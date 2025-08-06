@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/xmc" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/u4h" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/xlf" />
+    <RelativeLayout android:id="@id/xlf" android:background="@drawable/guild_join_from_miniapp_dialog_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <FrameLayout android:id="@id/zvm" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-1.0dip" />
+        <ImageView android:id="@id/ws0" android:background="@drawable/guild_drag_popup_top_gray_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dip" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/guild_skin_content_text" android:gravity="center" android:id="@id/jq_" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginTop="41.0dip" android:text="@string/0q9" android:includeFontPadding="false" android:layout_centerHorizontal="true" android:fontFamily="PingFangSC-Regular" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/w8c" android:background="@drawable/guild_join_from_miniapp_center_card_bg" android:layout_width="fill_parent" android:layout_height="97.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="79.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip">
+            <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_gravity="center" android:clipChildren="true" android:layout_width="57.0dip" android:layout_height="57.0dip" android:layout_marginLeft="13.0dip" app:fk="4.0dip">
+                <ImageView android:id="@id/w6z" android:layout_width="57.0dip" android:layout_height="57.0dip" android:src="@drawable/coo" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+            </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+            <TextView android:textSize="18.0sp" android:textColor="@color/guild_skin_content_text" android:ellipsize="end" android:id="@id/wzf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:layout_marginRight="13.0dip" android:maxLines="1" android:layout_weight="1.0" android:fontFamily="PingFangSC-Semibold" />
+            <ImageView android:background="@drawable/guild_right_arrow" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="16.0dip" />
+        </LinearLayout>
+        <TextView android:textSize="17.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/ygj" android:background="@drawable/guild_blue_btn_selector" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="196.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="26.0dip" android:text="加入频道" android:fontFamily="PingFangSC-Semibold" android:layout_marginHorizontal="16.0dip" />
+    </RelativeLayout>
+</RelativeLayout>

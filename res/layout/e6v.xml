@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:id="@id/uxf" android:layout_width="fill_parent" android:layout_height="@dimen/dgg"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:gravity="center" android:layout_width="0.0dip" android:layout_height="@dimen/dgg" android:layout_weight="1.0">
+            <TextView android:textSize="30.0sp" android:textColor="@color/b5v" android:gravity="center" android:id="@id/u6i" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLines="1" />
+            <ImageView android:id="@id/u6c" android:background="@drawable/oge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:layout_width="0.0dip" android:layout_height="@dimen/dgg" android:layout_weight="1.0">
+            <TextView android:textSize="30.0sp" android:textColor="@color/b5v" android:gravity="center" android:id="@id/u6j" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLines="1" />
+            <ImageView android:id="@id/u6d" android:background="@drawable/oge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:layout_width="0.0dip" android:layout_height="@dimen/dgg" android:layout_weight="1.0">
+            <TextView android:textSize="30.0sp" android:textColor="@color/b5v" android:gravity="center" android:id="@id/u6k" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLines="1" />
+            <ImageView android:id="@id/u6e" android:background="@drawable/oge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:layout_width="0.0dip" android:layout_height="@dimen/dgg" android:layout_weight="1.0">
+            <TextView android:textSize="30.0sp" android:textColor="@color/b5v" android:gravity="center" android:id="@id/u6l" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLines="1" />
+            <ImageView android:id="@id/u6f" android:background="@drawable/oge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:layout_width="0.0dip" android:layout_height="@dimen/dgg" android:layout_weight="1.0">
+            <TextView android:textSize="30.0sp" android:textColor="@color/b5v" android:gravity="center" android:id="@id/u6m" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLines="1" />
+            <ImageView android:id="@id/u6g" android:background="@drawable/oge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:layout_width="0.0dip" android:layout_height="@dimen/dgg" android:layout_weight="1.0">
+            <TextView android:textSize="30.0sp" android:textColor="@color/b5v" android:gravity="center" android:id="@id/u6n" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLines="1" />
+            <ImageView android:id="@id/u6h" android:background="@drawable/oge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <com.tencent.mm.plugin.appbrand.widget.sms.VerifyCodeEditText android:id="@id/6zj" android:background="@null" android:layout_width="fill_parent" android:layout_height="@dimen/dgg" android:cursorVisible="false" android:maxLines="1" android:maxLength="6" android:digits="\ 1234567890" android:layout_centerVertical="true" android:inputType="phone" />
+</RelativeLayout>

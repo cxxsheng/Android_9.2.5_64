@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/wvv" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/5r1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/5r0" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="69.29999dip" android:src="#ffa8eaff" android:scaleType="fitXY" app:oh="true" app:oi="7.0dip" />
+    </FrameLayout>
+    <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/cbz" android:src="@drawable/qui_halfscreen_default_header_drag_icon" android:scaleType="center" />
+</merge>

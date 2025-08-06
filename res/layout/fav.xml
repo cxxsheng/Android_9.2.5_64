@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="200.0dip" android:layout_height="200.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/a2o" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:aov="0.783" app:ap6="fic" app:ap_="fic" app:apg="0.783" />
+    <com.tencent.mobileqq.guild.widget.GuildUserAvatarPendantView android:id="@id/0ab" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+</merge>

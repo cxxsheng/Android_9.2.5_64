@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/d4d" android:clipChildren="false" android:layout_width="98.0dip" android:layout_height="98.0dip" android:layout_marginStart="7.0dip">
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center" android:id="@id/1sr" android:layout_width="80.0dip" android:layout_height="80.0dip" app:8u="false" app:9g="@color/qvideo_skin_color_avatar_frame" app:9h="0.5dip" />
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarDecorateView android:layout_gravity="center" android:id="@id/ya0" android:layout_width="98.0dip" android:layout_height="98.0dip" app:a_h="0bq" />
+        <ViewStub android:layout_gravity="center" android:id="@id/22c" android:clipChildren="false" android:layout="@layout/g5r" android:layout_width="98.0dip" android:layout_height="98.0dip" />
+        <ViewStub android:layout_gravity="center" android:id="@id/2po" android:layout="@layout/gj8" android:layout_width="98.0dip" android:layout_height="98.0dip" />
+        <ViewStub android:layout_gravity="bottom|center|right" android:id="@id/1ye" android:layout="@layout/gk1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="112.0dip" android:layout_marginEnd="16.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.biz.qqcircle.widgets.QFSVipNickNameAndIconView android:id="@id/2n9" android:layout_width="wrap_content" android:layout_height="wrap_content" app:akl="8.0dip" app:ami="true" app:ay6="@color/qui_common_text_primary" app:blr="2" app:bls="20.0dip" app:bmb="0.0dip" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/1xb" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1wu" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                <TextView android:textSize="13.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary_selector" android:gravity="center" android:id="@id/2ma" android:layout_width="wrap_content" android:layout_height="24.0dip" android:maxLines="1" android:includeFontPadding="false" />
+                <TextView android:textSize="13.0dip" android:textColor="@color/qui_common_text_secondary_selector" android:ellipsize="end" android:id="@id/2m_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3m9" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="2.0dip" />
+            </LinearLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/1wn" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginStart="12.0dip">
+                <TextView android:textSize="13.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary_selector" android:gravity="center" android:id="@id/2m1" android:layout_width="wrap_content" android:layout_height="24.0dip" android:maxLines="1" android:includeFontPadding="false" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+                <TextView android:textSize="13.0dip" android:textColor="@color/qui_common_text_secondary_selector" android:ellipsize="end" android:id="@id/2m0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3li" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="2.0dip" app:aoh="@id/2m1" app:ap5="@id/2m1" app:ap_="@id/2m1" />
+                <androidx.constraintlayout.utils.widget.ImageFilterView android:id="@id/1_n" android:background="#fff74c30" android:layout_width="6.0dip" android:layout_height="6.0dip" app:aoh="@id/2m0" app:aow="0.0" app:ap5="@id/2m0" app:ap_="@id/2m0" app:apa="0.0" app:b5p="1.0" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1ws" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginStart="12.0dip">
+                <TextView android:textSize="13.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary_selector" android:ellipsize="end" android:gravity="center" android:id="@id/2m8" android:layout_width="wrap_content" android:layout_height="24.0dip" android:maxLines="1" android:includeFontPadding="false" />
+                <TextView android:textSize="13.0dip" android:textColor="@color/qui_common_text_secondary_selector" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/45c" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="2.0dip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1wv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginStart="12.0dip">
+                <TextView android:textSize="13.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary_selector" android:ellipsize="end" android:gravity="center" android:id="@id/2mh" android:layout_width="wrap_content" android:layout_height="24.0dip" android:maxLines="1" android:includeFontPadding="false" />
+                <TextView android:textSize="13.0dip" android:textColor="@color/qui_common_text_secondary_selector" android:ellipsize="end" android:id="@id/2mg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3mb" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="2.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

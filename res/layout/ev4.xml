@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.home.views.widget.GuildHomeHeaderGroupChatLayout android:id="@id/xe3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.RadiusConstraintLayout android:id="@id/xe6" android:layout_width="fill_parent" android:layout_height="40.0dip" app:bi9="@dimen/ms" app:bia="@dimen/ms">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:gravity="center" android:id="@id/xe9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="聊天区" android:layout_marginStart="14.0dip" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+        <TextView android:textSize="14.0sp" android:gravity="center" android:id="@id/xe8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="6.0dip" app:aoh="fic" app:ap3="@id/xe7" app:ap_="fic" />
+        <com.tencent.mobileqq.guild.mainframe.view.GuildDragTextView android:textSize="10.0dip" android:textColor="@color/skin_qq_conversation_unread_red_text_color" android:gravity="center" android:id="@id/xe_" android:background="@drawable/guild_page_strong_unread_red_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_marginEnd="6.0dip" app:aoh="fic" app:ap3="@id/xe7" app:ap_="fic" style="@style/cg" />
+        <ImageView android:id="@id/xe7" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginEnd="14.0dip" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+    </com.tencent.mobileqq.guild.widget.RadiusConstraintLayout>
+    <FrameLayout android:id="@id/xe4" android:paddingLeft="14.0dip" android:paddingRight="14.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginTop="40.0dip" android:paddingHorizontal="14.0dip">
+        <View android:id="@id/xe5" android:layout_width="fill_parent" android:layout_height="0.33000004dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="64.0dip">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/tyn" android:layout_width="26.0dip" android:layout_height="26.0dip" android:scaleType="centerCrop" />
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dip">
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="22.0dip">
+                    <TextView android:textSize="15.0sp" android:textStyle="bold" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/ato" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_weight="1.0" />
+                    <TextView android:textSize="11.0sp" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/yj7" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/acl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip">
+                    <com.tencent.mobileqq.guild.main.view.GuildSummaryView android:id="@id/j8_" android:layout_width="0.0dip" android:layout_height="18.0dip" android:layout_weight="1.0" app:bcd="12.0" app:bfb="300" />
+                    <com.tencent.mobileqq.guild.mainframe.view.GuildDragTextView android:textSize="10.0dip" android:textColor="@color/qui_common_text_allwhite_primary" android:gravity="center" android:id="@id/6tm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="10.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</com.tencent.mobileqq.guild.home.views.widget.GuildHomeHeaderGroupChatLayout>

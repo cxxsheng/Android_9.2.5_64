@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/ljd" android:paddingTop="@dimen/ni" android:paddingBottom="@dimen/ni" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/i4l" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</RelativeLayout>

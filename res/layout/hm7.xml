@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.flexbox.FlexboxLayout android:layout_width="226.66998dip" android:layout_height="wrap_content" app:7v="as_" app:af9="u7i" app:ank="vhx" app:ao7="4za" app:apm="0.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:layout_width="226.66998dip" android:layout_height="226.66998dip" app:fk="8.0dip" app:ao7="as_" app:apm="0.0">
+        <ImageView android:id="@id/w1_" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center|left" android:id="@id/w1b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:includeFontPadding="false" android:lineHeight="14.0dip" app:ao7="t6t" app:apm="0.0" />
+</com.google.android.flexbox.FlexboxLayout>

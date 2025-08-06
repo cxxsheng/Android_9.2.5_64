@@ -1,0 +1,87 @@
+.class public final Llu0/gd;
+.super Lkotlin/jvm/internal/Lambda;
+.source "P"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Llu0/cn;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic C:Llu0/fc;
+
+.field public final synthetic m:Llu0/hz;
+
+
+# direct methods
+.method public constructor <init>(Llu0/hz;Llu0/fc;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Llu0/gd;->m:Llu0/hz;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Llu0/gd;->C:Llu0/fc;
+
+    .line 4
+    .line 5
+    const/4 p1, 0x1
+
+    .line 6
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    check-cast p1, Llu0/cn;
+
+    .line 2
+    .line 3
+    new-instance v0, Llu0/gc;
+
+    .line 4
+    .line 5
+    iget-object v1, p0, Llu0/gd;->m:Llu0/hz;
+
+    .line 6
+    .line 7
+    iget-object v2, p0, Llu0/gd;->C:Llu0/fc;
+
+    .line 8
+    .line 9
+    invoke-direct {v0, v1, v2}, Llu0/gc;-><init>(Llu0/hz;Llu0/fc;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iput-object v0, p1, Llu0/cn;->r:Lkotlin/jvm/functions/Function1;
+
+    .line 13
+    .line 14
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 15
+    .line 16
+    return-object p1
+.end method

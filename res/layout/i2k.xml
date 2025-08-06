@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/bb4" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:orientation="horizontal" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="52.0dip" app:ap_="fic">
+        <ImageView android:layout_gravity="bottom" android:id="@id/7jf" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="8.0dip" android:layout_marginBottom="13.0dip" android:src="@drawable/ow0" android:scaleType="fitCenter" />
+        <TextView android:textSize="18.0sp" android:textColor="@android:color/white" android:layout_gravity="bottom|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" android:text="发布器调试" />
+    </FrameLayout>
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/title">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/58j" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="false" app:sb="tavCut日志Debug" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/zi0" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="false" app:sb="固定音乐列表" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/4rw" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="true" app:sb="用卡点新算法(如关会根据ABTest决定)" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/0j3" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="true" app:sb="时间轴预抽帧" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/yo7" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="true" app:sb="light so 本地调试" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/4o_" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="true" app:sb="显示调试信息" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/6uu" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="true" app:sb="使用非精准抽帧" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/6uo" android:focusable="true" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="true" app:sb="使用1080P预览" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/xfw" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="true" app:sb="隐藏动态UI" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/6uv" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="true" app:sb="使用FFmpeg异步解码（自动）" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/6up" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="true" app:sb="使用FFmpeg异步解码（4线程）" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/6ut" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="true" app:sb="使用FFmpeg异步解码（8线程）" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/6ux" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="false" app:sb="使用新压缩接口" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/t6z" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="false" app:sb="自动图片裁剪(首次为默认状态)" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/72x" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="false" app:sb="视频播放优化(首次为默认)" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/5ch" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="false" app:sb="测试环境" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/5ci" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="false" app:sb="导出模式" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/5co" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="false" app:sb="保存(音乐|模板|贴纸)推荐抽帧图片" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/0j2" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="true" app:sb="player 提前加载" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/5ck" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="false" app:sb="强制开启魔法画室" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/5cl" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="false" app:sb="强制开启魔法画室图生图" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/5cp" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="false" app:sb="强制跳过魔法画室品检流程" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/z1w" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="false" app:sb="魔法画室后编辑优化" />
+            <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/5b7" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:b2="iwf" app:s7="true" app:sb="灵感库走后台使用pb" />
+            <Button android:id="@id/tjx" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="清除抽帧缓存" />
+            <Button android:id="@id/tjv" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="清除light basic资源" />
+            <Button android:id="@id/tke" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="数据上报测试页面" />
+            <Button android:id="@id/tno" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="显示锐化 Debug Menu" />
+            <Button android:id="@id/tju" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="还原AI消除次数" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <ViewStub android:id="@id/3u7" android:layout="@layout/i2j" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

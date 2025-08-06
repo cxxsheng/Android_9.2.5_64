@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/d3z" android:background="@drawable/j53" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+        <com.tencent.mobileqq.guild.component.animator.ScanningLightView android:id="@id/4a7" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="168.0dip" android:src="@drawable/j53" android:scaleType="fitStart" />
+        <com.tencent.robot.adelie.homepage.mine.part.AdelieCreateCenterHeaderView android:id="@id/xe2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/sby" android:background="@drawable/j53" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="16.0dip" android:layout_marginBottom="77.0dip" android:layout_below="@id/d3z">
+        <com.tencent.mobileqq.guild.component.animator.ScanningLightView android:id="@id/4a6" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/j53" android:scaleType="fitStart" />
+        <RelativeLayout android:id="@id/vkj" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true">
+            <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center|left" android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我创建的" />
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <ImageView android:id="@id/byb" android:layout_width="80.0dip" android:layout_height="80.0dip" android:src="@drawable/j50" android:scaleType="fitCenter" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/day" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/byh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="试试点下方加号创建智能体吧" android:maxLines="1" android:includeFontPadding="false" android:layout_below="@id/byb" android:layout_centerHorizontal="true" />
+                <com.tencent.biz.qui.quibutton.QUIButton android:enabled="true" android:textSize="14.0dip" android:textColor="@color/qui_button_text_secondary_default" android:ellipsize="end" android:id="@id/v33" android:layout_width="88.0dip" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/1tn" android:maxLines="1" android:layout_below="@id/byh" android:layout_centerHorizontal="true" style="@style/a68" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

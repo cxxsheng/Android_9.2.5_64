@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/vb4" android:layout_width="fill_parent" android:layout_height="@dimen/c92" android:layout_marginTop="0.0dip" app:a7x="l2w" app:b6b="3cg" app:b6c="4q9" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/ebg" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/vb4" />
+</RelativeLayout>

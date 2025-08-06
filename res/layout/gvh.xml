@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.SelectAccountView android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/kw8" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/se9" android:layout_width="44.0dip" android:layout_height="44.0dip" android:scaleType="centerCrop" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:paddingStart="8.0dip">
+            <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/bb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:lineSpacingExtra="-3.5sp" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/bs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:singleLine="true" android:lineSpacingExtra="-3.0sp" />
+        </LinearLayout>
+        <com.tencent.biz.qui.quibutton.QUIButton android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/z02" android:visibility="gone" android:clickable="false" android:duplicateParentState="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/d88" android:text="@string/4tg" style="@style/a6h" />
+    </LinearLayout>
+</com.tencent.mobileqq.widget.SelectAccountView>

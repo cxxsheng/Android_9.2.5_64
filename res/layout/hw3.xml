@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/5vd" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/5v2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:id="@id/5vc" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/5v3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="bottom|center|right" android:orientation="horizontal" android:id="@id/5v5" android:background="@drawable/lw5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:layout_marginEnd="8.0dip">
+        <TextView android:textSize="10.0sp" android:textColor="@color/black" android:layout_gravity="center_vertical" android:id="@id/5vf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_marginBottom="3.0dip" android:text="群主共享广告" android:includeFontPadding="false" android:layout_marginStart="4.0dip" />
+        <View android:layout_gravity="center_vertical" android:id="@id/5ve" android:background="@color/bw" android:layout_width="1.0dip" android:layout_height="8.0dip" android:includeFontPadding="false" android:layout_marginStart="4.0dip" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/5v4" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="10.0sp" android:textColor="@color/black" android:layout_gravity="center_vertical" android:id="@id/5v7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_marginBottom="3.0dip" android:text="关闭广告" android:includeFontPadding="false" android:layout_marginStart="4.0dip" />
+            <View android:id="@id/5v6" android:layout_width="2.0dip" android:layout_height="fill_parent" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/black" android:layout_gravity="center_vertical" android:id="@id/5v8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_marginBottom="3.0dip" android:includeFontPadding="false" android:layout_marginEnd="4.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

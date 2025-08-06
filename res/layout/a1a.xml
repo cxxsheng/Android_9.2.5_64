@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/cxi" android:background="@drawable/common_strip_setting_bg" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/mbq" android:paddingTop="16.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="12.0dip" android:paddingVertical="16.0dip">
+        <TextView android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/mbn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3_9" android:layout_marginEnd="12.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/mbp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ps1" android:layout_centerVertical="true" android:layout_toStartOf="@id/yw" />
+        <ImageView android:id="@id/yw" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:layout_centerVertical="true" android:layout_marginStart="4.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/jx5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+        <include android:layout_gravity="center" android:id="@id/jwx" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/aj8" />
+        <include android:layout_gravity="center" android:id="@id/jwy" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/aj8" />
+        <include android:layout_gravity="center" android:id="@id/jwz" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/aj8" />
+        <include android:layout_gravity="center" android:id="@id/jx0" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/aj8" />
+        <include android:layout_gravity="center" android:id="@id/jx1" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/aj8" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/jx6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+        <include android:layout_gravity="center" android:id="@id/jx2" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/aj8" />
+        <include android:layout_gravity="center" android:id="@id/jx3" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/aj8" />
+        <include android:layout_gravity="center" android:id="@id/jx4" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/aj8" />
+        <include android:layout_gravity="center" android:id="@id/mbl" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/aj8" />
+        <include android:layout_gravity="center" android:id="@id/mbm" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/aj8" />
+    </LinearLayout>
+</LinearLayout>

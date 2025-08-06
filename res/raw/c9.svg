@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="72px" height="72px" viewBox="0 0 72 72" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>关怀模式 checkbox_checked_easymode</title>
+    <g id="关怀模式-checkbox_checked_easymode" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect id="矩形" opacity="0" x="0" y="0" width="72" height="72"></rect>
+        <path d="M35.5679013,1 C55.3303704,1 71,16.6696296 71,36.4320987 C71,55.3303704 55.3303704,71 35.5679013,71 C16.6696296,71 1,55.3303704 1,36.4320987 C1,16.6696296 16.6696296,1 35.5679013,1 Z M53.0330086,24 L31.0918831,45.9411255 L21.1819805,36.0312229 L18,39.2132034 L28.9705627,50.1837662 C30.1421356,51.3553391 32.0416306,51.3553391 33.2132034,50.1837662 L56.2149891,27.1819805 L53.0330086,24 Z" id="形状" fill="#018942" fill-rule="nonzero"></path>
+    </g>
+</svg>

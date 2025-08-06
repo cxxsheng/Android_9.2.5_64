@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:id="@id/v79" android:background="@drawable/qui_common_bg_top_light_bg_cornor_100" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginLeft="12.0dip" android:minWidth="124.0dip">
+        <ImageView android:id="@id/v78" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_star_white" android:layout_centerInParent="true" />
+        <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:id="@id/v7_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:text="收藏道具" android:layout_toRightOf="@id/v78" android:textFontWeight="500" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:id="@id/07b" android:background="@drawable/qui_common_bg_top_light_white_bg_cornor_100" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="12.0dip">
+        <ImageView android:id="@id/07a" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/on0" android:layout_centerInParent="true" />
+        <TextView android:textSize="14.0dip" android:textColor="#ff0099ff" android:id="@id/07c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:text="拍同款" android:layout_toRightOf="@id/07a" android:textFontWeight="500" />
+    </LinearLayout>
+</LinearLayout>

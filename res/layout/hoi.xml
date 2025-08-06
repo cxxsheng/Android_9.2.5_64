@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="180.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.storage.view.pv.LoadingProgressView android:layout_gravity="center" android:id="@id/z1e" android:layout_width="277.0dip" android:layout_height="277.0dip" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:elevation="30.0dip">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="40.0dip" android:textColor="@color/skin_storage_size_text_color" android:id="@id/6hd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:fontFamily="sans-serif-medium" />
+            <TextView android:textSize="40.0dip" android:textStyle="bold" android:textColor="@color/skin_storage_size_text_color" android:id="@id/6hf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="%" android:fontFamily="sans-serif-medium" />
+        </LinearLayout>
+        <TextView android:textSize="12.0dip" android:textColor="@color/skin_storage_size_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="存储空间扫描中" />
+    </LinearLayout>
+</FrameLayout>

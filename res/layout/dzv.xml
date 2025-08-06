@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/bhv" android:paddingEnd="@dimen/bhv"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/biy">
+        <ImageView android:id="@id/6w_" android:layout_width="@dimen/bi_" android:layout_height="@dimen/bi_" android:scaleType="fitCenter" android:importantForAccessibility="no" />
+        <LinearLayout android:gravity="start" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bhv" android:layout_marginBottom="@dimen/bhv" android:layout_weight="1.0" android:layout_marginStart="@dimen/bhv">
+            <TextView android:textSize="@dimen/blc" android:textColor="@color/ar6" android:gravity="start" android:id="@id/6wb" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/bpb" android:textColor="@color/arb" android:gravity="start" android:id="@id/6w9" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/bpb" android:textColor="@color/arb" android:gravity="end|center" android:id="@id/6we" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/z6x" android:layout_weight="1.0" android:layout_marginStart="@dimen/bi_" />
+        <LinearLayout android:gravity="end|center" android:orientation="vertical" android:id="@id/6wd" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/bhv">
+            <Button android:textSize="@dimen/bpb" android:id="@id/bfq" android:layout_width="wrap_content" android:layout_height="@dimen/bih" android:minWidth="@dimen/biv" android:text="@string/z6q" style="@style/a2d" />
+        </LinearLayout>
+    </LinearLayout>
+    <View style="@style/a0e" />
+</LinearLayout>

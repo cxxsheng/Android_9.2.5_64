@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.feed.nativedetail.content.feedcomment.widget.CommentItemView android:orientation="vertical" android:id="@id/wed" android:paddingTop="@dimen/mp" android:paddingBottom="@dimen/mp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen/mp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/wdo" android:visibility="gone" android:layout="@layout/eo4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/mr" />
+    <ViewStub android:id="@id/wkl" android:visibility="gone" android:layout="@layout/eom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mu" android:layout_marginStart="56.0dip" />
+    <ViewStub android:id="@id/wdm" android:visibility="gone" android:layout="@layout/eo5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/c8f" />
+</com.tencent.mobileqq.guild.feed.nativedetail.content.feedcomment.widget.CommentItemView>

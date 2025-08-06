@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/adk" />
+    <LinearLayout android:orientation="vertical" android:id="@id/jdj" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="50.0dip" android:text="@string/e_i" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/black" android:layout_gravity="center_horizontal" android:id="@id/jed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="正在开通QQ支付功能，需设置支付密码" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="94.0dip">
+            <com.tenpay.password.PasswordEditText android:textSize="16.0sp" android:textColor="@color/wq" android:textColorHint="@color/wr" android:id="@id/jeb" android:background="@drawable/ojn" android:paddingLeft="0.0dip" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="350.0dip" android:layout_height="50.0dip" android:singleLine="true" android:maxLength="6" android:layout_centerHorizontal="true" android:inputType="number" />
+        </RelativeLayout>
+    </LinearLayout>
+    <RelativeLayout android:orientation="vertical" android:id="@id/jdi" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/shf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="50.0dip" android:text="@string/e_i" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/black" android:id="@id/she" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="请再次填写以确认" android:layout_below="@id/shf" android:layout_centerHorizontal="true" />
+        <com.tenpay.password.PasswordEditText android:textSize="16.0sp" android:textColor="@color/wq" android:textColorHint="@color/wr" android:id="@id/jec" android:background="@drawable/ojn" android:paddingLeft="0.0dip" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="350.0dip" android:layout_height="50.0dip" android:layout_marginTop="94.0dip" android:singleLine="true" android:maxLength="6" android:layout_below="@id/she" android:layout_centerHorizontal="true" android:inputType="number" />
+        <Button android:enabled="false" android:id="@id/jdq" android:clickable="false" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="50.0dip" android:text="@string/e2k" android:layout_alignParentBottom="true" style="@style/ay3" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/jf3" android:paddingBottom="9.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:paddingLeft="0.0dip" android:paddingRight="0.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="50.0dip" android:text="@string/e9w" />
+                <LinearLayout android:gravity="center_vertical" android:paddingTop="35.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:paddingLeft="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/edo" style="@style/t4" />
+                    <TextView android:id="@id/jf1" android:paddingLeft="0.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="\ 1861313132" style="@style/t4" />
+                    <TextView android:paddingLeft="0.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="。" style="@style/t4" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="@drawable/dw1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <com.tenpay.sdk.view.ClearableEditText android:textSize="16.0sp" android:id="@id/jf0" android:paddingLeft="15.0dip" android:layout_width="0.0dip" android:hint="@string/e9y" android:singleLine="true" android:maxLength="6" android:layout_weight="1.0" android:inputType="number" style="@style/to" />
+                    <View style="@style/tq" />
+                    <Button android:textSize="14.0sp" android:id="@id/jf2" android:clickable="false" android:layout_width="95.0dip" android:layout_height="44.0dip" android:text="@string/ede" style="@style/tb" />
+                </LinearLayout>
+                <Button android:enabled="false" android:id="@id/jez" android:clickable="false" android:layout_marginLeft="15.0dip" android:layout_marginTop="35.0dip" android:layout_marginRight="15.0dip" android:text="@string/e4i" style="@style/sv" />
+                <com.tenpay.sdk.view.SMSAlertButton android:layout_gravity="right" android:id="@id/jes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <com.tenpay.api.MyKeyboardWindow android:id="@id/je9" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

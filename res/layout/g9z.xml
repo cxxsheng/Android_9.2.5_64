@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.widgets.QCirclePermissionErrorView android:gravity="center" android:id="@id/vnf" android:background="@color/ch4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="223.0dip" android:layout_height="152.0dip" android:layout_marginBottom="16.0dip" android:src="@drawable/oqr" android:layout_above="@id/21s" android:layout_centerInParent="true" />
+    <TextView android:textSize="14.0dip" android:textColor="#ff999999" android:gravity="center" android:id="@id/21s" android:layout_width="258.0dip" android:layout_height="44.0dip" android:layout_marginBottom="16.0dip" android:text="@string/49u" android:layout_above="@id/1tc" android:layout_centerInParent="true" />
+    <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:id="@id/1tc" android:background="@drawable/m6q" android:layout_width="188.0dip" android:layout_height="40.0dip" android:text="@string/49v" android:layout_centerInParent="true" />
+</com.tencent.biz.qqcircle.widgets.QCirclePermissionErrorView>

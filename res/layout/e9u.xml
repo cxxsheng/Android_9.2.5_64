@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/tcd" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom|center" android:id="@id/b9t" android:layout_width="fill_parent" android:layout_height="fill_parent" android:importantForAccessibility="no">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/yl7" android:background="@drawable/lmr" android:layout_width="fill_parent" android:layout_height="wrap_content" android:contentDescription="转发预览" app:aoh="fic">
+            <com.tencent.widget.AlphaClickableImageView android:id="@id/dum" android:padding="9.0dip" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginBottom="7.0dip" android:scaleType="fitCenter" android:layout_marginEnd="7.0dip" app:aoi="@id/sx4" app:aon="fic" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="发送给：" android:layout_marginStart="16.0dip" android:textFontWeight="500" app:aoh="@id/dum" app:ap6="fic" app:ap_="@id/dum" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/4hm" android:layout_width="wrap_content" android:layout_height="0.0dip" app:aoh="@id/dum" app:ap5="@id/kbs" app:ap_="@id/dum">
+                <com.tencent.mobileqq.sharepanel.multiSelect.widget.SelectedContactsAvatarList android:id="@id/4hn" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <ImageView android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/qui_chevron_right_icon_secondary_01" android:scaleType="centerCrop" android:layout_marginStart="2.0dip" android:layout_marginEnd="10.0dip" />
+            </LinearLayout>
+            <com.tencent.mobileqq.sharepanel.multiSelect.widget.AnimateHeightLayout android:id="@id/sx4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="56.0dip" app:aoi="@id/xum" app:aon="fic" app:ap6="fic">
+                <com.tencent.mobileqq.sharepanel.multiSelect.widget.MaxHeightScrollView android:id="@id/iig" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@id/4bv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:importantForAccessibility="no">
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/3q9" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" />
+                        <FrameLayout android:id="@id/0jq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:layout_marginStart="36.0dip" android:layout_marginEnd="36.0dip" />
+                    </LinearLayout>
+                </com.tencent.mobileqq.sharepanel.multiSelect.widget.MaxHeightScrollView>
+            </com.tencent.mobileqq.sharepanel.multiSelect.widget.AnimateHeightLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xum" android:background="@drawable/qui_common_bg_middle_standard_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap6="fic">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/dmo" android:background="@drawable/lms" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginLeft="32.0dip" android:layout_marginRight="32.0dip" android:layout_marginBottom="16.0dip" android:layout_marginHorizontal="32.0dip" app:aoi="@id/uzj">
+                    <com.tencent.mobileqq.aio.input.edit.AIOEditText android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_tertiary" android:gravity="center|left" android:id="@id/btb" android:background="@null" android:paddingLeft="16.0dip" android:paddingTop="4.0dip" android:paddingRight="12.0dip" android:paddingBottom="4.0dip" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="@dimen/ci4" android:hint="给好友留言" android:maxLines="2" android:layout_weight="1.0" android:inputType="textMultiLine" android:imeOptions="actionDone" android:textCursorDrawable="@drawable/kyk" android:paddingVertical="4.0dip" />
+                    <ImageView android:id="@id/uzv" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@drawable/qui_emoticon_aio_oversized" android:scaleType="centerInside" android:layout_marginEnd="10.0dip" />
+                </LinearLayout>
+                <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/send_btn" android:layout_width="184.0dip" android:layout_height="48.0dip" android:layout_marginTop="20.0dip" android:text="发送" app:aon="fic" app:ap6="fic" app:ap9="@id/dmo" style="@style/a5z" />
+                <FrameLayout android:id="@id/uzj" android:layout_width="fill_parent" android:layout_height="78.0dip" android:minHeight="78.0dip" app:aoh="fic" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

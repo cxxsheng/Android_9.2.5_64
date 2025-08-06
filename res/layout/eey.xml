@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="15.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/k4a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="相关频道" app:ap6="fic" app:ap_="fic" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/3or" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" app:ap9="@id/k4a" />
+</androidx.constraintlayout.widget.ConstraintLayout>

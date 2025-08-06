@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ffffffff" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="80.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ywh" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ywi" android:background="@drawable/jq_" android:paddingLeft="12.0dip" android:paddingTop="5.5dip" android:paddingRight="12.0dip" android:paddingBottom="5.5dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/yeu" android:background="@drawable/mw7" android:layout_width="13.0dip" android:layout_height="13.0dip" android:layout_marginLeft="2.0dip" />
+            <TextView android:textSize="15.0dip" android:textColor="@color/ceg" android:id="@id/6m7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="订阅" />
+        </LinearLayout>
+        <TextView android:textSize="10.0dip" android:textColor="@color/ceh" android:id="@id/6m6" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dip" android:layout_marginTop="4.0dip" android:text="" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:id="@id/yu2" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="24.0dip" android:layout_toLeftOf="@id/ywh" android:layout_centerVertical="true">
+        <ImageView android:id="@id/6m4" android:background="@drawable/mw9" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+        <LinearLayout android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="15.0dip" android:textColor="@color/fl" android:id="@id/6m5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ivu" />
+                <ImageView android:id="@id/yet" android:background="@drawable/mw_" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="2.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="12.0dip" android:textColor="@color/ceh" android:ellipsize="end" android:id="@id/6m3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="@string/345" android:maxLines="2" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

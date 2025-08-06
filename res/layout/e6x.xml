@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_layout" android:background="@drawable/kuw" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/b64" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="@dimen/nc">
+        <ImageView android:gravity="center|left" android:id="@id/icon" android:background="@drawable/qui_small_world" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" android:layout_marginStart="@dimen/c8f" />
+        <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginTop="0.0dip" android:layout_marginBottom="0.0dip" style="@style/by">
+            <TextView android:textSize="@dimen/uj" android:textColor="@color/qui_common_text_primary" android:ellipsize="middle" android:gravity="center|left" android:id="@id/jj7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/mv" android:text="@string/52f" android:singleLine="true" android:layout_centerVertical="true" />
+            <LinearLayout android:gravity="center_vertical" android:id="@id/zuk" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+                <TextView android:textSize="@dimen/uj" android:textColor="@color/qui_common_text_primary" android:id="@id/zuj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:fontFamily="PingFangSC-Regular" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/dec" android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/skin_tips_newmessage" android:scaleType="centerCrop" android:layout_marginStart="8.0dip" android:layout_marginEnd="3.0dip" />
+            </LinearLayout>
+        </RelativeLayout>
+        <ImageView android:id="@id/dcv" style="@style/bv" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/xt1" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginRight="@dimen/c8f" android:layout_marginBottom="@dimen/c8f" />
+</LinearLayout>

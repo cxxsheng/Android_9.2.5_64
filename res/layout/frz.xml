@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/b9r" android:background="@drawable/k_o" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/bq8" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:layout_gravity="center" android:background="@drawable/k_p" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="23.0dip" />
+    </LinearLayout>
+    <com.tencent.av.ui.QavPanelRecyclerView android:id="@id/i4o" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" />
+</LinearLayout>

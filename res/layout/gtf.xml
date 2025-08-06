@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_middle_light_bg_cornor_16" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="32.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="17.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/t5m" android:layout_width="wrap_content" android:layout_height="26.0dip" android:src="@drawable/qui_chevron_left" android:layout_weight="0.0" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_horizontal" android:id="@id/t5o" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="第三方用户信息授权说明" android:fontFamily="sans-serif-medium" />
+        </FrameLayout>
+    </LinearLayout>
+    <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="16.5dip" android:layout_marginBottom="77.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="16.5dip">
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/t5n" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" android:lineSpacingMultiplier="1.5" android:lineHeight="22.0dip" />
+    </ScrollView>
+</LinearLayout>

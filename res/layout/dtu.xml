@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="406.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/5l_" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_marginTop="114.0dip" android:src="@drawable/j50" android:scaleType="fitCenter" />
+    <TextView android:textSize="@dimen/day" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="试试点下方加号创建智能体吧" android:maxLines="1" android:includeFontPadding="false" />
+</LinearLayout>

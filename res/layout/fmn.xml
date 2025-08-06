@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="16.0dip" android:paddingTop="12.0dip" android:paddingRight="16.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip" android:paddingVertical="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/us3" android:layout_width="125.0dip" android:layout_height="167.0dip" android:scaleType="centerCrop" android:contentDescription="图片" app:ap6="fic" app:ap_="fic" app:om="4.0dip" />
+    <LinearLayout android:orientation="vertical" android:id="@id/us4" android:layout_width="0.0dip" android:layout_height="167.0dip" android:layout_marginStart="12.0dip" app:aon="fic" app:ap5="@id/us3" app:ap_="fic">
+        <TextView android:textSize="20.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/4jm" android:layout_width="wrap_content" android:layout_height="28.0dip" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/00x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/00v" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+            <ImageView android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/qui_arrow_right" />
+        </LinearLayout>
+        <View android:layout_width="1.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/umz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="3" android:includeFontPadding="false" android:lineSpacingExtra="17.0dip" android:lineSpacingMultiplier="0.0" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/fuz" android:layout_width="wrap_content" android:layout_height="29.0dip" android:layout_marginTop="6.0dip" android:minWidth="88.0dip" android:text="立即追剧" app:a3n="4rp" app:a3u="0kp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/00f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" android:layout_marginVertical="12.0dip" app:ap6="fic" app:ap9="@id/us3" />
+</androidx.constraintlayout.widget.ConstraintLayout>

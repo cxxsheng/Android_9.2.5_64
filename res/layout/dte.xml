@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.RadiusConstraintLayout android:id="@id/dpq" android:layout_width="fill_parent" android:layout_height="wrap_content" app:fk="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.robot.adelie.homepage.category.view.AdelieNestedScrollableContainer android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoh="fic" app:aom="343:137" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <com.tencent.mobileqq.guild.component.banner.BannerLayout android:id="@id/tvl" android:layout_width="fill_parent" android:layout_height="fill_parent" app:9d="true">
+            <com.tencent.mobileqq.guild.component.banner.indicator.SimpleBannerIndicator android:layout_gravity="bottom|center|right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:layout_marginBottom="6.0dip" app:al_="@drawable/lj_" app:ala="8.0dip" app:alb="8.0dip" app:ald="8.0dip" app:ale="8.0dip" app:alf="8.0dip" />
+        </com.tencent.mobileqq.guild.component.banner.BannerLayout>
+    </com.tencent.robot.adelie.homepage.category.view.AdelieNestedScrollableContainer>
+</com.tencent.mobileqq.guild.widget.RadiusConstraintLayout>

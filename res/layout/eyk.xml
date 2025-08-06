@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:id="@id/4bt" android:paddingTop="24.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <FrameLayout android:paddingLeft="@dimen/cf6" android:paddingRight="@dimen/cf6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/mr" android:paddingHorizontal="@dimen/cf6">
+                <TextView android:textSize="@dimen/ayn" android:textColor="@color/bpt" android:layout_gravity="start" android:id="@id/4z8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1as" />
+                <TextView android:textSize="@dimen/ayn" android:textColor="#ff0099ff" android:layout_gravity="end" android:id="@id/wuy" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/11g" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/sw_" android:background="#ff1e1e22" android:layout_width="fill_parent" android:layout_height="@dimen/cf8">
+                <TextView android:textSize="@dimen/ayp" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center" android:id="@id/wt8" android:background="@drawable/guild_live_add_program_btn_bg" android:paddingLeft="@dimen/mz" android:paddingTop="@dimen/nj" android:paddingRight="@dimen/mz" android:paddingBottom="@dimen/nj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0yw" android:includeFontPadding="false" android:drawableLeft="@drawable/guild_live_add_program_icon" android:drawablePadding="@dimen/n1" android:stateListAnimator="@animator/n" android:paddingHorizontal="@dimen/mz" android:paddingVertical="@dimen/nj" />
+                <com.tencent.mobileqq.guild.live.widget.GuildLiveNetLoadingView android:layout_gravity="center" android:id="@id/wu4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/wu3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/ayp" android:textColor="@color/bpt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/11r" />
+                    <TextView android:textSize="@dimen/ayp" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center" android:id="@id/wu7" android:background="@drawable/guild_live_add_program_btn_bg" android:paddingLeft="@dimen/mz" android:paddingTop="@dimen/nj" android:paddingRight="@dimen/mz" android:paddingBottom="@dimen/nj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/10y" android:includeFontPadding="false" android:drawableLeft="@drawable/guild_live_refresh_icon" android:drawablePadding="@dimen/n1" android:stateListAnimator="@animator/n" android:paddingHorizontal="@dimen/mz" android:paddingVertical="@dimen/nj" />
+                </LinearLayout>
+            </FrameLayout>
+            <com.tencent.mobileqq.guild.live.widget.GuildLiveProgramSourceBarLayout android:id="@id/4z_" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="43.0dip" />
+            <TextView android:layout_gravity="left" android:id="@id/4z9" android:layout_width="wrap_content" android:layout_marginTop="30.0dip" android:text="@string/10t" style="@style/awh" />
+            <LinearLayout android:paddingRight="0.0dip" style="@style/awb">
+                <TextView android:text="@string/10x" style="@style/awc" />
+                <ImageView style="@style/awa" />
+                <FrameLayout android:paddingRight="@dimen/cf6" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <TextView android:textSize="@dimen/ayo" android:textColor="@color/bph" android:ellipsize="end" android:gravity="end" android:layout_gravity="center" android:id="@id/yrp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:paddingEnd="@dimen/c8u" android:layout_marginStart="45.0dip" />
+                    <com.tencent.mobileqq.guild.widget.CharacterCountEditText android:textSize="@dimen/ayo" android:textColor="@color/bph" android:textColorHint="@color/bpg" android:gravity="end" android:layout_gravity="center" android:id="@id/yro" android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/117" android:singleLine="true" android:alpha="0.0" android:paddingEnd="@dimen/c8u" android:layout_marginStart="45.0dip" />
+                </FrameLayout>
+            </LinearLayout>
+            <View style="@style/aw_" />
+            <LinearLayout android:id="@id/yrs" style="@style/awb">
+                <TextView android:text="@string/10w" style="@style/awc" />
+                <ImageView style="@style/awa" />
+                <Space style="@style/ax2" />
+                <TextView android:textSize="@dimen/ayo" android:textColor="@color/bpg" android:layout_gravity="center" android:id="@id/yqo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/10b" />
+                <com.tencent.biz.qqstory.storyHome.discover.RoundCornerImageView android:id="@id/yqn" android:visibility="gone" android:layout_width="37.0dip" android:layout_height="37.0dip" android:layout_marginRight="5.0dip" android:src="@drawable/guild_live_cover" android:scaleType="centerCrop" />
+                <ImageView android:background="@drawable/guild_live_ready_icon_next" android:layout_width="18.0dip" android:layout_height="18.0dip" />
+            </LinearLayout>
+            <View style="@style/aw_" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:gravity="bottom" android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/yrq" android:padding="5.0dip" android:layout_width="25.0dip" android:layout_height="25.0dip" android:src="@drawable/guild_live_check_box" />
+            <TextView android:textSize="13.0sp" android:textColor="#ff999999" android:id="@id/yrr" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:stateListAnimator="@animator/n" android:paddingVertical="5.0dip" />
+        </LinearLayout>
+        <FrameLayout android:paddingLeft="@dimen/cf6" android:paddingRight="@dimen/cf6" android:layout_width="fill_parent" android:layout_height="51.0dip" android:layout_marginTop="11.0dip" android:layout_marginBottom="31.599976dip" android:paddingHorizontal="@dimen/cf6">
+            <Button android:enabled="true" android:textSize="19.0sp" android:textColor="#ffffffff" android:id="@id/ys0" android:background="@drawable/guild_live_start_live_long_btn_selector" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/118" />
+            <Button android:textSize="19.0sp" android:textColor="#ff999999" android:id="@id/ys1" android:background="@drawable/guild_live_start_btn" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/118" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

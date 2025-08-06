@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/3vt" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.richframework.gallery.video.RFWLayerVideoView android:layout_gravity="center" android:id="@id/3wb" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+        <com.tencent.richframework.widget.matrix.RFWMatrixImageView android:layout_gravity="center" android:id="@id/3w0" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/3w2" android:layout_width="80.0dip" android:layout_height="80.0dip" android:scaleType="centerCrop" android:contentDescription="图片过期" />
+            <TextView android:textSize="14.0dip" android:textColor="@android:color/white" android:id="@id/3w1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <ViewStub android:layout_gravity="center" android:id="@id/3w6" android:layout="@layout/hko" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:layout_gravity="center" android:id="@id/3vq" android:background="@drawable/lio" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/nzf" android:scaleType="center" android:contentDescription="@string/6ef" />
+    </FrameLayout>
+    <View android:layout_gravity="bottom" android:id="@id/3vl" android:background="@drawable/lil" android:clickable="false" android:layout_width="fill_parent" android:layout_height="200.0dip" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/3w9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:layout_marginBottom="20.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/3wa" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="2.0dip" android:src="@drawable/nzf" />
+        <TextView android:textSize="8.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/3w4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" />
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/3w8" android:layout_width="0.0dip" android:layout_height="40.0dip" android:layout_weight="1.0">
+            <SeekBar android:layout_gravity="center_vertical" android:id="@id/3w3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" android:maxHeight="2.0dip" android:minHeight="2.0dip" android:thumbOffset="0.0dip" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" style="@style/az1" />
+            <FrameLayout android:layout_gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="2.0dip" android:minHeight="2.0dip">
+                <View android:id="@id/3w_" android:background="#33000000" android:layout_width="0.0dip" android:layout_height="2.0dip" />
+            </FrameLayout>
+        </FrameLayout>
+        <TextView android:textSize="8.0sp" android:textColor="@android:color/white" android:layout_gravity="center|right" android:id="@id/3w5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" />
+    </LinearLayout>
+</FrameLayout>

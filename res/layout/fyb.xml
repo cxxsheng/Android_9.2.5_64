@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="@dimen/ni" android:layout_marginRight="@dimen/c8f" android:layout_marginBottom="@dimen/ni" android:layout_marginHorizontal="@dimen/c8f" android:layout_marginVertical="@dimen/ni"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_fill_light_secondary_bg_corner_8" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/xvo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8f" android:layout_marginBottom="@dimen/ms" android:layout_centerVertical="true" android:layout_marginStart="@dimen/c8f" android:textFontWeight="400" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/xvm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/c8f" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:textFontWeight="400" />
+        </RelativeLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/xvn" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ni" android:paddingHorizontal="16.0dip" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_link" android:id="@id/xvs" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ng" android:text="更多会员专属样式" android:layout_marginStart="@dimen/c8f" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/duw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <View android:background="@color/cgx" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.biz.qqcircle.immersive.views.QFSRoundProgressView android:layout_gravity="center_horizontal" android:id="@id/26g" android:layout_width="50.0dip" android:layout_height="50.0dip" app:a5l="@color/chv" app:a5m="@color/chx" app:co="22.0dip" app:a5p="5.0dip" app:a8v="@color/ajr" app:atd="@color/ajr" app:sw="@color/cj0" app:t2="12.0sp" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/cj0" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:text="@string/42a" />
+    </LinearLayout>
+</FrameLayout>

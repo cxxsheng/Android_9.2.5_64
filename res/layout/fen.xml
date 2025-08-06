@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/zj_" android:paddingLeft="24.0dip" android:paddingRight="24.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Space android:id="@id/xl7" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="0.0" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/zjc" android:layout_width="75.0dip" android:layout_height="fill_parent">
+        <ImageView android:id="@id/zjd" android:padding="14.0dip" android:focusable="true" android:clickable="true" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/ofo" android:scaleType="fitXY" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/zje" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/4vf" android:singleLine="true" />
+    </LinearLayout>
+    <Space android:id="@id/xl8" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/zjf" android:layout_width="75.0dip" android:layout_height="fill_parent">
+        <ImageView android:id="@id/zjg" android:padding="14.0dip" android:focusable="true" android:clickable="true" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/qui_user" android:scaleType="fitXY" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/zjh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/4uy" android:singleLine="true" />
+    </LinearLayout>
+    <Space android:id="@id/xl9" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/zji" android:layout_width="75.0dip" android:layout_height="fill_parent">
+        <ImageView android:id="@id/zjj" android:padding="14.0dip" android:focusable="true" android:clickable="true" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/qui_add" android:scaleType="fitXY" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/zjk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/4v8" android:singleLine="true" />
+    </LinearLayout>
+    <Space android:id="@id/xl_" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/zjl" android:layout_width="75.0dip" android:layout_height="fill_parent">
+        <ImageView android:id="@id/zjm" android:padding="14.0dip" android:focusable="true" android:clickable="true" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/qui_more" android:scaleType="fitXY" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/zjn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/4uw" android:singleLine="true" />
+    </LinearLayout>
+</LinearLayout>

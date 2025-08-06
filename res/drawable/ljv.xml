@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true" android:drawable="@drawable/qui_robot_keyboard_icon_toolbar_normal" />
+    <item android:drawable="@drawable/qui_microphone_on_aio_oversized_icon_aio_toolbar_normal" />
+</selector>

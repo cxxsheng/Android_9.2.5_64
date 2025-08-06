@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.richframework.widget.RoundCorneredFrameLayout android:gravity="center" android:orientation="vertical" android:id="@id/2_g" android:clipChildren="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginStart="1.0dip" android:layout_marginEnd="1.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/gio" />
+    <ImageView android:layout_gravity="bottom" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginBottom="8.0dip" android:src="@drawable/nr1" android:layout_marginStart="8.0dip" />
+    <TextView android:textSize="11.0dip" android:textColor="@color/al3" android:gravity="center_vertical" android:layout_gravity="bottom" android:id="@id/2n_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:layout_marginStart="24.0dip" />
+</com.tencent.biz.qqcircle.richframework.widget.RoundCorneredFrameLayout>

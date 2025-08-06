@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.media.widget.GuildMediaVideoLayout android:id="@id/z64" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:layout_gravity="end|center" android:orientation="vertical" android:id="@id/tr5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="38.0dip">
+        <FrameLayout android:id="@id/vi5" android:background="@drawable/guild_screen_share_button_round_bg" android:layout_width="30.0dip" android:layout_height="30.0dip">
+            <ImageView android:layout_gravity="center" android:id="@id/vie" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/guild_close_to_float" />
+        </FrameLayout>
+        <FrameLayout android:background="@drawable/guild_screen_share_button_round_bg" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginTop="30.0dip">
+            <ImageView android:layout_gravity="center" android:id="@id/0hp" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/guild_switch_orientation_icon" />
+        </FrameLayout>
+    </LinearLayout>
+    <com.tencent.mobileqq.guild.media.chat.widget.GuildMediaAnchorInfoBar android:layout_gravity="start|bottom|center" android:id="@id/svn" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.mobileqq.guild.media.widget.GuildMediaCountDownTimerView android:layout_gravity="start|center|top" android:id="@id/wx5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms" android:layout_marginStart="@dimen/ms" />
+</FrameLayout>

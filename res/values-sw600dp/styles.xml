@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="am0" parent="@style/7s">
+        <item name="bco">as_</item>
+        <item name="bcz">lhu</item>
+    </style>
+</resources>

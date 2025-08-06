@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/uw3" android:layout_width="103.0dip" android:layout_height="103.0dip" android:layout_marginTop="32.0dip">
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/yff" android:layout_width="87.0dip" android:layout_height="87.0dip" android:layout_marginTop="8.0dip" android:src="@drawable/com" android:layout_centerHorizontal="true" />
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/y8y" android:background="@drawable/lx9" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_alignBottom="@id/yff" android:layout_alignEnd="@id/yff" android:elevation="4.0dip" />
+        <ImageView android:padding="4.5dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/qui_marker_pen" android:layout_alignTop="@id/y8y" android:layout_alignBottom="@id/y8y" android:layout_alignStart="@id/y8y" android:layout_alignEnd="@id/y8y" android:elevation="5.0dip" />
+    </RelativeLayout>
+    <com.tencent.mobileqq.widget.inputview.QUISingleLineInputView android:id="@id/yfi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:b42="@string/7cy" app:b48="true" app:b49="3ay" app:b4a="@string/7cz" />
+</LinearLayout>

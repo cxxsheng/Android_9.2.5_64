@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/g1v" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="64.0dip" android:layout_centerHorizontal="true">
+        <com.tencent.mobileqq.portal.ProgressViewYellow android:id="@id/g1o" android:layout_width="275.0dip" android:layout_height="23.0dip" android:layout_centerInParent="true" android:layout_marginStart="18.0dip" android:layout_marginEnd="18.0dip" />
+        <ImageView android:id="@id/g21" android:padding="6.0dip" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/4v2" android:padding="1.0dip" android:layout_width="23.0dip" android:layout_height="23.0dip" android:layout_marginTop="70.0dip" android:layout_toStartOf="@id/g1v" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/jll" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="105.0dip" android:includeFontPadding="false" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="25.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/i0l" android:padding="5.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="135.0dip" android:text="下拉刷一刷 抢现金红包" android:layout_centerHorizontal="true" />
+    <com.tencent.mobileqq.portal.ComboView android:gravity="center" android:orientation="vertical" android:id="@id/u7k" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="135.0dip" android:layout_centerHorizontal="true">
+        <TextView android:textSize="50.0sp" android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:id="@id/u7n" android:layout_width="wrap_content" android:layout_height="77.0dip" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" />
+        <com.tencent.mobileqq.portal.StrokeTextView android:textSize="12.0sp" android:textColor="@color/al3" android:ellipsize="end" android:gravity="center" android:id="@id/d7h" android:background="@drawable/nev" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="17.0dip" android:singleLine="true" android:layout_centerHorizontal="true" android:paddingStart="35.0dip" android:paddingEnd="35.0dip" android:letterSpacing="0.3" />
+    </com.tencent.mobileqq.portal.ComboView>
+    <com.tencent.mobileqq.portal.SpeedComboView android:gravity="center" android:orientation="horizontal" android:id="@id/4u5" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="135.0dip" android:layout_centerHorizontal="true">
+        <TextView android:textSize="48.0sp" android:textStyle="bold" android:textColor="#ffcfff00" android:gravity="center" android:id="@id/4u6" android:layout_width="wrap_content" android:layout_height="77.0dip" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" />
+        <TextView android:textSize="25.0sp" android:textStyle="bold" android:textColor="#ffcfff00" android:gravity="bottom" android:id="@id/4u8" android:paddingBottom="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+    </com.tencent.mobileqq.portal.SpeedComboView>
+    <ImageView android:id="@id/d7e" android:visibility="gone" android:layout_width="260.0dip" android:layout_height="100.0dip" android:layout_marginTop="135.0dip" android:scaleType="fitCenter" android:layout_centerHorizontal="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/zwp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="25.0sp" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/zwr" android:layout_width="wrap_content" android:layout_height="50.0dip" android:layout_marginTop="96.0dip" android:text="网络异常" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/al3" android:layout_gravity="center_horizontal" android:id="@id/zwq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="网络异常，请稍后再试试" android:letterSpacing="0.2" />
+    </LinearLayout>
+</merge>

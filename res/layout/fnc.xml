@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/zzf" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/zyu" android:layout_width="119.139984dip" android:layout_height="151.63998dip" android:layout_marginStart="12.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/zyl" android:layout_width="72.0dip" android:layout_height="72.0dip" android:layout_marginTop="40.049988dip" android:layout_marginStart="33.049988dip" app:ap6="@id/zyu" app:ap_="@id/zyu" />
+    <ImageView android:id="@id/zyv" android:layout_width="46.0dip" android:layout_height="46.0dip" android:layout_marginTop="19.0dip" android:layout_marginStart="96.0dip" app:ap6="fic" app:ap_="@id/zyu" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/zyp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="为好友生日应援" android:layout_marginStart="8.0dip" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/zyq" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:text="好友生日" android:maxLines="1" android:layout_marginStart="20.0dip" android:layout_marginEnd="12.0dip" app:aon="fic" app:ap5="@id/zyu" app:ap_="@id/zyu" app:apd="4uv" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/zz4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:elevation="1.0dip" app:aon="@id/zyq" app:ap6="@id/zyq" app:ap9="@id/zyq" />
+    <com.tencent.mobileqq.reminder.chats.notifycard.view.ButtonFrameLayout android:id="@id/zyr" android:background="@drawable/k5i" android:clickable="true" android:layout_width="@dimen/cvr" android:layout_height="36.0dip" android:layout_marginTop="12.0dip" app:ap6="@id/zyq" app:ap9="@id/zz4" app:b1u="@drawable/k5j">
+        <ImageView android:id="@id/zys" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/zyt" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" />
+    </com.tencent.mobileqq.reminder.chats.notifycard.view.ButtonFrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

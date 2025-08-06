@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/djp" android:background="@drawable/qui_common_brand_standard_bg" android:layout_width="4.0dip" android:layout_height="fill_parent" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0sp" android:gravity="center" android:id="@id/jfb" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

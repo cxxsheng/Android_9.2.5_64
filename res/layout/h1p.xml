@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/usd" android:background="@drawable/kyf" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/teu" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.qui.quiblurview.QQBlurView android:visibility="gone" android:layout_width="fill_parent" android:layout_height="124.0dip" android:layout_marginTop="32.0dip" />
+    </FrameLayout>
+    <View android:id="@id/tub" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_marginTop="6.0dip" />
+    <View android:id="@id/tua" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="94.0dip" android:layout_marginTop="52.0dip" />
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" layout="@layout/h1j" />
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/utz" layout="@layout/e6s" />
+</RelativeLayout>

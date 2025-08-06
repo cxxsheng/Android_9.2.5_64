@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="#7affffff" android:layout_gravity="center_horizontal" android:id="@id/v0m" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="48.0dip" android:text="暂无观众申请连麦" />
+    <FrameLayout android:id="@id/yp_" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="12.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="#7affffff" android:layout_gravity="center|left|top" android:id="@id/6vh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="观众列表" />
+        <LinearLayout android:layout_gravity="center|right|top" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <View android:layout_gravity="center_vertical" android:background="@mipmap/g" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginRight="4.0dip" />
+            <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:id="@id/xxw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="邀请好友" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/xxx" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="30.0dip" />
+    </FrameLayout>
+    <com.tencent.mobileqq.qqlive.room.multichat.view.mananger.panel.linkmiclist.page.LoadingView android:layout_gravity="bottom" android:id="@id/yxx" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="120.0dip" />
+</FrameLayout>

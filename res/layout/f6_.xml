@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/search_box" layout="@layout/ei7" />
+    <View android:id="@id/bmt" android:background="@drawable/qui_common_bg_bottom_standard_bg_login" android:layout_width="fill_parent" android:layout_height="12.0dip" />
+    <RelativeLayout android:orientation="vertical" android:id="@id/3yu" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.guild.widget.OverScrollRecyclerViewWithHeaderFooter android:id="@id/eap" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/tbg" android:overScrollMode="never" />
+        <com.tencent.mobileqq.guild.setting.guildmanage.riskmember.GuildRiskMemberBottomLayout android:id="@id/tbg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <com.tencent.mobileqq.guild.widget.OverScrollRecyclerViewWithHeaderFooter android:id="@id/4dg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+</LinearLayout>

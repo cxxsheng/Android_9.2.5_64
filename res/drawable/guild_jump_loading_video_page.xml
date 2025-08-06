@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="2778.0dip" android:width="1284.0dip" android:viewportWidth="1284.0" android:viewportHeight="2778.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#fff3f4f8" android:pathData="M0,272H1284V1001H0z" />
+    <path android:fillColor="#fff3f4f8" android:pathData="M66,1053L1211,1053A12,12 0,0 1,1223 1065L1223,1172A12,12 0,0 1,1211 1184L66,1184A12,12 0,0 1,54 1172L54,1065A12,12 0,0 1,66 1053z" />
+    <path android:fillColor="#fff3f4f8" android:pathData="M1173,2566A57,57 0,1 0,1173 2680A57,57 0,1 0,1173 2566Z" />
+    <path android:fillColor="#fff3f4f8" android:pathData="M93,2566L1002,2566A57,57 0,0 1,1059 2623L1059,2623A57,57 0,0 1,1002 2680L93,2680A57,57 0,0 1,36 2623L36,2623A57,57 0,0 1,93 2566z" />
+    <path android:fillColor="#fff3f4f8" android:pathData="M66,2422L389,2422A12,12 0,0 1,401 2434L401,2479A12,12 0,0 1,389 2491L66,2491A12,12 0,0 1,54 2479L54,2434A12,12 0,0 1,66 2422z" />
+    <path android:fillColor="#fff3f4f8" android:pathData="M66,2308L557,2308A12,12 0,0 1,569 2320L569,2365A12,12 0,0 1,557 2377L66,2377A12,12 0,0 1,54 2365L54,2320A12,12 0,0 1,66 2308z" />
+    <path android:fillColor="#fff3f4f8" android:pathData="M66,2080L557,2080A12,12 0,0 1,569 2092L569,2137A12,12 0,0 1,557 2149L66,2149A12,12 0,0 1,54 2137L54,2092A12,12 0,0 1,66 2080z" />
+    <path android:fillColor="#fff3f4f8" android:pathData="M66,2194L389,2194A12,12 0,0 1,401 2206L401,2251A12,12 0,0 1,389 2263L66,2263A12,12 0,0 1,54 2251L54,2206A12,12 0,0 1,66 2194z" />
+    <path android:fillColor="#fff3f4f8" android:pathData="M66,1966L389,1966A12,12 0,0 1,401 1978L401,2023A12,12 0,0 1,389 2035L66,2035A12,12 0,0 1,54 2023L54,1978A12,12 0,0 1,66 1966z" />
+    <path android:fillColor="#fff3f4f8" android:pathData="M120,168L174,168A12,12 0,0 1,186 180L186,234A12,12 0,0 1,174 246L120,246A12,12 0,0 1,108 234L108,180A12,12 0,0 1,120 168z" />
+    <path android:fillColor="#fff3f4f8" android:pathData="M225,178L574,178A12,12 0,0 1,586 190L586,224A12,12 0,0 1,574 236L225,236A12,12 0,0 1,213 224L213,190A12,12 0,0 1,225 178z" />
+</vector>

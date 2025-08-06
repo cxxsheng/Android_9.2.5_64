@@ -1,0 +1,40 @@
+.class Lcooperation/groupvideo/GVideoProxyActivity$a;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnDismissListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcooperation/groupvideo/GVideoProxyActivity;->installPlugin(Landroid/app/Activity;)Landroid/app/Dialog;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public onDismiss(Landroid/content/DialogInterface;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method

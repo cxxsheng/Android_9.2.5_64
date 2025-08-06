@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.widgets.QFSPressEffectFrameLayout android:background="@drawable/kjk" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="32.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.immersive.personal.widget.QFSCommonEllipsizeLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginRight="20.0dip" app:acs="1">
+        <ImageView android:id="@id/d_k" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/nq4" android:scaleType="centerCrop" android:layout_marginStart="8.0dip" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/cj0" android:ellipsize="end" android:id="@id/jml" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:layout_marginStart="5.0dip" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/vni" android:visibility="gone" android:layout_width="29.0dip" android:layout_height="12.0dip" android:src="@drawable/nq3" android:layout_marginStart="6.0dip" />
+    </com.tencent.biz.qqcircle.immersive.personal.widget.QFSCommonEllipsizeLayout>
+    <ImageView android:layout_gravity="center|right" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="4.0dip" android:src="@drawable/nqq" />
+</com.tencent.biz.qqcircle.widgets.QFSPressEffectFrameLayout>

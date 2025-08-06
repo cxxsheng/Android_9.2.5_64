@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/qvideo_skin_color_bg_backplate" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/qvideo_skin_icon_general_add_color" />
+        <TextView android:textColor="@color/qvideo_skin_color_text_brand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="@string/427" />
+    </LinearLayout>
+</FrameLayout>

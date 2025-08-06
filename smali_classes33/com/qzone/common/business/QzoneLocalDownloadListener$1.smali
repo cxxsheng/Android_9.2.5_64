@@ -1,0 +1,102 @@
+.class Lcom/qzone/common/business/QzoneLocalDownloadListener$1;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/qzone/common/business/QzoneLocalDownloadListener;->e(Lcom/tencent/open/downloadnew/DownloadInfo;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic d:I
+
+.field final synthetic e:I
+
+.field final synthetic f:Lcom/qzone/canvasui/gdtui/prenster/DownloadImmediatelyContract$Presenter;
+
+.field final synthetic this$0:Lcom/qzone/common/business/QzoneLocalDownloadListener;
+
+
+# direct methods
+.method constructor <init>(Lcom/qzone/common/business/QzoneLocalDownloadListener;IILcom/qzone/canvasui/gdtui/prenster/DownloadImmediatelyContract$Presenter;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/qzone/common/business/QzoneLocalDownloadListener$1;->this$0:Lcom/qzone/common/business/QzoneLocalDownloadListener;
+
+    .line 2
+    .line 3
+    iput p2, p0, Lcom/qzone/common/business/QzoneLocalDownloadListener$1;->d:I
+
+    .line 4
+    .line 5
+    iput p3, p0, Lcom/qzone/common/business/QzoneLocalDownloadListener$1;->e:I
+
+    .line 6
+    .line 7
+    iput-object p4, p0, Lcom/qzone/common/business/QzoneLocalDownloadListener$1;->f:Lcom/qzone/canvasui/gdtui/prenster/DownloadImmediatelyContract$Presenter;
+
+    .line 8
+    .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lcom/qzone/common/business/QzoneLocalDownloadListener$1;->d:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    if-ne v0, v1, :cond_0
+
+    .line 5
+    .line 6
+    iget v1, p0, Lcom/qzone/common/business/QzoneLocalDownloadListener$1;->e:I
+
+    .line 7
+    .line 8
+    if-nez v1, :cond_0
+
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :cond_0
+    iget-object v1, p0, Lcom/qzone/common/business/QzoneLocalDownloadListener$1;->f:Lcom/qzone/canvasui/gdtui/prenster/DownloadImmediatelyContract$Presenter;
+
+    .line 12
+    .line 13
+    iget v2, p0, Lcom/qzone/common/business/QzoneLocalDownloadListener$1;->e:I
+
+    .line 14
+    .line 15
+    invoke-interface {v1, v0, v2}, Lcom/qzone/canvasui/gdtui/prenster/DownloadImmediatelyContract$Presenter;->updateDownloadStatus(II)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+.end method

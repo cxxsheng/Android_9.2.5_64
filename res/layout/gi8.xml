@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/qvideo_skin_color_bg_default" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/gic" />
+    <com.tencent.biz.qqcircle.immersive.QFSBlockContainer android:id="@id/0bu" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="52.0dip" />
+    <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="52.0dip" layout="@layout/gi_" />
+    <com.tencent.biz.qqcircle.immersive.datacardcover.widget.QFSPersonalCoverHintView android:id="@id/18j" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="52.0dip" />
+</FrameLayout>

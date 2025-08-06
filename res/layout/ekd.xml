@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="72.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/bmt" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:background="@drawable/guild_client_connect_bg" android:layout_width="72.0dip" android:layout_height="0.5dip" />
+        <View android:background="@drawable/guild_form_edit_divider_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/guild_skin_white_bg_with_press" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="71.5dip" android:paddingHorizontal="16.0dip">
+        <com.tencent.mobileqq.guild.widget.RoundRectUrlImageView android:id="@id/u4o" android:layout_width="48.0dip" android:layout_height="48.0dip" android:scaleType="centerCrop" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="17.0dip" android:textColor="@color/guild_skin_content_text" android:id="@id/u4u" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:fontFamily="PingFangSC-Regular" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/guild_skin_form_text_gray" android:ellipsize="end" android:id="@id/u4n" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:singleLine="true" android:includeFontPadding="false" android:fontFamily="PingFangSC-Regular" />
+        </LinearLayout>
+        <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/guild_client_array_right" />
+    </LinearLayout>
+</LinearLayout>

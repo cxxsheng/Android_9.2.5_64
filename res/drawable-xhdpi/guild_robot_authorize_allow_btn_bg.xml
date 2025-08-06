@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/guild_skin_robot_authorize_agree_bg_color" />
+    <corners android:radius="4.0dip" />
+    <stroke android:width="@dimen/mo" android:color="@color/guild_robot_list_bottom_line_color" />
+</shape>

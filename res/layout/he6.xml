@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/du8" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="fitXY" android:layout_above="@id/3s7" />
+    <ImageView android:id="@id/y71" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/lab" android:layout_alignTop="@id/du8" android:layout_alignBottom="@id/du8" android:layout_marginEnd="4.0dip" android:layout_alignEnd="@id/du8" />
+    <RelativeLayout android:id="@id/3s7" android:background="#ff2b2b2b" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="@dimen/n7" android:layout_width="fill_parent" android:layout_height="540.0dip" android:layout_alignParentBottom="true">
+        <RelativeLayout android:id="@id/yjj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dip" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <TextView android:textSize="13.0sp" android:textColor="#ff999999" android:id="@id/5et" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_marginBottom="8.0dip" android:text="‧ 未成年人禁止消费，充值即代表同意" android:singleLine="true" />
+            <TextView android:textSize="13.0sp" android:textColor="#ff3b7fe5" android:id="@id/5ec" android:layout_width="wrap_content" android:layout_height="16.0dip" android:text="《用户充值服务协议》" android:singleLine="true" android:layout_toRightOf="@id/5et" />
+        </RelativeLayout>
+        <Button android:textSize="16.0sp" android:textColor="@color/al3" android:id="@id/tqj" android:background="@drawable/lag" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginBottom="14.0dip" android:text="确认" android:layout_above="@id/yjj" />
+        <RelativeLayout android:id="@id/3s4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:layout_above="@id/tqj">
+            <TextView android:textSize="13.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/6a9" android:background="@drawable/la4" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="你已获得首充资格，首次充值好礼相赠" android:layout_centerHorizontal="true" />
+            <ImageView android:id="@id/xq2" android:background="@drawable/m9b" android:layout_width="8.0dip" android:layout_height="4.0dip" android:layout_below="@id/6a9" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/ypl" android:layout_width="fill_parent" android:layout_height="260.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="15.0dip" android:layout_above="@id/3s4">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="144.0dip">
+                <include android:id="@id/yjb" android:layout_width="0.0dip" android:layout_height="144.0dip" android:layout_marginLeft="-13.0dip" android:layout_marginTop="-13.0dip" android:layout_marginRight="-13.0dip" android:layout_weight="1.0" layout="@layout/he4" />
+                <include android:id="@id/yjc" android:layout_width="0.0dip" android:layout_height="144.0dip" android:layout_marginLeft="-13.0dip" android:layout_marginTop="-13.0dip" android:layout_marginRight="-13.0dip" android:layout_weight="1.0" layout="@layout/he4" />
+                <include android:id="@id/yjd" android:layout_width="0.0dip" android:layout_height="144.0dip" android:layout_marginLeft="-13.0dip" android:layout_marginTop="-13.0dip" android:layout_marginRight="-13.0dip" android:layout_weight="1.0" layout="@layout/he4" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="144.0dip" android:layout_marginTop="-24.0dip">
+                <include android:id="@id/yje" android:layout_width="0.0dip" android:layout_height="144.0dip" android:layout_marginLeft="-13.0dip" android:layout_marginRight="-13.0dip" android:layout_weight="1.0" layout="@layout/he4" />
+                <include android:id="@id/yjf" android:layout_width="0.0dip" android:layout_height="144.0dip" android:layout_marginLeft="-13.0dip" android:layout_marginRight="-13.0dip" android:layout_weight="1.0" layout="@layout/he4" />
+                <include android:id="@id/yjg" android:layout_width="0.0dip" android:layout_height="144.0dip" android:layout_marginLeft="-13.0dip" android:layout_marginRight="-13.0dip" android:layout_weight="1.0" layout="@layout/he4" />
+            </LinearLayout>
+        </LinearLayout>
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/ymh" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/ypl">
+            <TextView android:textSize="14.0sp" android:textColor="#ff999999" android:gravity="center" android:id="@id/5gg" android:layout_width="wrap_content" android:layout_height="17.0dip" android:text="余额" android:layout_alignParentLeft="true" />
+            <ImageView android:id="@id/xrn" android:background="@drawable/o1r" android:layout_width="17.0dip" android:layout_height="17.0dip" android:layout_marginLeft="8.0dip" android:layout_toRightOf="@id/5gg" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/5fj" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_marginLeft="8.0dip" android:text="277" android:layout_toRightOf="@id/xrn" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/yut" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_toEndOf="@id/5fj">
+                <com.tencent.image.URLImageView android:id="@id/yau" android:layout_width="17.0dip" android:layout_height="17.0dip" android:scaleType="fitXY" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:id="@id/6fi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" />
+            </LinearLayout>
+            <ImageView android:id="@id/yct" android:layout_width="17.0dip" android:layout_height="17.0dip" android:layout_marginBottom="-4.0dip" android:layout_marginStart="8.0dip" android:layout_toEndOf="@id/yut" />
+            <TextView android:textSize="14.0sp" android:textColor="#ff3385ff" android:gravity="center" android:id="@id/5ed" android:background="@drawable/laa" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="24.0dip" android:text="我的资产" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/yoh" android:background="#0a000000" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginBottom="15.0dip" android:layout_above="@id/ymh" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/jj7" android:layout_width="wrap_content" android:layout_height="56.0dip" android:text="充值" android:layout_above="@id/yoh" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff999999" android:gravity="center" android:id="@id/6e0" android:layout_width="wrap_content" android:layout_height="56.0dip" android:text="帮助" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <com.tencent.mobileqq.vas.pay.api.impl.view.CustomValueView android:id="@id/uj9" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="560.0dip" android:layout_marginBottom="-20.0dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

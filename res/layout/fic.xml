@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/th9" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/thc" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/bj2" />
+    <View android:id="@id/5t9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <LinearLayout android:gravity="bottom" android:orientation="vertical" android:id="@id/th5" android:background="@drawable/m14" android:paddingLeft="@dimen/bi_" android:paddingRight="@dimen/bi_" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <FrameLayout android:layout_gravity="center_horizontal" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/tlr" android:paddingLeft="@dimen/bi_" android:paddingTop="@dimen/bin" android:paddingRight="@dimen/bi_" android:paddingBottom="@dimen/bj2" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.mm.ui.widget.button.WeButton android:id="@id/tkq" android:layout_width="wrap_content" android:layout_height="@dimen/bin" android:minWidth="@dimen/bhk" style="@style/a25" />
+            <com.tencent.mm.ui.widget.button.WeButton android:id="@id/tkn" android:layout_width="wrap_content" android:layout_height="@dimen/bin" android:layout_marginTop="@dimen/bi_" android:minWidth="@dimen/bhk" style="@style/a2b" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/tlq" android:paddingTop="@dimen/bin" android:paddingBottom="@dimen/bj2" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/tko" android:layout_width="@dimen/bgx" android:layout_height="@dimen/bin" style="@style/a2d" />
+            <Button android:id="@id/tkp" android:layout_width="@dimen/bgx" android:layout_height="@dimen/bin" android:layout_marginLeft="@dimen/bhv" style="@style/a26" />
+            <Button android:id="@id/tnp" android:layout_width="@dimen/bhk" android:layout_height="@dimen/bin" style="@style/a25" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/th6" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bgs" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/th8" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bhi" />
+    </FrameLayout>
+</LinearLayout>

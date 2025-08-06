@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/e84" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include layout="@layout/e8j" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:id="@id/ytm" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+                    <com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout android:id="@id/4ry" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ba5="false">
+                        <com.tencent.mobileqq.flock.widget.FlockListRefreshHeader android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/491" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    </com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout>
+                </FrameLayout>
+                <include layout="@layout/e8f" />
+            </LinearLayout>
+            <com.tencent.mobileqq.flock.widget.FlockBlankView android:id="@id/vii" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <ImageView android:layout_gravity="center" android:id="@id/vij" android:layout_width="20.0dip" android:layout_height="20.0dip" />
+            </com.tencent.mobileqq.flock.widget.FlockBlankView>
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

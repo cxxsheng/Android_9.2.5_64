@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/lqm" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.timi.game.liveroom.impl.room.dynamicbg.RoomDynamicBgView android:id="@id/46t" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/yqc" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/yqb" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true" />
+        <com.tencent.timi.game.liveroom.impl.room.live.widget.LiveTipsView android:id="@id/yqj" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <com.tencent.timi.game.ui.StatusBarPlaceHolder android:id="@id/4wl" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.timi.game.liveroom.impl.room.view.AnchorTopAreaView android:id="@id/5qc" android:layout_width="fill_parent" android:layout_height="71.0dip" android:layout_marginTop="13.0dip" android:layout_below="@id/4wl" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/jn3" android:background="@drawable/lsj" android:layout_width="fill_parent" android:layout_height="210.0dip" android:layout_marginTop="168.0dip" android:text="直播已开始" />
+    <FrameLayout android:id="@id/0f8" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerHorizontal="true" />
+    <com.tencent.timi.game.liveroom.impl.room.anchor.RtmpAnchorVideoOperateView android:id="@id/480" android:layout_width="fill_parent" android:layout_height="220.0dip" android:layout_marginTop="168.0dip" />
+    <com.tencent.timi.game.liveroom.impl.room.inscription.LivingInscriptionInterEntranceView android:id="@id/xvc" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="54.0dip" android:layout_below="@id/jn3" />
+    <RelativeLayout android:id="@id/uvn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/5qc" />
+    <View android:id="@id/vve" android:layout_width="fill_parent" android:layout_height="98.0dip" android:layout_below="@id/xvc" />
+    <View android:id="@id/u4c" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/sur" />
+    <RelativeLayout android:id="@id/u0b" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/0ac" android:layout_above="@id/sur">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/2xe" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <FrameLayout android:id="@id/zx3" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ms" android:layout_marginBottom="@dimen/cv_" android:layout_above="@id/2xe" />
+        <FrameLayout android:id="@id/09a" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/cv_" android:layout_above="@id/2xe" android:layout_marginStart="12.0dip" />
+    </RelativeLayout>
+    <FrameLayout android:gravity="bottom" android:id="@id/yp9" android:background="@color/ajr" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/5qc" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true">
+        <ViewStub android:id="@id/0ad" android:layout="@layout/ht5" android:inflatedId="@id/0ad" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/0ae" android:layout="@layout/ht5" android:inflatedId="@id/0ae" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dip" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/0ac" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="10.0dip" android:layout_above="@id/sur" android:layout_alignParentRight="true" />
+    <com.tencent.timi.game.liveroom.impl.room.view.operation.TimiLiveOperationContainer android:id="@id/sv4" android:background="@color/ajr" android:layout_width="80.0dip" android:layout_height="wrap_content" android:layout_marginBottom="92.0dip" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/vvf" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="270.0dip" android:layout_above="@id/sur" />
+    <FrameLayout android:id="@id/vvk" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    <FrameLayout android:id="@id/sur" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <com.tencent.timi.game.liveroom.impl.room.widget.AnchorOperationBarView android:id="@id/sv5" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginBottom="19.0dip" />
+    </FrameLayout>
+    <com.tencent.timi.game.liveroom.impl.room.view.AnchorCountDownView android:id="@id/yqd" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.timi.game.liveroom.impl.room.view.AnchorPrivateGuideView android:id="@id/w29" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:gravity="center" android:id="@id/yqe" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.timi.game.ui.pag.TimiGamePAGView android:id="@id/2xb" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.widgets.QFSPressEffectLinearLayout android:gravity="center_vertical" android:background="@drawable/l_l" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="24.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.utils.widget.ImageFilterView android:id="@id/d_k" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_margin="2.0dip" android:scaleType="centerCrop" app:b5k="2.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/cj0" android:ellipsize="end" android:id="@id/jml" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/zxu" android:lines="1" android:layout_marginStart="4.0dip" android:textFontWeight="500" />
+    <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="4.0dip" android:src="@drawable/ooj" />
+</com.tencent.biz.qqcircle.widgets.QFSPressEffectLinearLayout>

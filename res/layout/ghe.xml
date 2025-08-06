@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/1zz" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="fill_parent" android:layout_height="@dimen/d0z" layout="@layout/ghf" />
+    <com.tencent.biz.qqcircle.fragments.QCircleBlockContainer android:id="@id/201" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/d0z" android:layout_marginBottom="56.0dip" />
+    <com.tencent.biz.qqcircle.widgets.QCirclePanelLoadingView android:layout_gravity="center" android:id="@id/1ol" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/d0z" />
+    <include android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="400.0dip" layout="@layout/ghd" />
+    <ViewStub android:id="@id/2_a" android:layout="@layout/gn0" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/0va" android:visibility="gone" android:layout="@layout/g1h" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/11x" android:visibility="gone" android:layout="@layout/gb8" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/23k" android:visibility="gone" android:layout="@layout/gk9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/dpq" android:background="@color/ajr" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView android:id="@id/iig" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentBottom="true">
+        <RelativeLayout android:id="@id/3r4" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.robot.adelie.homepage.ugc.view.AdelieAvatarEditTextView android:id="@id/4kl" android:background="@drawable/j4u" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" />
+            <include android:id="@id/a39" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" android:layout_below="@id/4kl" layout="@layout/dum" />
+            <include android:id="@id/510" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" android:layout_below="@id/a39" layout="@layout/dun" />
+            <View android:id="@id/0fg" android:background="@color/ajr" android:layout_width="1.0dip" android:layout_height="130.0dip" android:layout_below="@id/510" />
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+    <View android:id="@id/tfr" android:background="@drawable/j4q" android:layout_width="fill_parent" android:layout_height="130.0dip" android:layout_alignParentBottom="true" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0dip" android:textColor="@color/qui_button_text_primary_disable" android:layout_gravity="center_horizontal" android:id="@id/uhh" android:layout_width="fill_parent" android:layout_marginBottom="58.0dip" android:text="生成形象" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="@style/a5z" />
+</RelativeLayout>

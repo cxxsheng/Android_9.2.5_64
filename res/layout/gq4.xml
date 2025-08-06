@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom|center" android:orientation="vertical" android:id="@id/0yj" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.utils.QFSSlidBottomView android:id="@id/2ie" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/2_c" android:background="@drawable/qui_common_bg_middle_light_top_r8" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="36.0dip" android:src="@drawable/qui_halfscreen_default_header_drag_icon" android:scaleType="center" />
+            <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_gravity="center_horizontal" android:id="@id/22b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4_a" />
+            <com.tencent.mobileqq.widget.listitem.QUISettingsRecyclerView android:id="@id/22a" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="38.0dip" />
+        </LinearLayout>
+    </com.tencent.biz.qqcircle.utils.QFSSlidBottomView>
+</FrameLayout>

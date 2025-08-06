@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/1ls" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/1xl" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:id="@id/1xm" android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aom="3:4" app:aoo="@id/1xt" app:ap6="fic" app:ap_="fic" />
+        <View android:id="@id/1xt" android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginStart="2.0dip" android:layout_marginEnd="2.0dip" app:aom="3:4" app:aoo="@id/1xu" app:ap5="@id/1xm" app:ap_="@id/1xm" />
+        <View android:id="@id/1xu" android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aom="3:4" app:aon="fic" app:ap5="@id/1xt" app:ap_="@id/1xt" />
+        <View android:id="@id/1xv" android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="2.0dip" app:aom="3:4" app:aon="@id/1xm" app:ap6="@id/1xm" app:ap9="@id/1xm" />
+        <View android:id="@id/1xw" android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aom="3:4" app:aon="@id/1xt" app:ap6="@id/1xt" app:ap_="@id/1xv" />
+        <View android:id="@id/1xx" android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aom="3:4" app:aon="@id/1xu" app:ap6="@id/1xu" app:ap_="@id/1xw" />
+        <View android:id="@id/1xy" android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="2.0dip" app:aom="3:4" app:aon="@id/1xv" app:ap6="@id/1xv" app:ap9="@id/1xv" />
+        <View android:id="@id/1xz" android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aom="3:4" app:aon="@id/1xw" app:ap6="@id/1xw" app:ap_="@id/1xy" />
+        <View android:id="@id/1y0" android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aom="3:4" app:aon="@id/1xx" app:ap6="@id/1xx" app:ap_="@id/1xz" />
+        <View android:id="@id/1xn" android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="2.0dip" app:aom="3:4" app:aon="@id/1xy" app:ap6="@id/1xy" app:ap9="@id/1xy" />
+        <View android:id="@id/1xo" android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aom="3:4" app:aon="@id/1xz" app:ap6="@id/1xz" app:ap_="@id/1xn" />
+        <View android:id="@id/1xp" android:background="@color/qvideo_skin_color_bg_skeleton" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aom="3:4" app:aon="@id/1y0" app:ap6="@id/1y0" app:ap_="@id/1xo" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

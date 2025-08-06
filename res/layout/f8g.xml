@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/if5" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/xrt" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="44.0dip">
+        <androidx.vectordrawable.graphics.drawable.GuildVectorIconView android:id="@id/yn8" android:padding="8.0dip" android:layout_width="40.0dip" android:layout_height="40.0dip" android:tint="@color/qui_common_icon_nav_secondary" android:layout_centerVertical="true" android:layout_marginStart="2.0dip" android:layout_alignParentStart="true" app:ahl="@drawable/guild_vector_icon_back" app:ahm="1.5" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_nav_secondary" android:id="@id/4t7" android:padding="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_alignParentStart="true" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_nav_secondary" android:id="@id/076" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="编辑频道规则" android:layout_centerInParent="true" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_nav_secondary" android:id="@id/4t8" android:padding="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="完成" android:layout_centerVertical="true" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_nav_secondary" android:id="@id/4w1" android:padding="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="排序" android:layout_centerVertical="true" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <FrameLayout android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="16.0dip">
+        <RelativeLayout android:id="@id/ux2" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/48c" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="16.0dip" android:layout_above="@id/tfu" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/tfu" android:paddingTop="16.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:paddingVertical="16.0dip">
+                <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/0jk" android:focusable="true" android:layout_width="fill_parent" android:layout_marginRight="7.0dip" android:text="预览" android:layout_weight="1.0" style="@style/a61" />
+                <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/vcl" android:focusable="true" android:layout_width="fill_parent" android:text="完成" android:layout_weight="1.0" style="@style/a5z" />
+            </LinearLayout>
+        </RelativeLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/4t9" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="16.0dip" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/bwb" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="88.0dip" />
+    </FrameLayout>
+</LinearLayout>

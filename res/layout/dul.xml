@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="68.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_gravity="center" android:layout_width="68.0dip" android:layout_height="106.66998dip">
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/xyv" android:layout_width="60.0dip" android:layout_height="fill_parent" android:scaleType="centerCrop" android:layout_centerInParent="true" app:om="4.0dip" />
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/xoe" android:layout_width="60.0dip" android:layout_height="fill_parent" android:scaleType="centerCrop" android:layout_centerInParent="true" app:om="4.0dip" />
+        <LinearLayout android:gravity="center" android:id="@id/ef6" android:background="@drawable/j5v" android:layout_width="60.0dip" android:layout_height="fill_parent" android:layout_centerInParent="true">
+            <ImageView android:id="@id/yxu" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/yxt" android:background="@drawable/j5v" android:visibility="gone" android:layout_width="60.0dip" android:layout_height="fill_parent" android:layout_centerInParent="true">
+            <ImageView android:id="@id/v5o" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_robot" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/yxd" android:background="@drawable/j5v" android:visibility="gone" android:layout_width="60.0dip" android:layout_height="fill_parent" android:layout_centerInParent="true">
+            <TextView android:textSize="12.0sp" android:textColor="#ffa6a6a6" android:layout_gravity="center" android:layout_width="24.0dip" android:layout_height="17.0dip" android:text="更多" android:fontFamily="PingFangSC-Regular" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

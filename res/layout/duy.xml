@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.aelight.camera.aioeditor.takevideo.doodle.ui.DoodleSelectModeViewNew android:id="@id/uqn" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="46.0dip" android:layout_marginLeft="10.0dip" android:layout_marginBottom="15.0dip" android:layout_alignParentLeft="true" />
+    <ImageView android:id="@id/uqo" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:src="@drawable/j6h" android:layout_below="@id/uqn" android:contentDescription="选择笔触" />
+    <android.support.v7.widget.RecyclerView android:id="@id/48i" android:fadingEdge="none" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:listSelector="@color/ajr" android:divider="@null" android:dividerHeight="0.0dip" android:layout_toLeftOf="@id/yie" android:layout_toRightOf="@id/uqo" android:layout_below="@id/uqn" />
+    <FrameLayout android:id="@id/yie" android:visibility="invisible" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="16.0dip" android:layout_below="@id/uqn" android:layout_alignParentRight="true">
+        <ImageView android:id="@id/dyq" android:background="@drawable/qui_doodle_undo_icon_white" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</merge>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.flexbox.FlexboxLayout android:paddingLeft="16.0dip" android:paddingTop="12.0dip" android:paddingRight="16.0dip" android:paddingBottom="30.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip" app:7v="vhx" app:af9="u7i" app:ank="as_" app:ao7="4za"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center|left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/6g6" android:includeFontPadding="false" app:ao7="t6t" app:apm="0.0" />
+    <com.google.android.flexbox.FlexboxLayout android:background="@drawable/qui_common_fill_light_secondary_bg_corner_8" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginTop="12.0dip" android:paddingHorizontal="16.0dip" app:7u="4to" app:7v="as_" app:af9="47w" app:ank="4to" app:ao7="4za">
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/3nf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/6g8" android:maxLines="1" android:includeFontPadding="false" android:layout_marginEnd="8.0dip" />
+        <com.tencent.widget.Switch android:id="@id/3ne" android:visibility="gone" android:layout_width="47.0dip" android:layout_height="26.0dip" android:checked="false" app:apm="0.0" />
+        <TextView android:id="@id/slg" android:paddingLeft="@dimen/ng" android:paddingRight="@dimen/ng" android:visibility="gone" android:paddingHorizontal="@dimen/ng" app:apm="0.0" style="@style/az2" />
+    </com.google.android.flexbox.FlexboxLayout>
+    <TextView android:textSize="@dimen/aw5" android:textColor="@color/qui_common_text_secondary" android:id="@id/thm" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:paddingHorizontal="12.0dip" app:ao7="t6t" />
+</com.google.android.flexbox.FlexboxLayout>

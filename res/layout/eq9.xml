@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/wgj" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/n0" android:textColor="@color/qui_common_text_primary" android:id="@id/wgg" android:paddingBottom="@dimen/mp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="发起了直播活动" app:ap_="fic" />
+    <androidx.constraintlayout.utils.widget.ImageFilterView android:id="@id/wgi" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aom="H,286:161" app:ap6="fic" app:ap9="@id/wgg" app:apf="286.0dip" app:apg="0.8" app:b5k="@dimen/ni" />
+    <View android:layout_gravity="top" android:background="@drawable/guild_feed_item_live_mask_top" android:layout_width="0.0dip" android:layout_height="50.0dip" app:aon="@id/wgi" app:ap6="@id/wgi" app:ap_="@id/wgi" />
+    <View android:layout_gravity="bottom" android:background="@drawable/guild_feed_item_live_mask_bottom" android:layout_width="0.0dip" android:layout_height="70.0dip" app:aoh="fic" app:aon="@id/wgi" app:ap6="@id/wgi" />
+    <TextView android:textSize="@dimen/aw6" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/wgp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="@dimen/ms" android:maxLines="1" app:aoh="@id/wgi" app:aon="@id/wgi" app:ap6="@id/wgi" />
+    <LinearLayout android:gravity="center_vertical" android:background="@drawable/guild_home_active_channel_status_live_v2_bg" android:layout_width="wrap_content" android:layout_height="@dimen/c8f" android:layout_margin="@dimen/ms" app:ap6="@id/wgi" app:ap_="@id/wgi">
+        <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center_vertical" android:id="@id/wgl" android:layout_width="@dimen/mp" android:layout_height="@dimen/mp" android:layout_marginStart="3.0dip" app:ei="true" app:ash="-1" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/wgr" android:visibility="gone" android:layout_width="@dimen/mp" android:layout_height="@dimen/mp" android:src="@drawable/guild_channel_no_live_status_icon" android:layout_marginStart="4.0dip" />
+        <TextView android:textSize="@dimen/aw2" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/wgq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1k8" android:includeFontPadding="false" android:shadowColor="#5a000000" android:shadowDx="0.0" android:shadowDy="0.0" android:shadowRadius="4.0" android:layout_marginStart="3.0dip" android:layout_marginEnd="6.0dip" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

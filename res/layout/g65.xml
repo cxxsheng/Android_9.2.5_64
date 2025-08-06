@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/1fw" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/13k" android:layout_width="fill_parent" android:layout_height="@dimen/cyq">
+        <View android:id="@id/13f" android:background="#33ffffff" android:layout_width="wrap_content" android:layout_height="0.5dip" android:layout_marginLeft="12.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/cj0" android:id="@id/13h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_alignParentBottom="true" />
+        <LinearLayout android:gravity="center_vertical" android:id="@id/13d" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_alignParentBottom="true">
+            <LinearLayout android:gravity="center_vertical" android:id="@id/13c" android:background="@drawable/kjk" android:visibility="gone" android:layout_width="72.0dip" android:layout_height="24.0dip">
+                <ImageView android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginLeft="5.0dip" android:src="@drawable/oog" />
+                <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/cj0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="全部关注" />
+            </LinearLayout>
+            <TextView android:textSize="12.0dip" android:textColor="@color/bdm" android:id="@id/13e" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="已关注所有作者" />
+        </LinearLayout>
+        <TextView android:textSize="12.0dip" android:textColor="@color/cj6" android:id="@id/13g" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+        <ImageView android:id="@id/13b" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/ooh" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_centerVertical="true" />
+        <View android:id="@id/101" android:layout_width="70.0dip" android:layout_height="29.0dip" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/13l" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="@dimen/cyp">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/13i" android:layout_width="fill_parent" android:layout_height="@dimen/cyn" />
+            <com.tencent.biz.qqcircle.immersive.views.banner.bottom.configguidefollow.QFSConfigGuideFollowHintView android:id="@id/1g0" android:layout_width="fill_parent" android:layout_height="@dimen/cyn" />
+        </FrameLayout>
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <layer-list>
+            <item android:height="20.0dip" android:width="20.0dip" android:left="4.0dip" android:top="4.0dip">
+                <bitmap android:src="@drawable/qui_chevron_down" android:tint="@color/qui_common_overlay_surface_fg" />
+            </item>
+            <item android:height="@dimen/da9" android:width="@dimen/da9">
+                <shape android:shape="oval">
+                    <solid android:color="@color/qui_common_overlay_surface_bg" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item android:height="20.0dip" android:width="20.0dip" android:left="4.0dip" android:top="4.0dip">
+                <bitmap android:src="@drawable/qui_chevron_up" android:tint="@color/qui_common_overlay_surface_fg" />
+            </item>
+            <item android:height="@dimen/da9" android:width="@dimen/da9">
+                <shape android:shape="oval">
+                    <solid android:color="@color/qui_common_overlay_surface_bg" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="horizontal" android:id="@id/ynd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toStartOf="@id/3y3" android:layout_alignParentStart="true">
+        <FrameLayout android:id="@id/v7w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" />
+        <TextView android:textSize="@dimen/ayk" android:textColor="#ff999999" android:id="@id/77z" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_below="@id/v7w" android:layout_alignParentStart="true" />
+        <TextView android:textSize="@dimen/ayk" android:textColor="#ff999999" android:id="@id/0in" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_below="@id/v7w" android:layout_alignBottom="@id/77z" android:layout_marginStart="12.0dip" android:layout_toEndOf="@id/77z" />
+    </RelativeLayout>
+    <RelativeLayout android:orientation="vertical" android:id="@id/3y3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="10.0dip" android:layout_alignParentEnd="true">
+        <com.tencent.mobileqq.guild.discover.widget.GuildRoundBoardImageView android:id="@id/0dg" android:layout_width="63.0dip" android:layout_height="63.0dip" />
+        <ImageView android:id="@id/kro" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/guild_feed_item_video_icon" android:layout_centerInParent="true" />
+        <TextView android:textSize="@dimen/ayk" android:textColor="@color/al3" android:id="@id/vvd" android:background="@drawable/guild_feed_item_img_num_bg_shape" android:visibility="gone" android:layout_width="27.0dip" android:layout_height="16.0dip" android:text="GIF" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/muq" />
+    <item android:gravity="bottom|center|right" android:height="24.0dip" android:width="24.0dip" android:drawable="@drawable/qui_common_check_box_unchecked_white_border" android:right="6.0dip" android:bottom="6.0dip" />
+</layer-list>

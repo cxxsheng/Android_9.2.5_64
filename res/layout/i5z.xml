@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:focusable="true" android:clickable="true" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/4ll" android:background="@color/qvideo_skin_color_divider" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="66.0dip" android:layout_marginStart="16.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/xga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="可选图片与视频" android:lines="1" android:layout_centerVertical="true" android:layout_marginEnd="8.0dip" android:layout_toStartOf="@id/zvi" android:layout_alignParentStart="true" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="14.0sp" android:id="@id/71a" android:layout_width="90.0dip" android:layout_height="29.0dip" android:text="@string/7qd" android:layout_centerVertical="true" android:contentDescription="@string/7qd" android:layout_marginEnd="7.0dip" android:layout_toStartOf="@id/zvi" style="@style/a68" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:enabled="false" android:textSize="14.0sp" android:id="@id/zvi" android:layout_width="90.0dip" android:layout_height="29.0dip" android:text="@string/fzq" android:layout_centerVertical="true" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" style="@style/a66" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/4hf" android:visibility="gone" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginTop="66.0dip" android:layout_marginBottom="18.0dip" android:overScrollMode="never" android:layout_marginStart="8.0dip" />
+</FrameLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root_layout" android:background="@drawable/qui_common_bg_bottom_standard" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:quisecnavbar="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" quisecnavbar:a4_="@string/7f2" quisecnavbar:a4a="jfo" quisecnavbar:aqe="xoa" />
+    <View android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_below="@id/jo9" />
+    <androidx.core.widget.NestedScrollView android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="16.0dip" android:layout_above="@id/5a4" android:layout_below="@id/jo9">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="72.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginRight="120.0dip">
+                    <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/5ag" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" />
+                    <TextView android:textSize="10.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/5af" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_4" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="19.0dip" android:layout_marginLeft="8.0dip" android:drawableLeft="@drawable/keg" android:drawablePadding="2.0dip" android:paddingHorizontal="6.0dip" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/5ac" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="46.0dip" android:layout_marginRight="120.0dip">
+                    <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/5ab" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/5ad" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:maxLines="1" android:layout_weight="1.0" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/5ae" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="@string/7fj" />
+                </LinearLayout>
+                <ViewStub android:layout_gravity="right" android:id="@id/5a5" android:layout="@layout/fzk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+                <ViewStub android:layout_gravity="right" android:id="@id/5aa" android:layout="@layout/fzl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+                <View android:layout_gravity="bottom" android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/5a7" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_4" android:paddingLeft="6.0dip" android:paddingTop="2.0dip" android:paddingRight="6.0dip" android:paddingBottom="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:paddingHorizontal="6.0dip" android:paddingVertical="2.0dip">
+                <ImageView android:layout_gravity="center_vertical" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/qui_time_icon_secondary_01" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/5a6" android:layout_width="wrap_content" android:layout_height="18.0dip" android:layout_marginLeft="13.0dip" />
+            </FrameLayout>
+            <com.tencent.mobileqq.troop.homework.common.widget.mediaedit.view.HWMediaEditView android:id="@id/5a_" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:orientation="vertical" android:id="@id/5a4" android:background="@drawable/qui_common_fill_light_primary_bg" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <View android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        <Button android:textSize="17.0sp" android:textStyle="bold" android:textColor="@drawable/qui_button_text_primary_default_selector" android:gravity="center" android:id="@id/5a1" android:background="@drawable/qui_button_bg_primary_default_r4_selector" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/5a9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="66.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="66.0dip" android:layout_marginHorizontal="66.0dip" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/5a8" android:background="@drawable/qui_common_bg_bottom_standard" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/jo9" />
+</RelativeLayout>

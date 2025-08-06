@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:focusable="true" android:layout_width="fill_parent" android:layout_height="78.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="26.0dip">
+        <com.tencent.mobileqq.widget.MaxHeightLinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/uu4" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" app:kb="26.0dip">
+            <com.tencent.mobileqq.vas.flash.VipFlashNickNameView android:textSize="20.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/uu3" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:textFontWeight="600" />
+        </com.tencent.mobileqq.widget.MaxHeightLinearLayout>
+        <ViewStub android:layout_gravity="center_vertical" android:id="@id/79v" android:layout="@layout/h1b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" />
+        <FrameLayout android:gravity="center" android:id="@id/026" android:layout_width="wrap_content" android:layout_height="26.0dip" android:layout_marginStart="6.0dip" />
+    </LinearLayout>
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/uub" android:focusable="true" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="20.0dip" android:layout_marginTop="6.0dip" android:includeFontPadding="false" android:importantForAccessibility="yes">
+        <ImageView android:id="@id/uu_" android:layout_width="12.0dip" android:layout_height="12.0dip" android:scaleType="centerCrop" android:layout_centerVertical="true" android:importantForAccessibility="no" android:layout_marginEnd="4.0dip" android:layout_toEndOf="@id/uty" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/uua" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:singleLine="true" android:layout_centerVertical="true" android:importantForAccessibility="no" android:layout_toEndOf="@id/uu_" />
+        <ImageView android:id="@id/uty" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_edit_text_secondary" android:scaleType="centerCrop" android:layout_centerVertical="true" android:importantForAccessibility="no" android:layout_marginEnd="4.0dip" android:layout_alignParentStart="true" />
+        <ImageView android:id="@id/z7" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right_text_secondary" android:scaleType="fitXY" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:importantForAccessibility="no" />
+    </RelativeLayout>
+    <include android:orientation="horizontal" android:id="@id/uu0" android:layout_width="fill_parent" android:layout_height="20.0dip" android:layout_marginTop="6.0dip" layout="@layout/h1r" />
+</LinearLayout>

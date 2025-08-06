@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/td4" android:layout_width="45.0dip" android:layout_height="45.0dip" android:src="@drawable/ojj" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" app:apa="0.3" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/black" android:id="@id/td5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="添加成功" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:aod="true" app:aon="fic" app:ap6="fic" app:ap9="@id/td4" />
+    <Button android:id="@id/td3" android:visibility="visible" android:layout_width="0.0dip" android:layout_marginBottom="30.0dip" android:text="完成" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" style="@style/ay3" />
+</androidx.constraintlayout.widget.ConstraintLayout>

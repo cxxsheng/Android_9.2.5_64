@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle" android:useLevel="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:startColor="@color/guild_discovery_mine_00fbfcff_00232325" android:endColor="@color/guild_discovery_mine_00fbfcff_00232325" android:useLevel="false" android:angle="90.0" android:type="linear" android:centerColor="@color/guild_discovery_mine_fffbfcff_ff232325" />
+</shape>

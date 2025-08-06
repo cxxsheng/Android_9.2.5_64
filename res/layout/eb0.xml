@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/iew" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/078" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerHorizontal="true">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/kwk" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:layout_above="@id/j_o" android:layout_alignParentTop="true" />
+        <com.tencent.image.URLImageView android:id="@id/yex" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:scaleType="centerCrop" android:layout_alignTop="@id/j_o" android:layout_alignBottom="@id/j_o" />
+        <com.google.android.material.tabs.TabLayout android:theme="@style/ack" android:id="@id/j_o" android:layout_width="fill_parent" android:layout_height="54.0dip" android:layout_alignParentBottom="true" app:bco="caa" app:sh="0.0dip" app:bcz="lhu" app:bd4="@null" />
+        <View android:id="@id/bn3" android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_alignTop="@id/j_o" />
+    </RelativeLayout>
+</RelativeLayout>

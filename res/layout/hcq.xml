@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/az4" android:textColor="@color/cp0" android:id="@id/66y" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ap6="@id/6xq" app:ap_="fic" />
+    <HorizontalScrollView android:id="@id/ii_" android:scrollbars="none" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="@dimen/dhn" android:overScrollMode="never" app:aoh="@id/6xq" app:aon="fic" app:ap6="fic" app:ap_="@id/6xq">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent">
+            <com.tencent.mobileqq.wink.editor.clipping.timeline.widget.videotrack.PlayTrackExpandWidthView android:id="@id/71d" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+        </LinearLayout>
+    </HorizontalScrollView>
+    <View android:id="@id/6xq" android:background="@drawable/l61" android:layout_width="226.0dip" android:layout_height="63.0dip" android:layout_marginTop="5.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/66y" />
+    <TextView android:textSize="@dimen/az4" android:textColor="@color/bdl" android:id="@id/66u" android:background="@drawable/m3m" android:padding="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/ng" android:layout_marginBottom="@dimen/nj" app:aoh="@id/6xq" app:ap6="@id/6xq" />
+    <Space android:id="@id/6y5" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/6xq" app:ap6="@id/6xq" app:ap_="@id/6xq" />
+    <ImageView android:id="@id/y4v" android:background="@drawable/ouu" android:layout_width="21.0dip" android:layout_height="88.0dip" app:aon="@id/6y5" app:ap6="@id/6y5" app:ap_="@id/6xq" />
+    <Space android:id="@id/e_1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="8.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

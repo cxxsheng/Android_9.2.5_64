@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/xdz" android:layout_width="fill_parent" android:layout_height="0.0dip" android:scaleType="centerCrop" app:aom="686:250" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.robot.adelie.homepage.mine.part.AdelieCreateCenterInfoView android:id="@id/dls" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aom="686:250" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.robot.adelie.homepage.mine.part.AdelieCreateCenterBannerView android:id="@id/a5n" android:layout_width="fill_parent" android:layout_height="44.0dip" app:ap6="fic" app:ap9="@id/xdz" />
+</androidx.constraintlayout.widget.ConstraintLayout>

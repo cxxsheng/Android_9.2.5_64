@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/voe" android:background="@drawable/jbb" android:layout_width="fill_parent" android:layout_height="@dimen/c2r" android:layout_alignParentTop="true" android:paddingStart="@dimen/c2j" android:paddingEnd="@dimen/c2j">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/v49" android:layout_width="@dimen/c2u" android:layout_height="@dimen/c2u" android:src="@raw/ax" android:scaleType="fitCenter" />
+        <TextView android:textSize="@dimen/blc" android:textColor="@color/cx8" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLines="1" android:layout_marginStart="@dimen/c2p" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true">
+        <ImageView android:layout_gravity="center" android:id="@id/tx0" android:visibility="visible" android:layout_width="@dimen/c2d" android:layout_height="@dimen/c2d" android:src="@raw/b3" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/root" android:background="@drawable/jb_" android:layout_width="fill_parent" android:layout_height="@dimen/c2i" android:layout_alignParentBottom="true" android:paddingEnd="@dimen/c2j">
+        <ImageView android:gravity="center_vertical" android:id="@id/fuz" android:layout_width="@dimen/c2u" android:layout_height="@dimen/c2u" android:src="@raw/b3" android:scaleType="fitCenter" android:layout_marginStart="@dimen/c2g" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/0g6" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/c2g">
+            <TextView android:textSize="@dimen/c2m" android:textColor="@color/cx8" android:id="@id/0fl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" />
+            <FrameLayout android:gravity="center_vertical" android:id="@id/0ga" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:id="@id/0g7" android:background="#33ffffff" style="@style/1m" />
+                <ImageView android:id="@id/0g9" android:background="#80ffffff" style="@style/1m" />
+                <ImageView android:id="@id/0g8" android:background="@color/al3" style="@style/1m" />
+                <ImageView android:id="@id/0g_" android:paddingLeft="@dimen/bdj" android:paddingTop="@dimen/bdj" android:paddingRight="@dimen/bdj" android:paddingBottom="@dimen/bdj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@raw/e3" android:layout_marginStart="@dimen/bpa" />
+            </FrameLayout>
+            <TextView android:textSize="@dimen/c2m" android:textColor="@color/cx8" android:id="@id/0fq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" />
+        </LinearLayout>
+        <ImageView android:gravity="center_vertical" android:id="@id/ujj" android:layout_width="@dimen/c2o" android:layout_height="@dimen/c2u" android:src="@raw/av" android:scaleType="fitCenter" android:layout_marginStart="@dimen/c2g" />
+        <ImageView android:gravity="center_vertical" android:id="@id/f42" android:layout_width="@dimen/c2u" android:layout_height="@dimen/c2u" android:src="@raw/b0" android:scaleType="fitCenter" android:layout_marginStart="@dimen/c2g" />
+        <ImageView android:gravity="center_vertical" android:id="@id/vo6" android:layout_width="@dimen/c2u" android:layout_height="@dimen/c2u" android:src="@raw/ay" android:scaleType="fitCenter" android:layout_marginStart="@dimen/c2g" />
+    </LinearLayout>
+</RelativeLayout>

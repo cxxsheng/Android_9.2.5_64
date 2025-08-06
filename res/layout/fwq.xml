@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/09j" android:background="@color/c91" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/adk" />
+    <ScrollView android:id="@id/0a0" android:paddingLeft="@dimen/cwb" android:paddingRight="@dimen/cwb" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:fillViewport="true" android:layout_below="@id/if4" android:paddingHorizontal="@dimen/cwb">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <FrameLayout android:id="@id/39j" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="@dimen/cw_" android:minHeight="@dimen/cw_">
+                <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/39k" android:paddingLeft="@dimen/cwb" android:paddingTop="@dimen/cwc" android:paddingRight="@dimen/cwb" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/39s" android:layout_width="24.0dip" android:layout_height="0.0dip" android:src="@drawable/n9y" android:scaleType="centerInside" app:aoh="@id/39u" app:ap_="@id/39u" />
+                    <androidx.viewpager2.widget.ViewPager2 android:id="@id/39u" android:layout_width="fill_parent" android:layout_height="@dimen/d7o" android:layout_marginTop="55.0dip" app:aoc="true" app:aod="true" app:ap1="@id/39s" app:ap3="@id/39t" app:ap_="fic" />
+                    <ImageView android:id="@id/39t" android:layout_width="24.0dip" android:layout_height="0.0dip" android:src="@drawable/n9z" android:scaleType="centerInside" android:layout_alignParentRight="true" app:aoh="@id/39u" app:ap4="fic" app:ap_="@id/39u" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff999999" android:id="@id/39r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:text="@string/67c" android:maxLines="1" app:ap0="fic" app:ap4="fic" app:ap9="@id/39u" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff999999" android:id="@id/39q" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/67a" android:maxLines="1" app:ap0="fic" app:ap4="fic" app:ap9="@id/39r" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ffcccccc" android:id="@id/39p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="34.0dip" android:text="@string/675" android:maxLines="1" app:aox="06p" app:ap0="fic" app:ap3="@id/0sz" app:ap9="@id/39q" />
+                    <ImageView android:id="@id/0sz" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/n9z" android:scaleType="fitCenter" android:layout_alignParentRight="true" app:aoh="@id/39p" app:ap1="@id/39p" app:ap4="fic" app:ap_="@id/39p" />
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/39m" android:background="#e5ffffff" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoc="true" app:aod="true" app:aoi="@id/39p" app:ap1="@id/39s" app:ap3="@id/39t" app:ap_="fic">
+                        <ImageView android:background="@drawable/n9w" android:layout_width="100.0dip" android:layout_height="100.0dip" />
+                        <TextView android:textSize="17.0sp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/39n" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="30.0dip" />
+                    </LinearLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <include layout="@layout/fwi" />
+                <TextView android:textSize="@dimen/aym" android:textColor="@color/black" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/39l" android:layout_width="wrap_content" android:layout_height="@dimen/cwc" android:text="@string/67c" android:rotation="180.0" />
+            </FrameLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/39o" android:background="#33ffffff" android:paddingLeft="@dimen/cwb" android:paddingRight="@dimen/cwb" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginTop="15.0dip" android:paddingHorizontal="@dimen/cwb">
+                <ImageView android:background="@drawable/n9x" android:layout_width="24.0dip" android:layout_height="24.0dip" android:importantForAccessibility="no" />
+                <TextView android:textSize="@dimen/ayp" android:textColor="@color/al3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/67_" android:layout_weight="1.0" />
+                <ImageView android:background="@drawable/dvl" android:layout_width="8.0dip" android:layout_height="16.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

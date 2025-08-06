@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/iew" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.widget.BounceScrollView android:id="@id/m78" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/b9w" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/bu2" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <FrameLayout android:id="@id/uxo" android:layout_width="fill_parent" android:layout_height="38.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_gravity="center_vertical" android:paddingLeft="@dimen/aii" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="教育经历" />
+                </FrameLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/i6" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+                <FrameLayout android:id="@id/ihf" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="44.0dip">
+                    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_link" android:gravity="center" android:layout_gravity="center|left" android:id="@id/ihe" android:padding="@dimen/aii" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="添加大学" />
+                </FrameLayout>
+                <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+                <FrameLayout android:id="@id/ihj" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="44.0dip">
+                    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_link" android:gravity="center" android:layout_gravity="center|left" android:id="@id/ihi" android:padding="@dimen/aii" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="添加中学" />
+                </FrameLayout>
+                <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+                <FrameLayout android:id="@id/ihh" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="44.0dip">
+                    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_link" android:gravity="center" android:layout_gravity="center|left" android:id="@id/ihg" android:padding="@dimen/aii" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="添加小学" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/ihd" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="44.0dip">
+                    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_link" android:gravity="center" android:layout_gravity="center|left" android:id="@id/ihc" android:padding="@dimen/aii" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="添加更多学校" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/xtu" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/fzu" android:background="@drawable/qui_common_fill_light_primary_bg_selector" style="@style/ng">
+                    <TextView android:id="@id/0lo" android:text="职业" style="@style/axz" />
+                    <RelativeLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/aii" android:layout_marginRight="@dimen/ni" android:layout_weight="1.0">
+                        <TextView android:textColor="@color/qui_common_text_allwhite_primary" android:gravity="center" android:id="@id/fzt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0sp" android:layout_toLeftOf="@id/fzv" />
+                        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:gravity="center|right" android:id="@id/fzv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/333" android:singleLine="true" android:layout_alignParentRight="true" />
+                    </RelativeLayout>
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+                <View android:id="@id/uwa" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/b6j" android:background="@drawable/qui_common_fill_light_primary_bg_selector" style="@style/ng">
+                    <TextView android:id="@id/u92" android:text="@string/315" style="@style/axz" />
+                    <EditText android:textColor="@color/qui_common_text_secondary" android:textColorHint="@color/qui_common_text_tertiary" android:gravity="right" android:id="@id/b6i" android:layout_width="0.0dip" android:layout_marginRight="@dimen/ni" android:hint="@string/314" android:layout_weight="1.0" android:inputType="textNoSuggestions" android:imeOptions="actionDone" style="@style/ne" />
+                    <ImageView android:visibility="invisible" style="@style/axy" />
+                </LinearLayout>
+                <View android:id="@id/uwb" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/d6w" android:background="@drawable/qui_common_fill_light_primary_bg_selector" style="@style/ng">
+                    <TextView android:id="@id/xhc" android:text="@string/31c" style="@style/axz" />
+                    <TextView android:textColor="@color/qui_common_text_secondary" android:textColorHint="@color/qui_common_text_tertiary" android:gravity="right" android:id="@id/d6x" android:layout_width="0.0dip" android:layout_marginRight="@dimen/ni" android:hint="@string/31b" android:layout_weight="1.0" style="@style/ne" />
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+                <View android:id="@id/uwc" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/buf" android:background="@drawable/qui_common_fill_light_primary_bg_selector" style="@style/ng">
+                    <TextView android:id="@id/uym" android:text="邮箱" style="@style/axz" />
+                    <EditText android:textColor="@color/qui_common_text_secondary" android:textColorHint="@color/qui_common_text_tertiary" android:gravity="right" android:id="@id/bue" android:layout_width="0.0dip" android:layout_marginRight="@dimen/ni" android:hint="你的邮箱" android:layout_weight="1.0" android:inputType="textNoSuggestions" android:imeOptions="actionDone" style="@style/ne" />
+                    <ImageView android:visibility="invisible" style="@style/axy" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/xtv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/flw" android:background="@drawable/qui_common_fill_light_primary_bg_selector" style="@style/ng">
+                    <TextView android:id="@id/0c2" android:text="@string/320" style="@style/axz" />
+                    <TextView android:textColor="@color/qui_common_text_secondary" android:textColorHint="@color/qui_common_text_tertiary" android:gravity="right" android:id="@id/flx" android:layout_width="0.0dip" android:layout_marginRight="@dimen/ni" android:hint="@string/31z" android:maxLines="2" android:singleLine="false" android:layout_weight="1.0" style="@style/ne" />
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/up9" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:layout_marginTop="12.0dip" style="@style/ng">
+                <TextView android:id="@id/bhl" android:text="@string/317" style="@style/axz" />
+                <TextView android:textColor="@color/qui_common_text_secondary" android:textColorHint="@color/qui_common_text_tertiary" android:visibility="invisible" android:layout_width="0.0dip" android:layout_marginRight="@dimen/ni" android:maxLines="2" android:singleLine="false" android:layout_weight="1.0" style="@style/ne" />
+                <ImageView style="@style/axy" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/xtw" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/zqv" android:background="@drawable/qui_common_fill_light_primary_bg_selector" android:visibility="gone" style="@style/ng">
+                    <TextView android:id="@id/zif" android:text="@string/31w" style="@style/axz" />
+                    <TextView android:textColor="@color/qui_common_text_secondary" android:textColorHint="@color/qui_common_text_tertiary" android:gravity="right" android:layout_gravity="right" android:id="@id/zig" android:layout_width="0.0dip" android:layout_marginRight="@dimen/ni" android:maxLines="1" android:singleLine="true" android:layout_weight="1.0" style="@style/ne" />
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+                <View android:id="@id/uwd" android:background="@drawable/qui_common_border_standard_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/zqs" android:background="@drawable/qui_common_fill_light_primary_bg_selector" style="@style/ng">
+                    <TextView android:id="@id/va4" android:layout_width="wrap_content" android:text="@string/31y" style="@style/axz" />
+                    <TextView android:textColor="@color/qui_common_text_secondary" android:textColorHint="@color/qui_common_text_tertiary" android:gravity="right" android:layout_gravity="right" android:id="@id/va5" android:layout_width="0.0dip" android:layout_marginRight="@dimen/ni" android:maxLines="1" android:maxEms="14" android:singleLine="true" android:layout_weight="1.0" style="@style/ne" />
+                    <ImageView style="@style/axy" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </com.tencent.mobileqq.widget.BounceScrollView>
+</LinearLayout>

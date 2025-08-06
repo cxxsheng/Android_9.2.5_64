@@ -1,0 +1,46 @@
+.class public final synthetic Lcom/tencent/cachedrawable/dynamicdrawable/cachedrawable/h;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic d:Lcom/tencent/cachedrawable/dynamicdrawable/cachedrawable/j;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/tencent/cachedrawable/dynamicdrawable/cachedrawable/j;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/tencent/cachedrawable/dynamicdrawable/cachedrawable/h;->d:Lcom/tencent/cachedrawable/dynamicdrawable/cachedrawable/j;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/cachedrawable/dynamicdrawable/cachedrawable/h;->d:Lcom/tencent/cachedrawable/dynamicdrawable/cachedrawable/j;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lcom/tencent/cachedrawable/dynamicdrawable/cachedrawable/j;->b(Lcom/tencent/cachedrawable/dynamicdrawable/cachedrawable/j;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

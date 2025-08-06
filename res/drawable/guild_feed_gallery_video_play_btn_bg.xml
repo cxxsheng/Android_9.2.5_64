@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="2.0dip" />
+    <stroke android:width="2.0dip" android:color="@color/qui_common_border_superlight" />
+    <gradient android:startColor="#59000000" android:endColor="#59000000" android:angle="0.0" android:centerColor="#59000000" />
+</shape>

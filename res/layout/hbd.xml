@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/ujq" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/7e9" app:aon="@id/7e9" app:ap6="@id/7e9" app:ap_="@id/7e9" />
+    <com.tencent.mobileqq.wink.view.WinkStickerFrameLayout android:id="@id/7e9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/v5r" android:layout="@layout/haa" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/al3" android:id="@id/t57" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="90.0dip" android:shadowColor="@color/by" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="2.0" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

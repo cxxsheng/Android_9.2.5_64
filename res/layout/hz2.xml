@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/ly4" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/c8f"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="center_horizontal" android:id="@id/62j" android:layout_width="@dimen/n_" android:layout_height="@dimen/nd" android:layout_marginTop="10.0dip" />
+    <TextView android:textSize="@dimen/aw6" android:textColor="#ff222222" android:layout_gravity="start" android:id="@id/az7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mr" android:text="关闭" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/62f" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="@dimen/ni">
+        <ImageView android:id="@id/62g" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/62i" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aor="0.24" />
+        <ImageView android:id="@id/62h" android:layout_width="0.0dip" android:layout_height="wrap_content" app:aon="fic" app:aos="7ll" app:ap6="fic" app:ap9="@id/62i" app:apg="0.75757575" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/fdi" android:layout_width="fill_parent" android:layout_height="@dimen/c8u" android:layout_marginTop="@dimen/c8f" android:layout_marginBottom="31.0dip" android:text="抢先体验" style="@style/a5z" />
+</LinearLayout>

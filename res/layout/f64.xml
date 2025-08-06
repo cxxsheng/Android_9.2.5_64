@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_revoke_role_dialog_bg" android:layout_width="296.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/guild_revoke_role_dialog_title" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="29.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="29.0dip" android:text="@string/0kq" android:includeFontPadding="false" android:fontFamily="PingFangSC-Medium" android:layout_marginHorizontal="29.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/guild_revoke_role_dialog_title" android:id="@id/bg6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="29.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="29.0dip" android:text="@string/1dp" android:includeFontPadding="false" android:fontFamily="PingFangSC-Regular" android:layout_marginHorizontal="29.0dip" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/eoq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="29.0dip" android:layout_marginRight="29.0dip" android:layout_marginHorizontal="29.0dip" />
+    <LinearLayout android:background="@drawable/guild_revoke_role_dialog_divider" android:layout_width="fill_parent" android:layout_height="54.0dip" android:layout_marginTop="24.0dip">
+        <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/guild_revoke_role_dialog_title" android:gravity="center" android:id="@id/cancel" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/0fy" android:layout_weight="1.0" android:fontFamily="PingFangSC-Medium" />
+        <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/guild_revoke_role_dialog_title" android:gravity="center" android:id="@id/gd" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/0_s" android:layout_weight="1.0" android:fontFamily="PingFangSC-Medium" />
+    </LinearLayout>
+</LinearLayout>

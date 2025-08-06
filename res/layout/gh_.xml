@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/0tq" android:background="@drawable/qui_common_bg_middle_light_bg" android:paddingTop="18.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/b4k" android:layout_width="fill_parent" android:layout_height="20.0dip" android:singleLine="true" android:includeFontPadding="false" android:textFontWeight="500" />
+    <include android:layout_gravity="top" android:id="@id/20z" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" layout="@layout/gh9" />
+    <com.tencent.biz.qqcircle.fragments.QCircleBlockContainer android:id="@id/0ts" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="10.0dip" android:layout_marginStart="-20.0dip" />
+    <com.tencent.biz.qqcircle.widgets.QCirclePanelLoadingView android:layout_gravity="center_horizontal" android:id="@id/0tr" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <include android:layout_gravity="center" android:id="@id/24a" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="200.0dip" android:layout_marginBottom="15.0dip" layout="@layout/gh8" />
+</LinearLayout>

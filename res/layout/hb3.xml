@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/tsl" android:layout_width="72.0dip" android:layout_height="72.0dip" app:by="@color/bbe" app:bz="4.0dip" app:c0="0.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic">
+        <ImageView android:id="@id/5ji" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <ImageView android:id="@id/4hb" android:background="@drawable/l5w" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="center" />
+    </androidx.cardview.widget.CardView>
+    <TextView android:textSize="10.0dip" android:textColor="@color/bdm" android:ellipsize="end" android:gravity="center" android:id="@id/scu" android:layout_width="72.0dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="name" android:maxLines="1" app:ap0="@id/tsl" app:ap4="@id/tsl" app:ap9="@id/tsl" />
+</androidx.constraintlayout.widget.ConstraintLayout>

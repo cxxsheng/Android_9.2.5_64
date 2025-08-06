@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/tte" android:background="@color/by" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:layout_gravity="top" android:id="@id/ttn" android:background="@drawable/jfu" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="40.0dip" android:alpha="0.4" />
+    <View android:layout_gravity="bottom" android:id="@id/ttc" android:background="@drawable/jft" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="45.0dip" android:alpha="0.4" />
+    <LinearLayout android:layout_gravity="top" android:id="@id/ttk" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginStart="12.0dip">
+        <FrameLayout android:layout_gravity="center_vertical" android:id="@id/ttm" android:background="@drawable/jfs" android:layout_width="36.0dip" android:layout_height="36.0dip">
+            <ImageView android:layout_gravity="center" android:id="@id/ttl" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/jsy" android:scaleType="centerCrop" />
+        </FrameLayout>
+        <TextView android:textSize="13.0sp" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/tto" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="摇一摇进入详情或第三方应用" android:includeFontPadding="false" android:layout_marginStart="6.0dip" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/ttf" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/tth" android:background="@drawable/jfr" android:layout_width="68.0dip" android:layout_height="68.0dip">
+            <ImageView android:layout_gravity="center" android:id="@id/ttg" android:layout_width="45.0dip" android:layout_height="45.0dip" android:src="@drawable/jsy" android:scaleType="centerCrop" />
+        </FrameLayout>
+        <TextView android:textSize="18.0sp" android:textColor="@color/al3" android:layout_gravity="center_horizontal" android:id="@id/ttj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="摇一摇" android:includeFontPadding="false" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/tti" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="摇一摇进入详情或第三方应用" android:includeFontPadding="false" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="bottom|center" android:id="@id/tt_" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip">
+        <FrameLayout android:layout_gravity="center_vertical" android:id="@id/ttb" android:background="@drawable/jfs" android:layout_width="36.0dip" android:layout_height="36.0dip">
+            <ImageView android:layout_gravity="center" android:id="@id/tta" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/jsy" android:scaleType="centerCrop" />
+        </FrameLayout>
+        <TextView android:textSize="13.0sp" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/ttd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="摇一摇进入详情或第三方应用" android:includeFontPadding="false" android:layout_marginStart="6.0dip" />
+    </LinearLayout>
+</FrameLayout>

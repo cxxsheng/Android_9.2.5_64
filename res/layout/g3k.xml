@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/a4j" android:background="@color/black" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/b8q" app:aon="@id/b8q" app:ap6="@id/b8q" app:ap_="@id/b8q" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/b8q" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="56.0dip" app:ap_="fic">
+        <ImageView android:id="@id/unu" android:layout_width="28.0dip" android:layout_height="28.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:id="@id/uo6" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="11.0dip" android:text="@string/4ex" android:layout_weight="1.0" />
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/c9n" android:gravity="center" android:id="@id/aek" android:background="@drawable/keu" android:layout_width="74.0dip" android:layout_height="32.0dip" android:text="@string/4ev" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

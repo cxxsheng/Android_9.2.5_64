@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.flexbox.FlexboxLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:7v="vhx" app:af9="u7i"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.flexbox.FlexboxLayout android:paddingLeft="16.0dip" android:paddingTop="12.0dip" android:paddingRight="16.0dip" android:paddingBottom="6.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:7v="as_" app:af9="47w" app:ank="vhx">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center|left" android:id="@id/3a1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:lineHeight="20.0dip" app:ao7="t6t" app:apl="1.0" />
+    </com.google.android.flexbox.FlexboxLayout>
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:apm="0.0">
+        <com.google.android.flexbox.FlexboxLayout android:layout_gravity="center_vertical" android:id="@id/cb4" android:background="@drawable/guild_qui_common_fill_light_secondary_bg_top_round_8_selector" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="56.0dip" android:paddingHorizontal="16.0dip" app:7v="vhx" app:af9="u7i" app:ank="vhx">
+            <com.google.android.flexbox.FlexboxLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="55.5dip" app:7v="as_" app:af9="47w">
+                <com.tencent.biz.qui.quicheckbox.QUICheckBox android:enabled="true" android:id="@id/u29" android:checked="false" style="@style/a6t" />
+                <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center|left" android:id="@id/ypq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:includeFontPadding="false" android:lineHeight="20.0dip" app:ao7="t6t" app:apm="0.0" />
+            </com.google.android.flexbox.FlexboxLayout>
+            <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <com.google.android.flexbox.FlexboxLayout android:layout_gravity="center_vertical" android:id="@id/iky" android:background="@drawable/qui_common_fill_light_secondary_bg_selector" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="56.0dip" android:paddingHorizontal="16.0dip" app:7v="vhx" app:af9="u7i" app:ank="vhx">
+            <com.google.android.flexbox.FlexboxLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="55.5dip" app:7v="as_" app:af9="47w">
+                <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/u2e" style="@style/a6t" />
+                <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center|left" android:id="@id/yps" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:includeFontPadding="false" android:lineHeight="20.0dip" app:ao7="t6t" app:apm="0.0" />
+            </com.google.android.flexbox.FlexboxLayout>
+            <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <com.google.android.flexbox.FlexboxLayout android:layout_gravity="center_vertical" android:id="@id/jkh" android:background="@drawable/qui_common_fill_light_secondary_bg_selector" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="56.0dip" android:paddingHorizontal="16.0dip" app:7v="vhx" app:af9="u7i" app:ank="vhx">
+            <com.google.android.flexbox.FlexboxLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="55.5dip" app:7v="as_" app:af9="47w">
+                <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/u2f" style="@style/a6t" />
+                <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center|left" android:id="@id/ypt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:includeFontPadding="false" android:lineHeight="20.0dip" app:ao7="t6t" app:apm="0.0" />
+            </com.google.android.flexbox.FlexboxLayout>
+            <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <com.google.android.flexbox.FlexboxLayout android:layout_gravity="center_vertical" android:id="@id/vl4" android:background="@drawable/guild_qui_common_fill_light_secondary_bg_bottom_round_8_selector" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginBottom="4.0dip" android:paddingHorizontal="16.0dip" app:7v="as_" app:af9="47w" app:ank="vhx">
+            <com.google.android.flexbox.FlexboxLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:7v="as_" app:af9="47w">
+                <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/u2_" style="@style/a6t" />
+                <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center|left" android:id="@id/ypr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:includeFontPadding="false" android:lineHeight="20.0dip" app:ao7="t6t" app:apm="0.0" />
+            </com.google.android.flexbox.FlexboxLayout>
+        </com.google.android.flexbox.FlexboxLayout>
+    </LinearLayout>
+</com.google.android.flexbox.FlexboxLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/1gk" android:background="@drawable/kjh" android:layout_width="fill_parent" android:layout_height="32.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/1gp" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true">
+        <FrameLayout android:gravity="center_vertical" android:id="@id/1go" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="13.0dip" android:layout_marginRight="6.0dip" android:layout_toLeftOf="@id/1gq" android:layout_centerVertical="true">
+            <ImageView android:layout_gravity="center" android:id="@id/1gn" android:background="@color/fa" android:visibility="gone" android:layout_width="1.0dip" android:layout_height="fill_parent" />
+            <ImageView android:id="@id/1gm" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/oow" />
+        </FrameLayout>
+        <TextView android:textSize="12.0dip" android:id="@id/1gq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+    </LinearLayout>
+    <com.tencent.biz.qqcircle.widgets.QCircleAsyncTextView android:textSize="12.0dip" android:textColor="@color/c_f" android:gravity="center_vertical" android:id="@id/1gr" android:paddingLeft="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLines="1" android:singleLine="true" android:layout_toLeftOf="@id/1gp" android:layout_alignParentLeft="true" />
+</RelativeLayout>

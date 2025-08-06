@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/tuy" android:background="@drawable/qui_common_fill_light_secondary_bg_corner_8" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="49.0dip" android:text="@string/6l_" android:maxLines="1" android:textFontWeight="400" />
+    <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="10.0dip" android:paddingBottom="13.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+        <androidx.constraintlayout.utils.widget.ImageFilterView android:id="@id/zu4" android:layout_width="52.0dip" android:layout_height="52.0dip" android:scaleType="centerCrop" app:b5k="26.0dip" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_brand_standard" android:gravity="center_vertical" android:id="@id/zu5" android:layout_width="wrap_content" android:layout_height="52.0dip" android:layout_marginStart="12.0dip" android:textFontWeight="400" />
+    </LinearLayout>
+</LinearLayout>

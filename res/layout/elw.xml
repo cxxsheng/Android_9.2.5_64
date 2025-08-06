@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:id="@id/3cc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/c8f" android:text="快速入房" />
+    <LinearLayout android:orientation="vertical" android:id="@id/3cb" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <View android:background="@drawable/guild_discover_search_group_split_line_bg" android:layout_width="fill_parent" android:layout_height="5.0dip" android:layout_marginTop="@dimen/c8f" />
+</LinearLayout>

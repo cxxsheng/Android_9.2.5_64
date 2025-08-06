@@ -1,0 +1,78 @@
+.class Lcom/tencent/mobileqq/matchfriend/fragment/MatchFriendVoiceMatchFragment$VoiceAnimController$a;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/image/URLDrawable$URLDrawableListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/mobileqq/matchfriend/fragment/MatchFriendVoiceMatchFragment$VoiceAnimController;->m(Ljava/lang/String;)Lcom/tencent/image/URLDrawable;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic d:Lcom/tencent/mobileqq/matchfriend/fragment/MatchFriendVoiceMatchFragment$VoiceAnimController;
+
+
+# direct methods
+.method constructor <init>(Lcom/tencent/mobileqq/matchfriend/fragment/MatchFriendVoiceMatchFragment$VoiceAnimController;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/mobileqq/matchfriend/fragment/MatchFriendVoiceMatchFragment$VoiceAnimController$a;->d:Lcom/tencent/mobileqq/matchfriend/fragment/MatchFriendVoiceMatchFragment$VoiceAnimController;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public onLoadCanceled(Lcom/tencent/image/URLDrawable;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public onLoadFialed(Lcom/tencent/image/URLDrawable;Ljava/lang/Throwable;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public onLoadProgressed(Lcom/tencent/image/URLDrawable;I)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public onLoadSuccessed(Lcom/tencent/image/URLDrawable;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mobileqq/matchfriend/fragment/MatchFriendVoiceMatchFragment$VoiceAnimController$a;->d:Lcom/tencent/mobileqq/matchfriend/fragment/MatchFriendVoiceMatchFragment$VoiceAnimController;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p1}, Lcom/tencent/mobileqq/matchfriend/fragment/MatchFriendVoiceMatchFragment$VoiceAnimController;->i(Lcom/tencent/mobileqq/matchfriend/fragment/MatchFriendVoiceMatchFragment$VoiceAnimController;Lcom/tencent/image/URLDrawable;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

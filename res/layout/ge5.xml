@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/v8n" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/dfl" />
+    <include android:id="@id/1l2" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="@dimen/dfm" app:aom="h,16:9" app:ap0="fic" app:ap4="fic" app:ap_="fic" layout="@layout/ge6" />
+    <LinearLayout android:orientation="vertical" android:id="@id/vg8" android:layout_width="fill_parent" android:layout_height="280.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <include android:id="@id/1vi" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/ge2" />
+    <include android:id="@id/1vj" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="@id/1l2" app:ap0="fic" app:ap4="fic" app:ap_="@id/1l2" layout="@layout/ge4" />
+    <include android:id="@id/1vk" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/ge7" />
+    <com.tencent.mobileqq.tvideo.view.PlayerTipsView android:id="@id/0gd" android:background="@drawable/knt" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/dfi" app:ap6="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

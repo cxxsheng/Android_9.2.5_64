@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/zrp" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ctf" android:layout_marginBottom="@dimen/ctg">
+        <View android:layout_gravity="center" android:id="@id/zro" android:layout_width="0.0dip" android:layout_height="0.0dip" />
+        <ImageView android:layout_gravity="center" android:id="@id/zrq" android:duplicateParentState="true" android:layout_width="@dimen/cte" android:layout_height="@dimen/cte" android:contentDescription="@null" />
+    </FrameLayout>
+    <com.google.android.material.internal.BaselineLayout android:layout_gravity="bottom|center" android:id="@id/zrr" android:paddingBottom="@dimen/ctg" android:duplicateParentState="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/cth" android:ellipsize="end" android:id="@id/zrt" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        <TextView android:textSize="@dimen/ct_" android:ellipsize="end" android:id="@id/zrs" android:visibility="invisible" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+    </com.google.android.material.internal.BaselineLayout>
+</merge>

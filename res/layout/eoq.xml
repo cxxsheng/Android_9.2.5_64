@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/wer" android:paddingTop="@dimen/mv" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="30.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/wes" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="27.0dip" android:layout_marginTop="1.0dip" android:text="欢迎来到" android:includeFontPadding="false" />
+    <TextView android:textSize="30.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/wj2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="27.0dip" android:singleLine="true" android:includeFontPadding="false" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_secondary_light" android:id="@id/wm5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="27.0dip" android:layout_marginTop="14.0dip" android:text="@string/0oz" android:includeFontPadding="false" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/v8k" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

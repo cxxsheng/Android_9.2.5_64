@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="70.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/lkb" android:layout_width="fill_parent" android:layout_height="14.0dip" />
+    <RelativeLayout android:gravity="center_vertical" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/zjw" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:text="@string/6l1" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/zjy" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/6l0" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_brand_standard" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/zjx" android:layout_width="wrap_content" android:layout_height="fill_parent" android:singleLine="true" android:layout_toLeftOf="@id/zjw" android:layout_toRightOf="@id/zjy" />
+    </RelativeLayout>
+</LinearLayout>

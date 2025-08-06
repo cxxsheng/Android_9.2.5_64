@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/5ww" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="263.0dip" android:layout_height="136.0dip">
+        <com.tencent.qqnt.base.widget.RoundRectImageView android:id="@id/xpw" android:layout_width="301.0dip" android:layout_height="126.0dip" android:layout_marginTop="10.0dip" android:src="#ff5faeff" android:scaleType="fitXY" />
+        <FrameLayout android:id="@id/tcf" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginRight="-20.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+        <RelativeLayout android:layout_width="121.0dip" android:layout_height="32.0dip" android:layout_marginLeft="14.0dip" android:layout_marginTop="24.0dip" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+            <ImageView android:id="@id/xqn" android:layout_width="32.0dip" android:layout_height="32.0dip" />
+            <ImageView android:id="@id/xqu" android:layout_width="57.0dip" android:layout_height="14.0dip" android:layout_toRightOf="@id/xqn" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/xqo" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_toRightOf="@id/xqu" />
+        </RelativeLayout>
+        <ImageView android:id="@id/xqa" android:layout_width="121.0dip" android:layout_height="121.0dip" android:layout_marginRight="14.0dip" android:layout_alignParentRight="true" />
+        <FrameLayout android:id="@id/xdp" android:layout_width="220.0dip" android:layout_height="60.0dip" android:layout_marginLeft="-13.0dip" android:layout_marginTop="10.0dip" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+        <TextView android:textSize="11.0sp" android:textColor="#ccffffff" android:gravity="center_vertical" android:id="@id/6pt" android:layout_width="wrap_content" android:layout_height="13.0dip" android:layout_marginLeft="14.0dip" android:layout_marginBottom="14.0dip" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+        <TextView android:textSize="11.0sp" android:textColor="#ccffffff" android:gravity="center_vertical" android:id="@id/6qa" android:layout_width="wrap_content" android:layout_height="13.0dip" android:layout_marginLeft="14.0dip" android:layout_marginBottom="34.0dip" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+        <TextView android:textSize="11.0sp" android:textColor="#ccffffff" android:gravity="center_vertical" android:id="@id/6r2" android:layout_width="wrap_content" android:layout_height="13.0dip" android:layout_marginLeft="14.0dip" android:layout_marginBottom="50.0dip" android:text="赠送给" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+        <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:gravity="center_vertical" android:id="@id/6q8" android:layout_width="100.0dip" android:layout_height="13.0dip" android:layout_marginLeft="4.0dip" android:layout_marginBottom="50.0dip" android:singleLine="true" android:layout_toRightOf="@id/6r2" android:layout_alignParentBottom="true" />
+        <com.tencent.qqnt.base.widget.RoundRectImageView android:id="@id/tp8" android:layout_width="64.0dip" android:layout_height="24.0dip" android:layout_marginRight="14.0dip" android:layout_marginBottom="14.0dip" android:src="#ff5faeff" android:scaleType="fitXY" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+        <ImageView android:textSize="14.0sp" android:textColor="#ff5881f6" android:id="@id/tp7" android:background="@drawable/lnl" android:layout_width="64.0dip" android:layout_height="24.0dip" android:layout_marginRight="14.0dip" android:layout_marginBottom="14.0dip" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</RelativeLayout>

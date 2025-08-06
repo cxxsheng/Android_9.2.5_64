@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/1f5" android:paddingTop="20.0dip" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="@dimen/czp" android:layout_height="@dimen/czp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="bottom|center" android:id="@id/1ey" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/1f3" android:visibility="invisible" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/l98" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/1f4" android:visibility="invisible" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/l98" />
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center_horizontal" android:id="@id/vg3" android:layout_width="@dimen/czp" android:layout_height="@dimen/czp" android:layout_marginTop="1.0dip" android:layout_marginBottom="8.0dip" app:8u="false" app:9g="@color/cgo" app:9h="1.0dip" app:9l="90" />
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/vgf" android:visibility="gone" android:layout_width="77.0dip" android:layout_height="77.0dip" android:layout_marginTop="-13.5dip" android:layout_marginBottom="-13.5dip" android:layout_marginStart="-13.5dip" android:layout_marginEnd="-13.5dip" />
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarDecorateView android:layout_gravity="end" android:id="@id/vg4" android:layout_width="74.0dip" android:layout_height="74.0dip" android:layout_marginTop="-12.0dip" android:layout_marginBottom="-12.0dip" android:layout_marginStart="-12.0dip" android:layout_marginEnd="-12.0dip" app:a_h="zwy" />
+        <com.tencent.biz.qqcircle.immersive.views.QFSPlusFollowView android:layout_gravity="center_horizontal" android:id="@id/vg5" android:visibility="gone" android:layout_marginTop="38.0dip" style="@style/ayg" />
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/vgl" android:layout_width="30.0dip" android:layout_height="12.799988dip" android:layout_marginTop="-5.399994dip" />
+    </FrameLayout>
+    <ViewStub android:layout_gravity="bottom|center" android:id="@id/2_e" android:clipChildren="false" android:layout="@layout/g_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="64.0dip" />
+    <ViewStub android:id="@id/1f0" android:clipChildren="false" android:layout="@layout/g5r" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+</FrameLayout>

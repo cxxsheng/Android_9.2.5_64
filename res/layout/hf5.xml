@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/xn_" android:scrollbars="none" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" app:ap0="fic" app:ap4="fic" app:ap_="fic"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_gravity="center_horizontal" android:id="@id/xnf" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="50.0dip" android:text="@string/65j" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:layout_gravity="center_horizontal" android:id="@id/xne" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_marginBottom="70.0dip" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xn4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="63.0dip">
+            <TextView android:id="@id/xn5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/e3k" app:aoh="fic" app:ap0="fic" app:ap_="fic" style="@style/ay5" />
+            <com.tenpay.sdk.view.ClearableEditText android:gravity="end|center" android:id="@id/xn3" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:hint="@string/e9e" android:singleLine="true" android:layout_weight="1.0" app:aoh="fic" app:ap1="@id/xn5" app:ap4="fic" app:ap_="fic" style="@style/ay8" />
+            <View app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/ta" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xn1" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="63.0dip">
+            <TextView android:id="@id/xn2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/e9b" app:aoh="fic" app:ap0="fic" app:ap_="fic" style="@style/ay5" />
+            <TextView android:textSize="16.0sp" android:gravity="end|center" android:id="@id/xn0" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:text="@string/68_" android:layout_weight="1.0" app:aoh="fic" app:ap1="@id/xn2" app:ap4="fic" app:ap_="fic" style="@style/ay8" />
+            <View app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/ta" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xmy" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="63.0dip">
+            <TextView android:id="@id/xmz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/e9_" app:aoh="fic" app:ap0="fic" app:ap_="fic" style="@style/ay5" />
+            <com.tenpay.sdk.view.ClearableEditText android:gravity="end|center" android:id="@id/xmx" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:hint="@string/e99" android:singleLine="true" android:maxLength="18" android:layout_weight="1.0" app:aoh="fic" app:ap1="@id/xmz" app:ap4="fic" app:ap_="fic" style="@style/ay8" />
+            <View app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/ta" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xnc" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="63.0dip">
+            <TextView android:id="@id/xnd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3az" app:aoh="fic" app:ap0="fic" app:ap_="fic" style="@style/ay5" />
+            <TextView android:textSize="16.0sp" android:gravity="end|center" android:id="@id/xnb" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/cxs" android:hint="@string/3b0" android:layout_weight="1.0" app:aoh="fic" app:ap1="@id/xnd" app:ap3="@id/xna" app:ap_="fic" style="@style/ay8" />
+            <ImageView android:id="@id/xna" android:layout_width="7.0dip" android:layout_height="22.0dip" android:layout_marginLeft="@dimen/cxs" android:src="@drawable/of2" app:aoh="fic" app:ap1="@id/xnb" app:ap4="fic" app:ap_="fic" />
+            <View app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/ta" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xmr" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="63.0dip">
+            <TextView android:id="@id/xms" android:layout_width="94.0dip" android:layout_height="wrap_content" android:text="@string/3b6" app:aoh="fic" app:ap0="fic" app:ap_="fic" style="@style/tl" />
+            <TextView android:gravity="end|center" android:id="@id/xmq" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/cxs" android:hint="@string/3b4" android:singleLine="true" android:maxLength="18" android:layout_weight="1.0" app:aoh="fic" app:ap1="@id/xms" app:ap3="@id/xmp" app:ap_="fic" style="@style/ay8" />
+            <ImageView android:id="@id/xmp" android:layout_width="7.0dip" android:layout_height="22.0dip" android:layout_marginLeft="@dimen/cxs" android:src="@drawable/of2" app:aoh="fic" app:ap1="@id/xmq" app:ap4="fic" app:ap_="fic" />
+            <View app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/ta" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xmv" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="63.0dip">
+            <TextView android:id="@id/xmw" android:layout_width="94.0dip" android:layout_height="wrap_content" android:text="@string/3b7" app:aoh="fic" app:ap0="fic" app:ap_="fic" style="@style/tl" />
+            <TextView android:gravity="end|center" android:id="@id/xmu" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/cxs" android:hint="@string/3b5" android:singleLine="true" android:maxLength="18" android:layout_weight="1.0" app:aoh="fic" app:ap1="@id/xmw" app:ap3="@id/xmt" app:ap_="fic" style="@style/ay8" />
+            <ImageView android:id="@id/xmt" android:layout_width="7.0dip" android:layout_height="22.0dip" android:layout_marginLeft="@dimen/cxs" android:src="@drawable/of2" app:aoh="fic" app:ap1="@id/xmu" app:ap4="fic" app:ap_="fic" />
+            <View app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/ta" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xn8" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="63.0dip">
+            <TextView android:id="@id/xn9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/e9a" app:aoh="fic" app:ap0="fic" app:ap_="fic" style="@style/tl" />
+            <TextView android:gravity="end|center" android:id="@id/xn7" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/cxs" android:hint="@string/e8x" android:singleLine="true" android:maxLength="18" android:layout_weight="1.0" app:aoh="fic" app:ap1="@id/xn9" app:ap3="@id/xn6" app:ap_="fic" style="@style/ay8" />
+            <ImageView android:id="@id/xn6" android:layout_width="7.0dip" android:layout_height="22.0dip" android:layout_marginLeft="@dimen/cxs" android:src="@drawable/of2" app:aoh="fic" app:ap1="@id/xn7" app:ap4="fic" app:ap_="fic" />
+            <View app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/ta" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xmm" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="63.0dip">
+            <TextView android:id="@id/xmn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/e95" app:aoh="fic" app:ap0="fic" app:ap_="fic" style="@style/tl" />
+            <TextView android:ellipsize="marquee" android:gravity="end|center" android:id="@id/xmk" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/cxs" android:hint="@string/q4d" android:singleLine="true" android:layout_weight="1.0" app:aoh="fic" app:ap1="@id/xmn" app:ap3="@id/xmj" app:ap_="fic" style="@style/ay8" />
+            <ImageView android:id="@id/xmj" android:layout_width="7.0dip" android:layout_height="22.0dip" android:layout_marginLeft="@dimen/cxs" android:src="@drawable/of2" app:aoh="fic" app:ap1="@id/xmk" app:ap4="fic" app:ap_="fic" />
+            <View app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/ta" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</ScrollView>

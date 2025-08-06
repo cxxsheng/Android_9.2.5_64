@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="#ffffeeef" />
+            <corners android:radius="2.0dip" />
+            <size android:height="16.0dip" android:width="16.0dip" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="12.0dip" android:width="12.0dip" android:drawable="@drawable/qui_minus_feedback_error" />
+</layer-list>

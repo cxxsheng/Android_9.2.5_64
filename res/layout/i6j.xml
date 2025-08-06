@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/zam" android:layout_width="340.0dip" android:layout_height="340.0dip">
+        <View android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="1.5dip" />
+        <View android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="1.5dip" android:layout_alignParentBottom="true" />
+        <View android:background="@color/al3" android:layout_width="1.5dip" android:layout_height="fill_parent" />
+        <View android:background="@color/al3" android:layout_width="1.5dip" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <View android:id="@id/yn3" android:background="@color/alw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toLeftOf="@id/zam" />
+    <View android:id="@id/3x7" android:background="@color/alw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toRightOf="@id/zam" />
+    <View android:id="@id/5ql" android:background="@color/alw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/zam" android:layout_alignLeft="@id/zam" android:layout_alignRight="@id/zam" />
+    <View android:id="@id/tfk" android:background="@color/alw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/zam" android:layout_alignLeft="@id/zam" android:layout_alignRight="@id/zam" />
+</merge>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/3m1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/ccn" android:contentDescription="banner封面" app:bi9="@dimen/cco">
+        <ImageView android:id="@id/xox" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:contentDescription="banner封面" />
+        <View android:id="@id/iql" android:background="@drawable/guild_skin_banner_shadow" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+    <FrameLayout android:id="@id/xp_" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="top" android:id="@id/xp9" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:contentDescription="超出的banner封面" />
+    </FrameLayout>
+    <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/z3s" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/ccn" app:bi9="@dimen/cco">
+        <com.tencent.mobileqq.guild.widget.banner.BannerMask android:id="@id/enc" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+</merge>

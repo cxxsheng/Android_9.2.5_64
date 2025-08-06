@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/xwk" android:layout_width="60.0dip" android:layout_height="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/xwi" android:background="@drawable/jv9" android:layout_width="60.0dip" android:layout_height="60.0dip" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/xwh" android:layout_width="60.0dip" android:layout_height="60.0dip" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/xwj" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_centerInParent="true" />
+</RelativeLayout>

@@ -1,0 +1,57 @@
+.class public Lcom/tencent/luggage/wxa/n6/c$c;
+.super Landroid/view/GestureDetector$SimpleOnGestureListener;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/luggage/wxa/n6/c;->setGestureDetector(Landroid/content/Context;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/tencent/luggage/wxa/n6/c;
+
+
+# direct methods
+.method public constructor <init>(Lcom/tencent/luggage/wxa/n6/c;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/luggage/wxa/n6/c$c;->a:Lcom/tencent/luggage/wxa/n6/c;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Landroid/view/GestureDetector$SimpleOnGestureListener;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public onSingleTapConfirmed(Landroid/view/MotionEvent;)Z
+    .locals 0
+
+    .line 1
+    iget-object p1, p0, Lcom/tencent/luggage/wxa/n6/c$c;->a:Lcom/tencent/luggage/wxa/n6/c;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Landroid/view/View;->performClick()Z
+
+    .line 4
+    .line 5
+    .line 6
+    const/4 p1, 0x1
+
+    .line 7
+    return p1
+.end method

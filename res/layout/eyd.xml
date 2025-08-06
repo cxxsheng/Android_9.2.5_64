@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_more_widget_dialog_bg" android:paddingTop="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginRight="18.0dip" android:layout_marginHorizontal="18.0dip">
+        <TextView android:textSize="17.0sp" android:textColor="@color/bp_" android:id="@id/cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/bp_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0z2" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/bp8" android:id="@id/ifr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/1iy" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/guild_live_change_title_input" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="33.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="60.0dip" android:layout_marginHorizontal="16.0dip">
+        <com.tencent.mobileqq.guild.widget.CharacterCountEditText android:textSize="17.0dip" android:textColor="@color/bp_" android:textColorHint="@color/bo9" android:id="@id/btb" android:background="@null" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="0.0dip" android:layout_height="46.0dip" android:hint="请输入主题" android:singleLine="true" android:layout_weight="1.0" app:a3z="h0r" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/bo9" android:id="@id/bap" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0/20" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:paddingHorizontal="8.0dip" />
+    </LinearLayout>
+</LinearLayout>

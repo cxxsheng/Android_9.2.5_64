@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/bha" android:paddingRight="@dimen/bha" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:ellipsize="end" android:gravity="left" android:layout_gravity="left" android:id="@id/5lx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bin" android:text="" android:maxLines="2" style="@style/aie" />
+    <com.tencent.mm.view.MaxHeightScrollView android:layout_gravity="left" android:id="@id/ii8" android:scrollbars="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bhv" android:fillViewport="true" android:overScrollMode="never">
+        <TextView android:textColor="@color/aiq" android:gravity="left" android:id="@id/5lr" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/a05" />
+    </com.tencent.mm.view.MaxHeightScrollView>
+    <LinearLayout android:gravity="center" android:id="@id/tg2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/biy" android:layout_marginBottom="@dimen/bi_">
+        <Button android:layout_gravity="center_horizontal" android:id="@id/aou" android:layout_width="@dimen/bgx" android:text="@string/xd" style="@style/a2b" />
+        <Button android:layout_gravity="center_horizontal" android:id="@id/f8w" android:paddingLeft="0.0dip" android:paddingRight="0.0dip" android:layout_width="@dimen/bgx" android:layout_marginLeft="@dimen/bhv" android:text="@string/xe" style="@style/a25" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/bk1" android:textColor="@color/aiq" android:id="@id/5ls" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/bi_" />
+</LinearLayout>

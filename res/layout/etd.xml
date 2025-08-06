@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_vertical" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="top" android:id="@id/eq5" android:clickable="true" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/guild_recent_channel_icon" />
+    <LinearLayout android:orientation="vertical" android:id="@id/lm3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:translationX="-10000.0dip">
+        <HorizontalScrollView android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/epy" android:background="@drawable/lm9" android:paddingLeft="15.0dip" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="50.0dip" />
+        </HorizontalScrollView>
+        <TextView android:textSize="8.0dip" android:textColor="@color/al3" android:id="@id/beb" android:background="@color/alw" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.emoticonview.searchemo.SearchPanelContentRootView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/e7a" />
+    <com.tencent.mobileqq.emoticonview.searchemo.SearchEmoRecyclerView android:id="@id/3p6" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/v0_" />
+    <com.tencent.mobileqq.emoticonview.searchemo.SearchEmoRecyclerView android:id="@id/u9i" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/v0_" />
+    <com.tencent.mobileqq.emoticonview.searchemo.BigErrorContainer android:id="@id/tcp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/v0_" />
+</com.tencent.mobileqq.emoticonview.searchemo.SearchPanelContentRootView>

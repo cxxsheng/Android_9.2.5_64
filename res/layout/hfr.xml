@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:background="?ak7" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.qwallet.home.PullRefreshAppBarLayout android:orientation="vertical" android:id="@id/sxw" android:background="?ak_" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ae3="false" app:aqh="false">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/title_bar_height" app:aq2="ii8|v47" app:bgn="false" app:bhv="@id/xha">
+            <com.tencent.mobileqq.qwallet.home.PullRefreshIndicator android:id="@id/xh_" android:background="?ak_" android:layout_width="fill_parent" android:layout_height="350.0dip" />
+            <com.tencent.mobileqq.qwallet.home.HomeToolbar android:layout_gravity="top" android:id="@id/xha" android:background="?ak_" android:layout_width="fill_parent" android:layout_height="wrap_content" app:a8j="0.0dip" app:aoa="fua" />
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.tencent.mobileqq.qwallet.home.PullRefreshAppBarLayout>
+    <com.tencent.mobileqq.qwallet.consecutivescroller.ConsecutiveScrollerLayout android:id="@id/uaw" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" app:ao_="@string/z3n">
+        <com.tencent.mobileqq.qwallet.home.TopAppsLayout android:gravity="center" android:orientation="horizontal" android:id="@id/5qy" android:background="?ak_" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="90.0dip" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" />
+        <com.tencent.mobileqq.qwallet.home.AssetsLayout android:orientation="horizontal" android:id="@id/t3m" android:background="?ak_" android:paddingBottom="16.0dip" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="@drawable/lbx" android:showDividers="middle" android:paddingStart="10.5dip" android:paddingEnd="10.5dip" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/lbu" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.qwallet.view.QWalletHomeBeltLayout android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <com.tencent.mobileqq.qwallet.home.tips.TopTipsV2Layout android:id="@id/5ru" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <com.qwallet.view.QWalletHomeAppsLayoutV2 android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <Space android:id="@id/sjq" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="14.0dip" />
+        <com.tencent.mobileqq.qwallet.home.HomeAdView android:id="@id/sjp" android:background="?ak1" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip" />
+        <Space android:layout_width="0.0dip" android:layout_height="16.0dip" />
+    </com.tencent.mobileqq.qwallet.consecutivescroller.ConsecutiveScrollerLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

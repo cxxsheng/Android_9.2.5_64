@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/wq2" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/ewb" />
+    <com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout android:id="@id/4ry" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ba5="false">
+        <com.tencent.mobileqq.guild.main.channellist.view.RefreshHeader android:id="@id/3re" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/78x" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.tencent.mobileqq.guild.feed.gallery.widget.GuildFeedGalleryLoadingFooter android:id="@id/3rc" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout>
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/v7y" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</FrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.wink.view.RoundCornerImageView android:id="@id/bat" android:background="@drawable/qvideo_skin_wink_template_item_bg" android:layout_width="0.0dip" android:layout_height="wrap_content" android:scaleType="centerCrop" android:adjustViewBounds="true" android:toAlpha="1.0" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <View android:background="@drawable/m5j" android:layout_width="0.0dip" android:layout_height="60.0dip" app:aoh="@id/bat" app:ap0="@id/bat" app:ap4="@id/bat" />
+    <TextView android:textSize="13.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_allwhite_primary" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="6.0dip" android:layout_marginBottom="@dimen/n3" android:includeFontPadding="false" app:aoh="@id/bat" app:ap0="@id/bat" />
+    <TextView android:textSize="9.0dip" android:textColor="@color/qui_common_text_allwhite_secondary" android:id="@id/bg6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="9.0dip" android:includeFontPadding="false" app:aoh="@id/bat" app:ap0="@id/title" />
+</androidx.constraintlayout.widget.ConstraintLayout>

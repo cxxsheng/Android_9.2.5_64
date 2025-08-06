@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/hkh" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:focusable="true" android:focusableInTouchMode="true" android:layout_width="0.0dip" android:layout_height="0.0dip">
+        <requestFocus />
+    </LinearLayout>
+    <include android:id="@id/3fs" layout="@layout/hjc" />
+    <com.qzone.widget.ExtendScrollView android:id="@id/3jz" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/d_b" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/3jm" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="16.0dip" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:background="@drawable/lg7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                <include layout="@layout/hih" />
+                <ViewStub android:id="@id/3jn" android:layout="@layout/hiq" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/3gs" android:background="@drawable/lg7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+                <ViewStub android:id="@id/3k1" android:layout="@layout/hj6" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <ViewStub android:id="@id/0d_" android:layout="@layout/hhz" android:layout_width="fill_parent" android:layout_height="56.0dip" />
+                <ViewStub android:id="@id/w03" android:layout="@layout/edt" android:layout_width="fill_parent" android:layout_height="56.0dip" />
+                <ViewStub android:id="@id/3lr" android:layout="@layout/hi2" android:layout_width="fill_parent" android:layout_height="56.0dip" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@drawable/lg7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+                <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" layout="@layout/hj7" />
+                <include android:layout_gravity="bottom|center" android:id="@id/xb5" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/edw" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.qzone.widget.ExtendScrollView>
+    <include android:layout_gravity="bottom|center" android:id="@id/w05" android:paddingBottom="60.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/edw" />
+    <include android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/hid" />
+</FrameLayout>

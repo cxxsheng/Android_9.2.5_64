@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" app:aq4="@color/black"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/v8r" android:paddingTop="20.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="148.0dip" android:alpha="0.0">
+        <TextView android:textSize="16.0dip" android:textColor="@color/al3" android:id="@id/v8t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0pt" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/v8s" android:layout_width="@dimen/n2" android:layout_height="@dimen/c92" android:layout_marginTop="@dimen/c8f" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:id="@id/v8v" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="74.0dip">
+        <ImageView android:id="@id/v8w" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="5.0dip" android:src="@drawable/guild_loading_white" android:scaleType="centerCrop" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/bm_" android:id="@id/v8x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="加载中，请稍候..." />
+    </LinearLayout>
+</FrameLayout>

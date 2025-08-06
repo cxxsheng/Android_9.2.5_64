@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_marginTop="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="start|center" android:id="@id/tvr" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginTop="8.0dip" android:text="不显示的功能分区" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="16.0dip" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_brand_standard" android:id="@id/tvt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8.0dip" app:aoh="@id/tvr" app:aon="fic" app:ap_="@id/tvr" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/1pj" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingEnd="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.biz.qqcircle.richframework.widget.SquareImageView android:id="@id/1pi" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginTop="1.5dip" android:scaleType="fitXY" android:layout_marginEnd="1.5dip" app:pw="4.0dip" />
+        <com.tencent.biz.qqcircle.richframework.widget.SquareImageView android:layout_gravity="right" android:id="@id/1p5" android:layout_width="16.0dip" android:layout_height="16.0dip" android:scaleType="fitXY" app:pw="4.0dip" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginStart="8.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:ellipsize="end" android:id="@id/1pn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="150.0dip" android:maxLines="1" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip">
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/l_r" />
+            <TextView android:textSize="12.0dip" android:gravity="top" android:layout_gravity="top" android:id="@id/1pk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="1.0dip" android:layout_marginStart="3.5dip" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

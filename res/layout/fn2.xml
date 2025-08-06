@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/4wk" android:layout_width="fill_parent" android:layout_height="128.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="@dimen/cvf" android:layout_height="@dimen/cve" layout="@layout/fn6" />
+    <include android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginLeft="2.0dip" android:layout_marginRight="2.0dip" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" layout="@layout/fn0" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/zyi" android:paddingTop="@dimen/cvg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/cve" android:minHeight="@dimen/cve" android:layout_toLeftOf="@id/ts1" android:layout_marginStart="@dimen/cve" android:layout_toStartOf="@id/ts1">
+        <FrameLayout android:id="@id/zyh" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/cvd" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/cvd" android:layout_marginEnd="8.0dip" />
+        <FrameLayout android:id="@id/3y7" android:paddingTop="@dimen/cvj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:layout_marginEnd="8.0dip">
+            <DateTimeView android:textAppearance="@style/aak" android:layout_gravity="end|center|top" android:id="@id/jl7" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <Chronometer android:textAppearance="@style/aak" android:layout_gravity="end|center|top" android:id="@id/u3e" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textAppearance="@style/aaf" android:layout_gravity="end|bottom|center" android:id="@id/info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:singleLine="true" />
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/z5a" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:layout_alignParentBottom="true" android:layoutDirection="ltr" />
+    <ImageView android:id="@id/sfq" android:background="?android:dividerHorizontal" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_above="@id/z5a" />
+</RelativeLayout>

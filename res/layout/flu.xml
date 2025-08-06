@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.nearbypro.profile.avatar.TouchView android:id="@id/t8c" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/sko" android:background="@drawable/k43" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="41.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip">
+        <ImageView android:layout_gravity="center" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:layout_marginRight="5.0dip" android:src="@drawable/k35" />
+        <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/2lz" android:includeFontPadding="false" />
+    </LinearLayout>
+    <ViewStub android:id="@id/c9k" android:layout="@layout/flf" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:layout_gravity="top" android:id="@id/title_container" android:layout="@layout/flv" android:layout_width="fill_parent" android:layout_height="44.0dip" />
+    <FrameLayout android:id="@id/5l9" android:background="@drawable/n3e" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.7">
+        <TextView android:textSize="14.0sp" android:textColor="@color/gg" android:layout_gravity="center" android:id="@id/jml" android:paddingLeft="10.0dip" android:paddingTop="13.0dip" android:paddingRight="10.0dip" android:paddingBottom="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="换个新头像吧！" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/6w1" android:background="@drawable/k39" android:paddingLeft="16.0dip" android:paddingTop="73.0dip" android:paddingRight="16.0dip" android:paddingBottom="@dimen/c8v" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip" />
+</FrameLayout>

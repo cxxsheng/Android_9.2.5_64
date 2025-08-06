@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.image_picker.imagepicker.view.SquareFrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:foregroundGravity="center"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/xpk" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:contentDescription="@string/7uo" />
+    <View android:id="@id/74y" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textSize="@dimen/dib" android:textColor="@color/cy9" android:layout_gravity="bottom" android:id="@id/uxp" android:background="@color/cy2" android:paddingLeft="@dimen/dik" android:paddingTop="@dimen/dil" android:paddingRight="@dimen/dik" android:paddingBottom="@dimen/dil" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/7ut" />
+    <ImageView android:layout_gravity="bottom" android:id="@id/uxq" android:background="@color/cy2" android:paddingLeft="@dimen/dil" android:paddingTop="@dimen/dil" android:paddingRight="@dimen/dil" android:paddingBottom="@dimen/dil" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="25.0dip" android:src="@drawable/ow3" />
+    <TextView android:textSize="@dimen/dib" android:textColor="@color/cy9" android:gravity="center_vertical" android:layout_gravity="end|bottom|center" android:id="@id/uxr" android:background="@color/cy2" android:paddingLeft="@dimen/dik" android:paddingTop="@dimen/dil" android:paddingRight="@dimen/dik" android:paddingBottom="@dimen/dil" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</com.tencent.image_picker.imagepicker.view.SquareFrameLayout>

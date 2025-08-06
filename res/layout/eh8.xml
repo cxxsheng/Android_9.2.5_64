@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/shm" android:background="@drawable/guild_home_active_channel_audio_normal_bg" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_margin="4.0dip" app:fk="8.0dip" app:bmv="1.34"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/tv_" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aom="1:1" app:ap4="fic" app:apg="0.61" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/xh8" android:layout_width="wrap_content" android:layout_height="16.0dip" android:layout_margin="12.0dip">
+        <LinearLayout android:gravity="center_vertical" android:id="@id/xh4" android:background="@drawable/guild_active_channel_status_icon_empty_bg" android:layout_width="wrap_content" android:layout_height="16.0dip">
+            <ImageView android:id="@id/xh3" android:layout_width="10.0dip" android:layout_height="10.0dip" android:src="@drawable/guild_audio_empty" android:layout_marginStart="4.0dip" />
+            <TextView android:textSize="10.0dip" android:textColor="@color/qui_common_text_allwhite_primary" android:gravity="center" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="暂无连麦" android:includeFontPadding="false" android:layout_marginStart="3.0dip" android:layout_marginEnd="6.0dip" />
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_allwhite_primary" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="等你来连麦" android:layout_marginStart="5.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginHorizontal="12.0dip">
+        <ImageView android:id="@id/shn" android:tag="normal_card_avatar_1" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@drawable/guild_audio_empty_avatar" />
+    </LinearLayout>
+    <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_allwhite_primary" android:ellipsize="end" android:layout_gravity="start|bottom|center" android:id="@id/t4f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="12.0dip" android:maxLines="1" />
+</com.tencent.mobileqq.guild.widget.RadiusFrameLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:background="@drawable/kez" android:layout_width="140.0dip" android:layout_height="wrap_content" android:minHeight="120.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="end" android:id="@id/dum" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/ojt" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.vas.ui.VasPagView android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/06x" android:visibility="gone" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginTop="20.0dip" app:a1l="#73ffffff" app:a5q="3.0dip" app:a9t="#ccffffff" app:arl="10" app:bep="#ffffffff" app:bf3="12.0sp" />
+        <ImageView android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/yap" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginTop="20.0dip" />
+        <TextView android:textSize="13.0sp" android:textColor="#ffffffff" android:ellipsize="end" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/kbr" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:lines="1" android:singleLine="true" />
+    </LinearLayout>
+</FrameLayout>

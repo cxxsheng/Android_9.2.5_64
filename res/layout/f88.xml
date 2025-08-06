@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/guild_setting_top_round_rect_10_normal_nocolor" android:scrollbars="none" android:fadingEdge="none" android:clipChildren="false" android:clipToPadding="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/wac" android:background="@drawable/guild_me_modify_nickname_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center_horizontal" android:background="@drawable/guild_drag_popup_top_gray_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mp" />
+        <LinearLayout android:orientation="vertical" android:focusable="true" android:focusableInTouchMode="true" android:fitsSystemWindows="true" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginTop="@dimen/mp" android:layout_marginBottom="@dimen/mp">
+                <TextView android:textSize="@dimen/mz" android:textColor="@color/guild_me_text_black" android:gravity="center" android:id="@id/x9q" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/n0" android:layout_marginTop="@dimen/n6" android:text="@string/cancel" android:includeFontPadding="false" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                <TextView android:textSize="@dimen/mz" android:textColor="@color/guild_skin_me_black_text_bg" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n6" android:layout_marginRight="@dimen/n0" android:text="@string/0a4" android:includeFontPadding="false" android:layout_centerInParent="true" android:fontFamily="PingFangSC-Medium" />
+                <TextView android:textSize="@dimen/mz" android:textColor="@color/guild_me_text_black" android:gravity="center" android:id="@id/x9w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/n6" android:layout_marginRight="@dimen/n0" android:text="@string/0mp" android:includeFontPadding="false" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <androidx.core.widget.NestedScrollView android:scrollbars="none" android:fadingEdge="none" android:clipChildren="false" android:clipToPadding="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+                <LinearLayout android:orientation="vertical" android:id="@id/x7i" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wsm" android:layout_width="fill_parent" android:layout_height="56.0dip">
+                        <TextView android:textSize="17.0dip" android:textColor="@color/guild_skin_content_text" android:ellipsize="end" android:layout_gravity="center_vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/1hw" android:singleLine="true" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="16.0dip" />
+                        <FrameLayout android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                            <TextView android:textSize="14.0dip" android:textColor="@color/guild_skin_form_text_gray" android:gravity="center" android:id="@id/wsq" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="24.0dip" android:text="已选0个" android:includeFontPadding="false" />
+                            <ImageView android:layout_gravity="center|right" android:background="@drawable/guild_icon_rightarrow_grey" android:layout_width="16.0dip" android:layout_height="16.0dip" android:contentDescription="@string/0kz" />
+                        </FrameLayout>
+                    </LinearLayout>
+                    <View android:background="@drawable/guild_setting_form_list_bg" android:layout_width="fill_parent" android:layout_height="9.0dip" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/x49" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="100.0dip" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

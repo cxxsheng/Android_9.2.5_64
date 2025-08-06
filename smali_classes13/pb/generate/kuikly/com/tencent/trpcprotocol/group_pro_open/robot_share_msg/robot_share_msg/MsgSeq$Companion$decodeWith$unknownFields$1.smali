@@ -1,0 +1,237 @@
+.class public final Lpb/generate/kuikly/com/tencent/trpcprotocol/group_pro_open/robot_share_msg/robot_share_msg/MsgSeq$Companion$decodeWith$unknownFields$1;
+.super Lkotlin/jvm/internal/Lambda;
+.source "P"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function2<",
+        "Ljava/lang/Integer;",
+        "Ljava/lang/Object;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic $msgRand:Lkotlin/jvm/internal/Ref$LongRef;
+
+.field public final synthetic $msgSeq:Lkotlin/jvm/internal/Ref$LongRef;
+
+.field public final synthetic $ntSeq:Lkotlin/jvm/internal/Ref$LongRef;
+
+.field public final synthetic $srcTime:Lkotlin/jvm/internal/Ref$LongRef;
+
+
+# direct methods
+.method public constructor <init>(Lkotlin/jvm/internal/Ref$LongRef;Lkotlin/jvm/internal/Ref$LongRef;Lkotlin/jvm/internal/Ref$LongRef;Lkotlin/jvm/internal/Ref$LongRef;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lpb/generate/kuikly/com/tencent/trpcprotocol/group_pro_open/robot_share_msg/robot_share_msg/MsgSeq$Companion$decodeWith$unknownFields$1;->$ntSeq:Lkotlin/jvm/internal/Ref$LongRef;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lpb/generate/kuikly/com/tencent/trpcprotocol/group_pro_open/robot_share_msg/robot_share_msg/MsgSeq$Companion$decodeWith$unknownFields$1;->$msgRand:Lkotlin/jvm/internal/Ref$LongRef;
+
+    .line 4
+    .line 5
+    iput-object p3, p0, Lpb/generate/kuikly/com/tencent/trpcprotocol/group_pro_open/robot_share_msg/robot_share_msg/MsgSeq$Companion$decodeWith$unknownFields$1;->$srcTime:Lkotlin/jvm/internal/Ref$LongRef;
+
+    .line 6
+    .line 7
+    iput-object p4, p0, Lpb/generate/kuikly/com/tencent/trpcprotocol/group_pro_open/robot_share_msg/robot_share_msg/MsgSeq$Companion$decodeWith$unknownFields$1;->$msgSeq:Lkotlin/jvm/internal/Ref$LongRef;
+
+    .line 8
+    .line 9
+    const/4 p1, 0x2
+
+    .line 10
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    check-cast p1, Ljava/lang/Number;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    const/4 v0, 0x1
+
+    .line 8
+    const-string/jumbo v1, "null cannot be cast to non-null type kotlin.Long"
+
+    .line 9
+    .line 10
+    .line 11
+    if-eq p1, v0, :cond_3
+
+    .line 12
+    .line 13
+    const/4 v0, 0x2
+
+    .line 14
+    if-eq p1, v0, :cond_2
+
+    .line 15
+    .line 16
+    const/4 v0, 0x3
+
+    .line 17
+    if-eq p1, v0, :cond_1
+
+    .line 18
+    .line 19
+    const/4 v0, 0x4
+
+    .line 20
+    if-eq p1, v0, :cond_0
+
+    .line 21
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :cond_0
+    iget-object p1, p0, Lpb/generate/kuikly/com/tencent/trpcprotocol/group_pro_open/robot_share_msg/robot_share_msg/MsgSeq$Companion$decodeWith$unknownFields$1;->$msgSeq:Lkotlin/jvm/internal/Ref$LongRef;
+
+    .line 24
+    .line 25
+    invoke-static {p2, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    check-cast p2, Ljava/lang/Long;
+
+    .line 29
+    .line 30
+    invoke-virtual {p2}, Ljava/lang/Long;->longValue()J
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-wide v0
+
+    .line 34
+    iput-wide v0, p1, Lkotlin/jvm/internal/Ref$LongRef;->element:J
+
+    .line 35
+    .line 36
+    goto :goto_0
+
+    .line 37
+    :cond_1
+    iget-object p1, p0, Lpb/generate/kuikly/com/tencent/trpcprotocol/group_pro_open/robot_share_msg/robot_share_msg/MsgSeq$Companion$decodeWith$unknownFields$1;->$srcTime:Lkotlin/jvm/internal/Ref$LongRef;
+
+    .line 38
+    .line 39
+    invoke-static {p2, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 40
+    .line 41
+    .line 42
+    check-cast p2, Ljava/lang/Long;
+
+    .line 43
+    .line 44
+    invoke-virtual {p2}, Ljava/lang/Long;->longValue()J
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-wide v0
+
+    .line 48
+    iput-wide v0, p1, Lkotlin/jvm/internal/Ref$LongRef;->element:J
+
+    .line 49
+    .line 50
+    goto :goto_0
+
+    .line 51
+    :cond_2
+    iget-object p1, p0, Lpb/generate/kuikly/com/tencent/trpcprotocol/group_pro_open/robot_share_msg/robot_share_msg/MsgSeq$Companion$decodeWith$unknownFields$1;->$msgRand:Lkotlin/jvm/internal/Ref$LongRef;
+
+    .line 52
+    .line 53
+    invoke-static {p2, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 54
+    .line 55
+    .line 56
+    check-cast p2, Ljava/lang/Long;
+
+    .line 57
+    .line 58
+    invoke-virtual {p2}, Ljava/lang/Long;->longValue()J
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-wide v0
+
+    .line 62
+    iput-wide v0, p1, Lkotlin/jvm/internal/Ref$LongRef;->element:J
+
+    .line 63
+    .line 64
+    goto :goto_0
+
+    .line 65
+    :cond_3
+    iget-object p1, p0, Lpb/generate/kuikly/com/tencent/trpcprotocol/group_pro_open/robot_share_msg/robot_share_msg/MsgSeq$Companion$decodeWith$unknownFields$1;->$ntSeq:Lkotlin/jvm/internal/Ref$LongRef;
+
+    .line 66
+    .line 67
+    invoke-static {p2, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 68
+    .line 69
+    .line 70
+    check-cast p2, Ljava/lang/Long;
+
+    .line 71
+    .line 72
+    invoke-virtual {p2}, Ljava/lang/Long;->longValue()J
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-wide v0
+
+    .line 76
+    iput-wide v0, p1, Lkotlin/jvm/internal/Ref$LongRef;->element:J
+
+    .line 77
+    .line 78
+    :goto_0
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 79
+    .line 80
+    return-object p1
+.end method

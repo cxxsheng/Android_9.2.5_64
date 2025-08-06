@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom" android:id="@id/vf_" android:layout_width="fill_parent" android:layout_height="24.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="bottom" android:id="@id/75y" android:background="@color/ch4" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <com.tencent.biz.qqcircle.immersive.views.QFSSeekBar android:layout_gravity="bottom" android:id="@id/vh1" android:layout_width="fill_parent" android:layout_height="wrap_content" app:acz="true" app:avk="zb3" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="23.0dip">
+        <View android:id="@id/vh6" android:background="@color/ci5" android:layout_width="0.0dip" android:layout_height="fill_parent" />
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/bja" android:background="@drawable/b6n" android:layout_width="@dimen/md" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff000000" android:id="@id/jfs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="@string/2_t" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff000000" android:id="@id/jfr" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/2_j" app:aon="@id/xri" app:aow="0.0" app:ap6="@id/xri" app:ap9="@id/jfs" />
+        <ImageView android:id="@id/xri" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="25.0dip" android:scaleType="fitXY" android:layout_marginStart="30.0dip" android:layout_marginEnd="30.0dip" app:aom="w,0.6" app:aon="fic" app:ap6="fic" app:ap9="@id/jfr" app:b_d="@drawable/n16" />
+        <View android:id="@id/74i" android:background="#ffe6e6e6" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="24.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/xri" />
+        <TextView android:textSize="17.0sp" android:textColor="#ff000000" android:id="@id/6et" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:text="@string/2a2" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap9="@id/74i" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>

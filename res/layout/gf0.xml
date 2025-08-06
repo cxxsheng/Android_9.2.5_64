@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/2id" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginBottom="23.0dip">
+        <View android:background="#ffffffff" android:layout_width="86.0dip" android:layout_height="20.0dip" />
+        <View android:background="#ffffffff" android:layout_width="252.0dip" android:layout_height="14.0dip" android:layout_marginTop="11.0dip" />
+        <View android:background="#ffffffff" android:layout_width="252.0dip" android:layout_height="14.0dip" android:layout_marginTop="6.0dip" />
+        <View android:background="#ffffffff" android:layout_width="118.0dip" android:layout_height="24.0dip" android:layout_marginTop="14.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="bottom|center|right" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:layout_marginBottom="23.0dip">
+        <com.tencent.biz.qqcircle.widgets.RoundFrameLayout android:id="@id/1qc" android:layout_width="50.0dip" android:layout_height="50.0dip">
+            <View android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </com.tencent.biz.qqcircle.widgets.RoundFrameLayout>
+        <View android:background="#ffffffff" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="33.0dip" />
+        <View android:background="#ffffffff" android:layout_width="24.0dip" android:layout_height="12.0dip" android:layout_marginTop="4.0dip" />
+        <View android:background="#ffffffff" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="25.0dip" />
+        <View android:background="#ffffffff" android:layout_width="24.0dip" android:layout_height="12.0dip" android:layout_marginTop="4.0dip" />
+        <View android:background="#ffffffff" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="25.0dip" />
+        <View android:background="#ffffffff" android:layout_width="24.0dip" android:layout_height="12.0dip" android:layout_marginTop="4.0dip" />
+        <View android:background="#ffffffff" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="25.0dip" />
+        <View android:background="#ffffffff" android:layout_width="24.0dip" android:layout_height="12.0dip" android:layout_marginTop="4.0dip" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/title_container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="49.299988dip">
+            <com.tencent.biz.qui.quipagetabbar.QUIPageTabBar android:id="@id/074" android:layout_width="fill_parent" android:layout_height="56.0dip" app:aoh="fic" />
+            <ImageView android:id="@id/a4a" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="16.0dip" android:src="@drawable/qui_chevron_left_icon_primary_selector" />
+        </FrameLayout>
+    </LinearLayout>
+    <View android:id="@id/bmt" android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" app:ap9="@id/title_container" />
+    <androidx.viewpager.widget.ViewPager android:orientation="horizontal" android:id="@id/kwk" android:layout_width="fill_parent" android:layout_height="fill_parent" app:aoc="true" app:aoh="fic" app:ap9="@id/bmt" />
+</LinearLayout>

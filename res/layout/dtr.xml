@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/dpq" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="83.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/3n4" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/6w6" android:background="@drawable/j56" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_marginLeft="16.0dip" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+            <com.tencent.robot.adelie.homepage.SquareRoundImageView android:id="@id/dvo" android:layout_width="54.0dip" android:layout_height="54.0dip" android:src="@drawable/mij" android:scaleType="centerCrop" android:layout_centerInParent="true" app:om="27.0dip" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/tf6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/6w6" android:layout_centerVertical="true">
+            <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center|left" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:maxLines="1" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="left" android:id="@id/vm1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="4.0dip" android:layout_below="@id/tv_name" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="left" android:id="@id/z_n" android:paddingLeft="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/vm1" android:layout_alignTop="@id/vm1" />
+            <TextView android:textSize="12.0sp" android:textColor="#ff0099ff" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/shy" android:background="@drawable/j5k" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="4.0dip" android:maxWidth="140.0dip" android:text="启动地" android:maxLines="1" android:includeFontPadding="false" android:layout_below="@id/vm1" android:lineHeight="17.0dip" />
+        </RelativeLayout>
+        <ImageView android:id="@id/yw" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/qui_chevron_right" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/efa" android:background="@drawable/qui_common_fill_light_secondary_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom" android:id="@id/1j4" android:background="@drawable/kjk" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0dip" android:textColor="@color/cj0" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center|left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/44x" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="8.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qcircle_skin_text_color_brand_selector" android:layout_gravity="end|center" android:id="@id/1j3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:text="@string/44y" android:includeFontPadding="false" />
+</FrameLayout>

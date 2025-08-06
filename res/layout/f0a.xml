@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="@dimen/c8x">
+        <com.tencent.mobileqq.guild.media.widget.GuildWavAvatarImageView android:id="@id/x02" android:layout_width="46.0dip" android:layout_height="46.0dip" app:9n="46.0dip" app:9u="46.0dip" />
+        <FrameLayout android:id="@id/x03" android:background="@drawable/guild_audio_media_item_third_app_onlook_bg" android:layout_width="46.0dip" android:layout_height="46.0dip">
+            <ImageView android:layout_gravity="center" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/guild_audio_media_item_game_status" />
+        </FrameLayout>
+        <LinearLayout android:id="@id/w6i" android:background="@drawable/guild_audio_queue_number_bg" android:visibility="gone" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2">
+            <TextView android:textSize="@dimen/aw3" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center" android:id="@id/w6h" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" android:text="1" android:maxLines="1" android:fontFamily="DIN-NextLT-Pro-QQ" />
+        </LinearLayout>
+        <FrameLayout android:id="@id/wxo" android:background="@drawable/guild_media_onlooker_item_raise_hand_bg" android:layout_width="20.0dip" android:layout_height="20.0dip">
+            <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/wxp" android:layout_width="16.0dip" android:layout_height="16.0dip" />
+        </FrameLayout>
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="@color/bq_" android:ellipsize="end" android:gravity="center" android:id="@id/x05" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/nj" android:textColor="@color/al3" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/x04" android:background="@drawable/guild_admin_role_icon_bg" android:paddingLeft="4.0dip" android:paddingTop="2.0dip" android:paddingRight="4.0dip" android:paddingBottom="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="@string/0e0" android:includeFontPadding="false" android:paddingHorizontal="4.0dip" android:paddingVertical="2.0dip" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.airbnb.lottie.LottieAnimationView android:layout_gravity="end|center|top" android:id="@id/xso" android:visibility="gone" android:layout_width="13.0dip" android:layout_height="13.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

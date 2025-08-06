@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/f_l" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/fa9" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true">
+        <FrameLayout android:layout_gravity="center" android:id="@id/vd8" android:layout_width="fill_parent" android:layout_height="240.0dip" android:layout_marginTop="60.0dip" />
+        <com.tencent.mobileqq.dating.widget.DatingCommentTextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="center" android:id="@id/jfz" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+    </LinearLayout>
+</RelativeLayout>

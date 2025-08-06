@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/kc3" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/vi4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:layout_marginStart="16.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/vi3" android:scrollbars="none" android:clipToPadding="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:overScrollMode="never" android:paddingEnd="16.0dip" android:layout_marginStart="8.0dip" android:layout_marginVertical="8.0dip" app:aoh="fic" app:aon="fic" app:ap5="@id/vi4" app:ap_="fic" />
+    <View android:background="@drawable/kc5" android:layout_width="8.0dip" android:layout_height="0.0dip" app:aoh="@id/vi3" app:ap6="@id/vi3" app:ap_="@id/vi3" />
+    <View android:background="@drawable/kc4" android:layout_width="0.0dip" android:layout_height="1.0px" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

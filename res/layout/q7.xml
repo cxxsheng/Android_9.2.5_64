@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/ymw" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.leba.zplan.widget.ZplanFrameLayout android:id="@id/xdx" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_alignParentTop="true" />
+    <com.tencent.qui.quiblurview.QQBlurView android:id="@id/ter" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignBottom="@id/jo9" android:layout_alignParentTop="true" />
+    <ViewStub android:id="@id/j5j" android:visibility="gone" android:layout="@layout/q8" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/jo9" />
+    <RelativeLayout android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/e70" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height" android:layout_alignParentBottom="true">
+                <TextView android:textSize="@dimen/dea" android:textColor="@color/qui_common_text_nav_primary" android:ellipsize="end" android:gravity="center" android:id="@id/ivTitleName" android:layout_width="wrap_content" android:layout_height="@dimen/title_bar_height" android:text="@string/hvs" android:singleLine="true" style="@style/TitleText" />
+                <TextView android:textSize="17.0dip" android:textColor="@color/skin_bar_btn" android:gravity="center" android:id="@id/dse" android:layout_width="wrap_content" android:layout_height="@dimen/title_bar_height" android:singleLine="true" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                    <ImageView android:id="@id/ivTitleBtnRightImage" android:paddingLeft="4.0dip" android:paddingTop="4.0dip" android:paddingRight="4.0dip" android:paddingBottom="4.0dip" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/jvw" android:scaleType="center" android:includeFontPadding="false" android:layout_centerVertical="true" android:contentDescription="@string/21x" />
+                    <ImageView android:id="@id/y5n" android:paddingLeft="4.0dip" android:paddingTop="4.0dip" android:paddingRight="4.0dip" android:paddingBottom="4.0dip" android:visibility="visible" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/qui_setting_icon_white" android:scaleType="center" android:contentDescription="@string/229" />
+                </LinearLayout>
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+    <include android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/jo9" layout="@layout/hg" />
+    <FrameLayout android:id="@id/bj4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/jo9" />
+</RelativeLayout>

@@ -1,0 +1,1412 @@
+.class public final Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/mobileqq/guild/feed/morepanel/handler/aa;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler$Companion;,
+        Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler$PictureShareSheet;
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000j\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010\u0008\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0004\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010\u000e\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0008\u0018\u0000 \u001d2\u00020\u0001:\u0002*+B\u0007\u00a2\u0006\u0004\u0008(\u0010)J \u0010\u0008\u001a\u00020\u00072\u0016\u0010\u0006\u001a\u0012\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u00040\u0002j\u0002`\u0005H\u0002J \u0010\u000f\u001a\u00020\u000e2\u0006\u0010\n\u001a\u00020\t2\u0006\u0010\u000b\u001a\u00020\u00032\u0006\u0010\r\u001a\u00020\u000cH\u0002J\u0012\u0010\u0011\u001a\u0004\u0018\u00010\u00102\u0006\u0010\n\u001a\u00020\tH\u0002J \u0010\u0017\u001a\u00020\u00162\u0006\u0010\u0012\u001a\u00020\u00032\u0006\u0010\u0013\u001a\u00020\t2\u0006\u0010\u0015\u001a\u00020\u0014H\u0002J\u0010\u0010\u0019\u001a\u00020\u000e2\u0006\u0010\u0018\u001a\u00020\u0016H\u0002J\u0018\u0010\u001a\u001a\u00020\u000e2\u0006\u0010\u000b\u001a\u00020\u00032\u0006\u0010\n\u001a\u00020\tH\u0002J0\u0010\u001d\u001a\u00020\u00072\u0006\u0010\u001c\u001a\u00020\u001b2\u0016\u0010\u0006\u001a\u0012\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u00040\u0002j\u0002`\u00052\u0006\u0010\u0018\u001a\u00020\u0016H\u0016J(\u0010 \u001a\u00020\u00072\u0006\u0010\u001f\u001a\u00020\u001e2\u0016\u0010\u0006\u001a\u0012\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u00040\u0002j\u0002`\u0005H\u0016R\u0018\u0010#\u001a\u0004\u0018\u00010!8\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008 \u0010\"R\u0018\u0010\'\u001a\u0004\u0018\u00010$8\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008%\u0010&\u00a8\u0006,"
+    }
+    d2 = {
+        "Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;",
+        "Lcom/tencent/mobileqq/guild/feed/morepanel/handler/aa;",
+        "Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;",
+        "Landroid/app/Activity;",
+        "Liv1/b;",
+        "Lcom/tencent/mobileqq/guild/feed/morepanel/impl/MorePanelContext;",
+        "panelContext",
+        "",
+        "o",
+        "Landroid/graphics/Bitmap;",
+        "bitmap",
+        "activity",
+        "",
+        "platformType",
+        "",
+        "j",
+        "Ljava/io/File;",
+        "l",
+        "curActivity",
+        "preView",
+        "Lcom/tencent/mobileqq/guild/feed/nativedetail/content/feedmain/data/compat/FeedDetailMainDisplayableParser;",
+        "feedDataReader",
+        "Lcom/tencent/mobileqq/widget/share/ShareActionSheet;",
+        "m",
+        "shareActionSheet",
+        "k",
+        "i",
+        "Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;",
+        "pictureItem",
+        "c",
+        "",
+        "id",
+        "a",
+        "Lcom/tencent/mobileqq/qqpermission/QQPermission;",
+        "Lcom/tencent/mobileqq/qqpermission/QQPermission;",
+        "qqPermission",
+        "Lcom/tencent/mobileqq/qcoroutine/api/coroutine/b;",
+        "b",
+        "Lcom/tencent/mobileqq/qcoroutine/api/coroutine/b;",
+        "task",
+        "<init>",
+        "()V",
+        "Companion",
+        "PictureShareSheet",
+        "qqguild_feed_impl_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+.end annotation
+
+
+# static fields
+.field public static final c:Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler$Companion;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# instance fields
+.field private a:Lcom/tencent/mobileqq/qqpermission/QQPermission;
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+.end field
+
+.field private b:Lcom/tencent/mobileqq/qcoroutine/api/coroutine/b;
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler$Companion;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-direct {v0, v1}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler$Companion;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->c:Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler$Companion;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic d(Lcom/tencent/mobileqq/guild/share/r;Lcom/tencent/mobileqq/guild/feed/nativedetail/content/feedmain/data/compat/FeedDetailMainDisplayableParser;Lcom/tencent/widget/ActionSheet;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1, p2}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->n(Lcom/tencent/mobileqq/guild/share/r;Lcom/tencent/mobileqq/guild/feed/nativedetail/content/feedmain/data/compat/FeedDetailMainDisplayableParser;Lcom/tencent/widget/ActionSheet;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic e(Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;Landroid/content/DialogInterface;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->p(Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;Landroid/content/DialogInterface;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic f(Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;Landroid/app/Activity;Landroid/graphics/Bitmap;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->i(Landroid/app/Activity;Landroid/graphics/Bitmap;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic g(Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;Landroid/graphics/Bitmap;Landroid/app/Activity;I)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->j(Landroid/graphics/Bitmap;Landroid/app/Activity;I)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic h(Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;Landroid/app/Activity;Landroid/graphics/Bitmap;Lcom/tencent/mobileqq/guild/feed/nativedetail/content/feedmain/data/compat/FeedDetailMainDisplayableParser;)Lcom/tencent/mobileqq/widget/share/ShareActionSheet;
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->m(Landroid/app/Activity;Landroid/graphics/Bitmap;Lcom/tencent/mobileqq/guild/feed/nativedetail/content/feedmain/data/compat/FeedDetailMainDisplayableParser;)Lcom/tencent/mobileqq/widget/share/ShareActionSheet;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method private final i(Landroid/app/Activity;Landroid/graphics/Bitmap;)V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->a:Lcom/tencent/mobileqq/qqpermission/QQPermission;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    new-instance v0, Lcom/tencent/mobileqq/qqpermission/business/BusinessConfig;
+
+    .line 6
+    .line 7
+    const-string/jumbo v1, "biz_src_qqchannel_share"
+
+    .line 8
+    .line 9
+    .line 10
+    const-string/jumbo v2, "qqchannel_share_content_save_album"
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-direct {v0, v1, v2}, Lcom/tencent/mobileqq/qqpermission/business/BusinessConfig;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-static {p1, v0}, Lcom/tencent/mobileqq/qqpermission/QQPermissionFactory;->getQQPermission(Landroid/app/Activity;Lcom/tencent/mobileqq/qqpermission/business/BusinessConfig;)Lcom/tencent/mobileqq/qqpermission/QQPermission;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v0
+
+    .line 20
+    iput-object v0, p0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->a:Lcom/tencent/mobileqq/qqpermission/QQPermission;
+
+    .line 21
+    .line 22
+    :cond_0
+    iget-object v0, p0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->a:Lcom/tencent/mobileqq/qqpermission/QQPermission;
+
+    .line 23
+    .line 24
+    if-eqz v0, :cond_1
+
+    .line 25
+    .line 26
+    const-class v1, Lcom/tencent/mobileqq/guild/api/IGuildContentShareApi;
+
+    .line 27
+    .line 28
+    invoke-static {v1}, Lcom/tencent/mobileqq/qroute/QRoute;->api(Ljava/lang/Class;)Lcom/tencent/mobileqq/qroute/QRouteApi;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v1
+
+    .line 32
+    check-cast v1, Lcom/tencent/mobileqq/guild/api/IGuildContentShareApi;
+
+    .line 33
+    .line 34
+    new-instance v2, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler$doSave$1$1;
+
+    .line 35
+    .line 36
+    invoke-direct {v2, p1}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler$doSave$1$1;-><init>(Landroid/app/Activity;)V
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-interface {v1, p1, v0, p2, v2}, Lcom/tencent/mobileqq/guild/api/IGuildContentShareApi;->saveToAlbum(Landroid/content/Context;Lcom/tencent/mobileqq/qqpermission/QQPermission;Landroid/graphics/Bitmap;Lkotlin/jvm/functions/Function3;)V
+
+    .line 40
+    .line 41
+    .line 42
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 43
+    .line 44
+    goto :goto_0
+
+    .line 45
+    :cond_1
+    const/4 p1, 0x0
+
+    .line 46
+    :goto_0
+    if-nez p1, :cond_2
+
+    .line 47
+    .line 48
+    const/4 p1, 0x1
+
+    .line 49
+    const-string/jumbo p2, "qqpermission is null"
+
+    .line 50
+    .line 51
+    .line 52
+    const-string/jumbo v0, "SPic.GenerateFeedSharePictureV2Handler"
+
+    .line 53
+    .line 54
+    .line 55
+    invoke-static {v0, p1, p2}, Lcom/tencent/qphone/base/util/QLog;->e(Ljava/lang/String;ILjava/lang/String;)V
+
+    .line 56
+    .line 57
+    .line 58
+    :cond_2
+    return-void
+.end method
+
+.method private final j(Landroid/graphics/Bitmap;Landroid/app/Activity;I)V
+    .locals 6
+
+    .line 1
+    invoke-direct {p0, p1}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->l(Landroid/graphics/Bitmap;)Ljava/io/File;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v3
+
+    .line 5
+    if-eqz v3, :cond_1
+
+    .line 6
+    .line 7
+    invoke-virtual {p2}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    if-eqz v0, :cond_0
+
+    .line 12
+    .line 13
+    sget-object v1, Lcom/tencent/mobileqq/guild/data/GuildSharePageSource;->FEED_SHOOT:Lcom/tencent/mobileqq/guild/data/GuildSharePageSource;
+
+    .line 14
+    .line 15
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v1
+
+    .line 19
+    const-string/jumbo v2, "sgrp_share_panel_page_source"
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
+
+    .line 23
+    .line 24
+    .line 25
+    :cond_0
+    const-class v0, Lcom/tencent/mobileqq/guild/api/IGuildContentShareApi;
+
+    .line 26
+    .line 27
+    invoke-static {v0}, Lcom/tencent/mobileqq/qroute/QRoute;->api(Ljava/lang/Class;)Lcom/tencent/mobileqq/qroute/QRouteApi;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v0
+
+    .line 31
+    check-cast v0, Lcom/tencent/mobileqq/guild/api/IGuildContentShareApi;
+
+    .line 32
+    .line 33
+    const/4 v5, 0x1
+
+    .line 34
+    move-object v1, p2
+
+    .line 35
+    move-object v2, p1
+
+    .line 36
+    move v4, p3
+
+    .line 37
+    invoke-interface/range {v0 .. v5}, Lcom/tencent/mobileqq/guild/api/IGuildContentShareApi;->doShare(Landroid/app/Activity;Landroid/graphics/Bitmap;Ljava/io/File;IZ)V
+
+    .line 38
+    .line 39
+    .line 40
+    :cond_1
+    return-void
+.end method
+
+.method private final k(Lcom/tencent/mobileqq/widget/share/ShareActionSheet;)V
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    const/16 v1, 0x27
+
+    .line 7
+    .line 8
+    invoke-static {v1}, Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;->build(I)Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
+
+    .line 12
+    const-string/jumbo v2, "\u4fdd\u5b58\u56fe\u7247"
+
+    .line 13
+    .line 14
+    .line 15
+    iput-object v2, v1, Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;->label:Ljava/lang/String;
+
+    .line 16
+    .line 17
+    const-string/jumbo v2, "build(ActionSheetItem.AC\u2026.apply { label = \"\u4fdd\u5b58\u56fe\u7247\" }"
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 21
+    .line 22
+    .line 23
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 24
+    .line 25
+    .line 26
+    const/4 v1, 0x2
+
+    .line 27
+    invoke-static {v1}, Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;->build(I)Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v1
+
+    .line 31
+    const-string/jumbo v2, "build(ActionSheetItem.ACTION_SEND_TO_FRIEND)"
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 38
+    .line 39
+    .line 40
+    const/16 v1, 0xab
+
+    .line 41
+    .line 42
+    invoke-static {v1}, Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;->build(I)Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object v1
+
+    .line 46
+    const-string/jumbo v2, "build(ActionSheetItem.ACTION_SEND_TO_CHANNEL)"
+
+    .line 47
+    .line 48
+    .line 49
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 50
+    .line 51
+    .line 52
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 53
+    .line 54
+    .line 55
+    const/16 v1, 0x9
+
+    .line 56
+    .line 57
+    invoke-static {v1}, Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;->build(I)Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object v1
+
+    .line 61
+    const-string/jumbo v2, "build(ActionSheetItem.ACTION_SEND_TO_WECHAT)"
+
+    .line 62
+    .line 63
+    .line 64
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 65
+    .line 66
+    .line 67
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 68
+    .line 69
+    .line 70
+    const/16 v1, 0xa
+
+    .line 71
+    .line 72
+    invoke-static {v1}, Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;->build(I)Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object v1
+
+    .line 76
+    const-string/jumbo v2, "build(ActionSheetItem.AC\u2026ON_SEND_TO_WECHAT_CIRCLE)"
+
+    .line 77
+    .line 78
+    .line 79
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 80
+    .line 81
+    .line 82
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 83
+    .line 84
+    .line 85
+    const/4 v1, 0x3
+
+    .line 86
+    invoke-static {v1}, Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;->build(I)Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;
+
+    .line 87
+    .line 88
+    .line 89
+    move-result-object v1
+
+    .line 90
+    const-string/jumbo v2, "build(ActionSheetItem.ACTION_SEND_TO_QZONE)"
+
+    .line 91
+    .line 92
+    .line 93
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 94
+    .line 95
+    .line 96
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 97
+    .line 98
+    .line 99
+    const/16 v1, 0xda
+
+    .line 100
+    .line 101
+    invoke-static {v1}, Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;->build(I)Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;
+
+    .line 102
+    .line 103
+    .line 104
+    move-result-object v1
+
+    .line 105
+    const-string/jumbo v2, "build(ActionSheetItem.ACTION_SEND_TO_XHS)"
+
+    .line 106
+    .line 107
+    .line 108
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 109
+    .line 110
+    .line 111
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 112
+    .line 113
+    .line 114
+    new-instance v1, Ljava/util/ArrayList;
+
+    .line 115
+    .line 116
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 117
+    .line 118
+    .line 119
+    invoke-interface {p1, v0, v1}, Lcom/tencent/mobileqq/widget/share/ShareActionSheet;->setActionSheetItems(Ljava/util/List;Ljava/util/List;)V
+
+    .line 120
+    .line 121
+    .line 122
+    return-void
+.end method
+
+.method private final l(Landroid/graphics/Bitmap;)Ljava/io/File;
+    .locals 1
+
+    .line 1
+    const-class v0, Lcom/tencent/mobileqq/guild/api/IGuildContentShareApi;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lcom/tencent/mobileqq/qroute/QRoute;->api(Ljava/lang/Class;)Lcom/tencent/mobileqq/qroute/QRouteApi;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, Lcom/tencent/mobileqq/guild/api/IGuildContentShareApi;
+
+    .line 8
+    .line 9
+    invoke-interface {v0, p1}, Lcom/tencent/mobileqq/guild/api/IGuildContentShareApi;->createCacheFile(Landroid/graphics/Bitmap;)Ljava/io/File;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    return-object p1
+.end method
+
+.method private final m(Landroid/app/Activity;Landroid/graphics/Bitmap;Lcom/tencent/mobileqq/guild/feed/nativedetail/content/feedmain/data/compat/FeedDetailMainDisplayableParser;)Lcom/tencent/mobileqq/widget/share/ShareActionSheet;
+    .locals 5
+
+    .line 1
+    new-instance v0, Lcom/tencent/mobileqq/widget/share/ShareActionSheetV2$Param;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/tencent/mobileqq/widget/share/ShareActionSheetV2$Param;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p1}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v1
+
+    .line 10
+    const-string/jumbo v2, "big_brother_source_key"
+
+    .line 11
+    .line 12
+    .line 13
+    const-string/jumbo v3, "biz_src_jc_gxl_ctcshare"
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-virtual {v1, v2, v3}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    .line 17
+    .line 18
+    .line 19
+    const/4 v1, 0x1
+
+    .line 20
+    iput-boolean v1, v0, Lcom/tencent/mobileqq/widget/share/ShareActionSheetV2$Param;->canceledOnTouchOutside:Z
+
+    .line 21
+    .line 22
+    iput-object p1, v0, Lcom/tencent/mobileqq/widget/share/ShareActionSheetV2$Param;->context:Landroid/content/Context;
+
+    .line 23
+    .line 24
+    iput-boolean v1, v0, Lcom/tencent/mobileqq/widget/share/ShareActionSheetV2$Param;->fullScreen:Z
+
+    .line 25
+    .line 26
+    new-instance v2, Landroid/view/ViewGroup$LayoutParams;
+
+    .line 27
+    .line 28
+    const/4 v3, -0x1
+
+    .line 29
+    const/4 v4, -0x2
+
+    .line 30
+    invoke-direct {v2, v3, v4}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
+
+    .line 31
+    .line 32
+    .line 33
+    iput-object v2, v0, Lcom/tencent/mobileqq/widget/share/ShareActionSheetV2$Param;->lp:Landroid/view/ViewGroup$LayoutParams;
+
+    .line 34
+    .line 35
+    new-instance v2, Lcom/tencent/mobileqq/guild/share/r;
+
+    .line 36
+    .line 37
+    invoke-direct {v2}, Lcom/tencent/mobileqq/guild/share/r;-><init>()V
+
+    .line 38
+    .line 39
+    .line 40
+    new-instance v3, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/s;
+
+    .line 41
+    .line 42
+    invoke-direct {v3, v2, p3}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/s;-><init>(Lcom/tencent/mobileqq/guild/share/r;Lcom/tencent/mobileqq/guild/feed/nativedetail/content/feedmain/data/compat/FeedDetailMainDisplayableParser;)V
+
+    .line 43
+    .line 44
+    .line 45
+    iput-object v3, v0, Lcom/tencent/mobileqq/widget/share/ShareActionSheetV2$Param;->actionSheetRender:Lcom/tencent/mobileqq/widget/share/ShareActionSheetV2$l;
+
+    .line 46
+    .line 47
+    new-instance p3, Lcom/tencent/mobileqq/guild/share/views/ShareActionSheetWithScrollPreview;
+
+    .line 48
+    .line 49
+    invoke-direct {p3, v0, p1}, Lcom/tencent/mobileqq/guild/share/views/ShareActionSheetWithScrollPreview;-><init>(Lcom/tencent/mobileqq/widget/share/ShareActionSheetV2$Param;Landroid/content/Context;)V
+
+    .line 50
+    .line 51
+    .line 52
+    invoke-virtual {p3, p2}, Lcom/tencent/mobileqq/guild/share/views/ShareActionSheetWithScrollPreview;->C0(Landroid/graphics/Bitmap;)V
+
+    .line 53
+    .line 54
+    .line 55
+    const-string/jumbo p1, "\u5206\u4eab"
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-virtual {p3, p1}, Lcom/tencent/mobileqq/guild/share/views/ShareActionSheetWithScrollPreview;->B0(Ljava/lang/String;)V
+
+    .line 59
+    .line 60
+    .line 61
+    const/16 p1, 0x8
+
+    .line 62
+    .line 63
+    const/4 p2, 0x0
+
+    .line 64
+    invoke-virtual {p3, p1, p2, p1}, Lcom/tencent/mobileqq/widget/share/ShareActionSheetV2;->setRowVisibility(III)V
+
+    .line 65
+    .line 66
+    .line 67
+    new-array p1, v1, [Lkotlin/Pair;
+
+    .line 68
+    .line 69
+    const-string/jumbo v0, "no_need_report"
+
+    .line 70
+    .line 71
+    .line 72
+    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 73
+    .line 74
+    invoke-static {v0, v1}, Lkotlin/TuplesKt;->to(Ljava/lang/Object;Ljava/lang/Object;)Lkotlin/Pair;
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-object v0
+
+    .line 78
+    aput-object v0, p1, p2
+
+    .line 79
+    .line 80
+    invoke-static {p1}, Landroidx/core/os/BundleKt;->bundleOf([Lkotlin/Pair;)Landroid/os/Bundle;
+
+    .line 81
+    .line 82
+    .line 83
+    move-result-object p1
+
+    .line 84
+    invoke-virtual {p3, p1}, Lcom/tencent/mobileqq/widget/share/ShareActionSheetV2;->setExtras(Landroid/os/Bundle;)V
+
+    .line 85
+    .line 86
+    .line 87
+    invoke-direct {p0, p3}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->k(Lcom/tencent/mobileqq/widget/share/ShareActionSheet;)V
+
+    .line 88
+    .line 89
+    .line 90
+    return-object p3
+.end method
+
+.method private static final n(Lcom/tencent/mobileqq/guild/share/r;Lcom/tencent/mobileqq/guild/feed/nativedetail/content/feedmain/data/compat/FeedDetailMainDisplayableParser;Lcom/tencent/widget/ActionSheet;)V
+    .locals 7
+
+    .line 1
+    const-string/jumbo v0, "$shareDtReportHelper"
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 5
+    .line 6
+    .line 7
+    const-string/jumbo v0, "$feedDataReader"
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    sget-object v3, Lcom/tencent/mobileqq/guild/data/GuildSharePageSource;->FEED_SHOOT:Lcom/tencent/mobileqq/guild/data/GuildSharePageSource;
+
+    .line 14
+    .line 15
+    invoke-virtual {p1}, Lcom/tencent/mobileqq/guild/feed/nativedetail/content/feedmain/data/compat/FeedDetailMainDisplayableParser;->getGuildId()Ljava/lang/String;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v4
+
+    .line 19
+    invoke-virtual {p1}, Lcom/tencent/mobileqq/guild/feed/nativedetail/content/feedmain/data/compat/FeedDetailMainDisplayableParser;->getChannelId()Ljava/lang/String;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v5
+
+    .line 23
+    invoke-virtual {p1}, Lcom/tencent/mobileqq/guild/feed/nativedetail/content/feedmain/data/compat/FeedDetailMainDisplayableParser;->getFeedId()Ljava/lang/String;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v6
+
+    .line 27
+    move-object v1, p0
+
+    .line 28
+    move-object v2, p2
+
+    .line 29
+    invoke-virtual/range {v1 .. v6}, Lcom/tencent/mobileqq/guild/share/r;->d(Lcom/tencent/widget/ActionSheet;Lcom/tencent/mobileqq/guild/data/GuildSharePageSource;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-void
+.end method
+
+.method private final o(Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;)Z
+    .locals 16
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext<",
+            "Landroid/app/Activity;",
+            "Liv1/b;",
+            ">;)Z"
+        }
+    .end annotation
+
+    .line 1
+    move-object/from16 v6, p0
+
+    .line 2
+    .line 3
+    invoke-static {}, Lcom/tencent/mobileqq/utils/NetworkUtil;->isNetworkAvailable()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/4 v7, 0x1
+
+    .line 8
+    if-nez v0, :cond_0
+
+    .line 9
+    .line 10
+    const v0, 0x7f1217e0
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-static {v7, v0}, Lcom/tencent/util/QQToastUtil;->showQQToast(II)V
+
+    .line 14
+    .line 15
+    .line 16
+    return v7
+
+    .line 17
+    :cond_0
+    sget-object v0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->c:Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler$Companion;
+
+    .line 18
+    .line 19
+    new-instance v1, Lcom/tencent/mobileqq/guild/feed/nativedetail/content/feedmain/data/compat/FeedDetailMainDisplayableParser;
+
+    .line 20
+    .line 21
+    invoke-virtual/range {p1 .. p1}, Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;->j()Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v2
+
+    .line 25
+    check-cast v2, Liv1/b;
+
+    .line 26
+    .line 27
+    invoke-direct {v1, v2}, Lcom/tencent/mobileqq/guild/feed/nativedetail/content/feedmain/data/compat/FeedDetailMainDisplayableParser;-><init>(Liv1/b;)V
+
+    .line 28
+    .line 29
+    .line 30
+    invoke-virtual {v0, v1}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler$Companion;->j(Lcom/tencent/mobileqq/guild/feed/nativedetail/content/feedmain/data/compat/FeedDetailMainDisplayableParser;)V
+
+    .line 31
+    .line 32
+    .line 33
+    iget-object v0, v6, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->b:Lcom/tencent/mobileqq/qcoroutine/api/coroutine/b;
+
+    .line 34
+    .line 35
+    if-eqz v0, :cond_1
+
+    .line 36
+    .line 37
+    invoke-virtual {v0}, Lcom/tencent/mobileqq/qcoroutine/framework/b;->f()Lkotlinx/coroutines/Job;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v0
+
+    .line 41
+    if-eqz v0, :cond_1
+
+    .line 42
+    .line 43
+    new-instance v1, Ljava/util/concurrent/CancellationException;
+
+    .line 44
+    .line 45
+    const-string/jumbo v2, "SPic.GenerateFeedSharePictureV2Handler,cancel for generate picture first"
+
+    .line 46
+    .line 47
+    .line 48
+    invoke-direct {v1, v2}, Ljava/util/concurrent/CancellationException;-><init>(Ljava/lang/String;)V
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-interface {v0, v1}, Lkotlinx/coroutines/Job;->cancel(Ljava/util/concurrent/CancellationException;)V
+
+    .line 52
+    .line 53
+    .line 54
+    :cond_1
+    invoke-virtual/range {p1 .. p1}, Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;->h()Landroid/content/Context;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object v0
+
+    .line 58
+    const/4 v1, 0x2
+
+    .line 59
+    invoke-static {v0, v1, v7}, Lcom/tencent/util/LoadingUtil;->showOnlyLoadingImageDialog(Landroid/content/Context;IZ)Landroid/app/Dialog;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v1
+
+    .line 63
+    new-instance v0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/r;
+
+    .line 64
+    .line 65
+    invoke-direct {v0, v6}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/r;-><init>(Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;)V
+
+    .line 66
+    .line 67
+    .line 68
+    invoke-virtual {v1, v0}, Landroid/app/Dialog;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)V
+
+    .line 69
+    .line 70
+    .line 71
+    invoke-virtual {v1}, Landroid/app/Dialog;->show()V
+
+    .line 72
+    .line 73
+    .line 74
+    invoke-virtual/range {p1 .. p1}, Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;->g()Lcom/tencent/mobileqq/guild/feed/util/framework/route/a;
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-object v0
+
+    .line 78
+    invoke-static {v0}, Lcom/tencent/mobileqq/guild/feed/morepanel/j;->c(Lcom/tencent/mobileqq/guild/feed/util/framework/route/a;)Lcom/tencent/mobileqq/guild/feed/feedsquare/data/GuildFeedPublishInfo;
+
+    .line 79
+    .line 80
+    .line 81
+    move-result-object v0
+
+    .line 82
+    invoke-static {v0}, Lcom/tencent/mobileqq/guild/feed/feedsquare/data/h;->f(Lcom/tencent/mobileqq/guild/feed/feedsquare/data/GuildFeedPublishInfo;)Z
+
+    .line 83
+    .line 84
+    .line 85
+    move-result v3
+
+    .line 86
+    sget-object v0, Lcom/tencent/mobileqq/qcoroutine/framework/impl/a;->a:Lcom/tencent/mobileqq/qcoroutine/framework/impl/a;
+
+    .line 87
+    .line 88
+    sget-object v2, Lcom/tencent/mobileqq/qcoroutine/api/i$f;->e:Lcom/tencent/mobileqq/qcoroutine/api/i$f;
+
+    .line 89
+    .line 90
+    invoke-virtual {v0, v2}, Lcom/tencent/mobileqq/qcoroutine/framework/impl/a;->f(Lcom/tencent/mobileqq/qcoroutine/api/i;)Lkotlinx/coroutines/CoroutineScope;
+
+    .line 91
+    .line 92
+    .line 93
+    move-result-object v8
+
+    .line 94
+    if-eqz v8, :cond_2
+
+    .line 95
+    .line 96
+    const-string/jumbo v9, "SPic.GenerateFeedSharePictureV2Handler handle fetch url"
+
+    .line 97
+    .line 98
+    .line 99
+    const/4 v10, 0x0
+
+    .line 100
+    const/4 v11, 0x0
+
+    .line 101
+    sget-object v12, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 102
+    .line 103
+    new-instance v13, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler$realHandle$1;
+
+    .line 104
+    .line 105
+    const/4 v5, 0x0
+
+    .line 106
+    move-object v0, v13
+
+    .line 107
+    move-object/from16 v2, p1
+
+    .line 108
+    .line 109
+    move-object/from16 v4, p0
+
+    .line 110
+    .line 111
+    invoke-direct/range {v0 .. v5}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler$realHandle$1;-><init>(Landroid/app/Dialog;Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;ZLcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;Lkotlin/coroutines/Continuation;)V
+
+    .line 112
+    .line 113
+    .line 114
+    const/4 v14, 0x6
+
+    .line 115
+    const/4 v15, 0x0
+
+    .line 116
+    invoke-static/range {v8 .. v15}, Lcom/tencent/mobileqq/qcoroutine/api/coroutine/CorountineFunKt;->e(Lkotlinx/coroutines/CoroutineScope;Ljava/lang/String;Ljava/lang/Boolean;Lkotlinx/coroutines/CoroutineStart;Ljava/lang/Boolean;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lcom/tencent/mobileqq/qcoroutine/api/coroutine/b;
+
+    .line 117
+    .line 118
+    .line 119
+    move-result-object v0
+
+    .line 120
+    goto :goto_0
+
+    .line 121
+    :cond_2
+    const/4 v0, 0x0
+
+    .line 122
+    :goto_0
+    iput-object v0, v6, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->b:Lcom/tencent/mobileqq/qcoroutine/api/coroutine/b;
+
+    .line 123
+    .line 124
+    return v7
+.end method
+
+.method private static final p(Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;Landroid/content/DialogInterface;)V
+    .locals 3
+
+    .line 1
+    const-string/jumbo p1, "this$0"
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 5
+    .line 6
+    .line 7
+    sget-object p1, Lcom/tencent/mobileqq/guild/util/Logger;->a:Lcom/tencent/mobileqq/guild/util/Logger;
+
+    .line 8
+    .line 9
+    invoke-virtual {p1}, Lcom/tencent/mobileqq/guild/util/Logger;->d()Lcom/tencent/mobileqq/guild/util/Logger$a;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    const/4 v0, 0x1
+
+    .line 14
+    const-string/jumbo v1, "cancel share"
+
+    .line 15
+    .line 16
+    .line 17
+    const-string/jumbo v2, "SPic.GenerateFeedSharePictureV2Handler"
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-interface {p1, v2, v0, v1}, Lcom/tencent/mobileqq/guild/util/Logger$a;->i(Ljava/lang/String;ILjava/lang/String;)V
+
+    .line 21
+    .line 22
+    .line 23
+    iget-object p0, p0, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->b:Lcom/tencent/mobileqq/qcoroutine/api/coroutine/b;
+
+    .line 24
+    .line 25
+    if-eqz p0, :cond_0
+
+    .line 26
+    .line 27
+    invoke-virtual {p0}, Lcom/tencent/mobileqq/qcoroutine/framework/b;->f()Lkotlinx/coroutines/Job;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p0
+
+    .line 31
+    if-eqz p0, :cond_0
+
+    .line 32
+    .line 33
+    new-instance p1, Ljava/util/concurrent/CancellationException;
+
+    .line 34
+    .line 35
+    const-string/jumbo v0, "SPic.GenerateFeedSharePictureV2Handler,cancel for generate picture by cancel dialog"
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-direct {p1, v0}, Ljava/util/concurrent/CancellationException;-><init>(Ljava/lang/String;)V
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-interface {p0, p1}, Lkotlinx/coroutines/Job;->cancel(Ljava/util/concurrent/CancellationException;)V
+
+    .line 42
+    .line 43
+    .line 44
+    :cond_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Ljava/lang/String;Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;)Z
+    .locals 1
+    .param p1    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext<",
+            "Landroid/app/Activity;",
+            "Liv1/b;",
+            ">;)Z"
+        }
+    .end annotation
+
+    .line 1
+    const-string/jumbo v0, "id"
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 5
+    .line 6
+    .line 7
+    const-string/jumbo p1, "panelContext"
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-direct {p0, p2}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->o(Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    return p1
+.end method
+
+.method public b(Ljava/lang/String;Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;)Z
+    .locals 0
+    .param p1    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext<",
+            "Landroid/app/Activity;",
+            "Liv1/b;",
+            ">;)Z"
+        }
+    .end annotation
+
+    .line 1
+    invoke-static {p0, p1, p2}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/aa$a;->c(Lcom/tencent/mobileqq/guild/feed/morepanel/handler/aa;Ljava/lang/String;Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    return p1
+.end method
+
+.method public c(Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;Lcom/tencent/mobileqq/widget/share/ShareActionSheet;)Z
+    .locals 1
+    .param p1    # Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Lcom/tencent/mobileqq/widget/share/ShareActionSheet;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/tencent/mobileqq/utils/ShareActionSheetBuilder$ActionSheetItem;",
+            "Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext<",
+            "Landroid/app/Activity;",
+            "Liv1/b;",
+            ">;",
+            "Lcom/tencent/mobileqq/widget/share/ShareActionSheet;",
+            ")Z"
+        }
+    .end annotation
+
+    .line 1
+    const-string/jumbo v0, "pictureItem"
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 5
+    .line 6
+    .line 7
+    const-string/jumbo p1, "panelContext"
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    const-string/jumbo p1, "shareActionSheet"
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-static {p3, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-interface {p3}, Lcom/tencent/mobileqq/widget/share/ShareActionSheet;->dismiss()V
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-direct {p0, p2}, Lcom/tencent/mobileqq/guild/feed/morepanel/handler/GenerateFeedSharePictureV2Handler;->o(Lcom/tencent/mobileqq/guild/feed/morepanel/PanelContext;)Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p1
+
+    .line 26
+    return p1
+.end method

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/enc" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/b9t" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/jo9" android:background="@drawable/qui_common_bg_middle_light_bg_corner_8_top" android:layout_width="fill_parent" android:layout_height="104.0dip" android:translationY="90.0dip">
+            <androidx.constraintlayout.utils.widget.ImageFilterView android:layout_gravity="center_horizontal" android:id="@id/vz2" android:background="#ffcccccc" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginTop="4.0dip" app:b5p="1.0" />
+            <ImageView android:layout_gravity="bottom" android:id="@id/a47" android:padding="14.0dip" android:layout_width="@dimen/d3e" android:layout_height="@dimen/d3e" android:layout_marginBottom="5.0dip" android:src="@drawable/qui_arrow_left" android:layout_marginStart="2.0dip" />
+            <TextView android:textSize="18.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:layout_gravity="bottom" android:id="@id/jq2" android:layout_width="fill_parent" android:layout_height="@dimen/d3e" android:layout_marginBottom="5.0dip" android:text="@string/4iv" />
+        </FrameLayout>
+        <com.tencent.biz.qqcircle.fragments.QCircleBlockContainer android:id="@id/2af" android:background="@drawable/qui_common_bg_bottom_standard" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="104.0dip" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/2ag" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/3ha" />
+            <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/2ah" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/48_" style="@style/a6h" />
+        </LinearLayout>
+    </FrameLayout>
+</merge>

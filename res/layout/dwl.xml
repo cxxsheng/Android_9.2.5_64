@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/xld" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/0dj" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginRight="25.0dip" android:src="@drawable/qui_aio_input_full_screen_pic_icon" android:scaleType="fitXY" android:contentDescription="@string/f7b" />
+    <ImageView android:id="@id/lc1" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginRight="25.0dip" android:src="@drawable/qui_aio_input_full_screen_camera_icon" android:scaleType="fitXY" android:contentDescription="@string/f6z" />
+    <ImageView android:id="@id/uzg" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/qui_aio_input_full_screen_emoji_icon" android:scaleType="fitXY" />
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="20.0dip" android:paddingEnd="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:enabled="true" android:textSize="14.0dip" android:textColor="@color/c_v" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/67j" android:layout_width="fill_parent" android:layout_height="36.0dip" android:text="@string/3yi" android:includeFontPadding="false" />
+    <TextView android:enabled="true" android:textSize="14.0dip" android:textColor="@color/c_v" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/68k" android:layout_width="fill_parent" android:layout_height="36.0dip" android:text="@string/3zn" android:includeFontPadding="false" />
+    <TextView android:enabled="true" android:textSize="14.0dip" android:textColor="@color/c_v" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/6jn" android:layout_width="fill_parent" android:layout_height="36.0dip" android:text="@string/4fz" android:includeFontPadding="false" />
+    <TextView android:enabled="true" android:textSize="14.0dip" android:textColor="@color/c_v" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/6ah" android:layout_width="fill_parent" android:layout_height="36.0dip" android:text="@string/43f" android:includeFontPadding="false" />
+</LinearLayout>

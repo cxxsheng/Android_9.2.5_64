@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.widget.RoundRectImageView android:id="@id/xrh" android:background="@color/al3" android:layout_width="50.0dip" android:layout_height="50.0dip" android:scaleType="centerCrop" android:cropToPadding="true" />
+    <ImageView android:id="@id/xk_" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/n0t" android:layout_alignLeft="@id/xrh" android:layout_alignTop="@id/xrh" />
+</RelativeLayout>

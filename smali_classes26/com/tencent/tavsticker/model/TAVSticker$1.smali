@@ -1,0 +1,91 @@
+.class Lcom/tencent/tavsticker/model/TAVSticker$1;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/tavsticker/model/TAVSticker;->removeDuplicatePagLayer(Ljava/util/ArrayList;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ljava/util/Comparator<",
+        "Lorg/libpag/PAGLayer;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/tencent/tavsticker/model/TAVSticker;
+
+
+# direct methods
+.method constructor <init>(Lcom/tencent/tavsticker/model/TAVSticker;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/tavsticker/model/TAVSticker$1;->this$0:Lcom/tencent/tavsticker/model/TAVSticker;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 0
+
+    .line 1
+    check-cast p1, Lorg/libpag/PAGLayer;
+
+    check-cast p2, Lorg/libpag/PAGLayer;
+
+    invoke-virtual {p0, p1, p2}, Lcom/tencent/tavsticker/model/TAVSticker$1;->compare(Lorg/libpag/PAGLayer;Lorg/libpag/PAGLayer;)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public compare(Lorg/libpag/PAGLayer;Lorg/libpag/PAGLayer;)I
+    .locals 0
+
+    if-eqz p1, :cond_0
+
+    if-eqz p2, :cond_0
+
+    .line 2
+    invoke-virtual {p1}, Lorg/libpag/PAGLayer;->editableIndex()I
+
+    move-result p1
+
+    invoke-virtual {p2}, Lorg/libpag/PAGLayer;->editableIndex()I
+
+    move-result p2
+
+    sub-int/2addr p1, p2
+
+    return p1
+
+    :cond_0
+    const/4 p1, 0x0
+
+    return p1
+.end method

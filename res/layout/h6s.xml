@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:clickable="true" android:layout_width="fill_parent" android:layout_height="62.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@color/cf8" android:layout_width="fill_parent" android:layout_height="0.25dip" app:ap_="fic" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:clickable="false" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginLeft="@dimen/c8f" android:layout_marginRight="@dimen/c8f" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic">
+        <TextView android:textSize="@dimen/aym" android:textColor="@color/al3" android:gravity="center_vertical" android:id="@id/34n" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="实名认证" android:maxLines="1" app:ap0="fic" />
+        <TextView android:textSize="@dimen/aym" android:textColor="@color/cfn" android:gravity="center_vertical" android:id="@id/34o" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="去认证" android:maxLines="1" app:ap3="@id/34m" />
+        <ImageView android:id="@id/34m" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/no2" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

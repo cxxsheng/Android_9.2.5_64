@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="50" android:drawable="@drawable/nyl" />
+    <item android:duration="50" android:drawable="@drawable/nym" />
+    <item android:duration="50" android:drawable="@drawable/nyn" />
+    <item android:duration="50" android:drawable="@drawable/nyo" />
+    <item android:duration="50" android:drawable="@drawable/nyp" />
+    <item android:duration="50" android:drawable="@drawable/nyq" />
+    <item android:duration="50" android:drawable="@drawable/nyr" />
+    <item android:duration="50" android:drawable="@drawable/nys" />
+    <item android:duration="50" android:drawable="@drawable/nyt" />
+    <item android:duration="50" android:drawable="@drawable/nyu" />
+    <item android:duration="50" android:drawable="@drawable/nyv" />
+    <item android:duration="50" android:drawable="@drawable/nyw" />
+    <item android:duration="50" android:drawable="@drawable/nyx" />
+    <item android:duration="50" android:drawable="@drawable/nyy" />
+    <item android:duration="50" android:drawable="@drawable/nyz" />
+</animation-list>

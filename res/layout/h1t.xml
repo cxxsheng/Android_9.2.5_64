@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:formItem="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <RelativeLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/zi_" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/4ks" android:visibility="visible" android:layout_width="@dimen/d9i" android:layout_height="@dimen/d9i" android:layout_marginLeft="16.0dip" android:src="@drawable/qui_setting" android:scaleType="centerInside" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/zia" android:paddingLeft="16.0dip" android:paddingTop="13.0dip" android:paddingBottom="1.0dip" android:layout_width="wrap_content" android:layout_height="45.0dip" android:text="@string/wjw" android:layout_toRightOf="@id/4ks" />
+        <TextView android:textSize="@dimen/j9" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:id="@id/zi8" android:layout_width="wrap_content" android:layout_height="45.0dip" android:layout_marginRight="16.0dip" android:text="@string/2gm" android:drawableRight="@drawable/skin_icon_arrow_right_normal" android:drawablePadding="5.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <com.tencent.mobileqq.studymode.ModeRadioGroup android:id="@id/vxu" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.tencent.mobileqq.widget.FormSwitchSimpleItem android:id="@id/iwc" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/al1" formItem:b2="iwf" formItem:s7="true" formItem:sb="@string/wjy" />
+    <com.tencent.mobileqq.widget.FormSwitchSimpleItem android:id="@id/yhz" android:focusable="true" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/al1" android:contentDescription="@string/wkx" formItem:b2="iwf" formItem:s7="true" formItem:sb="@string/wkx" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="52.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/2oc" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/2o8" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/n" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center|top" android:id="@id/2oe" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jx" android:maxLines="2" android:lineSpacingExtra="@dimen/jy" android:lineSpacingMultiplier="1.0" android:alpha="0.6" />
+    </LinearLayout>
+    <com.tencent.biz.qui.quicheckbox.QUICheckBox android:layout_gravity="end" android:id="@id/14h" android:layout_width="16.0dip" android:layout_height="16.0dip" android:checked="false" style="@style/a6y" />
+</FrameLayout>

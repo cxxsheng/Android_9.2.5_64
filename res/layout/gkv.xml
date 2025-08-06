@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:id="@id/24v" android:background="@color/ch4" android:layout_width="fill_parent" android:layout_height="@dimen/cyr"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="horizontal" android:id="@id/24w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/vd2" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/nsl" android:alpha="0.8" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/4f3" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginLeft="-3.0dip" android:src="@drawable/nsl" android:alpha="0.2" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:layout_gravity="center_vertical" android:id="@id/24y" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="@string/4ce" android:includeFontPadding="false" />
+        </LinearLayout>
+        <TextView android:textSize="11.0dip" android:textColor="#8cffffff" android:id="@id/24x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:text="@string/4cb" android:layout_below="@id/24w" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <TextView android:textSize="13.0dip" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/250" android:background="@color/ch4" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/4cs" />
+</FrameLayout>

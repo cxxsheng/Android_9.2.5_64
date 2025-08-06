@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/1qi" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="77.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/1qo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip">
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/1qd" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginTop="14.5dip" app:8u="false" />
+        <com.tencent.biz.qqcircle.immersive.views.QFSPlusFollowView android:id="@id/1qh" android:visibility="visible" android:layout_marginLeft="8.0dip" android:layout_marginTop="52.0dip" style="@style/ayg" />
+    </FrameLayout>
+    <TextView android:textSize="14.0dip" android:textColor="@color/qvideo_skin_color_text_primary" android:ellipsize="end" android:id="@id/1qj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:maxEms="12" android:singleLine="true" android:layout_toRightOf="@id/1qo" android:layout_centerVertical="true" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1qg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/qvideo_skin_color_text_primary" android:id="@id/1qf" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/1qe" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/qvideo_skin_rocketpanel_icon_rocket" />
+    </LinearLayout>
+</RelativeLayout>

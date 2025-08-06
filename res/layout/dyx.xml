@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="@dimen/bfj"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center|right" android:orientation="horizontal" android:id="@id/sgm" android:background="@drawable/jap" android:layout_width="wrap_content" android:layout_height="@dimen/c1v" android:layout_marginRight="@dimen/c1h">
+        <ViewStub android:id="@id/sgv" android:layout="@layout/dz1" android:layout_width="wrap_content" android:layout_height="fill_parent" app:ap3="@id/sgs" />
+        <View android:id="@id/sgs" android:visibility="gone" android:layout_width="@dimen/c48" android:layout_height="@dimen/c1u" app:aoh="fic" app:ap3="@id/sgu" app:ap_="fic" />
+        <com.tencent.mm.plugin.appbrand.widget.actionbar.AppBrandOptionButton android:id="@id/sgu" android:background="@drawable/jam" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="fill_parent" android:contentDescription="@string/yxx" app:ap3="@id/sgr" app:ap_="fic" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/sgo" android:background="@drawable/jah" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="fill_parent" android:paddingStart="@dimen/bha" android:paddingEnd="@dimen/bj_" app:ap3="@id/sgr">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/sgp" android:padding="@dimen/bgc" android:visibility="gone" android:layout_width="@dimen/bi_" android:layout_height="@dimen/bi_" android:layout_marginEnd="@dimen/bgg" />
+            <TextView android:textSize="@dimen/bhc" android:textColor="@color/ar6" android:layout_gravity="center_vertical" android:id="@id/sgq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        </LinearLayout>
+        <View android:id="@id/sgr" android:background="@color/b5c" android:layout_width="@dimen/c48" android:layout_height="@dimen/c1u" app:aoh="fic" app:ap3="@id/sgt" app:ap_="fic" />
+        <com.tencent.mm.plugin.appbrand.widget.actionbar.AppBrandCapsuleHomeButton android:id="@id/sgt" android:background="@drawable/jan" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="fill_parent" android:contentDescription="@string/yxt" app:ap4="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

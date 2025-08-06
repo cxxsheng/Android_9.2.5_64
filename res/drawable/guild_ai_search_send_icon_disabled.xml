@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="@dimen/n8" android:width="@dimen/n8">
+        <shape android:shape="oval">
+            <solid android:color="@color/qui_common_icon_tertiary" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/n4" android:width="@dimen/n4">
+        <bitmap android:src="@drawable/guild_ai_search_send_arrow" />
+    </item>
+</layer-list>

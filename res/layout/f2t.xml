@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/c8q"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/t_r" android:background="@drawable/guild_new_user_banner_bg_white_trans30" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingStart="@dimen/mp" android:paddingEnd="@dimen/mp">
+        <com.tencent.mobileqq.guild.robot.components.panel.widget.CircleBorderRoundImageView android:id="@id/6vy" android:layout_width="@dimen/n2" android:layout_height="@dimen/n2" app:a1u="#ffffffff" app:a1x="@dimen/n1" app:oi="@dimen/c8q" />
+        <TextView android:textSize="@dimen/aym" android:textColor="@color/bjz" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/km_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/c8k" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/nd" />
+        <TextView android:textSize="@dimen/aym" android:textColor="@color/bjz" android:gravity="center_vertical" android:id="@id/6vs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="加入了" android:includeFontPadding="false" android:layout_marginStart="@dimen/nd" />
+        <TextView android:textSize="@dimen/aym" android:textStyle="bold" android:textColor="@color/bjz" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/wz9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/nd" />
+    </LinearLayout>
+</LinearLayout>

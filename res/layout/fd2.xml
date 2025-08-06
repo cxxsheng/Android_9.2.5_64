@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/m6z" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="@dimen/diw">
+        <FrameLayout android:id="@id/shb" android:background="@drawable/jhk" android:focusable="true" android:clickable="true" android:layout_width="@dimen/diw" android:layout_height="@dimen/diw">
+            <com.tencent.mm.ui.widget.imageview.WeImageView android:layout_gravity="center|left" android:id="@id/shc" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@raw/dm" android:layout_centerVertical="true" android:layout_marginStart="10.0dip" app:aki="@color/aiq" />
+        </FrameLayout>
+        <TextView android:textSize="17.0dip" android:textColor="@color/c5m" android:ellipsize="end" android:gravity="center" android:id="@android:id/text1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@android:id/content" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/jo9" />
+</RelativeLayout>

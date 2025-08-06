@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_feed_item_bg_selector" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wiv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="40.5dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_brand_standard" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0sq" android:lineHeight="20.0sp" />
+        <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:rotation="180.0" android:layout_marginStart="2.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_brand_standard" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0ts" android:lineHeight="20.0sp" />
+        <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginStart="2.0dip" />
+    </LinearLayout>
+    <ViewStub android:id="@id/wh1" android:layout="@layout/eq3" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

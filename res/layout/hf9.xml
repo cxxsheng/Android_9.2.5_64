@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/tdl" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="58.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/tdu" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/e3p" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:gravity="end|center" android:id="@id/tdk" android:duplicateParentState="true" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/ec3" android:drawablePadding="3.0dip" android:layout_weight="1.0" android:drawableEnd="@drawable/dvh" app:aoh="fic" app:aon="fic" app:ap5="@id/tdu" app:ap_="fic" />
+        <View app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/ta" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/tdf" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="58.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/tdg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/e2b" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+        <com.tenpay.sdk.view.ValidDateEdit android:textSize="14.0sp" android:gravity="end|center" android:id="@id/tde" android:layout_width="0.0dip" android:layout_height="fill_parent" android:hint="@string/efy" android:maxLines="1" android:maxLength="5" android:inputType="number" app:aoh="fic" app:aon="fic" app:ap5="@id/tdg" app:ap_="fic" style="@style/to" />
+        <View app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/ta" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/td1" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="58.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/td2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/e1z" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+        <com.tenpay.sdk.view.TenpayEditText android:textSize="14.0sp" android:gravity="end|center" android:id="@id/td0" android:layout_width="0.0dip" android:layout_height="fill_parent" android:hint="@string/efu" android:maxLines="1" android:maxLength="3" android:inputType="number" app:aoh="fic" app:aon="fic" app:ap5="@id/td2" app:ap_="fic" style="@style/to" />
+        <View app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/ta" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/td_" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="58.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/tda" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/e3i" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+        <com.tenpay.sdk.view.ClearableEditText android:textSize="14.0sp" android:textColor="@color/black" android:textColorHint="@color/wb" android:gravity="end|center" android:id="@id/td9" android:layout_width="0.0dip" android:layout_height="fill_parent" android:hint="@string/e3h" android:maxLines="1" android:maxLength="11" android:layout_weight="1.0" android:inputType="number" android:imeOptions="actionDone" app:aoh="fic" app:aoo="@id/td8" app:ap5="@id/tda" app:ap_="fic" style="@style/to" />
+        <Button android:id="@id/td8" android:background="@drawable/n9p" android:layout_width="17.0dip" android:layout_height="17.0dip" android:contentDescription="@string/3bo" android:layout_marginStart="4.0dip" app:aoh="fic" app:aon="fic" app:ap5="@id/td9" app:ap_="fic" />
+        <View app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/ta" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <Button android:enabled="false" android:id="@id/a9b" android:visibility="visible" android:layout_marginTop="40.0dip" android:text="@string/e_u" style="@style/ay3" />
+</LinearLayout>

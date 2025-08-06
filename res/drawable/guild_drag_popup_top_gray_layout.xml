@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/guild_skin_audio_drag_top_bar" />
+    <corners android:radius="3.75dip" />
+    <size android:height="5.0dip" android:width="36.0dip" />
+</shape>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.qzone.widget.AsyncImageView android:layout_gravity="center_vertical" android:id="@id/hpp" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="16.0dip" android:src="@drawable/gcz" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/qzone_publish_mood_text_color" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/hpq" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="52.0dip" android:text="@string/s6t" android:layout_weight="1.0" />
+    <ImageView android:layout_marginRight="16.0dip" style="@style/ayy" />
+    <View android:layout_gravity="bottom" android:id="@id/3gx" android:background="@drawable/lgk" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+</FrameLayout>

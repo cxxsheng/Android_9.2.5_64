@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/jqb" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/5n3" android:background="@drawable/qui_bg_nav_secondary" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <RelativeLayout android:id="@id/5n7" android:layout_width="fill_parent" android:layout_height="44.0dip">
+        <ImageView android:id="@id/a47" android:background="@drawable/k7q" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@drawable/qui_chevron_left_icon_white_selector" android:scaleType="center" android:layout_centerVertical="true" android:contentDescription="@string/jp" android:layout_marginStart="16.0dip" android:layout_alignParentStart="true" />
+        <TextView android:textSize="@dimen/ayp" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/tx4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="36.0dip" android:text="@string/6na" android:layout_centerInParent="true" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/3s_" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/n_" android:layout_marginRight="16.0dip" android:minWidth="@dimen/n_" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <ImageView android:id="@id/3s9" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:scaleType="fitCenter" />
+            <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_allwhite_primary" android:gravity="center_vertical" android:id="@id/3sa" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="4.0dip" android:maxLength="6" android:fontFamily="PingFangSC" />
+        </LinearLayout>
+        <ImageView android:id="@id/eps" android:background="@drawable/k7q" android:padding="5.0dip" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@drawable/qui_more_icon_white_selector" android:scaleType="center" android:layout_centerVertical="true" android:contentDescription="@string/d4o" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</RelativeLayout>

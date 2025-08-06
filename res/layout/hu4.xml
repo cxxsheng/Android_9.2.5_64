@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/z_d" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.timi.game.component.chat.message.MessageLayoutImpl android:id="@id/z_i" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/5_f" />
+    <com.tencent.timi.game.team.impl.input.TeamOperateView android:id="@id/5_f" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginBottom="22.0dip" android:layout_alignParentBottom="true" />
+    <com.tencent.timi.game.team.impl.chat.TeamInputView android:id="@id/xuj" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</merge>

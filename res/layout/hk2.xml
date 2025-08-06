@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="60.0dip" android:layout_height="108.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.widget.ForwardHeadView android:id="@id/head" android:clipChildren="false" android:clipToPadding="false" android:layout_width="60.0dip" android:layout_height="60.0dip" android:src="@drawable/com" />
+    <View android:id="@id/xku" android:background="@drawable/qui_common_overlay_standard_secondary_oval_selector" android:duplicateParentState="true" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+    <TextView android:textSize="@dimen/ayk" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/text1" android:padding="0.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="68.0dip" android:maxLines="2" android:maxEms="10" android:layout_centerHorizontal="true" />
+    <RelativeLayout android:id="@id/ibz" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true">
+        <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/axa" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="20.0dip" android:layout_height="20.0dip" android:checked="false" android:button="@null" style="@style/a6v" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="0.5dip">
+        <shape>
+            <solid android:color="@color/qui_common_fill_light_secondary" />
+        </shape>
+    </item>
+    <item android:height="0.5dip" android:left="16.0dip" android:right="16.0dip">
+        <shape>
+            <solid android:color="@color/qui_common_border_standard" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,693 @@
+.class public Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Landroid/os/Parcelable;
+.implements Ljava/lang/Cloneable;
+.implements Lcom/tencent/luggage/wxa/mc/j;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public static final GAME_PLUGIN_SCRIPT:Ljava/lang/String; = "/plugin.js"
+
+.field public static final MAIN_MODULE_NAME:Ljava/lang/String; = "__APP__"
+
+.field public static final MODULE_WITHOUT_MULTI_PLUGIN_CODE:Ljava/lang/String; = "__WITHOUT_MULTI_PLUGINCODE__"
+
+.field public static final MODULE_WITHOUT_PLUGIN_CODE:Ljava/lang/String; = "__WITHOUT_PLUGINCODE__"
+
+.field public static final PLUGINCODE_ORIGIN_PREFIX:Ljava/lang/String; = "__plugin__/"
+
+.field public static final PLUGINCODE_PREFIX:Ljava/lang/String; = "/__plugin__/"
+
+.field public static final PLUGIN_CODE:Ljava/lang/String; = "__PLUGINCODE__"
+
+
+# instance fields
+.field public aliases:[Ljava/lang/String;
+
+.field public independent:Z
+
+.field public md5:Ljava/lang/String;
+
+.field public name:Ljava/lang/String;
+
+.field public volatile pkgPath:Ljava/lang/String;
+
+.field public pkgVersion:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo$a;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo$a;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method constructor <init>(Landroid/os/Parcel;)V
+    .locals 0
+
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    invoke-virtual {p0, p1}, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->readFromParcel(Landroid/os/Parcel;)V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Landroid/os/Parcel;Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo$a;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1}, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;-><init>(Landroid/os/Parcel;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public assignFrom(Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;)V
+    .locals 2
+
+    .line 1
+    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    invoke-virtual {v0, v1}, Landroid/os/Parcel;->setDataPosition(I)V
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {p1, v0, v1}, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->writeToParcel(Landroid/os/Parcel;I)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {v0, v1}, Landroid/os/Parcel;->setDataPosition(I)V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {p0, v0}, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->readFromParcel(Landroid/os/Parcel;)V
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-static {v0}, Lcom/tencent/qmethod/pandoraex/monitor/OaidMonitor;->parcelRecycle(Landroid/os/Parcel;)V
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
+.end method
+
+.method public checksumMd5()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->md5:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public clone()Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;
+    .locals 1
+
+    .line 2
+    new-instance v0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;
+
+    invoke-direct {v0}, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;-><init>()V
+
+    .line 3
+    invoke-virtual {v0, p0}, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->assignFrom(Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic clone()Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/CloneNotSupportedException;
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->clone()Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public describeContents()I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return v0
+.end method
+
+.method public getPkgSize()J
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/FileNotFoundException;
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->pkgPath:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lcom/tencent/luggage/wxa/dp/x;->d(Ljava/lang/String;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-eqz v0, :cond_1
+
+    .line 8
+    .line 9
+    new-instance v0, Lcom/tencent/luggage/wxa/dp/v;
+
+    .line 10
+    .line 11
+    iget-object v1, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->pkgPath:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    invoke-direct {v0, v1}, Lcom/tencent/luggage/wxa/dp/v;-><init>(Ljava/lang/String;)V
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-virtual {v0}, Lcom/tencent/luggage/wxa/dp/v;->q()Z
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v1
+
+    .line 20
+    if-eqz v1, :cond_0
+
+    .line 21
+    .line 22
+    invoke-virtual {v0}, Lcom/tencent/luggage/wxa/dp/v;->a()Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v1
+
+    .line 26
+    if-eqz v1, :cond_0
+
+    .line 27
+    .line 28
+    invoke-virtual {v0}, Lcom/tencent/luggage/wxa/dp/v;->s()J
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-wide v0
+
+    .line 32
+    return-wide v0
+
+    .line 33
+    :cond_0
+    const-wide/16 v0, 0x0
+
+    .line 34
+    .line 35
+    return-wide v0
+
+    .line 36
+    :cond_1
+    new-instance v0, Ljava/io/FileNotFoundException;
+
+    .line 37
+    .line 38
+    invoke-direct {v0}, Ljava/io/FileNotFoundException;-><init>()V
+
+    .line 39
+    .line 40
+    .line 41
+    throw v0
+.end method
+
+.method public isAssignable(Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->name:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    iget-object p1, p1, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->name:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p1
+
+    .line 9
+    return p1
+.end method
+
+.method public lastModified()J
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->pkgPath:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lcom/tencent/luggage/wxa/dp/x;->d(Ljava/lang/String;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->pkgPath:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    invoke-static {v0}, Lcom/tencent/luggage/wxa/dp/x;->f(Ljava/lang/String;)J
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-wide v0
+
+    .line 15
+    return-wide v0
+
+    .line 16
+    :cond_0
+    const-wide/16 v0, 0x0
+
+    .line 17
+    .line 18
+    return-wide v0
+.end method
+
+.method public pkgPath()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->pkgPath:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public pkgVersion()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->pkgVersion:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public readFromParcel(Landroid/os/Parcel;)V
+    .locals 1
+    .annotation build Landroidx/annotation/CallSuper;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iput-object v0, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->pkgPath:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    iput-object v0, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->name:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    iput-object v0, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->md5:Ljava/lang/String;
+
+    .line 18
+    .line 19
+    invoke-virtual {p1}, Landroid/os/Parcel;->readByte()B
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v0
+
+    .line 23
+    if-eqz v0, :cond_0
+
+    .line 24
+    .line 25
+    const/4 v0, 0x1
+
+    .line 26
+    goto :goto_0
+
+    .line 27
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 28
+    :goto_0
+    iput-boolean v0, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->independent:Z
+
+    .line 29
+    .line 30
+    invoke-virtual {p1}, Landroid/os/Parcel;->createStringArray()[Ljava/lang/String;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p1
+
+    .line 34
+    iput-object p1, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->aliases:[Ljava/lang/String;
+
+    .line 35
+    .line 36
+    return-void
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    const-string/jumbo v1, "ModulePkgInfo{name=\'"
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object v1, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->name:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 15
+    .line 16
+    .line 17
+    const/16 v1, 0x27
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 20
+    .line 21
+    .line 22
+    const-string/jumbo v2, ", md5=\'"
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    iget-object v2, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->md5:Ljava/lang/String;
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 34
+    .line 35
+    .line 36
+    const-string/jumbo v2, ", independent="
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 40
+    .line 41
+    .line 42
+    iget-boolean v2, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->independent:Z
+
+    .line 43
+    .line 44
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 45
+    .line 46
+    .line 47
+    const-string/jumbo v2, ", aliases="
+
+    .line 48
+    .line 49
+    .line 50
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 51
+    .line 52
+    .line 53
+    iget-object v2, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->aliases:[Ljava/lang/String;
+
+    .line 54
+    .line 55
+    invoke-static {v2}, Ljava/util/Arrays;->toString([Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object v2
+
+    .line 59
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 60
+    .line 61
+    .line 62
+    const-string/jumbo v2, ", pkgVersion="
+
+    .line 63
+    .line 64
+    .line 65
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 66
+    .line 67
+    .line 68
+    iget v2, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->pkgVersion:I
+
+    .line 69
+    .line 70
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 71
+    .line 72
+    .line 73
+    const-string/jumbo v2, ", pkgPath=\'"
+
+    .line 74
+    .line 75
+    .line 76
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 77
+    .line 78
+    .line 79
+    iget-object v2, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->pkgPath:Ljava/lang/String;
+
+    .line 80
+    .line 81
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 82
+    .line 83
+    .line 84
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 85
+    .line 86
+    .line 87
+    const/16 v1, 0x7d
+
+    .line 88
+    .line 89
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 90
+    .line 91
+    .line 92
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 93
+    .line 94
+    .line 95
+    move-result-object v0
+
+    .line 96
+    return-object v0
+.end method
+
+.method public writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
+    .annotation build Landroidx/annotation/CallSuper;
+    .end annotation
+
+    .line 1
+    iget-object p2, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->pkgPath:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p2, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->name:Ljava/lang/String;
+
+    .line 7
+    .line 8
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    iget-object p2, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->md5:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 14
+    .line 15
+    .line 16
+    iget-boolean p2, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->independent:Z
+
+    .line 17
+    .line 18
+    int-to-byte p2, p2
+
+    .line 19
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByte(B)V
+
+    .line 20
+    .line 21
+    .line 22
+    iget-object p2, p0, Lcom/tencent/mm/plugin/appbrand/appcache/ModulePkgInfo;->aliases:[Ljava/lang/String;
+
+    .line 23
+    .line 24
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringArray([Ljava/lang/String;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
+.end method

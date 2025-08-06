@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.RoundRelativeLayout android:id="@id/ifh" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/a7v" android:background="@drawable/qui_common_fill_light_secondary_pressed_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/skn" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:layout_marginBottom="2.0dip" android:src="@drawable/qui_add_brand_standard" android:scaleType="centerInside" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/qui_common_brand_standard" android:layout_gravity="center_horizontal" android:id="@id/6op" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/5cs" />
+    </LinearLayout>
+</com.tencent.mobileqq.widget.RoundRelativeLayout>

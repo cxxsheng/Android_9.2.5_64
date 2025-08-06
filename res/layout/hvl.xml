@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="135.0dip" android:layout_height="99.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.timi.game.ui.widget.rc.RCImageView android:id="@id/59i" android:layout_width="135.0dip" android:layout_height="99.0dip" android:scaleType="fitXY" />
+</RelativeLayout>

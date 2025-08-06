@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:id="@id/6wf" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:isScrollContainer="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ton" android:layout_width="@dimen/b97" android:layout_height="@dimen/b97" android:src="@drawable/k4n" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/4wn" android:layout_width="@dimen/c92" android:layout_height="@dimen/c92" android:src="@drawable/k4b" app:aoh="@id/ton" app:aon="@id/ton" app:ap6="@id/ton" app:ap_="@id/ton" />
+    <ImageView android:id="@id/yw" android:layout_width="10.0dip" android:layout_height="5.0dip" android:src="@drawable/n3d" app:aon="fic" app:ap6="fic" app:ap9="@id/ton" />
+    <RelativeLayout android:id="@id/cxn" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="@id/4wn" app:ap0="@id/4wn" app:ap4="@id/4wn" app:ap_="@id/4wn">
+        <TextView android:textSize="@dimen/ayx" android:textColor="#ffffffff" android:id="@id/bal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textFontWeight="700" />
+        <ImageView android:layout_width="@dimen/ni" android:layout_height="@dimen/ni" android:layout_marginLeft="3.0dip" android:layout_marginBottom="6.0dip" android:src="@drawable/n47" android:layout_toRightOf="@id/bal" android:layout_alignBottom="@id/bal" />
+        <ImageView android:id="@id/zk1" android:layout_width="@dimen/ni" android:layout_height="@dimen/ni" android:layout_marginLeft="3.0dip" android:layout_marginTop="7.0dip" android:src="@drawable/n3h" android:layout_toRightOf="@id/bal" android:layout_alignTop="@id/bal" />
+    </RelativeLayout>
+    <ImageView android:id="@id/z32" android:layout_width="@dimen/mr" android:layout_height="4.0dip" android:layout_marginTop="2.0dip" android:src="@drawable/n3y" app:aon="@id/yw" app:ap6="@id/yw" app:ap9="@id/yw" />
+</androidx.constraintlayout.widget.ConstraintLayout>

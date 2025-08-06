@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="88.0dip" android:layout_height="45.0dip" android:hapticFeedbackEnabled="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center" android:background="@drawable/l49" android:layout_width="76.0dip" android:layout_height="31.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="@color/al3" android:id="@id/tbc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="9.0sp" android:textColor="@color/al3" android:id="@id/tbb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tbc" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:alpha="0.6" />
+    </RelativeLayout>
+    <org.libpag.PAGView android:layout_gravity="center" android:id="@id/tba" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

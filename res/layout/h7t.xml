@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/xl1" android:background="@drawable/l3e" android:layout_width="56.0dip" android:layout_height="56.0dip" android:foreground="@drawable/l3g">
+        <FrameLayout android:id="@id/tbs" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.tencent.image.URLImageView android:id="@id/tbr" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" app:oi="7.0dip" />
+        </FrameLayout>
+        <View android:layout_gravity="bottom|center|right" android:id="@id/ura" android:background="@drawable/l3l" android:visibility="invisible" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="2.5dip" android:layout_marginTop="2.5dip" android:layout_marginRight="2.5dip" android:layout_marginBottom="2.5dip" android:layout_marginHorizontal="2.5dip" android:layout_marginVertical="2.5dip" />
+        <ImageView android:layout_gravity="bottom|center|right" android:id="@id/a6w" android:padding="4.0dip" android:visibility="invisible" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="2.5dip" android:layout_marginTop="2.5dip" android:layout_marginRight="2.5dip" android:layout_marginBottom="2.5dip" android:src="@drawable/nn3" android:scaleType="centerCrop" android:layout_marginHorizontal="2.5dip" android:layout_marginVertical="2.5dip" />
+        <com.tencent.mobileqq.qqlive.anchor.beauty.widget.QQLiveLoadingView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="bottom|center|right" android:id="@id/g2d" android:visibility="invisible" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="2.5dip" android:layout_marginTop="2.5dip" android:layout_marginRight="2.5dip" android:layout_marginBottom="2.5dip" android:layout_marginHorizontal="2.5dip" android:layout_marginVertical="2.5dip" app:arn="1.0dip" app:arq="@color/cgu" app:arr="@color/cgu" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/aw3" android:textColor="@color/cfa" android:id="@id/tbw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.5dip" />
+    <View android:id="@id/tbt" android:background="@drawable/l3f" android:layout_width="4.0dip" android:layout_height="4.0dip" android:layout_marginTop="9.0dip" />
+</LinearLayout>

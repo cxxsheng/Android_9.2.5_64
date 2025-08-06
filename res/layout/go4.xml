@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.motion.widget.MotionLayout android:id="@id/2g2" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao4="@xml/a1"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/2cr" android:background="@drawable/l_c" android:layout_width="0.0dip" android:layout_height="0.0dip" android:alpha="0.9" app:aoh="fic" app:aon="@id/2i0" app:ap6="@id/2i0" app:ap_="fic" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/2i0" android:paddingLeft="10.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" app:aoh="fic" app:aon="fic" app:ap_="fic">
+        <ImageView android:id="@id/2fh" android:layout_width="16.0dip" android:layout_height="0.0dip" android:src="@drawable/orr" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/cjx" android:id="@id/2f3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4go" android:layout_marginStart="4.0dip" app:aoh="fic" app:aoo="@id/2fg" app:ap5="@id/2fh" app:ap_="fic" />
+        <com.tencent.biz.qqcircle.immersive.views.QFSMarqueeTextView android:textSize="14.0dip" android:textColor="@color/cjw" android:gravity="center_vertical" android:id="@id/2fg" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginEnd="4.0dip" app:aod="true" app:aoh="fic" app:aoo="@id/2cx" app:ap5="@id/2f3" app:ap_="fic" />
+        <ImageView android:id="@id/2cx" android:layout_width="26.0dip" android:layout_height="0.0dip" android:src="@drawable/orp" android:paddingEnd="10.0dip" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.motion.widget.MotionLayout>

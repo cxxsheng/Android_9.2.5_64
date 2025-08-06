@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:quisecnavbar="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/zum" android:layout_width="fill_parent" android:layout_height="wrap_content" quisecnavbar:a4_="@string/cim" quisecnavbar:a4a="jfo" quisecnavbar:aqb="@drawable/qui_chevron_left_icon_navigation_01" quisecnavbar:aqe="xoa" quisecnavbar:pl="@string/iz6" quisecnavbar:b58="jfo" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.widget.SwipListView android:id="@id/j9u" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@null" />
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/f_a" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="100.0dip" android:layout_centerHorizontal="true">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/f9w" />
+            <TextView android:textSize="15.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/jo4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/qy6" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

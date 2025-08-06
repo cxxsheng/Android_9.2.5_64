@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/2gc" android:layout_width="fill_parent" android:layout_height="wrap_content" app:acn="0.0dip">
+        <include android:id="@id/2gq" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aq2="ii8" layout="@layout/goz" />
+        <include android:id="@id/2gj" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aq2="ii8" layout="@layout/goz" />
+        <ViewStub android:id="@id/2gz" android:layout="@layout/gp6" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aq2="ii8" />
+        <com.google.android.material.tabs.TabLayout android:id="@id/2gv" android:background="@drawable/qui_common_bg_bottom_light_bg" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="42.0dip" android:paddingHorizontal="16.0dip" app:bcm="@android:color/transparent" app:sh="0.0dip" app:bcz="m7o" app:bd1="16.0dip" app:bd2="0.0dip" app:bd4="@android:color/transparent" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/2h0" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao_="com.tencent.biz.qqcircle.immersive.search.prompt.QFSSearchPromptAppBarBehavior" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

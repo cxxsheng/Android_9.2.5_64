@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_horizontal" android:id="@id/36o" android:background="@drawable/qui_common_bg_bottom_brand_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qui.quipolarlight.QUIPolarLightView android:id="@id/0h7" android:layout_width="fill_parent" android:layout_height="320.0dip" android:scaleType="fitXY" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="54.0dip">
+            <ImageView android:id="@id/u5w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/qui_close" android:scaleType="center" android:layout_centerVertical="true" android:contentDescription="@string/zgl" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="解锁确认" android:layout_centerInParent="true" android:fontFamily="PingFangSC-Semibold" />
+        </RelativeLayout>
+        <androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="32.0dip" android:layout_marginBottom="50.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:by="@color/qui_common_fill_light_tertiary" app:bz="16.0dip" app:c0="0.0dip" xmlns:app="http://schemas.android.com/apk/res-auto">
+            <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/b9w" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <View android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_weight="3.0" />
+                <ImageView android:id="@id/6te" android:layout_width="110.0dip" android:layout_height="83.0dip" android:src="@drawable/qui_equipment_windows" android:scaleType="fitXY" />
+                <TextView android:textSize="23.0sp" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/6tf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="23.0dip" android:text="解锁 Mac QQ" android:singleLine="true" />
+                <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/6tc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.5dip" android:text="在 DEVINSU-MC1 设备上解锁 " />
+                <View android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_weight="6.0" />
+                <com.tencent.biz.qui.quibutton.QUIButton android:enabled="true" android:layout_gravity="center_horizontal" android:id="@id/tk_" android:clickable="false" android:layout_width="168.0dip" android:text="@string/635" style="@style/a66" />
+                <View android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_weight="2.1" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</RelativeLayout>

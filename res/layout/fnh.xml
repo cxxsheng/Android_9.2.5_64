@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/vpp" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/aik"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.FormSwitchSimpleItem android:id="@id/y2n" android:focusable="true" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" formItem:b2="evy" formItem:s7="false" formItem:sb="@string/2qs" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/qui_common_icon_secondary" android:id="@id/4kq" android:paddingLeft="@dimen/d4u" android:paddingTop="@dimen/d4v" android:paddingRight="@dimen/al3" android:paddingBottom="@dimen/d4t" android:focusable="true" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:id="@id/4kt" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </ScrollView>
+</LinearLayout>

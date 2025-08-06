@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/qui_common_fill_light_secondary_bg_corner_8" android:paddingTop="12.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:paddingVertical="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/6l3" android:layout_width="wrap_content" android:layout_height="@dimen/n4" android:layout_marginLeft="16.0dip" android:text="服务" android:maxLines="1" android:maxEms="12" android:layout_centerVertical="true" />
+            <TextView android:textSize="9.0sp" android:textColor="@color/qui_common_text_secondary_light" android:gravity="center" android:id="@id/yea" android:background="@drawable/qui_common_fill_standard_primary_bg_corner_4" android:visibility="gone" android:layout_width="72.0dip" android:layout_height="@dimen/c8f" android:text="仅管理员可用" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="16.0dip" />
+        </RelativeLayout>
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/6l0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="16.0dip" android:text="服务描述" android:singleLine="true" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/ye_" android:background="@drawable/qui_chevron_right_icon_secondary_01" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="12.0dip" />
+</LinearLayout>

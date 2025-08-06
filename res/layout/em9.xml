@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/wr9" android:layout_width="60.0dip" android:layout_height="72.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/wpp" android:layout_width="48.0dip" android:layout_height="48.0dip" app:om="8.0dip">
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/wpk" android:layout_width="17.0dip" android:layout_height="17.0dip" android:layout_marginLeft="5.0dip" android:layout_marginTop="5.0dip" android:scaleType="centerCrop" app:om="4.0dip" />
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/wpl" android:layout_width="17.0dip" android:layout_height="17.0dip" android:scaleType="centerCrop" android:layout_alignTop="@id/wpk" android:layout_marginEnd="5.0dip" android:layout_alignParentEnd="true" app:om="4.0dip" />
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/wpm" android:layout_width="17.0dip" android:layout_height="17.0dip" android:layout_marginBottom="5.0dip" android:scaleType="centerCrop" android:layout_alignParentBottom="true" android:layout_alignStart="@id/wpk" app:om="4.0dip" />
+        <com.tencent.mobileqq.guild.component.RoundImageView android:id="@id/wpn" android:layout_width="17.0dip" android:layout_height="17.0dip" android:scaleType="centerCrop" android:layout_alignTop="@id/wpm" android:layout_alignStart="@id/wpl" app:om="4.0dip" />
+    </RelativeLayout>
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/wz9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+</merge>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/vgy" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/kn3" android:layout_width="fill_parent" android:layout_height="@dimen/n_">
+        <ImageView android:layout_width="@dimen/c8f" android:layout_height="@dimen/c8f" android:src="@drawable/opc" android:contentDescription="@string/4gl" android:layout_marginStart="@dimen/mp" />
+        <TextView android:textSize="@dimen/aw5" android:textColor="#ccffffff" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/6ex" android:layout_width="0.0dip" android:layout_height="fill_parent" android:maxLines="1" android:layout_weight="1.0" android:paddingStart="@dimen/na" android:paddingEnd="@dimen/ms" />
+        <View android:background="#66ffffff" android:layout_width="0.5dip" android:layout_height="16.0dip" />
+        <TextView android:textSize="@dimen/aw5" android:textColor="#e6ffffff" android:gravity="center" android:id="@id/6ew" android:paddingLeft="@dimen/ms" android:paddingRight="@dimen/ms" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/4gl" />
+    </LinearLayout>
+</FrameLayout>

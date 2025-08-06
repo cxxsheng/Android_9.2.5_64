@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/bja" android:layout_width="@dimen/d3l" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/une" android:layout_width="@dimen/d3l" android:layout_height="@dimen/d3k" android:scaleType="fitXY" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="12.0dip" android:textColor="#ffffffff" android:id="@id/0lb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="74.5dip" android:includeFontPadding="false" android:textFontWeight="600" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/twr" android:visibility="invisible" android:layout_width="@dimen/d3i" android:layout_height="@dimen/d3h" android:layout_marginTop="391.0dip" android:scaleType="fitXY" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/ymz" android:visibility="invisible" android:layout_width="@dimen/d3i" android:layout_height="@dimen/d3h" android:layout_marginTop="391.0dip" android:scaleType="fitXY" android:layout_marginStart="38.0dip" app:ap6="@id/une" app:ap_="fic" />
+    <ImageView android:id="@id/3x1" android:visibility="invisible" android:layout_width="@dimen/d3i" android:layout_height="@dimen/d3h" android:layout_marginTop="391.0dip" android:scaleType="fitXY" android:layout_marginEnd="38.0dip" app:aon="@id/une" app:ap_="fic" />
+    <ImageView android:id="@id/ygx" android:visibility="invisible" android:layout_width="@dimen/d3l" android:layout_height="@dimen/d3g" android:layout_marginTop="8.0dip" android:scaleType="centerInside" app:aon="fic" app:ap6="fic" app:ap9="@id/ymz" />
+    <ImageView android:id="@id/az1" android:layout_width="@dimen/d3j" android:layout_height="@dimen/d3j" android:layout_marginTop="13.5dip" android:scaleType="centerInside" app:aon="fic" app:ap6="fic" app:ap9="@id/une" />
+    <ViewStub android:id="@id/zwz" android:layout="@layout/g4x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="146.5dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ViewStub android:id="@id/5hl" android:layout="@layout/g4y" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="148.5dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ViewStub android:id="@id/yoe" android:layout="@layout/g4w" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="148.5dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

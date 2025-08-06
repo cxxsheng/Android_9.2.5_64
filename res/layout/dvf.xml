@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/w1d" android:background="@drawable/mjp" android:visibility="gone" android:layout_width="98.0dip" android:layout_height="46.0dip" />
+    <View android:id="@id/xg7" android:background="@drawable/j66" android:layout_width="49.0dip" android:layout_height="37.0dip" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/mjp" android:layout_width="wrap_content" android:layout_height="46.0dip">
+        <ImageView android:id="@id/tme" android:visibility="gone" android:src="@drawable/qui_doodle_pen_icon_white" style="@style/atz" />
+        <ImageView android:id="@id/tn7" android:visibility="gone" android:src="@drawable/qui_doodle_eraser_icon_white" style="@style/atz" />
+        <ImageView android:id="@id/tjk" android:visibility="gone" android:src="@drawable/qui_doodle_brush_icon_white" style="@style/atz" />
+        <ImageView android:id="@id/tnr" android:visibility="gone" android:src="@drawable/qui_doodle_square_icon_white" style="@style/atz" />
+        <ImageView android:id="@id/tjq" android:visibility="gone" android:src="@drawable/qui_doodle_circle_icon_white" style="@style/atz" />
+        <ImageView android:id="@id/afl" android:visibility="gone" android:src="@drawable/qui_doodle_arrow_icon_white" style="@style/atz" />
+        <ImageView android:id="@id/tlo" android:visibility="gone" android:src="@drawable/qui_doodle_line_icon_white" style="@style/atz" />
+    </LinearLayout>
+</merge>

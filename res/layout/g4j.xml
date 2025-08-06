@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/ki2" android:layout_width="fill_parent" android:layout_height="400.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.widget.TabLayoutCompat android:id="@id/0zw" android:layout_width="fill_parent" android:layout_height="54.0dip" app:xn="80.0dip" app:xo="100.0dip" app:bco="j1f" app:bcz="lhu" app:bd6="#e0000000" app:bd9="#7a000000" />
+        <View android:background="#14000000" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <com.tencent.mobileqq.widget.ViewPagerCompat android:id="@id/0zx" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </LinearLayout>
+    <ImageView android:id="@id/xk5" android:clickable="true" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="15.0dip" android:src="@drawable/khs" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+</RelativeLayout>

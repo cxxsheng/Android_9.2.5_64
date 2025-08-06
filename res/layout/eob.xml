@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/v80" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.feed.nativedetail.content.widget.DoubleTabLinearLayout android:orientation="vertical" android:focusable="true" android:clickable="true" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ViewStub android:id="@id/t29" android:layout="@layout/enn" android:inflatedId="@id/wdh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" />
+        <ViewStub android:id="@id/v7n" android:layout="@layout/eo0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="7.0dip" android:layout_marginRight="16.0dip" />
+        <ViewStub android:id="@id/v7r" android:layout="@layout/esu" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" />
+        <ViewStub android:id="@id/v7o" android:layout="@layout/eo1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms" />
+        <ViewStub android:id="@id/v7s" android:layout="@layout/eo2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" />
+        <ViewStub android:id="@id/v7p" android:layout="@layout/enz" android:layout_width="fill_parent" android:layout_height="261.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="4.0dip" />
+        <ViewStub android:id="@id/v7j" android:layout="@layout/eny" android:layout_width="fill_parent" android:layout_height="66.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" />
+    </com.tencent.mobileqq.guild.feed.nativedetail.content.widget.DoubleTabLinearLayout>
+</FrameLayout>

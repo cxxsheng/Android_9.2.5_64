@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/jlh" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/uro" android:background="@drawable/kz9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/biao_tai_text_color" android:id="@id/urr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="好友表态" android:layout_below="@id/uro" android:layout_centerHorizontal="true" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/tcm" android:paddingBottom="18.0dip" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="234.0dip" android:listSelector="@color/ajr" android:cacheColorHint="#00000000" android:divider="@null" android:layout_below="@id/urr" />
+    <View android:id="@id/tcn" android:background="@drawable/jlj" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="28.0dip" android:layout_marginBottom="18.0dip" android:layout_alignBottom="@id/tcm" />
+</RelativeLayout>

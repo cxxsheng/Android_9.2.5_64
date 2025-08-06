@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@drawable/guild_setting_common_bg_selector" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="left" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="17.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="17.0dip" android:layout_weight="1.0" android:layout_marginVertical="17.0dip">
+            <TextView android:textSize="17.0sp" android:textColor="@color/guild_skin_content_text" android:id="@id/jq_" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" android:fontFamily="PingFangSC-Regular" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/guild_skin_form_text_gray" android:ellipsize="end" android:id="@id/53g" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="@null" android:maxLines="2" android:fontFamily="PingFangSC-Regular" />
+        </LinearLayout>
+        <com.tencent.mobileqq.guild.widget.GuildSwitchButton android:layout_gravity="center|right" android:id="@id/i_w" android:focusable="true" android:visibility="visible" android:layout_width="47.0dip" android:layout_height="26.0dip" android:layout_marginRight="16.0dip" app:am4="false" />
+        <ImageView android:layout_gravity="center|right" android:id="@id/ia4" android:background="@drawable/guild_checkbox_checked_deep_gray" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="16.0dip" />
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:id="@id/wd0" android:background="@drawable/guild_setting_form_divider_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginStart="16.0dip" />
+</FrameLayout>

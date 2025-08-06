@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_robot_list_container_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/guild_robot_list_gray_tip_bg" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <com.tencent.mobileqq.guild.robot.components.base.widget.NestedBoundRecyclerView android:id="@id/49l" android:scrollbars="none" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+        <com.tencent.mobileqq.guild.robot.components.base.widget.RobotLoadingView android:id="@id/43u" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ViewStub android:id="@id/wd_" android:layout="@layout/f5y" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ViewStub android:id="@id/wzs" android:layout="@layout/f79" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</LinearLayout>

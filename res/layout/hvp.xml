@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/4rl" android:layout_width="fill_parent" android:layout_height="22.5dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="10.5dip" android:layout_marginRight="12.0dip">
+        <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="16.0sp" android:textColor="#ffffffff" android:id="@id/4rm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="开黑车队" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff7a7a7a" android:id="@id/4rh" android:visibility="gone" android:layout_width="86.5dip" android:layout_height="16.5dip" android:layout_marginLeft="6.0dip" android:layout_toRightOf="@id/4rm" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/4rg" android:layout_width="27.0dip" android:layout_height="27.0dip" android:src="@drawable/o_a" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <CheckBox android:textSize="12.0sp" android:textColor="#fff5a300" android:id="@id/4rk" android:padding="8.0dip" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:button="@null" android:text="模式/段位/分路 ▼" android:drawablePadding="5.0dip" android:layout_below="@id/4rl" />
+    <android.support.v4.widget.SwipeRefreshLayout android:id="@id/548" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="17.0dip" android:layout_marginRight="12.0dip" android:layout_below="@id/4rk">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/59b" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </android.support.v4.widget.SwipeRefreshLayout>
+    <RelativeLayout android:id="@id/v18" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="181.0dip" android:layout_below="@id/4rk">
+        <ImageView android:id="@id/v1a" android:layout_width="176.0dip" android:layout_height="132.0dip" android:src="@drawable/o9k" android:layout_centerHorizontal="true" />
+        <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="14.0sp" android:textColor="#ff000000" android:id="@id/v1b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="目前没有车队哦" android:layout_below="@id/v1a" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0sp" android:textColor="#99000000" android:id="@id/v1_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="现在创建，立即发车" android:layout_below="@id/v1b" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="90.0dip" android:layout_alignParentBottom="true">
+        <com.tencent.qui.quiblurview.QQBlurView android:id="@id/tf9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <RelativeLayout android:id="@id/59c" android:background="@drawable/o_m" android:layout_width="287.0dip" android:layout_height="45.0dip" android:layout_marginBottom="29.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <com.tencent.timi.game.widget.MediumBoldTextView android:textSize="16.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/59d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="创建车队" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <com.tencent.timi.game.teamlist.view.TeamListFilterView android:id="@id/4rj" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/4rk" />
+</RelativeLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/37w" android:layout_width="320.0dip" android:layout_height="426.0dip" android:layout_marginTop="77.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <com.tencent.mobileqq.flashtransfer.view.RoundImageView android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/mui" android:scaleType="centerCrop" app:dw="20.0dip" />
+        <ImageView android:id="@id/vba" android:layout_width="128.0dip" android:layout_height="128.0dip" android:layout_marginTop="48.0dip" android:src="@drawable/mty" android:scaleType="fitXY" android:layout_marginStart="24.0dip" app:ap6="fic" app:ap_="fic" />
+        <LinearLayout android:orientation="vertical" android:id="@id/vbe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/vba">
+            <TextView android:textSize="20.0sp" android:textColor="#e6000000" android:id="@id/vbf" android:layout_width="272.0dip" android:layout_height="wrap_content" android:text="闪传文件集名称" android:maxLines="1" android:textFontWeight="500" />
+            <TextView android:textSize="20.0sp" android:textColor="#e6000000" android:ellipsize="middle" android:id="@id/vbg" android:visibility="gone" android:layout_width="272.0dip" android:layout_height="wrap_content" android:text="闪传文件集名称" android:maxLines="1" android:textFontWeight="500" />
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:textColor="#99000000" android:ellipsize="end" android:id="@id/vbb" android:layout_width="0.0dip" android:layout_height="17.0dip" android:layout_marginTop="2.0dip" android:text="1023.99 GB · 10000 项 · 2025/05/22 14:00 到期" android:maxLines="1" android:textFontWeight="500" app:aon="@id/vbe" app:ap6="@id/vbe" app:ap9="@id/vbe" />
+        <TextView android:textSize="12.0sp" android:textColor="#99000000" android:ellipsize="end" android:id="@id/vbc" android:layout_width="0.0dip" android:layout_height="17.0dip" android:layout_marginTop="2.0dip" android:text="闪传链接: https://qfile.qq.com/q/rTtSgkLC8K" android:maxLines="1" app:aon="@id/vbe" app:ap6="@id/vbe" app:ap9="@id/vbb" />
+        <View android:id="@id/e_1" android:background="@drawable/qui_common_border_standard_bg" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="0.5dip" android:layout_marginTop="18.0dip" app:aon="@id/vbe" app:ap6="@id/vbe" app:ap9="@id/vbc" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff000000" android:id="@id/vbj" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_marginBottom="32.0dip" android:text="超大文件、极速传输、链接分享" app:aoh="fic" app:ap6="@id/vbe" />
+        <View android:id="@id/vbd" android:background="@drawable/mu8" android:layout_width="84.32999dip" android:layout_height="20.0dip" android:layout_marginBottom="4.0dip" app:aoi="@id/vbj" app:ap6="@id/vbe" />
+        <com.tencent.mobileqq.component.qrcode.QUIColorfulQRCodeView android:id="@id/vbh" android:layout_width="72.0dip" android:layout_height="72.0dip" android:layout_marginBottom="32.0dip" android:layout_marginEnd="24.0dip" app:amh="true" app:aoh="fic" app:aon="fic" />
+        <ImageView android:id="@id/vbi" android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/muf" android:scaleType="fitXY" app:aoh="@id/vbh" app:ap0="@id/vbh" app:ap4="@id/vbh" app:ap_="@id/vbh" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

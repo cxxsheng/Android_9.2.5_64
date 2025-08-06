@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/y8r" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <View android:background="#a6000000" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textSize="20.0dip" android:textColor="@color/al3" android:id="@id/6ay" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="58.0dip" android:text="@string/3mi" app:gf="PingFangSC-Semibold" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/al3" android:id="@id/6ob" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" app:ap0="@id/6ay" app:ap4="@id/6ay" app:ap9="@id/6ay" />
+</androidx.constraintlayout.widget.ConstraintLayout>

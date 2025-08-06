@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="12.0dip" android:paddingEnd="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary_selector_brand_standard" android:ellipsize="end" android:id="@id/2ni" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:maxLines="1" android:includeFontPadding="false" app:ap6="fic" app:ap_="fic" />
+    <View android:id="@id/2pd" android:background="@drawable/qui_common_brand_standard_bg" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="2.0dip" android:layout_marginTop="6.0dip" android:layout_marginBottom="9.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/2ni" />
+    <ImageView android:id="@id/1t1" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_lock_selector_brand_standard" android:layout_marginStart="2.0dip" app:aoh="@id/2ni" app:aoo="@id/1t2" app:ap5="@id/2ni" app:ap_="@id/2ni" />
+    <com.tencent.biz.qqcircle.immersive.personal.widget.QFSPersonalPushRedPointView android:id="@id/1t2" android:visibility="gone" android:layout_width="9.0dip" android:layout_height="9.0dip" android:layout_marginTop="4.0dip" android:src="@drawable/ncp" android:scaleType="centerCrop" android:layout_marginStart="2.0dip" app:aon="fic" app:ap5="@id/1t1" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

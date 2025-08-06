@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:layout_height="fill_parent" android:shape="rectangle">
+            <gradient android:startColor="@color/guild_discovery_topic_gradient_start_color" android:endColor="@color/guild_discovery_topic_gradient_end_color" android:angle="90.0" android:type="linear" />
+            <padding android:top="@dimen/ml" android:right="@dimen/ml" />
+            <corners android:radius="@dimen/ni" />
+        </shape>
+    </item>
+    <item>
+        <shape android:layout_height="fill_parent" android:shape="rectangle">
+            <gradient android:startColor="@color/guild_discovery_topic_gradient_start_color" android:endColor="@color/guild_discovery_topic_gradient_end_color" android:angle="135.0" android:type="linear" />
+            <padding android:left="@dimen/ml" android:bottom="@dimen/ml" />
+            <corners android:radius="@dimen/ni" />
+        </shape>
+    </item>
+    <item>
+        <shape android:layout_height="fill_parent" android:shape="rectangle">
+            <solid android:color="@color/qui_common_fill_light_secondary" />
+            <corners android:radius="@dimen/ni" />
+        </shape>
+    </item>
+</layer-list>

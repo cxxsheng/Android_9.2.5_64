@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:background="@drawable/guild_set_top_bg_selector" android:layout_width="wrap_content" android:layout_height="71.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/icon" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginTop="7.0dip" android:src="@drawable/guild_set_cancel_top" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:gravity="center" android:id="@id/x_r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="37.0dip" android:layout_marginBottom="11.0dip" android:minWidth="48.0dip" android:text="@string/0g2" android:singleLine="true" android:includeFontPadding="false" android:fontFamily="PingFangSC-Regular" android:textAlignment="center" />
+</FrameLayout>

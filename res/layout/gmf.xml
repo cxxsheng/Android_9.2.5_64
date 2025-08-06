@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_vertical" android:id="@id/27g" android:background="@drawable/qui_common_fill_allblack_strong_bg_corner_4" android:layout_width="fill_parent" android:layout_height="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.RoundImageView android:id="@id/284" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@drawable/ncu" android:layout_marginStart="12.0dip" app:aoh="fic" app:ap0="fic" app:ap_="fic" app:b2d="4.0dip" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="12.0dip" android:layout_marginEnd="14.0dip" app:aoh="fic" app:ap1="@id/284" app:ap3="@id/281" app:ap_="fic">
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/285" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="参与打卡，发现新鲜事" android:maxLines="1" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/283" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:text="我们帮你推荐给更多朋友哦~" android:maxLines="1" />
+    </LinearLayout>
+    <ImageView android:id="@id/282" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginTop="2.0dip" android:src="@drawable/qui_close_icon_tertiary" android:layout_marginEnd="2.0dip" app:aon="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_button_text_primary_default" android:ellipsize="end" android:gravity="center" android:id="@id/281" android:background="@drawable/qui_button_bg_primary_default_bg_corner_4" android:layout_width="wrap_content" android:layout_height="32.0dip" android:minWidth="76.0dip" android:text="发布" android:maxLines="1" android:layout_marginEnd="14.0dip" app:aoh="fic" app:aon="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

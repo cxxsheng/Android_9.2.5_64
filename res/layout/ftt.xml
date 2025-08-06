@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.pubaccount.weishi.view.WSViewPager android:id="@id/7ms" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:id="@id/7m9" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <ImageView android:id="@id/7lu" android:paddingLeft="@dimen/mp" android:paddingTop="@dimen/mp" android:paddingRight="@dimen/mp" android:paddingBottom="@dimen/mp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/m70" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:contentDescription="@string/7vl" />
+        <LinearLayout android:orientation="horizontal" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_centerInParent="true">
+            <com.tencent.mobileqq.kandian.base.view.widget.KandianUrlImageView android:layout_gravity="center_vertical" android:id="@id/7m3" android:visibility="gone" android:layout_width="@dimen/n7" android:layout_height="@dimen/n7" android:layout_marginLeft="@dimen/mw" android:layout_marginRight="@dimen/mw" />
+        </LinearLayout>
+        <com.tencent.biz.pubaccount.weishi.view.nav.WSNavigationBar android:id="@id/tgq" android:layout_width="120.0dip" android:layout_height="fill_parent" android:layout_alignParentBottom="true" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/7lx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="15.0dip" android:src="@drawable/m75" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ViewStub android:id="@id/7mu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="52.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <View android:id="@id/7mc" android:background="#33979797" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <ViewStub android:layout_gravity="bottom|center|right" android:id="@id/7mv" android:layout="@layout/fu1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/mw" android:layout_marginRight="@dimen/mw" android:layout_marginBottom="@dimen/n5" />
+</FrameLayout>

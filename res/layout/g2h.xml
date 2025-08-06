@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/z40" android:background="@drawable/qui_common_bg_bottom_light_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center_horizontal" android:id="@id/0wb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="10.0dip">
+        <com.tencent.mobileqq.vas.ui.VasPagView android:id="@id/tmi" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+        <com.tencent.biz.qqcircle.widgets.QFSPressEffectImageView android:id="@id/aga" android:background="@drawable/qvideo_skin_icon_general_close_light" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="35.0dip" android:layout_marginRight="10.0dip" app:ap4="@id/tmi" app:ap_="@id/tmi" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.tencent.biz.qqcircle.immersive.personal.widget.QFSPersonalQzoneAlumView android:id="@id/03q" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+</LinearLayout>

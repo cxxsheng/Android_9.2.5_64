@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/guild_media_app_authorize_dialog_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_horizontal" android:background="@drawable/guild_dialog_center_gray_bar" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" android:backgroundTint="@color/guild_skin_audio_drag_top_bar" />
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/guild_aio_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="第三方应用授权示例" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/guild_api_color_999999_5d6064" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="16.0dip" android:text="可发起活动的成员将被允许授权第三方应用互动应用必要权限：" android:layout_marginHorizontal="16.0dip" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/guild_media_third_app_permission_example_background" android:paddingLeft="16.0dip" android:paddingTop="15.0dip" android:paddingRight="16.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="45.0dip" android:layout_marginHorizontal="16.0dip" android:paddingHorizontal="16.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/guild_media_third_app_default_icon" />
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/guild_aio_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:text="第三方应用" />
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/guild_aio_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="申请获取以下权限" />
+        </LinearLayout>
+        <View android:background="@drawable/guild_dialog_center_gray_bar" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="15.0dip" android:layout_marginBottom="12.0dip" android:backgroundTint="@color/guild_skin_color_dedfe0" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:textColor="@color/guild_aio_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="· 在当前音视频子频道内自定义上麦规则\n· 修改当前音视频子频道互动应用状态\n· 订阅当前音视频子频道互动消息关键词\n· 在音视频子频道发送应用消息" android:lineSpacingExtra="8.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

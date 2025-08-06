@@ -1,0 +1,441 @@
+.class public Lcom/tencent/xweb/XWebCoreWrapper;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/luggage/wxa/uq/d;
+
+
+# static fields
+.field public static final TAG:Ljava/lang/String; = "XWebCoreWrapper"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getBridgeClass(Ljava/lang/String;)Ljava/lang/Class;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            ")",
+            "Ljava/lang/Class<",
+            "*>;"
+        }
+    .end annotation
+
+    .line 1
+    :try_start_0
+    invoke-virtual {p0}, Lcom/tencent/xweb/XWebCoreWrapper;->getWebViewCoreClassLoader()Ljava/lang/ClassLoader;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 8
+    .line 9
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {p0}, Lcom/tencent/xweb/XWebCoreWrapper;->getBridgePackageName()Ljava/lang/String;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v2
+
+    .line 16
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 17
+    .line 18
+    .line 19
+    const-string/jumbo v2, "."
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v1
+
+    .line 32
+    invoke-virtual {v0, v1}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 36
+    return-object p1
+
+    .line 37
+    :catchall_0
+    move-exception v0
+
+    .line 38
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 39
+    .line 40
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 41
+    .line 42
+    .line 43
+    const-string/jumbo v2, "getBridgeClass failed, class:"
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 47
+    .line 48
+    .line 49
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 50
+    .line 51
+    .line 52
+    const-string/jumbo p1, ", error:"
+
+    .line 53
+    .line 54
+    .line 55
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 59
+    .line 60
+    .line 61
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object p1
+
+    .line 65
+    const-string/jumbo v0, "XWebCoreWrapper"
+
+    .line 66
+    .line 67
+    .line 68
+    invoke-static {v0, p1}, Lcom/tencent/luggage/wxa/br/x0;->f(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 69
+    .line 70
+    .line 71
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 72
+    return-object p1
+.end method
+
+.method public getBridgeObject(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
+
+    .line 1
+    :try_start_0
+    new-instance v0, Lcom/tencent/luggage/wxa/br/g0;
+
+    .line 2
+    .line 3
+    const-string/jumbo v1, "getBridge"
+
+    .line 4
+    .line 5
+    .line 6
+    const/4 v2, 0x0
+
+    .line 7
+    new-array v3, v2, [Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    invoke-direct {v0, p1, v1, v3}, Lcom/tencent/luggage/wxa/br/g0;-><init>(Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;)V
+
+    .line 10
+    .line 11
+    .line 12
+    new-array v1, v2, [Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    invoke-virtual {v0, v1}, Lcom/tencent/luggage/wxa/br/g0;->a([Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 18
+    return-object p1
+
+    .line 19
+    :catchall_0
+    move-exception v0
+
+    .line 20
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 23
+    .line 24
+    .line 25
+    const-string/jumbo v2, "getBridgeObject failed, object:"
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 32
+    .line 33
+    .line 34
+    const-string/jumbo p1, ", error:"
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 41
+    .line 42
+    .line 43
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object p1
+
+    .line 47
+    const-string/jumbo v0, "XWebCoreWrapper"
+
+    .line 48
+    .line 49
+    .line 50
+    invoke-static {v0, p1}, Lcom/tencent/luggage/wxa/br/x0;->f(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 51
+    .line 52
+    .line 53
+    const/4 p1, 0x0
+
+    .line 54
+    return-object p1
+.end method
+
+.method public getBridgePackageName()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return-object v0
+.end method
+
+.method public getClass(Ljava/lang/String;)Ljava/lang/Class;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            ")",
+            "Ljava/lang/Class<",
+            "*>;"
+        }
+    .end annotation
+
+    .line 1
+    :try_start_0
+    invoke-virtual {p0}, Lcom/tencent/xweb/XWebCoreWrapper;->getWebViewCoreClassLoader()Ljava/lang/ClassLoader;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, p1}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 11
+    return-object p1
+
+    .line 12
+    :catchall_0
+    move-exception v0
+
+    .line 13
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 14
+    .line 15
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 16
+    .line 17
+    .line 18
+    const-string/jumbo v2, "getClass failed, class:"
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 25
+    .line 26
+    .line 27
+    const-string/jumbo p1, ", error:"
+
+    .line 28
+    .line 29
+    .line 30
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object p1
+
+    .line 40
+    const-string/jumbo v0, "XWebCoreWrapper"
+
+    .line 41
+    .line 42
+    .line 43
+    invoke-static {v0, p1}, Lcom/tencent/luggage/wxa/br/x0;->f(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 44
+    .line 45
+    .line 46
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 47
+    return-object p1
+.end method
+
+.method public getWebViewCoreClassLoader()Ljava/lang/ClassLoader;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return-object v0
+.end method
+
+.method public hasFeature(I)Z
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    return p1
+.end method
+
+.method public invokeNativeChannel(I[Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    return p1
+.end method
+
+.method public invokeRuntimeChannel(I[Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    return-object p1
+.end method

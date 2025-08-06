@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.widgets.QFSPressEffectImageView android:layout_gravity="bottom|center|right" android:id="@id/1pd" android:visibility="visible" android:layout_width="90.0dip" android:layout_height="90.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="39.0dip" android:src="@drawable/klw" android:scaleType="centerInside" />
+</merge>

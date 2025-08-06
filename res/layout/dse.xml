@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/main" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/5q8" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/fe5" />
+    <TextView android:textSize="@dimen/dia" android:id="@id/6bj" android:padding="@dimen/dik" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/7uv" android:layout_centerInParent="true" />
+    <ProgressBar android:id="@id/g1o" android:visibility="gone" android:layout_width="100.0dip" android:layout_height="100.0dip" android:layout_centerInParent="true" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/i4l" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/5q8" />
+    <com.tencent.image_picker.imagepicker.view.SnackBarView android:id="@id/uxs" android:background="@color/cy2" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_alignBottom="@id/i4l" android:layout_alignParentBottom="true" />
+</RelativeLayout>

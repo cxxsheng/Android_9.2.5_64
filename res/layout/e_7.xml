@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout android:id="@id/3rh" android:background="@drawable/skin_background_theme_version2" android:layout_width="fill_parent" android:layout_height="fill_parent" app:b_s="true" app:ba0="false" app:ba4="true" app:ba8="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/49z" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff878b99" android:gravity="center" android:layout_gravity="center" android:id="@id/bwv" android:focusable="true" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/b82" android:drawableTop="@drawable/e99" android:drawablePadding="6.0dip" android:layout_centerInParent="true" />
+    </FrameLayout>
+</com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout>

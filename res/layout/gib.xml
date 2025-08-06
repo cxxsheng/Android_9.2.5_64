@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.immersive.datacardcover.widget.QFSPersonalCoverPreviewView android:id="@id/25w" android:background="@drawable/klr" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleRoundImageView android:id="@id/74j" android:background="@drawable/kls" android:layout_width="88.0dip" android:layout_height="88.0dip" android:layout_marginTop="17.0dip" android:layout_marginStart="16.0dip" app:ap6="fic" app:ap_="fic" />
+    <View android:background="#ff222222" android:layout_width="71.0dip" android:layout_height="16.0dip" android:layout_marginTop="25.0dip" android:layout_marginStart="12.0dip" app:ap5="@id/74j" app:ap_="@id/74j" />
+    <View android:background="#ff222222" android:layout_width="156.0dip" android:layout_height="16.0dip" android:layout_marginTop="47.0dip" android:layout_marginStart="12.0dip" app:ap5="@id/74j" app:ap_="@id/74j" />
+    <View android:background="#ff222222" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="42.0dip" android:layout_marginEnd="16.0dip" app:aon="fic" app:ap_="fic" />
+    <View android:background="#ff222222" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="64.0dip" android:layout_marginEnd="16.0dip" app:aon="fic" app:ap_="fic" />
+    <View android:background="#ff222222" android:layout_width="fill_parent" android:layout_height="16.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="121.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <View android:background="#ff222222" android:layout_width="168.0dip" android:layout_height="16.0dip" android:layout_marginTop="149.0dip" android:layout_marginStart="16.0dip" app:ap6="fic" app:ap_="fic" />
+</com.tencent.biz.qqcircle.immersive.datacardcover.widget.QFSPersonalCoverPreviewView>

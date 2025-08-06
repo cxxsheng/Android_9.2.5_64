@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="21.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.storage.view.pv.LoadingProgressView android:layout_gravity="center" android:id="@id/z1e" android:layout_width="277.0dip" android:layout_height="277.0dip" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/482" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.storage.view.rtv.RollingTextView android:id="@id/483" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.tencent.storage.view.rtv.RollingTextView android:layout_gravity="bottom" android:id="@id/484" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" />
+        </LinearLayout>
+        <TextView android:textSize="12.0dip" android:textColor="@color/skin_storage_size_text_color" android:id="@id/6lz" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</FrameLayout>

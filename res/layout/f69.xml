@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:background="@drawable/qui_common_bg_middle_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:gravity="center" android:id="@id/vy4" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="9.5dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="17.299988dip" android:text="@string/1e0" android:layout_centerInParent="true" android:layout_marginHorizontal="16.0dip" style="@style/a5x" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xbn" android:layout_width="fill_parent" android:layout_height="77.0dip">
+        <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="27.0dip" android:text="取消" android:includeFontPadding="false" android:stateListAnimator="@animator/n" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary_light" android:id="@id/4hs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:text="已选择：22人" android:includeFontPadding="false" app:aoh="@id/3ss" app:ap3="@id/3ss" app:ap_="@id/3ss" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:gravity="center" android:id="@id/3ss" android:layout_width="88.0dip" android:layout_height="29.0dip" android:layout_marginTop="20.699982dip" android:layout_marginRight="16.0dip" android:text="移出频道" app:ap4="fic" app:ap_="fic" style="@style/a6d" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

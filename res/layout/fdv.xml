@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ujo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/osk" android:scaleType="centerCrop" />
+    <TextView android:textSize="@dimen/bjx" android:textColor="@color/anm" android:id="@id/4_y" android:text="@string/6k4" android:singleLine="false" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="@style/a7x" />
+    <com.tencent.luggage.scanner.scanner.ui.widget.ScannerFlashSwitcher android:id="@id/4a0" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <LinearLayout android:id="@id/4ga" android:background="@drawable/osj" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginRight="@dimen/bkp" android:layout_marginBottom="@dimen/bkq" android:layout_alignParentRight="true" android:layout_alignParentBottom="true">
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:padding="@dimen/blb" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/ohh" app:aki="@color/ano" />
+    </LinearLayout>
+    <TextView android:textSize="28.0dip" android:textColor="@color/b22" android:id="@id/4_z" android:paddingBottom="@dimen/da5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:shadowColor="@color/b1f" android:shadowRadius="10.0" android:layout_centerInParent="true" />
+</merge>

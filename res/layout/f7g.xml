@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/b8q" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/54o" android:layout_width="fill_parent" android:layout_height="37.0dip" android:layout_marginTop="@dimen/mp">
+        <TextView android:textSize="@dimen/d9m" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/43n" android:clickable="false" android:layout_width="0.0dip" android:layout_height="@dimen/n2" android:singleLine="true" android:layout_weight="1.0" android:layout_marginStart="@dimen/ms" android:layout_marginEnd="@dimen/ni" />
+        <com.tencent.mobileqq.guild.widget.GuildSwitchButton android:layout_gravity="center_vertical" android:id="@id/waj" android:clickable="false" android:layout_width="47.0dip" android:layout_height="26.0dip" android:layout_marginRight="16.0dip" app:am4="false" />
+    </LinearLayout>
+</LinearLayout>

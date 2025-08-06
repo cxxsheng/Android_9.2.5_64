@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/twj" android:layout_width="42.0dip" android:layout_height="42.0dip" android:scaleType="fitCenter" app:aoi="@id/twn" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <ImageView android:id="@id/twi" android:layout_width="30.0dip" android:layout_height="30.0dip" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <TextView android:textSize="30.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/twh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" app:aoh="@id/twj" app:aoo="@id/6tt" app:aox="06p" app:ap6="fic" app:ap_="@id/twj" />
+    <TextView android:textSize="14.0sp" android:textColor="@android:color/white" android:id="@id/twm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:maxLines="1" android:layout_marginStart="2.0dip" app:ap5="@id/twh" app:ap_="@id/twh" />
+    <ImageView android:id="@id/6tt" android:visibility="gone" android:layout_width="8.0dip" android:layout_height="12.0dip" android:src="@drawable/nv1" android:layout_marginStart="4.0dip" app:aoh="@id/twh" app:aon="fic" app:ap5="@id/twh" app:ap_="@id/twh" />
+    <androidx.constraintlayout.widget.Barrier android:id="@id/twl" android:layout_width="wrap_content" android:layout_height="wrap_content" app:a19="abp" app:a87="cell_big_money_res,cell_image_res_container" />
+    <TextView android:textSize="14.0sp" android:textColor="@android:color/white" android:id="@id/twn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" app:aon="fic" app:aox="06p" app:ap6="fic" app:ap9="@id/twl" />
+    <ImageView android:id="@id/twk" android:layout_width="36.0dip" android:layout_height="16.0dip" android:scaleType="fitCenter" android:translationX="16.0dip" android:translationY="-5.0dip" app:aon="@id/twj" app:ap_="@id/twj" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/al3" android:ellipsize="end" android:gravity="center" android:id="@id/twp" android:background="@drawable/lcr" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="18.0dip" android:text="7天免息7天免息7天免息" android:maxLines="1" android:includeFontPadding="false" android:translationX="15.0dip" android:translationY="-5.0dip" android:paddingStart="4.0dip" android:paddingEnd="4.0dip" app:aod="true" app:aon="@id/twj" app:ap_="@id/twj" />
+    <ImageView android:id="@id/twq" android:visibility="gone" android:layout_width="9.0dip" android:layout_height="9.0dip" android:src="@drawable/nv5" android:translationX="4.5dip" android:translationY="-2.5dip" app:aon="@id/twj" app:ap_="@id/twj" />
+</merge>

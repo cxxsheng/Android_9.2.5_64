@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:paddingRight="@dimen/c54" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QFSFollowView android:textSize="14.0dip" android:textStyle="bold" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/0uc" android:layout_width="@dimen/d1r" android:layout_height="@dimen/d1q" app:b30="@drawable/qui_button_bg_secondary_disable_bg_corner_4_border_1" app:b31="@drawable/qui_button_bg_secondary_disable_bg_corner_4_border_1" app:b32="@drawable/qui_button_bg_secondary_default_bg_corner_4_border_1" app:b33="@color/qui_button_text_secondary_default" app:b3k="@drawable/qui_button_bg_primary_default_bg_corner_4" app:b3l="@color/qui_button_text_primary_default" />
+</LinearLayout>

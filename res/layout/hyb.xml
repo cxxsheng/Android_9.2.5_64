@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:quisecnavbar="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quisecnavbar.QUISecNavBar android:id="@id/jo9" android:layout_width="fill_parent" android:layout_height="wrap_content" quisecnavbar:a4_="@string/6k7" quisecnavbar:a4a="jfo" quisecnavbar:aqe="xoa" quisecnavbar:b58="xoa" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/i4m" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_below="@id/jo9" android:layout_marginHorizontal="16.0dip" />
+    <FrameLayout android:id="@id/loading_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/jo9" />
+    <FrameLayout android:id="@id/bwi" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/jo9" />
+</RelativeLayout>

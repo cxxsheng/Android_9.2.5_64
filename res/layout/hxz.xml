@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="96.0dip" android:text="暂无通知" android:contentDescription="暂无通知"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

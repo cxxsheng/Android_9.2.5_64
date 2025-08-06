@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/lj4" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="32.0dip" android:layout_marginRight="20.0dip">
+        <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/t51" android:layout_width="26.0dip" android:layout_height="26.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/t52" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:maxLines="1" android:layout_toRightOf="@id/t51" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/t60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="20.0dip" android:text="@string/6f6" android:includeFontPadding="false" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="20.0dip">
+        <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/t55" android:layout_width="40.0dip" android:layout_height="40.0dip" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip">
+            <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/t56" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="QQ个人信息" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.google.android.flexbox.FlexboxLayout android:layout_gravity="bottom" android:paddingLeft="16.0dip" android:paddingTop="44.0dip" android:paddingRight="16.0dip" android:paddingBottom="40.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:7v="vhx" app:af9="47w" app:ank="vhx" app:ao7="4za">
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/t50" android:layout_width="wrap_content" android:layout_height="45.0dip" android:layout_marginRight="6.0dip" android:text="@string/igj" app:a3n="tco" app:a3u="4f5" app:apl="1.0" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/t4o" android:layout_width="wrap_content" android:layout_height="45.0dip" android:layout_marginLeft="6.0dip" android:text="@string/igh" app:a3n="tco" app:a3u="0kp" app:apl="1.0" />
+    </com.google.android.flexbox.FlexboxLayout>
+</LinearLayout>

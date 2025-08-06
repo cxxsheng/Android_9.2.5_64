@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/wkd" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.media.widget.RoundCornerLayout android:id="@id/ifh" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/y98" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="centerCrop" />
+    </com.tencent.mobileqq.guild.media.widget.RoundCornerLayout>
+    <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/yll" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/6ib" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.9" />
+        <ProgressBar android:id="@id/6ia" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_marginTop="10.0dip" android:max="100" android:progressDrawable="@drawable/guild_feed_publish_progress" android:layout_below="@id/6ib" android:paddingStart="@dimen/c8a" android:paddingEnd="@dimen/c8a" style="?android:progressBarStyleHorizontal" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_link" android:id="@id/k60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:layout_above="@id/6ia" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/ylk" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip">
+        <FrameLayout android:id="@id/ylr" android:background="@drawable/guild_feed_progress_item_retry_bg" android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:layout_centerVertical="true">
+            <ImageView android:layout_gravity="center" android:id="@id/ydg" android:layout_width="11.0dip" android:layout_height="11.0dip" android:src="@drawable/qui_refresh" />
+        </FrameLayout>
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_feedback_error" android:id="@id/6jt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="@string/0si" android:layout_toRightOf="@id/ylr" android:layout_centerVertical="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_link" android:id="@id/6bc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/0ow" android:layout_toLeftOf="@id/762" android:layout_centerVertical="true" />
+        <View android:id="@id/762" android:background="@color/bpe" android:layout_width="1.0dip" android:layout_height="13.0dip" android:layout_marginLeft="9.0dip" android:layout_marginRight="9.0dip" android:layout_toLeftOf="@id/697" android:layout_centerVertical="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_link" android:id="@id/697" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</LinearLayout>

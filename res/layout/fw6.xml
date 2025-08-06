@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xgh" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/jo9" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/adk" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoi="@id/xgd" app:ap0="fic" app:ap4="fic" app:ap9="@id/jo9" app:apa="0.3">
+        <ImageView android:id="@id/xgg" android:visibility="gone" android:layout_width="54.0dip" android:layout_height="54.0dip" />
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/xgj" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/xge" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="32.0dip" />
+        <FrameLayout android:id="@id/v56" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginRight="32.0dip" />
+    </LinearLayout>
+    <Button android:textSize="17.0sp" android:textColor="@color/al3" android:id="@id/xgd" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="43.0dip" android:layout_marginBottom="30.0dip" android:text="@string/67p" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:aoi="@id/xgi" app:ap0="fic" app:ap4="fic" app:apn="0.0dip" style="@style/ay3" />
+    <TextView android:textSize="14.0sp" android:textColor="#ff0099ff" android:id="@id/xgi" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="20.0dip" app:aoh="@id/tgb" app:ap0="fic" app:ap4="fic" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/tgb" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoq="40.0dip" />
+</androidx.constraintlayout.widget.ConstraintLayout>

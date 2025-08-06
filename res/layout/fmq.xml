@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:focusable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minWidth="@dimen/c94"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/z75" android:layout_width="@dimen/c94" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/mw" android:minHeight="57.0dip" android:importantForAccessibility="yes">
+        <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/icon" android:layout_width="@dimen/n9" android:layout_height="@dimen/n9" android:layout_marginBottom="@dimen/nh" android:layout_centerHorizontal="true" android:importantForAccessibility="no" />
+        <View android:id="@id/z6k" android:background="@drawable/qui_common_overlay_standard_secondary_oval_selector" android:duplicateParentState="true" android:layout_width="@dimen/n9" android:layout_height="@dimen/n9" android:layout_centerHorizontal="true" android:importantForAccessibility="no" />
+        <com.tencent.mobileqq.widget.QColorNickTextView android:textSize="@dimen/aw3" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/f5e" android:layout_width="wrap_content" android:layout_height="@dimen/c8j" android:maxWidth="@dimen/c91" android:singleLine="true" android:includeFontPadding="false" android:layout_below="@id/icon" android:layout_centerHorizontal="true" android:importantForAccessibility="no" />
+    </RelativeLayout>
+</RelativeLayout>

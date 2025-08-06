@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="false">
+        <shape android:shape="oval">
+            <stroke android:width="1.0dip" android:color="@color/qui_common_border_standard" />
+            <size android:height="54.0dip" android:width="54.0dip" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape android:shape="oval">
+            <stroke android:width="1.0dip" android:color="@color/qui_common_border_standard" />
+            <solid android:color="@color/qui_common_overlay_light" />
+            <size android:height="54.0dip" android:width="54.0dip" />
+        </shape>
+    </item>
+</selector>

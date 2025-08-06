@@ -1,0 +1,729 @@
+.class Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;
+.super Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompatApi23$AuthenticationCallback;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl;->wrapCallback(Landroid/content/Context;Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationCallback;)Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompatApi23$AuthenticationCallback;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# static fields
+.field static $redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+
+# instance fields
+.field private mMarkPermanentlyCallbacked:Z
+
+.field final synthetic val$callback:Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationCallback;
+
+.field final synthetic val$context:Landroid/content/Context;
+
+
+# direct methods
+.method constructor <init>(Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationCallback;Landroid/content/Context;)V
+    .locals 3
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$callback:Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationCallback;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$context:Landroid/content/Context;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompatApi23$AuthenticationCallback;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    sget-object v0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 9
+    .line 10
+    if-eqz v0, :cond_0
+
+    .line 11
+    .line 12
+    const/4 v1, 0x1
+
+    .line 13
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v2
+
+    .line 17
+    if-eqz v2, :cond_0
+
+    .line 18
+    .line 19
+    invoke-interface {v0, v1, p0, p1, p2}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+
+    .line 23
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 24
+    iput-boolean p1, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->mMarkPermanentlyCallbacked:Z
+
+    .line 25
+    .line 26
+    return-void
+.end method
+
+
+# virtual methods
+.method public onAuthenticationError(ILjava/lang/CharSequence;)V
+    .locals 4
+
+    .line 1
+    sget-object v0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x2
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0, p1, p2}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;ILjava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :cond_0
+    const-string/jumbo v0, "soter: basic onAuthenticationError"
+
+    .line 17
+    .line 18
+    .line 19
+    const/4 v1, 0x0
+
+    .line 20
+    new-array v2, v1, [Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    const-string/jumbo v3, "Soter.FingerprintManagerCompat"
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-static {v3, v0, v2}, Lcom/tencent/soter/core/model/SLogger;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 26
+    .line 27
+    .line 28
+    iget-boolean v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->mMarkPermanentlyCallbacked:Z
+
+    .line 29
+    .line 30
+    if-eqz v0, :cond_1
+
+    .line 31
+    .line 32
+    return-void
+
+    .line 33
+    :cond_1
+    const/4 v0, 0x1
+
+    .line 34
+    iput-boolean v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->mMarkPermanentlyCallbacked:Z
+
+    .line 35
+    .line 36
+    const/4 v0, 0x5
+
+    .line 37
+    if-ne p1, v0, :cond_2
+
+    .line 38
+    .line 39
+    const-string/jumbo p1, "soter: user cancelled fingerprint authen"
+
+    .line 40
+    .line 41
+    .line 42
+    new-array p2, v1, [Ljava/lang/Object;
+
+    .line 43
+    .line 44
+    invoke-static {v3, p1, p2}, Lcom/tencent/soter/core/model/SLogger;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 45
+    .line 46
+    .line 47
+    iget-object p1, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$callback:Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationCallback;
+
+    .line 48
+    .line 49
+    invoke-virtual {p1}, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationCallback;->onAuthenticationCancelled()V
+
+    .line 50
+    .line 51
+    .line 52
+    return-void
+
+    .line 53
+    :cond_2
+    const/4 v0, 0x7
+
+    .line 54
+    if-ne p1, v0, :cond_4
+
+    .line 55
+    .line 56
+    const-string/jumbo p1, "soter: system call too many trial."
+
+    .line 57
+    .line 58
+    .line 59
+    new-array p2, v1, [Ljava/lang/Object;
+
+    .line 60
+    .line 61
+    invoke-static {v3, p1, p2}, Lcom/tencent/soter/core/model/SLogger;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 62
+    .line 63
+    .line 64
+    iget-object p1, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$context:Landroid/content/Context;
+
+    .line 65
+    .line 66
+    invoke-static {p1}, Lcom/tencent/soter/core/fingerprint/SoterAntiBruteForceStrategy;->isCurrentFailTimeAvailable(Landroid/content/Context;)Z
+
+    .line 67
+    .line 68
+    .line 69
+    move-result p1
+
+    .line 70
+    if-nez p1, :cond_3
+
+    .line 71
+    .line 72
+    iget-object p1, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$context:Landroid/content/Context;
+
+    .line 73
+    .line 74
+    invoke-static {p1}, Lcom/tencent/soter/core/fingerprint/SoterAntiBruteForceStrategy;->isCurrentTweenTimeAvailable(Landroid/content/Context;)Z
+
+    .line 75
+    .line 76
+    .line 77
+    move-result p1
+
+    .line 78
+    if-nez p1, :cond_3
+
+    .line 79
+    .line 80
+    invoke-static {}, Lcom/tencent/soter/core/fingerprint/SoterAntiBruteForceStrategy;->isSystemHasAntiBruteForce()Z
+
+    .line 81
+    .line 82
+    .line 83
+    move-result p1
+
+    .line 84
+    if-nez p1, :cond_3
+
+    .line 85
+    .line 86
+    iget-object p1, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$context:Landroid/content/Context;
+
+    .line 87
+    .line 88
+    invoke-static {p1}, Lcom/tencent/soter/core/fingerprint/SoterAntiBruteForceStrategy;->freeze(Landroid/content/Context;)V
+
+    .line 89
+    .line 90
+    .line 91
+    :cond_3
+    iput-boolean v1, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->mMarkPermanentlyCallbacked:Z
+
+    .line 92
+    .line 93
+    const/16 p1, 0x2844
+
+    .line 94
+    .line 95
+    const-string/jumbo p2, "Too many failed times"
+
+    .line 96
+    .line 97
+    .line 98
+    invoke-virtual {p0, p1, p2}, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->onAuthenticationError(ILjava/lang/CharSequence;)V
+
+    .line 99
+    .line 100
+    .line 101
+    return-void
+
+    .line 102
+    :cond_4
+    iget-object v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$callback:Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationCallback;
+
+    .line 103
+    .line 104
+    invoke-virtual {v0, p1, p2}, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationCallback;->onAuthenticationError(ILjava/lang/CharSequence;)V
+
+    .line 105
+    .line 106
+    .line 107
+    return-void
+.end method
+
+.method public onAuthenticationFailed()V
+    .locals 4
+
+    .line 1
+    sget-object v0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x5
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :cond_0
+    const-string/jumbo v0, "soter: basic onAuthenticationFailed"
+
+    .line 17
+    .line 18
+    .line 19
+    const/4 v1, 0x0
+
+    .line 20
+    new-array v2, v1, [Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    const-string/jumbo v3, "Soter.FingerprintManagerCompat"
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-static {v3, v0, v2}, Lcom/tencent/soter/core/model/SLogger;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 26
+    .line 27
+    .line 28
+    iget-boolean v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->mMarkPermanentlyCallbacked:Z
+
+    .line 29
+    .line 30
+    if-eqz v0, :cond_1
+
+    .line 31
+    .line 32
+    return-void
+
+    .line 33
+    :cond_1
+    iget-object v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$context:Landroid/content/Context;
+
+    .line 34
+    .line 35
+    invoke-static {p0, v0}, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl;->access$000(Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompatApi23$AuthenticationCallback;Landroid/content/Context;)Z
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v0
+
+    .line 39
+    if-nez v0, :cond_3
+
+    .line 40
+    .line 41
+    invoke-static {}, Lcom/tencent/soter/core/fingerprint/SoterAntiBruteForceStrategy;->isSystemHasAntiBruteForce()Z
+
+    .line 42
+    .line 43
+    .line 44
+    move-result v0
+
+    .line 45
+    if-nez v0, :cond_2
+
+    .line 46
+    .line 47
+    iget-object v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$context:Landroid/content/Context;
+
+    .line 48
+    .line 49
+    invoke-static {v0}, Lcom/tencent/soter/core/fingerprint/SoterAntiBruteForceStrategy;->addFailTime(Landroid/content/Context;)V
+
+    .line 50
+    .line 51
+    .line 52
+    iget-object v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$context:Landroid/content/Context;
+
+    .line 53
+    .line 54
+    invoke-static {v0}, Lcom/tencent/soter/core/fingerprint/SoterAntiBruteForceStrategy;->isCurrentFailTimeAvailable(Landroid/content/Context;)Z
+
+    .line 55
+    .line 56
+    .line 57
+    move-result v0
+
+    .line 58
+    if-nez v0, :cond_2
+
+    .line 59
+    .line 60
+    const-string/jumbo v0, "soter: too many fail trials"
+
+    .line 61
+    .line 62
+    .line 63
+    new-array v1, v1, [Ljava/lang/Object;
+
+    .line 64
+    .line 65
+    invoke-static {v3, v0, v1}, Lcom/tencent/soter/core/model/SLogger;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 66
+    .line 67
+    .line 68
+    iget-object v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$context:Landroid/content/Context;
+
+    .line 69
+    .line 70
+    invoke-static {v0}, Lcom/tencent/soter/core/fingerprint/SoterAntiBruteForceStrategy;->freeze(Landroid/content/Context;)V
+
+    .line 71
+    .line 72
+    .line 73
+    invoke-static {p0}, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl;->access$200(Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompatApi23$AuthenticationCallback;)V
+
+    .line 74
+    .line 75
+    .line 76
+    return-void
+
+    .line 77
+    :cond_2
+    iget-object v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$callback:Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationCallback;
+
+    .line 78
+    .line 79
+    invoke-virtual {v0}, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationCallback;->onAuthenticationFailed()V
+
+    .line 80
+    .line 81
+    .line 82
+    :cond_3
+    return-void
+.end method
+
+.method public onAuthenticationHelp(ILjava/lang/CharSequence;)V
+    .locals 3
+
+    .line 1
+    sget-object v0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x3
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0, p1, p2}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;ILjava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 17
+    new-array v0, v0, [Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    const-string/jumbo v1, "Soter.FingerprintManagerCompat"
+
+    .line 20
+    .line 21
+    .line 22
+    const-string/jumbo v2, "soter: basic onAuthenticationHelp"
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-static {v1, v2, v0}, Lcom/tencent/soter/core/model/SLogger;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 26
+    .line 27
+    .line 28
+    iget-boolean v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->mMarkPermanentlyCallbacked:Z
+
+    .line 29
+    .line 30
+    if-eqz v0, :cond_1
+
+    .line 31
+    .line 32
+    return-void
+
+    .line 33
+    :cond_1
+    iget-object v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$context:Landroid/content/Context;
+
+    .line 34
+    .line 35
+    invoke-static {p0, v0}, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl;->access$000(Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompatApi23$AuthenticationCallback;Landroid/content/Context;)Z
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v0
+
+    .line 39
+    if-nez v0, :cond_2
+
+    .line 40
+    .line 41
+    iget-object v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$callback:Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationCallback;
+
+    .line 42
+    .line 43
+    invoke-virtual {v0, p1, p2}, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationCallback;->onAuthenticationHelp(ILjava/lang/CharSequence;)V
+
+    .line 44
+    .line 45
+    .line 46
+    :cond_2
+    return-void
+.end method
+
+.method public onAuthenticationSucceeded(Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompatApi23$AuthenticationResultInternal;)V
+    .locals 3
+
+    .line 1
+    sget-object v0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x4
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0, p1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 17
+    new-array v0, v0, [Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    const-string/jumbo v1, "Soter.FingerprintManagerCompat"
+
+    .line 20
+    .line 21
+    .line 22
+    const-string/jumbo v2, "soter: basic onAuthenticationSucceeded"
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-static {v1, v2, v0}, Lcom/tencent/soter/core/model/SLogger;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 26
+    .line 27
+    .line 28
+    iget-boolean v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->mMarkPermanentlyCallbacked:Z
+
+    .line 29
+    .line 30
+    if-eqz v0, :cond_1
+
+    .line 31
+    .line 32
+    return-void
+
+    .line 33
+    :cond_1
+    iget-object v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$context:Landroid/content/Context;
+
+    .line 34
+    .line 35
+    invoke-static {p0, v0}, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl;->access$000(Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompatApi23$AuthenticationCallback;Landroid/content/Context;)Z
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v0
+
+    .line 39
+    if-nez v0, :cond_3
+
+    .line 40
+    .line 41
+    invoke-static {}, Lcom/tencent/soter/core/fingerprint/SoterAntiBruteForceStrategy;->isSystemHasAntiBruteForce()Z
+
+    .line 42
+    .line 43
+    .line 44
+    move-result v0
+
+    .line 45
+    if-nez v0, :cond_2
+
+    .line 46
+    .line 47
+    iget-object v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$context:Landroid/content/Context;
+
+    .line 48
+    .line 49
+    invoke-static {v0}, Lcom/tencent/soter/core/fingerprint/SoterAntiBruteForceStrategy;->unFreeze(Landroid/content/Context;)V
+
+    .line 50
+    .line 51
+    .line 52
+    :cond_2
+    const/4 v0, 0x1
+
+    .line 53
+    iput-boolean v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->mMarkPermanentlyCallbacked:Z
+
+    .line 54
+    .line 55
+    iget-object v0, p0, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl$1;->val$callback:Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationCallback;
+
+    .line 56
+    .line 57
+    new-instance v1, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationResult;
+
+    .line 58
+    .line 59
+    invoke-virtual {p1}, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompatApi23$AuthenticationResultInternal;->getCryptoObject()Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompatApi23$CryptoObject;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object p1
+
+    .line 63
+    invoke-static {p1}, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$Api23FingerprintManagerCompatImpl;->access$100(Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompatApi23$CryptoObject;)Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$CryptoObject;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object p1
+
+    .line 67
+    invoke-direct {v1, p1}, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationResult;-><init>(Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$CryptoObject;)V
+
+    .line 68
+    .line 69
+    .line 70
+    invoke-virtual {v0, v1}, Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationCallback;->onAuthenticationSucceeded(Lcom/tencent/soter/core/fingerprint/FingerprintManagerCompat$AuthenticationResult;)V
+
+    .line 71
+    .line 72
+    .line 73
+    :cond_3
+    return-void
+.end method

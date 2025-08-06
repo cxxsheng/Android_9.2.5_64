@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/y_h" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <View android:id="@id/75j" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="20.0dip" />
+    <com.tencent.biz.qqcircle.richframework.part.block.base.RefreshHeaderView android:id="@id/yw2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="114.0dip" android:layout_marginBottom="78.0dip" app:b4o="abp" app:sw="@color/cj6" />
+    <View android:layout_gravity="bottom" android:background="@drawable/qui_common_bg_bottom_light_bg" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="@dimen/d24" />
+</FrameLayout>

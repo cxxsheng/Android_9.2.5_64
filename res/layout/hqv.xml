@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/47a" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/enf" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="-20.0dip" android:layout_above="@id/u_7" />
+    <RelativeLayout android:id="@id/u_7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <TextView android:textSize="17.0dip" android:textColor="#ff00cafc" android:gravity="center_vertical" android:id="@id/trx" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="56.0dip" android:text="取消" />
+        <TextView android:textSize="17.0dip" android:textColor="#ff00cafc" android:gravity="center_vertical" android:id="@id/b7n" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="56.0dip" android:text="确定" android:layout_alignParentRight="true" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="168.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:layout_below="@id/trx">
+            <View android:layout_gravity="center" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="56.0dip" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <com.tencent.mobileqq.remind.widget.WheelView android:id="@id/vcq" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+                <com.tencent.mobileqq.remind.widget.WheelView android:id="@id/4ev" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+            </LinearLayout>
+        </FrameLayout>
+    </RelativeLayout>
+</RelativeLayout>

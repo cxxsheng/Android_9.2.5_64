@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ik9" android:background="@drawable/skin_searchbar_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:clickable="true" layout="@layout/b1x" />
+    </LinearLayout>
+    <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/search_box" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/c92" app:b6b="3ci" />
+    <FrameLayout android:id="@id/ijj" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

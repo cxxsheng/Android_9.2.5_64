@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/udn" android:background="@drawable/guild_qui_common_bg_middle_light_bg_cornor_8" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/ws0" android:layout_width="wrap_content" android:layout_height="@dimen/cbz" android:src="@drawable/qui_halfscreen_default_header_drag_icon" android:scaleType="center" />
+    <TextView android:textSize="18.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:layout_marginBottom="16.0dip" android:text="@string/0h4" android:lineSpacingExtra="4.0dip" />
+    <ImageView android:id="@id/x8b" android:layout_width="388.0dip" android:layout_height="318.6953dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:adjustViewBounds="true" android:layout_marginHorizontal="20.0dip" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/agd" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="28.0dip" android:layout_marginRight="20.0dip" android:text="@string/0h3" android:layout_marginHorizontal="20.0dip" style="@style/a5z" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="44.0dip">
+        <com.tencent.biz.qui.quicheckbox.QUICheckBox android:id="@id/tw9" android:checked="false" style="@style/a6v" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="@string/18w" />
+    </LinearLayout>
+</LinearLayout>

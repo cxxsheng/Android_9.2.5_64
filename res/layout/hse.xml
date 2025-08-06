@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="#ff05001f" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:formItem="http://schemas.android.com/apk/res-auto"
+  xmlns:tencent="http://schemas.android.com/apk/res/com.tencent.mobileqq">
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/73e" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/alb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="开启后，可接收到互动消息推送" />
+    </LinearLayout>
+    <com.tencent.mobileqq.widget.FormSwitchItem android:id="@id/z_k" android:layout_width="100.0dip" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" formItem:e5="26.0dip" formItem:s7="true" />
+</LinearLayout>

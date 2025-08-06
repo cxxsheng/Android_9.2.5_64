@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.activity.recent.cur.DragFrameLayout android:id="@id/evx" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_primary_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/0on" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_alignParentTop="true" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:id="@id/0om" android:paddingTop="14.0dip" android:paddingBottom="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="10.0dip" android:text="@string/2o4" android:includeFontPadding="false" />
+            <View android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_below="@id/0om" />
+        </RelativeLayout>
+        <com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout android:id="@id/3r5" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ba0="false" app:ba7="true">
+            <com.tencent.qqnt.chats.view.SkinnableRecycleView android:id="@id/u13" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" />
+        </com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout>
+    </LinearLayout>
+</com.tencent.mobileqq.activity.recent.cur.DragFrameLayout>

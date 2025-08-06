@@ -1,0 +1,91 @@
+.class Lcom/tenpay/sdk/activity/SuperFriendPayActivity$4;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Landroid/view/View$OnFocusChangeListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tenpay/sdk/activity/SuperFriendPayActivity;->initView(Landroid/view/View;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/tenpay/sdk/activity/SuperFriendPayActivity;
+
+
+# direct methods
+.method constructor <init>(Lcom/tenpay/sdk/activity/SuperFriendPayActivity;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/tenpay/sdk/activity/SuperFriendPayActivity$4;->this$0:Lcom/tenpay/sdk/activity/SuperFriendPayActivity;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public onFocusChange(Landroid/view/View;Z)V
+    .locals 0
+
+    .line 1
+    iget-object p1, p0, Lcom/tenpay/sdk/activity/SuperFriendPayActivity$4;->this$0:Lcom/tenpay/sdk/activity/SuperFriendPayActivity;
+
+    .line 2
+    .line 3
+    iget-object p1, p1, Lcom/tenpay/sdk/activity/SuperFriendPayActivity;->mSixPasswdEdit:Lcom/tenpay/sdk/view/SixPasswdDialogEditText;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Landroid/view/View;->isFocused()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p1
+
+    .line 9
+    if-eqz p1, :cond_0
+
+    .line 10
+    .line 11
+    iget-object p1, p0, Lcom/tenpay/sdk/activity/SuperFriendPayActivity$4;->this$0:Lcom/tenpay/sdk/activity/SuperFriendPayActivity;
+
+    .line 12
+    .line 13
+    iget-object p1, p1, Lcom/tenpay/sdk/activity/NetBaseActivity;->mHandler:Landroid/os/Handler;
+
+    .line 14
+    .line 15
+    new-instance p2, Lcom/tenpay/sdk/activity/SuperFriendPayActivity$4$1;
+
+    .line 16
+    .line 17
+    invoke-direct {p2, p0}, Lcom/tenpay/sdk/activity/SuperFriendPayActivity$4$1;-><init>(Lcom/tenpay/sdk/activity/SuperFriendPayActivity$4;)V
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-virtual {p1, p2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    .line 21
+    .line 22
+    .line 23
+    :cond_0
+    return-void
+.end method

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/5oj" android:background="@color/ajr" android:paddingTop="@dimen/title_bar_height" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/u5z" android:padding="6.0dip" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/oq8" app:ap0="fic" app:ap_="fic" />
+    <ImageView android:id="@id/vig" android:visibility="invisible" android:layout_width="@dimen/c8q" android:layout_height="@dimen/c8q" android:layout_marginStart="-2.0dip" app:aoh="@id/u5z" app:ap5="@id/u5z" app:ap_="@id/u5z" />
+    <com.tencent.biz.qqcircle.widgets.QCircleRoundImageView android:id="@id/a35" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/oul" android:layout_marginEnd="3.0dip" app:aoh="@id/zk3" app:ap3="@id/zk3" app:ap_="@id/zk3" />
+    <ImageView android:id="@id/zk3" android:padding="6.0dip" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/okc" android:layout_marginEnd="10.0dip" app:aoh="@id/u5z" app:ap4="fic" app:ap_="@id/u5z" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/tyw" android:fadingEdgeLength="10.0dip" android:layout_width="0.0dip" android:layout_height="56.0dip" android:requiresFadingEdge="horizontal" android:paddingStart="15.0dip" app:aoh="fic" app:aoo="@id/tyn" app:ap6="fic" app:ap9="@id/u5z" />
+    <ImageView android:gravity="center_vertical" android:id="@id/tyn" android:paddingBottom="16.0dip" android:visibility="gone" android:layout_width="44.0dip" android:layout_height="44.0dip" android:layout_marginTop="12.0dip" android:src="@drawable/oqb" android:scaleType="centerInside" android:paddingEnd="16.0dip" app:aoh="fic" app:aon="fic" app:ap9="@id/u5z" />
+</androidx.constraintlayout.widget.ConstraintLayout>

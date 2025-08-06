@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/w3w" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/w3v" android:layout_width="120.0dip" android:layout_height="120.0dip" android:scaleType="centerCrop" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_allwhite_primary" android:layout_gravity="bottom|center|right" android:id="@id/fsa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="7.0dip" />
+</FrameLayout>

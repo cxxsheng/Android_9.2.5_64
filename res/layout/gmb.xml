@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ecv" android:background="@drawable/orf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:paddingStart="95.0dip" android:paddingEnd="16.0dip" app:ap6="fic" app:ap_="fic">
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="#ff000000" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+        <TextView android:textSize="12.0dip" android:textColor="#ff999999" android:id="@id/me2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="70.0dip" android:layout_height="70.0dip" android:layout_marginStart="16.0dip" app:ap6="fic" app:ap_="fic">
+        <com.tencent.biz.qqcircle.widgets.RoundImageView android:id="@id/lo1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="5.0dip" android:layout_marginBottom="14.0dip" android:rotation="-8.0" android:rotationX="4.0" android:rotationY="20.0" android:layout_marginStart="10.0dip" android:layout_marginEnd="4.0dip" app:b2d="4.0dip" />
+        <ImageView android:background="@drawable/oml" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <ImageView android:id="@id/y6e" android:layout_width="16.0dip" android:layout_height="12.0dip" android:src="@drawable/ora" android:layout_marginStart="12.0dip" app:aon="@id/ecv" app:ap6="@id/ecv" app:ap9="@id/ecv" />
+    <ImageView android:id="@id/y6h" android:layout_width="16.0dip" android:layout_height="12.0dip" android:src="@drawable/ore" android:layout_marginEnd="12.0dip" app:aoi="@id/ecv" app:aon="@id/ecv" />
+</androidx.constraintlayout.widget.ConstraintLayout>

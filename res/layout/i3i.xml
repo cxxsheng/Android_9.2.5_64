@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="20.0sp" android:textColor="@color/cp3" android:id="@id/6b7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <ImageView android:id="@id/us7" android:layout_width="0.0dip" android:layout_height="0.0dip" android:scaleType="centerInside" app:aoh="fic" app:aom="1:1" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <ProgressBar android:id="@id/g1o" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:max="100" android:indeterminate="false" app:ap0="fic" app:ap4="fic" app:ap9="@id/us7" style="@style/ala" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tqv" android:visibility="gone" android:layout_width="80.0dip" android:layout_height="40.0dip" android:layout_marginBottom="20.0dip" android:text="去编辑" android:layout_marginStart="80.0dip" app:aoh="fic" app:ap0="fic" style="@style/a5z" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/tqw" android:visibility="gone" android:layout_width="80.0dip" android:layout_height="40.0dip" android:layout_marginBottom="20.0dip" android:text="去发布" android:layout_marginEnd="80.0dip" app:aoh="fic" app:ap4="fic" style="@style/a5z" />
+</androidx.constraintlayout.widget.ConstraintLayout>

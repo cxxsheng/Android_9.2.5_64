@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/bmt" android:background="@drawable/qui_divider_border_standard" android:layout_width="0.0dip" android:layout_height="0.5dip" app:aon="fic" app:ap6="@id/yag" app:ap_="fic" />
+    <ImageView android:id="@id/yag" android:layout_width="48.0dip" android:layout_height="48.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/6cb" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" app:aoi="@id/6c9" app:aoo="@id/6cc" app:aow="0.0" app:aox="06p" app:ap5="@id/yag" app:ap_="fic" app:apb="06p" app:apd="7ll" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/6cc" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="@id/6cb" app:aon="fic" app:ap5="@id/6cb" app:ap_="@id/6cb" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/6c9" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" app:aoh="fic" app:aoo="@id/6c_" app:aow="0.0" app:aox="06p" app:ap5="@id/yag" app:ap9="@id/6cb" app:apd="7ll" />
+    <com.tencent.biz.qui.quitagview.QUITagView android:textSize="14.0dip" android:id="@id/6c_" android:background="#66ee00ee" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" app:aoh="@id/6c9" app:aon="fic" app:ap5="@id/6c9" app:ap_="@id/6c9" />
+</androidx.constraintlayout.widget.ConstraintLayout>

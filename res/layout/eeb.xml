@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_middle_light_bg_corner_8_top" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="30.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:src="@drawable/guild_drag_popup_top_gray_layout" />
+    <TextView android:textSize="20.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:gravity="center_horizontal" android:id="@id/u_v" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:layout_marginVertical="16.0dip" />
+    <com.tencent.mobileqq.guild.widget.GuildNameTextView android:id="@id/u_n" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginHorizontal="8.0dip" app:aqp="3.0dip" app:t_="@color/qui_common_text_primary" app:ts="18.0dip" />
+    <FrameLayout android:id="@id/ai7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="36.0dip">
+        <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/cancel" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="取消" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" style="@style/a65" />
+            <Button android:textSize="@dimen/d82" android:textColor="@color/qui_button_text_primary" android:id="@id/b7m" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="@dimen/d80" android:text="确定" android:layout_weight="1.0" android:layout_marginStart="4.0dip" />
+        </LinearLayout>
+        <Button android:textSize="@dimen/d82" android:textColor="@color/qui_button_text_primary" android:id="@id/smb" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/d80" />
+    </FrameLayout>
+</LinearLayout>

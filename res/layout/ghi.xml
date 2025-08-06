@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/kl6" android:layout_width="280.0dip" android:layout_height="306.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/21d" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="vertical" android:id="@id/21a" android:clipChildren="false" android:layout_width="279.0dip" android:layout_height="306.0dip">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="right" android:id="@id/21_" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/qvideo_skin_icon_general_close_primary" />
+        </FrameLayout>
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="center_horizontal" android:id="@id/219" android:layout_width="128.0dip" android:layout_height="128.0dip" />
+        <TextView android:textSize="18.0dip" android:textStyle="bold" android:textColor="@color/cjw" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/21f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:maxLines="1" android:maxEms="5" android:singleLine="true" android:includeFontPadding="false" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/cx4" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/21b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxLines="1" android:lines="1" android:includeFontPadding="false" />
+        <com.tencent.biz.qqcircle.widgets.QFSFollowView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/cx4" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/21c" android:background="@drawable/qcircle_skin_bg_input_radius" android:layout_width="232.0dip" android:layout_height="40.0dip" android:layout_marginTop="29.0dip" android:maxLines="1" android:foregroundGravity="center" app:b30="@drawable/koe" app:b31="@drawable/qvideo_skin_bg_btn_primary_disable" app:b32="@drawable/qvideo_skin_bg_btn_primary_pressed" app:b3e="false" app:b3k="@drawable/qvideo_skin_bg_btn_primary_normal" />
+    </LinearLayout>
+</FrameLayout>

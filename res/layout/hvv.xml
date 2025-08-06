@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/5m1" android:background="@color/c5j" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/taf" android:background="@drawable/lv5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/bj_" android:layout_marginTop="@dimen/bge" android:layout_marginRight="@dimen/bj_" android:layout_marginBottom="@dimen/bj_" android:minHeight="@dimen/de4">
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:layout_gravity="center_vertical" android:id="@id/5m2" android:layout_width="@dimen/de5" android:layout_height="@dimen/de5" android:layout_marginLeft="@dimen/bhv" android:layout_marginRight="@dimen/bha" />
+        <TextView android:textSize="@dimen/bk1" android:textColor="@color/ben" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/5m5" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:layout_weight="1.0" />
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:layout_gravity="center_vertical" android:id="@id/5m4" android:layout_width="@dimen/bhz" android:layout_height="@dimen/bhz" android:layout_marginLeft="4.0dip" android:layout_marginRight="@dimen/bhv" android:src="@raw/ai" android:scaleType="fitCenter" app:aki="@color/ai4" />
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:id="@id/5lf" android:background="@color/ard" android:layout_width="fill_parent" android:layout_height="1.0px" />
+</LinearLayout>

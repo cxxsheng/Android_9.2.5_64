@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="#ff282828" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="9.0dip">
+        <CheckBox android:gravity="center_vertical" android:id="@id/tw8" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_marginTop="5.0dip" android:checked="true" android:hint="开启激励视频动态化" />
+        <CheckBox android:gravity="center_vertical" android:id="@id/tw4" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_marginTop="5.0dip" android:hint="Hippy测试环境" />
+        <CheckBox android:gravity="center_vertical" android:id="@id/tw5" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_marginTop="5.0dip" android:checked="true" android:hint="jsBundle测试环境" />
+        <CheckBox android:gravity="center_vertical" android:id="@id/tw7" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_marginTop="5.0dip" android:checked="true" android:hint="模版测试环境" />
+        <Button android:textSize="14.0sp" android:textColor="#ff999999" android:gravity="center" android:id="@id/tn8" android:background="#ff3f3f3f" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_marginTop="25.0dip" android:text="确定" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/yh6" android:background="@drawable/qui_adelie_avatar_ugc_guid_bg" android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_marginLeft="4.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="4.0dip" android:layout_marginBottom="16.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic">
+        <TextView android:textSize="14.0sp" android:textColor="#ff0099ff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/yn0" android:layout_centerVertical="true" android:fontFamily="PingFangSC-Regular" android:layout_marginStart="16.0dip" />
+        <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_adelie_avatar_ugc_guid_right_arrow_blue" android:layout_centerVertical="true" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

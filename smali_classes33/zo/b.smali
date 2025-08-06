@@ -1,0 +1,440 @@
+.class public Lzo/b;
+.super Ljava/lang/Object;
+.source "P"
+
+
+# direct methods
+.method private static a(Ljava/lang/String;ILjava/lang/String;I)Lcooperation/qzone/statistic/StatisticCollector;
+    .locals 6
+
+    .line 1
+    const/4 v4, 0x0
+
+    .line 2
+    const/4 v5, 0x0
+
+    .line 3
+    move-object v0, p0
+
+    .line 4
+    move v1, p1
+
+    .line 5
+    move-object v2, p2
+
+    .line 6
+    move v3, p3
+
+    .line 7
+    invoke-static/range {v0 .. v5}, Lzo/b;->b(Ljava/lang/String;ILjava/lang/String;IILjava/lang/String;)Lcooperation/qzone/statistic/StatisticCollector;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    return-object p0
+.end method
+
+.method private static b(Ljava/lang/String;ILjava/lang/String;IILjava/lang/String;)Lcooperation/qzone/statistic/StatisticCollector;
+    .locals 4
+
+    .line 1
+    invoke-static {}, Lcooperation/qzone/statistic/StatisticCollector;->getInstance()Lcooperation/qzone/statistic/StatisticCollector;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0}, Lcooperation/qzone/statistic/StatisticCollector;->getStatistic()Lcooperation/qzone/statistic/access/concept/Statistic;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    sget-object v2, Lcooperation/qzone/statistic/access/WnsKeys;->AppId:Lcooperation/qzone/statistic/access/concept/Key;
+
+    .line 10
+    .line 11
+    invoke-virtual {v0}, Lcooperation/qzone/statistic/StatisticCollector;->getAppid()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v3
+
+    .line 15
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v3
+
+    .line 19
+    invoke-virtual {v1, v2, v3}, Lcooperation/qzone/statistic/access/concept/Statistic;->setValue(Lcooperation/qzone/statistic/access/concept/Key;Ljava/lang/Object;)Lcooperation/qzone/statistic/access/concept/Statistic;
+
+    .line 20
+    .line 21
+    .line 22
+    sget-object v2, Lcooperation/qzone/statistic/access/WnsKeys;->ReleaseVersion:Lcooperation/qzone/statistic/access/concept/Key;
+
+    .line 23
+    .line 24
+    invoke-virtual {v0}, Lcooperation/qzone/statistic/StatisticCollector;->getReleaseVersion()Ljava/lang/String;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v3
+
+    .line 28
+    invoke-virtual {v1, v2, v3}, Lcooperation/qzone/statistic/access/concept/Statistic;->setValue(Lcooperation/qzone/statistic/access/concept/Key;Ljava/lang/Object;)Lcooperation/qzone/statistic/access/concept/Statistic;
+
+    .line 29
+    .line 30
+    .line 31
+    sget-object v2, Lcooperation/qzone/statistic/access/WnsKeys;->CommandId:Lcooperation/qzone/statistic/access/concept/Key;
+
+    .line 32
+    .line 33
+    invoke-virtual {v1, v2, p0}, Lcooperation/qzone/statistic/access/concept/Statistic;->setValue(Lcooperation/qzone/statistic/access/concept/Key;Ljava/lang/Object;)Lcooperation/qzone/statistic/access/concept/Statistic;
+
+    .line 34
+    .line 35
+    .line 36
+    sget-object p0, Lcooperation/qzone/statistic/access/WnsKeys;->APN:Lcooperation/qzone/statistic/access/concept/Key;
+
+    .line 37
+    .line 38
+    invoke-static {}, Lcooperation/qzone/util/NetworkState;->getAPN()Ljava/lang/String;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object v2
+
+    .line 42
+    invoke-virtual {v1, p0, v2}, Lcooperation/qzone/statistic/access/concept/Statistic;->setValue(Lcooperation/qzone/statistic/access/concept/Key;Ljava/lang/Object;)Lcooperation/qzone/statistic/access/concept/Statistic;
+
+    .line 43
+    .line 44
+    .line 45
+    sget-object p0, Lcooperation/qzone/statistic/access/WnsKeys;->ResultCode_i:Lcooperation/qzone/statistic/access/concept/Key;
+
+    .line 46
+    .line 47
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object p1
+
+    .line 51
+    invoke-virtual {v1, p0, p1}, Lcooperation/qzone/statistic/access/concept/Statistic;->setValue(Lcooperation/qzone/statistic/access/concept/Key;Ljava/lang/Object;)Lcooperation/qzone/statistic/access/concept/Statistic;
+
+    .line 52
+    .line 53
+    .line 54
+    :try_start_0
+    invoke-static {}, Lcom/tencent/common/app/BaseApplicationImpl;->getApplication()Lcom/tencent/common/app/BaseApplicationImpl;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p0
+
+    .line 58
+    invoke-virtual {p0}, Lcom/tencent/common/app/BaseApplicationImpl;->getRuntime()Lmqq/app/AppRuntime;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object p0
+
+    .line 62
+    invoke-virtual {p0}, Lmqq/app/AppRuntime;->getAccount()Ljava/lang/String;
+
+    .line 63
+    .line 64
+    .line 65
+    move-result-object p0
+
+    .line 66
+    sget-object p1, Lcooperation/qzone/statistic/access/WnsKeys;->ToUIN:Lcooperation/qzone/statistic/access/concept/Key;
+
+    .line 67
+    .line 68
+    invoke-virtual {v1, p1, p0}, Lcooperation/qzone/statistic/access/concept/Statistic;->setValue(Lcooperation/qzone/statistic/access/concept/Key;Ljava/lang/Object;)Lcooperation/qzone/statistic/access/concept/Statistic;
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 69
+    .line 70
+    .line 71
+    goto :goto_0
+
+    .line 72
+    :catch_0
+    move-exception p0
+
+    .line 73
+    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    .line 74
+    .line 75
+    .line 76
+    :goto_0
+    sget-object p0, Lcooperation/qzone/statistic/access/WnsKeys;->Qua:Lcooperation/qzone/statistic/access/concept/Key;
+
+    .line 77
+    .line 78
+    invoke-static {}, Lcooperation/qzone/QZoneHelper;->getQUA()Ljava/lang/String;
+
+    .line 79
+    .line 80
+    .line 81
+    move-result-object p1
+
+    .line 82
+    invoke-virtual {v1, p0, p1}, Lcooperation/qzone/statistic/access/concept/Statistic;->setValue(Lcooperation/qzone/statistic/access/concept/Key;Ljava/lang/Object;)Lcooperation/qzone/statistic/access/concept/Statistic;
+
+    .line 83
+    .line 84
+    .line 85
+    sget-object p0, Lcooperation/qzone/statistic/access/WnsKeys;->Build:Lcooperation/qzone/statistic/access/concept/Key;
+
+    .line 86
+    .line 87
+    sget-object p1, Lcom/tencent/common/config/AppSetting;->b:Ljava/lang/String;
+
+    .line 88
+    .line 89
+    invoke-virtual {v1, p0, p1}, Lcooperation/qzone/statistic/access/concept/Statistic;->setValue(Lcooperation/qzone/statistic/access/concept/Key;Ljava/lang/Object;)Lcooperation/qzone/statistic/access/concept/Statistic;
+
+    .line 90
+    .line 91
+    .line 92
+    if-eqz p2, :cond_0
+
+    .line 93
+    .line 94
+    sget-object p0, Lcooperation/qzone/statistic/access/WnsKeys;->Detail:Lcooperation/qzone/statistic/access/concept/Key;
+
+    .line 95
+    .line 96
+    invoke-virtual {v1, p0, p2}, Lcooperation/qzone/statistic/access/concept/Statistic;->setValue(Lcooperation/qzone/statistic/access/concept/Key;Ljava/lang/Object;)Lcooperation/qzone/statistic/access/concept/Statistic;
+
+    .line 97
+    .line 98
+    .line 99
+    :cond_0
+    if-lez p3, :cond_1
+
+    .line 100
+    .line 101
+    sget-object p0, Lcooperation/qzone/statistic/access/WnsKeys;->Frequency:Lcooperation/qzone/statistic/access/concept/Key;
+
+    .line 102
+    .line 103
+    invoke-static {p3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 104
+    .line 105
+    .line 106
+    move-result-object p1
+
+    .line 107
+    invoke-virtual {v1, p0, p1}, Lcooperation/qzone/statistic/access/concept/Statistic;->setValue(Lcooperation/qzone/statistic/access/concept/Key;Ljava/lang/Object;)Lcooperation/qzone/statistic/access/concept/Statistic;
+
+    .line 108
+    .line 109
+    .line 110
+    :cond_1
+    if-lez p4, :cond_2
+
+    .line 111
+    .line 112
+    sget-object p0, Lcooperation/qzone/statistic/access/WnsKeys;->DType:Lcooperation/qzone/statistic/access/concept/Key;
+
+    .line 113
+    .line 114
+    invoke-static {p4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 115
+    .line 116
+    .line 117
+    move-result-object p1
+
+    .line 118
+    invoke-virtual {v1, p0, p1}, Lcooperation/qzone/statistic/access/concept/Statistic;->setValue(Lcooperation/qzone/statistic/access/concept/Key;Ljava/lang/Object;)Lcooperation/qzone/statistic/access/concept/Statistic;
+
+    .line 119
+    .line 120
+    .line 121
+    sget-object p0, Lcooperation/qzone/statistic/access/WnsKeys;->ODetails:Lcooperation/qzone/statistic/access/concept/Key;
+
+    .line 122
+    .line 123
+    invoke-virtual {v1, p0, p5}, Lcooperation/qzone/statistic/access/concept/Statistic;->setValue(Lcooperation/qzone/statistic/access/concept/Key;Ljava/lang/Object;)Lcooperation/qzone/statistic/access/concept/Statistic;
+
+    .line 124
+    .line 125
+    .line 126
+    :cond_2
+    invoke-virtual {v0, v1}, Lcooperation/qzone/statistic/StatisticCollector;->put(Lcooperation/qzone/statistic/access/concept/Statistic;)V
+
+    .line 127
+    .line 128
+    .line 129
+    const/4 p0, 0x1
+
+    .line 130
+    if-ne p3, p0, :cond_3
+
+    .line 131
+    .line 132
+    invoke-virtual {v0}, Lcooperation/qzone/statistic/StatisticCollector;->forceReport()V
+
+    .line 133
+    .line 134
+    .line 135
+    :cond_3
+    return-object v0
+.end method
+
+.method public static c(I)V
+    .locals 3
+
+    .line 1
+    :try_start_0
+    invoke-static {}, Lcom/tencent/common/app/BaseApplicationImpl;->getApplication()Lcom/tencent/common/app/BaseApplicationImpl;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0}, Lcom/tencent/common/app/BaseApplicationImpl;->getRuntime()Lmqq/app/AppRuntime;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-virtual {v0}, Lmqq/app/AppRuntime;->getAccount()Ljava/lang/String;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 13
+    goto :goto_0
+
+    .line 14
+    :catch_0
+    move-exception v0
+
+    .line 15
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    .line 16
+    .line 17
+    .line 18
+    const-string/jumbo v0, ""
+
+    .line 19
+    .line 20
+    .line 21
+    :goto_0
+    const-string/jumbo v1, "qzonenewservice.maxvideo.record"
+
+    .line 22
+    .line 23
+    .line 24
+    const/4 v2, 0x1
+
+    .line 25
+    invoke-static {v1, p0, v0, v2}, Lzo/b;->a(Ljava/lang/String;ILjava/lang/String;I)Lcooperation/qzone/statistic/StatisticCollector;
+
+    .line 26
+    .line 27
+    .line 28
+    return-void
+.end method
+
+.method public static d(I)V
+    .locals 3
+
+    .line 1
+    :try_start_0
+    invoke-static {}, Lcom/tencent/common/app/BaseApplicationImpl;->getApplication()Lcom/tencent/common/app/BaseApplicationImpl;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0}, Lcom/tencent/common/app/BaseApplicationImpl;->getRuntime()Lmqq/app/AppRuntime;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-virtual {v0}, Lmqq/app/AppRuntime;->getAccount()Ljava/lang/String;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 13
+    goto :goto_0
+
+    .line 14
+    :catch_0
+    move-exception v0
+
+    .line 15
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    .line 16
+    .line 17
+    .line 18
+    const-string/jumbo v0, ""
+
+    .line 19
+    .line 20
+    .line 21
+    :goto_0
+    const-string/jumbo v1, "qzonenewservice.maxvideo.trimvideo"
+
+    .line 22
+    .line 23
+    .line 24
+    const/4 v2, 0x1
+
+    .line 25
+    invoke-static {v1, p0, v0, v2}, Lzo/b;->a(Ljava/lang/String;ILjava/lang/String;I)Lcooperation/qzone/statistic/StatisticCollector;
+
+    .line 26
+    .line 27
+    .line 28
+    return-void
+.end method

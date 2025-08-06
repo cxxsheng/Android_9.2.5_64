@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.comment.widget.QFSCommentGestureDetectLayout android:id="@id/b3r" android:background="@drawable/qui_comment_panel_item_click_bg" android:paddingLeft="9.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/yad" android:visibility="invisible" android:layout_width="56.0dip" android:layout_height="44.0dip" android:src="@drawable/olz" android:layout_marginStart="16.0dip" android:layout_marginEnd="4.0dip" android:layout_alignParentEnd="true" />
+        <ViewStub android:id="@id/2pk" android:layout="@layout/g7a" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_toRightOf="@id/a39" android:layout_alignLeft="@id/0ib" />
+        <LinearLayout android:orientation="vertical" android:id="@id/u86" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/a39" android:layout_below="@id/0ib" android:layout_alignLeft="@id/0ib">
+            <LinearLayout android:orientation="vertical" android:id="@id/15s" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.tencent.biz.qqcircle.widgets.QFSExpandableAsyncTextView android:textSize="15.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/fxm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:lineSpacingMultiplier="1.2" app:adk="@color/qui_common_text_secondary" app:adl="13.0dip" app:adn="@color/qui_common_text_secondary" app:adp="4" />
+                <ViewStub android:id="@id/15b" android:layout="@layout/g6i" android:layout_width="117.0dip" android:layout_height="156.0dip" android:layout_marginTop="6.0dip" android:layout_marginBottom="2.0dip" />
+                <ImageView android:id="@id/4ty" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="16.0dip" />
+                <ViewStub android:id="@id/17t" android:layout="@layout/g7n" android:layout_width="117.0dip" android:layout_height="156.0dip" android:layout_marginTop="6.0dip" android:layout_marginBottom="2.0dip" />
+                <androidx.constraintlayout.utils.widget.ImageFilterView android:id="@id/1_b" android:visibility="gone" android:layout_width="117.0dip" android:layout_height="117.0dip" android:layout_marginTop="4.0dip" android:scaleType="centerCrop" app:b5k="4.0dip" />
+            </LinearLayout>
+            <FrameLayout android:id="@id/15o" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/15q" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary_light" android:id="@id/b3y" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/xy6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+                    <TextView android:textSize="12.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_secondary" android:id="@id/mdq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/t0u" android:layout_marginStart="8.0dip" />
+                </LinearLayout>
+                <com.tencent.biz.qqcircle.widgets.QFSCommentPraiseLayout android:layout_gravity="center|right" android:id="@id/0ig" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/0ib" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/cy0" android:layout_toRightOf="@id/a39" android:layout_toEndOf="@id/a39">
+            <com.tencent.biz.qqcircle.widgets.QFSVipNickNameAndIconView android:layout_gravity="center_vertical" android:id="@id/fxo" android:paddingTop="2.0dip" android:paddingRight="4.0dip" android:paddingBottom="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" app:akl="4.0dip" app:ay6="@color/qui_common_text_secondary" app:blq="12" app:bls="13.0dip" app:bmb="13.0dip" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/25q" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="16.0dip" android:src="@drawable/qvideo_skin_comment_tag_author" android:scaleType="centerCrop" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/yim" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="16.0dip" android:layout_marginStart="2.0dip" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/1_7" android:visibility="gone" android:layout_width="60.0dip" android:layout_height="19.0dip" android:layout_marginStart="2.0dip" />
+        </LinearLayout>
+        <FrameLayout android:orientation="vertical" android:id="@id/a39" android:layout_width="54.0dip" android:layout_height="54.0dip">
+            <View android:layout_gravity="bottom|center" android:id="@id/t91" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginBottom="0.8000001dip" />
+            <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:layout_gravity="bottom|center" android:id="@id/a2o" android:layout_width="@dimen/cyi" android:layout_height="@dimen/cyi" android:layout_marginBottom="4.0dip" app:8u="false" app:8v="14.0dip" app:8y="14.0dip" app:b8k="true" />
+            <com.tencent.biz.qqcircle.widgets.QCircleCommentAvatarDecorateView android:id="@id/t8k" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="-16.0dip" app:a_h="0bq" />
+            <com.airbnb.lottie.LottieAnimationView android:layout_gravity="top" android:id="@id/t89" android:visibility="gone" android:layout_width="35.329987dip" android:layout_height="26.669983dip" android:layout_marginTop="2.0dip" android:src="@drawable/nsi" android:layout_marginStart="16.0dip" />
+        </FrameLayout>
+    </com.tencent.biz.qqcircle.comment.widget.QFSCommentGestureDetectLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/3tf" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/b3r" android:layout_alignLeft="@id/b3r">
+        <ViewStub android:id="@id/1_z" android:layout="@layout/g8q" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/3tr" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</RelativeLayout>

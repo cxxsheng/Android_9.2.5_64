@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/yw" android:layout_width="12.0dip" android:layout_height="6.0dip" android:layout_marginRight="8.5dip" android:src="@drawable/guild_popup_window_array_up" android:scaleType="fitXY" app:ap4="fic" app:ap_="fic" />
+    <FrameLayout android:id="@id/udg" android:background="@drawable/guild_new_user_guide_popup_window_bg" android:layout_width="172.0dip" android:layout_height="0.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap9="@id/yw" />
+    <TextView android:textSize="17.0dip" android:textColor="#ffffffff" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="订阅到消息列表" android:includeFontPadding="false" android:layout_marginStart="12.0dip" app:ap6="@id/udg" app:ap_="@id/udg" />
+    <ImageView android:layout_width="22.0dip" android:layout_height="19.0dip" android:layout_marginTop="11.0dip" android:src="@drawable/guild_new_user_guide_star_icon" android:layout_marginStart="3.0dip" android:layout_marginEnd="12.0dip" app:ap5="@id/title" app:ap_="@id/udg" />
+    <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:id="@id/czj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="12.0dip" android:text="进QQ就能一眼找到这里" android:includeFontPadding="false" app:aoh="fic" app:aon="@id/udg" app:ap6="@id/title" app:ap9="@id/title" />
+</androidx.constraintlayout.widget.ConstraintLayout>

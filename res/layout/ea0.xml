@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.onlinestatus.view.ConsumeEventTopGestureLayout android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/vet" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <View android:id="@id/6yo" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:id="@id/yen" android:paddingTop="@dimen/ni" android:paddingBottom="@dimen/ni" android:layout_width="@dimen/n8" android:layout_height="@dimen/n8" android:layout_marginTop="@dimen/c8u" android:src="@drawable/guild_top_back_left_btn" android:scaleType="centerInside" android:contentDescription="@string/4xk" android:paddingStart="@dimen/na" android:paddingEnd="@dimen/ms" android:layout_marginStart="@dimen/n0" app:ap6="fic" app:ap_="fic" />
+        <TextView android:textSize="@dimen/mz" android:textStyle="bold" android:textColor="@color/color_qq_toast_text" android:id="@id/6ls" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/2ss" app:aoh="@id/yen" app:aon="fic" app:ap6="fic" app:ap_="@id/yen" />
+        <TextView android:textSize="@dimen/mv" android:textColor="@color/color_qq_toast_text" android:gravity="center" android:orientation="horizontal" android:id="@id/tnu" android:background="@drawable/k6q" android:layout_width="wrap_content" android:layout_height="@dimen/n8" android:text="@string/4xr" android:drawablePadding="@dimen/na" android:contentDescription="@string/4xq" android:paddingStart="@dimen/mp" android:paddingEnd="@dimen/mv" android:layout_marginEnd="@dimen/c8f" app:aoh="@id/yen" app:aon="fic" app:ap_="@id/yen" />
+        <FrameLayout android:id="@id/vel" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="@dimen/ni" android:layout_marginStart="@dimen/c8f" android:layout_marginEnd="@dimen/c8f" app:aoh="fic" app:ap9="@id/yen" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.tencent.mobileqq.onlinestatus.view.ConsumeEventTopGestureLayout>

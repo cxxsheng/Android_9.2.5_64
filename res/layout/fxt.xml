@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.troop.homework.entry.ui.view.InputMethodGuard android:id="@id/dmx" android:layout_width="wrap_content" android:layout_height="0.0dip" />
+        <com.tencent.mobileqq.troop.homework.common.widget.mediaedit.view.HWMediaEditView android:id="@id/z5r" android:background="@drawable/qui_common_fill_light_primary_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms" android:layout_marginBottom="@dimen/ms" android:overScrollMode="never" android:layout_marginVertical="@dimen/ms" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/0ol" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

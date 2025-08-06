@@ -1,0 +1,168 @@
+.class public final Lcom/tencent/timi/game/team/impl/giftteam/GiftSelectItemView$b;
+.super Lcom/tencent/mobileqq/widget/f;
+.source "P"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/timi/game/team/impl/giftteam/GiftSelectItemView;->f(Lcom/tencent/mobileqq/widget/f;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0017\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\u0008\u0004*\u0001\u0000\u0008\n\u0018\u00002\u00020\u0001J\u0012\u0010\u0005\u001a\u00020\u00042\u0008\u0010\u0003\u001a\u0004\u0018\u00010\u0002H\u0016J\u0012\u0010\u0006\u001a\u00020\u00042\u0008\u0010\u0003\u001a\u0004\u0018\u00010\u0002H\u0016J\u0012\u0010\u0007\u001a\u00020\u00042\u0008\u0010\u0003\u001a\u0004\u0018\u00010\u0002H\u0016\u00a8\u0006\u0008"
+    }
+    d2 = {
+        "com/tencent/timi/game/team/impl/giftteam/GiftSelectItemView$b",
+        "Lcom/tencent/mobileqq/widget/f;",
+        "Landroid/animation/Animator;",
+        "animation",
+        "",
+        "onAnimationCancel",
+        "onAnimationRepeat",
+        "onAnimationEnd",
+        "timi-game-impl_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x7,
+        0x1
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic d:Lcom/tencent/mobileqq/widget/f;
+
+.field final synthetic e:Lcom/tencent/timi/game/team/impl/giftteam/GiftSelectItemView;
+
+
+# direct methods
+.method constructor <init>(Lcom/tencent/mobileqq/widget/f;Lcom/tencent/timi/game/team/impl/giftteam/GiftSelectItemView;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/timi/game/team/impl/giftteam/GiftSelectItemView$b;->d:Lcom/tencent/mobileqq/widget/f;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/tencent/timi/game/team/impl/giftteam/GiftSelectItemView$b;->e:Lcom/tencent/timi/game/team/impl/giftteam/GiftSelectItemView;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Lcom/tencent/mobileqq/widget/f;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 1
+    .param p1    # Landroid/animation/Animator;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/timi/game/team/impl/giftteam/GiftSelectItemView$b;->d:Lcom/tencent/mobileqq/widget/f;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0, p1}, Landroid/animation/Animator$AnimatorListener;->onAnimationCancel(Landroid/animation/Animator;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    return-void
+.end method
+
+.method public onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 1
+    .param p1    # Landroid/animation/Animator;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/timi/game/team/impl/giftteam/GiftSelectItemView$b;->d:Lcom/tencent/mobileqq/widget/f;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/tencent/mobileqq/widget/f;->onAnimationEnd(Landroid/animation/Animator;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    iget-object p1, p0, Lcom/tencent/timi/game/team/impl/giftteam/GiftSelectItemView$b;->e:Lcom/tencent/timi/game/team/impl/giftteam/GiftSelectItemView;
+
+    .line 9
+    .line 10
+    invoke-static {p1}, Lcom/tencent/timi/game/team/impl/giftteam/GiftSelectItemView;->c(Lcom/tencent/timi/game/team/impl/giftteam/GiftSelectItemView;)Lcz2/z;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    iget-object p1, p1, Lcz2/z;->c:Landroid/widget/LinearLayout;
+
+    .line 15
+    .line 16
+    const v0, 0x7f084dd9
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-virtual {p1, v0}, Landroid/view/View;->setBackgroundResource(I)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+.end method
+
+.method public onAnimationRepeat(Landroid/animation/Animator;)V
+    .locals 1
+    .param p1    # Landroid/animation/Animator;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/timi/game/team/impl/giftteam/GiftSelectItemView$b;->d:Lcom/tencent/mobileqq/widget/f;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0, p1}, Landroid/animation/Animator$AnimatorListener;->onAnimationRepeat(Landroid/animation/Animator;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    return-void
+.end method

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.qqnt.widget.SwipeMenuLayout android:id="@id/547" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/wzu" android:background="@drawable/guild_notice_feed_item_bg_selector" android:paddingLeft="16.0dip" android:paddingTop="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.widget.RoundImageView android:id="@id/zxn" android:layout_width="48.0dip" android:layout_height="48.0dip" android:scaleType="fitCenter" app:oi="48.0dip" />
+        <LinearLayout android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="12.0dip">
+            <LinearLayout android:gravity="top" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginEnd="16.0dip">
+                <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/h4o" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginEnd="4.0dip" />
+                <TextView android:textSize="11.0sp" android:textColor="@color/qui_common_text_secondary_light" android:ellipsize="end" android:id="@id/zyb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+            </LinearLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/wjd" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:layout_marginEnd="16.0dip">
+                <com.tencent.mobileqq.guild.widget.qqui.RoundRectImageView android:id="@id/wzv" android:visibility="gone" android:layout_width="@dimen/c8w" android:layout_height="@dimen/c8w" android:scaleType="center" app:ap4="fic" app:ap_="fic" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/zy_" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="3" android:includeFontPadding="false" android:layout_marginEnd="@dimen/ms" app:aoo="@id/wzv" app:ap6="fic" app:ap_="fic" />
+                <View android:gravity="center_vertical" android:id="@id/w9w" android:background="@drawable/guild_feed_notice_summary_bg" android:layout_width="1.5dip" android:layout_height="0.0dip" android:layout_marginTop="9.0dip" android:layout_marginBottom="2.0dip" app:aoh="fic" app:ap6="fic" app:ap9="@id/zy_" />
+                <View android:id="@id/w9v" android:visibility="gone" android:layout_width="6.0dip" android:layout_height="0.0dip" android:layout_marginTop="7.0dip" app:aoh="@id/zxi" app:ap5="@id/w9w" app:ap9="@id/zy_" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary_light" android:ellipsize="end" android:id="@id/zxi" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:includeFontPadding="false" android:layout_marginEnd="@dimen/ms" app:aoh="fic" app:aoo="@id/wzv" app:ap5="@id/w9v" app:ap9="@id/zy_" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginEnd="14.0dip">
+                <com.tencent.biz.qui.quibutton.QUIButton android:textStyle="bold" android:id="@id/zy8" android:layout_width="0.0dip" android:layout_height="36.0dip" android:layout_marginTop="10.0dip" android:text="@string/1ct" android:includeFontPadding="false" android:layout_weight="1.0" style="@style/a6e" />
+                <com.tencent.biz.qui.quibutton.QUIButton android:textStyle="bold" android:id="@id/zxg" android:layout_width="0.0dip" android:layout_height="36.0dip" android:layout_marginTop="10.0dip" android:text="@string/0ch" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="7.0dip" style="@style/a6f" />
+            </LinearLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginEnd="20.0dip">
+                <com.tencent.biz.qui.quibutton.QUIButton android:textStyle="bold" android:id="@id/zy0" android:visibility="gone" android:clickable="false" android:layout_width="0.0dip" android:layout_height="36.0dip" android:layout_marginTop="10.0dip" android:includeFontPadding="false" android:layout_marginEnd="16.0dip" app:ap4="fic" app:ap6="fic" app:ap_="fic" app:apg="0.5" style="@style/a6e" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <View android:id="@id/bmt" android:background="@drawable/qui_common_border_light_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="16.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</com.tencent.qqnt.widget.SwipeMenuLayout>

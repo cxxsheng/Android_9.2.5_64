@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/cgp" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/t9d" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginTop="11.0dip" android:src="@drawable/oq8" android:layout_marginStart="16.0dip" app:ap6="fic" app:ap_="fic" />
+    <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/bdl" android:gravity="center" android:id="@id/zvi" android:background="@drawable/l5v" android:layout_width="78.0dip" android:layout_height="32.0dip" android:layout_marginTop="11.0dip" android:text="@string/60w" android:singleLine="true" android:fontFamily="PingFangSC-Medium" android:layout_marginEnd="16.0dip" app:ap4="fic" app:ap_="fic" />
+    <FrameLayout android:id="@id/713" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="11.0dip" app:aoi="@id/55j" app:aom="w,9:16" app:ap0="fic" app:ap4="fic" app:ap9="@id/zvi">
+        <FrameLayout android:id="@id/712" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <ImageView android:id="@id/3px" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="11.0dip" app:aoi="@id/55j" app:aom="w,9:16" app:ap0="fic" app:ap4="fic" app:ap9="@id/zvi" />
+    <ImageView android:id="@id/xoj" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="11.0dip" app:aoi="@id/55j" app:aom="w,9:16" app:ap0="fic" app:ap4="fic" app:ap9="@id/zvi" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/55j" android:background="@color/cgr" android:layout_width="fill_parent" android:layout_height="204.0dip" app:aoh="fic">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="40.0dip" app:ap_="fic">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/bdl" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/719" android:layout_width="80.0dip" android:layout_height="20.0dip" android:layout_marginTop="10.0dip" android:text="@string/603" />
+                <View android:layout_gravity="center_horizontal" android:id="@id/718" android:background="@color/al3" android:layout_width="20.0dip" android:layout_height="2.0dip" android:layout_marginTop="8.0dip" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <TextView android:textSize="14.0dip" android:textColor="@color/bdm" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/xop" android:layout_width="80.0dip" android:layout_height="20.0dip" android:layout_marginTop="10.0dip" android:text="@string/5zk" />
+                <View android:layout_gravity="center_horizontal" android:id="@id/xoo" android:background="@color/al3" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="2.0dip" android:layout_marginTop="8.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:background="@color/bb3" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="40.0dip" app:ap_="fic" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/717" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="40.0dip" app:aoh="fic" app:ap_="fic">
+            <com.tencent.mobileqq.wink.editor.clipping.timeline.widget.panel.TimelinePanel android:id="@id/5kg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" app:ap_="fic" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/bdm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/5zf" app:ap0="fic" app:ap4="fic" app:ap9="@id/5kg" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/xon" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="40.0dip" app:aoh="fic" app:ap_="fic">
+            <androidx.cardview.widget.CardView android:id="@id/xo9" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginTop="28.0dip" app:by="@color/bdc" app:bz="4.0dip" app:c0="0.0dip" app:ap0="fic" app:ap4="fic" app:ap_="fic">
+                <ImageView android:layout_gravity="center" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/oog" />
+                <FrameLayout android:id="@id/xol" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/xok" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+                    <View android:background="@color/bb9" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    <ImageView android:layout_gravity="center" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/oow" />
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+            <TextView android:textSize="12.0dip" android:textColor="@color/bdm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="108.0dip" android:text="@string/5ze" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

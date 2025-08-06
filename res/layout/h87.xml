@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/ajr" android:layout_width="232.0dip" android:layout_height="64.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:background="@drawable/l46" android:layout_width="fill_parent" android:layout_height="36.0dip">
+        <TextView android:textSize="10.0sp" android:textColor="@color/black" android:id="@id/ygh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="70.0dip" android:text="加入我的粉丝团\n享受专属礼物特权" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/ygl" android:background="@drawable/l45" android:layout_width="60.0dip" android:layout_height="25.0dip" android:layout_marginRight="6.0dip" android:text="立即加入" app:aoh="fic" app:ap4="fic" app:ap_="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.tencent.mobileqq.utils.RoundImageView android:id="@id/ygf" android:layout_width="60.0dip" android:layout_height="60.0dip" android:layout_marginLeft="6.0dip" app:wd="@color/al3" app:wf="1.0dip" app:aoh="fic" app:ap0="fic" app:ap_="fic" />
+    <View android:background="@drawable/o42" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginLeft="66.0dip" />
+</FrameLayout>

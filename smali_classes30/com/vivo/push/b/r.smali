@@ -1,0 +1,58 @@
+.class public final Lcom/vivo/push/b/r;
+.super Lcom/vivo/push/b/s;
+.source "P"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x6
+
+    .line 2
+    invoke-direct {p0, v0}, Lcom/vivo/push/b/s;-><init>(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+
+# virtual methods
+.method protected final c(Lcom/vivo/push/d;)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1}, Lcom/vivo/push/b/s;->c(Lcom/vivo/push/d;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method protected final d(Lcom/vivo/push/d;)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1}, Lcom/vivo/push/b/s;->d(Lcom/vivo/push/d;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    const-string/jumbo v0, "OnPublishCommand"
+
+    .line 2
+    .line 3
+    .line 4
+    return-object v0
+.end method

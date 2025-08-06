@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/v8e" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/udz" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include layout="@layout/eo8" />
+    </FrameLayout>
+    <com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout android:id="@id/udx" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/udz">
+        <com.tencent.mobileqq.guild.feed.gallery.comment.EmptyRefreshHeader android:layout_width="fill_parent" android:layout_height="100.0dip" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/leg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.richframework.widget.refresh.layout.SmartRefreshLayout>
+</RelativeLayout>

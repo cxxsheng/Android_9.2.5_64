@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/jl9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:divider="#ff505055" android:showDividers="middle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="@color/al3" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/bkg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:id="@id/bjz" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginStart="15.0dip" android:layout_marginEnd="15.0dip" />
+    </LinearLayout>
+    <TextView android:textSize="14.0sp" android:textColor="#ffffe920" android:gravity="center" android:id="@id/unw" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/uo2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="10.0dip" />
+</LinearLayout>

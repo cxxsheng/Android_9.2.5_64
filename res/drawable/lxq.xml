@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="664.0dip" android:width="375.0dip" android:viewportWidth="375.0" android:viewportHeight="664.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <clip-path android:pathData="M0,0h375v142.1H0z" />
+        <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M24,8L138.8,8A8,8 0,0 1,146.8 16L146.8,98.1A8,8 0,0 1,138.8 106.1L24,106.1A8,8 0,0 1,16 98.1L16,16A8,8 0,0 1,24 8z" />
+        <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M20,114.1L92,114.1A4,4 0,0 1,96 118.1L96,130.1A4,4 0,0 1,92 134.1L20,134.1A4,4 0,0 1,16 130.1L16,118.1A4,4 0,0 1,20 114.1z" />
+        <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M162.8,8L244.9,8A8,8 0,0 1,252.9 16L252.9,98.1A8,8 0,0 1,244.9 106.1L162.8,106.1A8,8 0,0 1,154.8 98.1L154.8,16A8,8 0,0 1,162.8 8z" />
+        <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M158.8,114.1L230.8,114.1A4,4 0,0 1,234.8 118.1L234.8,130.1A4,4 0,0 1,230.8 134.1L158.8,134.1A4,4 0,0 1,154.8 130.1L154.8,118.1A4,4 0,0 1,158.8 114.1z" />
+        <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M268.9,8L351,8A8,8 0,0 1,359 16L359,98.1A8,8 0,0 1,351 106.1L268.9,106.1A8,8 0,0 1,260.9 98.1L260.9,16A8,8 0,0 1,268.9 8z" />
+        <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M264.9,114.1L336.9,114.1A4,4 0,0 1,340.9 118.1L340.9,130.1A4,4 0,0 1,336.9 134.1L264.9,134.1A4,4 0,0 1,260.9 130.1L260.9,118.1A4,4 0,0 1,264.9 114.1z" />
+        <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M375,8L457.1,8A8,8 0,0 1,465.1 16L465.1,98.1A8,8 0,0 1,457.1 106.1L375,106.1A8,8 0,0 1,367 98.1L367,16A8,8 0,0 1,375 8z" />
+        <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M371,114.1L443,114.1A4,4 0,0 1,447 118.1L447,130.1A4,4 0,0 1,443 134.1L371,134.1A4,4 0,0 1,367 130.1L367,118.1A4,4 0,0 1,371 114.1z" />
+    </group>
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M20,157.6L44,157.6A4,4 0,0 1,48 161.6L48,175.6A4,4 0,0 1,44 179.6L20,179.6A4,4 0,0 1,16 175.6L16,161.6A4,4 0,0 1,20 157.6z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M77.33,157.6L101.33,157.6A4,4 0,0 1,105.33 161.6L105.33,175.6A4,4 0,0 1,101.33 179.6L77.33,179.6A4,4 0,0 1,73.33 175.6L73.33,161.6A4,4 0,0 1,77.33 157.6z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M134.67,157.6L158.67,157.6A4,4 0,0 1,162.67 161.6L162.67,175.6A4,4 0,0 1,158.67 179.6L134.67,179.6A4,4 0,0 1,130.67 175.6L130.67,161.6A4,4 0,0 1,134.67 157.6z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M192,157.6L216,157.6A4,4 0,0 1,220 161.6L220,175.6A4,4 0,0 1,216 179.6L192,179.6A4,4 0,0 1,188 175.6L188,161.6A4,4 0,0 1,192 157.6z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M249.33,157.6L273.33,157.6A4,4 0,0 1,277.33 161.6L277.33,175.6A4,4 0,0 1,273.33 179.6L249.33,179.6A4,4 0,0 1,245.33 175.6L245.33,161.6A4,4 0,0 1,249.33 157.6z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M306.67,157.6L330.67,157.6A4,4 0,0 1,334.67 161.6L334.67,175.6A4,4 0,0 1,330.67 179.6L306.67,179.6A4,4 0,0 1,302.67 175.6L302.67,161.6A4,4 0,0 1,306.67 157.6z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M364,157.6L388,157.6A4,4 0,0 1,392 161.6L392,175.6A4,4 0,0 1,388 179.6L364,179.6A4,4 0,0 1,360 175.6L360,161.6A4,4 0,0 1,364 157.6z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M42,214.1a26,26 0,1 0,0 52,26 26,0 1,0 0,-52" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,198.1L236,198.1A4,4 0,0 1,240 202.1L240,218.1A4,4 0,0 1,236 222.1L84,222.1A4,4 0,0 1,80 218.1L80,202.1A4,4 0,0 1,84 198.1z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,227.1L196,227.1A4,4 0,0 1,200 231.1L200,241.1A4,4 0,0 1,196 245.1L84,245.1A4,4 0,0 1,80 241.1L80,231.1A4,4 0,0 1,84 227.1z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,251.1L196,251.1A4,4 0,0 1,200 255.1L200,265.1A4,4 0,0 1,196 269.1L84,269.1A4,4 0,0 1,80 265.1L80,255.1A4,4 0,0 1,84 251.1z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M303,219.7L355,219.7A4,4 0,0 1,359 223.7L359,244.7A4,4 0,0 1,355 248.7L303,248.7A4,4 0,0 1,299 244.7L299,223.7A4,4 0,0 1,303 219.7z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M42,322.2a26,26 0,1 0,0 52,26 26,0 1,0 0,-52" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,306.2L236,306.2A4,4 0,0 1,240 310.2L240,326.2A4,4 0,0 1,236 330.2L84,330.2A4,4 0,0 1,80 326.2L80,310.2A4,4 0,0 1,84 306.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,335.2L196,335.2A4,4 0,0 1,200 339.2L200,349.2A4,4 0,0 1,196 353.2L84,353.2A4,4 0,0 1,80 349.2L80,339.2A4,4 0,0 1,84 335.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,359.2L196,359.2A4,4 0,0 1,200 363.2L200,373.2A4,4 0,0 1,196 377.2L84,377.2A4,4 0,0 1,80 373.2L80,363.2A4,4 0,0 1,84 359.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M303,327.8L355,327.8A4,4 0,0 1,359 331.8L359,352.8A4,4 0,0 1,355 356.8L303,356.8A4,4 0,0 1,299 352.8L299,331.8A4,4 0,0 1,303 327.8z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M42,412.2a26,26 0,1 0,0 52,26 26,0 1,0 0,-52" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,396.2L236,396.2A4,4 0,0 1,240 400.2L240,416.2A4,4 0,0 1,236 420.2L84,420.2A4,4 0,0 1,80 416.2L80,400.2A4,4 0,0 1,84 396.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,425.2L196,425.2A4,4 0,0 1,200 429.2L200,439.2A4,4 0,0 1,196 443.2L84,443.2A4,4 0,0 1,80 439.2L80,429.2A4,4 0,0 1,84 425.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,449.2L196,449.2A4,4 0,0 1,200 453.2L200,463.2A4,4 0,0 1,196 467.2L84,467.2A4,4 0,0 1,80 463.2L80,453.2A4,4 0,0 1,84 449.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M303,417.8L355,417.8A4,4 0,0 1,359 421.8L359,442.8A4,4 0,0 1,355 446.8L303,446.8A4,4 0,0 1,299 442.8L299,421.8A4,4 0,0 1,303 417.8z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M42,504.2a26,26 0,1 0,0 52,26 26,0 1,0 0,-52" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,488.2L236,488.2A4,4 0,0 1,240 492.2L240,508.2A4,4 0,0 1,236 512.2L84,512.2A4,4 0,0 1,80 508.2L80,492.2A4,4 0,0 1,84 488.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,517.2L196,517.2A4,4 0,0 1,200 521.2L200,531.2A4,4 0,0 1,196 535.2L84,535.2A4,4 0,0 1,80 531.2L80,521.2A4,4 0,0 1,84 517.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,541.2L196,541.2A4,4 0,0 1,200 545.2L200,555.2A4,4 0,0 1,196 559.2L84,559.2A4,4 0,0 1,80 555.2L80,545.2A4,4 0,0 1,84 541.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M303,509.8L355,509.8A4,4 0,0 1,359 513.8L359,534.8A4,4 0,0 1,355 538.8L303,538.8A4,4 0,0 1,299 534.8L299,513.8A4,4 0,0 1,303 509.8z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M42,596.2a26,26 0,1 0,0 52,26 26,0 1,0 0,-52" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,580.2L236,580.2A4,4 0,0 1,240 584.2L240,600.2A4,4 0,0 1,236 604.2L84,604.2A4,4 0,0 1,80 600.2L80,584.2A4,4 0,0 1,84 580.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,609.2L196,609.2A4,4 0,0 1,200 613.2L200,623.2A4,4 0,0 1,196 627.2L84,627.2A4,4 0,0 1,80 623.2L80,613.2A4,4 0,0 1,84 609.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,633.2L196,633.2A4,4 0,0 1,200 637.2L200,647.2A4,4 0,0 1,196 651.2L84,651.2A4,4 0,0 1,80 647.2L80,637.2A4,4 0,0 1,84 633.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M303,601.8L355,601.8A4,4 0,0 1,359 605.8L359,626.8A4,4 0,0 1,355 630.8L303,630.8A4,4 0,0 1,299 626.8L299,605.8A4,4 0,0 1,303 601.8z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M42,688.2a26,26 0,1 0,0 52,26 26,0 1,0 0,-52" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,672.2L236,672.2A4,4 0,0 1,240 676.2L240,692.2A4,4 0,0 1,236 696.2L84,696.2A4,4 0,0 1,80 692.2L80,676.2A4,4 0,0 1,84 672.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,701.2L196,701.2A4,4 0,0 1,200 705.2L200,715.2A4,4 0,0 1,196 719.2L84,719.2A4,4 0,0 1,80 715.2L80,705.2A4,4 0,0 1,84 701.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,725.2L196,725.2A4,4 0,0 1,200 729.2L200,739.2A4,4 0,0 1,196 743.2L84,743.2A4,4 0,0 1,80 739.2L80,729.2A4,4 0,0 1,84 725.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M303,693.8L355,693.8A4,4 0,0 1,359 697.8L359,718.8A4,4 0,0 1,355 722.8L303,722.8A4,4 0,0 1,299 718.8L299,697.8A4,4 0,0 1,303 693.8z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M42,780.2a26,26 0,1 0,0 52,26 26,0 1,0 0,-52" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,764.2L236,764.2A4,4 0,0 1,240 768.2L240,784.2A4,4 0,0 1,236 788.2L84,788.2A4,4 0,0 1,80 784.2L80,768.2A4,4 0,0 1,84 764.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,793.2L196,793.2A4,4 0,0 1,200 797.2L200,807.2A4,4 0,0 1,196 811.2L84,811.2A4,4 0,0 1,80 807.2L80,797.2A4,4 0,0 1,84 793.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M84,817.2L196,817.2A4,4 0,0 1,200 821.2L200,831.2A4,4 0,0 1,196 835.2L84,835.2A4,4 0,0 1,80 831.2L80,821.2A4,4 0,0 1,84 817.2z" />
+    <path android:fillColor="@color/qui_common_fill_standard_primary" android:pathData="M303,785.8L355,785.8A4,4 0,0 1,359 789.8L359,810.8A4,4 0,0 1,355 814.8L303,814.8A4,4 0,0 1,299 810.8L299,789.8A4,4 0,0 1,303 785.8z" />
+</vector>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/qui_common_bg_bottom_standard" />
+            <corners android:radius="8.0dip" />
+            <stroke android:width="0.5dip" android:color="@color/qui_button_border_error_disable" />
+        </shape>
+    </item>
+</layer-list>

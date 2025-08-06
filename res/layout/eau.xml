@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/vpx" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/vq1" android:background="@drawable/k6s" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/vpa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/05n" />
+                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/vp_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/05i" />
+                        <ImageView android:layout_gravity="center_vertical" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="8.0dip" android:src="@drawable/mv2" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/vp9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/05m" />
+            </LinearLayout>
+        </RelativeLayout>
+        <View android:background="#ffe6e6e6" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" android:layout_below="@id/vq1" />
+        <RelativeLayout android:id="@id/vq2" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_below="@id/vq1">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/05p" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/05o" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/vpb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/05i" />
+                <ImageView android:layout_gravity="center_vertical" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="8.0dip" android:src="@drawable/mv2" />
+            </LinearLayout>
+        </RelativeLayout>
+        <View android:background="#ffe6e6e6" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" android:layout_below="@id/vq2" />
+        <RelativeLayout android:id="@id/vq3" android:background="@drawable/k6s" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_below="@id/vq1">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/vpf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/05r" />
+                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/vpe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/05i" />
+                        <ImageView android:layout_gravity="center_vertical" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="8.0dip" android:src="@drawable/mv2" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/vpd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/05q" />
+            </LinearLayout>
+        </RelativeLayout>
+        <View android:id="@id/vpy" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" android:layout_below="@id/vq3" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip" android:layout_below="@id/vpx">
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:id="@id/vph" android:layout_width="@dimen/b2l" android:layout_height="@dimen/b2l" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff2d77e5" android:id="@id/vpc" android:visibility="gone" android:layout_width="@dimen/b2l" android:layout_height="@dimen/b2l" android:text="@string/05b" />
+    </LinearLayout>
+</RelativeLayout>

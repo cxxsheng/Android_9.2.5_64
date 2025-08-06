@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:clipChildren="false" android:layout_width="37.0dip" android:layout_height="37.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.component.animator.CircleWaveView android:layout_gravity="center" android:id="@id/7_i" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+    <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:layout_gravity="center" android:id="@id/t8j" android:visibility="visible" android:layout_width="37.0dip" android:layout_height="37.0dip" />
+</merge>

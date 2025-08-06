@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bu9">48.0dip</dimen>
+    <dimen name="bw9">12.0dip</dimen>
+    <dimen name="bwa">14.0dip</dimen>
+    <dimen name="c1h">10.0dip</dimen>
+    <dimen name="c1j">52.0dip</dimen>
+    <item type="dimen" name="c1m">@dimen/c1p</item>
+    <dimen name="c1p">24.0dip</dimen>
+    <dimen name="co6">450.0dip</dimen>
+    <dimen name="co7">600.0dip</dimen>
+    <dimen name="cpm">24.0dip</dimen>
+    <dimen name="cpp">24.0dip</dimen>
+    <dimen name="cr3">20.0dip</dimen>
+    <dimen name="cr5">4.0dip</dimen>
+    <dimen name="cr9">96.0dip</dimen>
+    <dimen name="crb">0.0dip</dimen>
+    <dimen name="crc">0.0dip</dimen>
+    <dimen name="crd">104.0dip</dimen>
+    <dimen name="crl">68.0dip</dimen>
+    <dimen name="crn">28.0dip</dimen>
+    <dimen name="cro">64.0dip</dimen>
+    <dimen name="crp">32.0dip</dimen>
+    <dimen name="crq">24.0dip</dimen>
+    <dimen name="crr">32.0dip</dimen>
+    <item type="dimen" name="din">0.0371</item>
+    <item type="dimen" name="dio">0.99</item>
+    <item type="dimen" name="dip">0.34</item>
+    <dimen name="diq">188.0dip</dimen>
+    <item type="dimen" name="dir">0.6</item>
+    <item type="dimen" name="dit">0.04</item>
+    <item type="dimen" name="diu">0.44</item>
+</resources>

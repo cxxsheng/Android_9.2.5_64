@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:background="@drawable/lca" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/xbs" android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/xbu" android:layout_width="fill_parent" android:layout_height="wrap_content" app:a8n="@drawable/lc_" app:b63="400" app:bbr="@drawable/lc_" app:bgn="false">
+            <ViewStub android:id="@id/xc1" android:layout="@layout/hfy" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <ImageView android:id="@id/xbv" android:layout_width="fill_parent" android:layout_height="436.0dip" android:layout_marginTop="-320.0dip" android:src="@drawable/nup" android:scaleType="fitXY" />
+            <androidx.appcompat.widget.Toolbar android:layout_gravity="top" android:id="@id/xd7" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height" android:elevation="0.0dip" app:a8j="0.0dip" app:aoa="fua">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <TextView android:id="@id/t34" android:background="@null" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_marginLeft="8.0dip" android:maxWidth="88.0dip" android:minWidth="55.0dip" android:includeFontPadding="false" android:drawableLeft="@drawable/fsc" android:layout_centerVertical="true" android:contentDescription="@string/e18" android:layout_alignParentStart="true" />
+                    <TextView android:textSize="19.0sp" android:textColor="@android:color/white" android:layout_gravity="center" android:id="@id/xc8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="QQ红包" android:layout_centerInParent="true" />
+                    <TextView android:textSize="17.0sp" android:textColor="@android:color/white" android:layout_gravity="center" android:id="@id/xcn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="红包记录" android:layout_centerInParent="true" android:layout_marginEnd="19.0dip" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+            </androidx.appcompat.widget.Toolbar>
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/xck" android:paddingTop="2.0dip" android:paddingBottom="50.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minHeight="270.0dip" android:overScrollMode="never" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" android:layout_marginStart="0.0dip" android:layout_marginEnd="0.0dip" app:ao_="@string/z3n" />
+    <TextView android:textSize="16.0sp" android:textColor="#ff2d77e5" android:gravity="center" android:id="@id/yic" android:background="@drawable/ld_" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="670.0dip" android:text="了解红包封面" android:includeFontPadding="false" android:layout_marginStart="14.0dip" android:layout_marginEnd="14.0dip" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

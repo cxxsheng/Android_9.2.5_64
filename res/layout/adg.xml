@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/al3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/adk" />
+    <include android:id="@id/0sy" android:visibility="gone" layout="@layout/fw8" />
+    <include android:visibility="gone" layout="@layout/ad4" />
+    <include android:visibility="gone" layout="@layout/adj" />
+    <include android:id="@id/jf3" android:visibility="gone" layout="@layout/aaz" />
+    <include android:id="@id/5ca" android:visibility="gone" layout="@layout/fwx" />
+    <com.tenpay.api.MyKeyboardWindow android:id="@id/a_1" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

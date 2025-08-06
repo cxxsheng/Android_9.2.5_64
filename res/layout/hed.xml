@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/b9w" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/xdo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="91.0dip">
+        <com.tencent.mobileqq.vas.avatar.AvatarLayout android:id="@id/xss" android:layout_width="67.774994dip" android:layout_height="67.774994dip" android:layout_marginLeft="23.0dip" android:layout_marginTop="27.109985dip" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+            <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/tb3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/com" android:scaleType="fitCenter" />
+        </com.tencent.mobileqq.vas.avatar.AvatarLayout>
+        <ImageView android:id="@id/xpu" android:layout_width="81.32999dip" android:layout_height="94.88498dip" android:layout_marginRight="-6.7774963dip" android:layout_marginBottom="-5.269989dip" android:scaleType="fitXY" android:layout_alignRight="@id/xss" android:layout_alignBottom="@id/xss" />
+        <TextView android:textSize="76.66998sp" android:textColor="#ff000000" android:ellipsize="end" android:id="@id/xdn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="25.329987dip" android:layout_marginTop="20.0dip" android:layout_marginRight="25.329987dip" android:text="" android:maxLines="2" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:justificationMode="inter_word" />
+    </RelativeLayout>
+</RelativeLayout>

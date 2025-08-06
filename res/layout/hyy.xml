@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/qui_common_bg_bottom_standard_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/61t" android:layout_width="fill_parent" android:layout_height="0.0dip" app:aoi="@id/61z" app:ap6="fic" app:ap_="fic" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/61z" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" app:ap6="fic">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/stf" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="56.0dip" app:ap6="fic" app:ap_="fic">
+            <com.tencent.biz.qui.quicheckbox.QUICheckBox android:enabled="true" android:id="@id/ste" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:layout_marginStart="16.0dip" app:aoh="fic" app:ap6="fic" app:ap_="fic" style="@style/a6v" />
+            <TextView android:textSize="@dimen/ayp" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/7es" android:layout_marginStart="@dimen/ms" app:aoh="fic" app:ap5="@id/ste" app:ap_="fic" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <View android:id="@id/e_1" android:background="@drawable/lxt" android:layout_width="fill_parent" android:layout_height="1.0px" app:ap6="fic" app:ap9="@id/stf" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap6="fic" app:ap9="@id/e_1">
+            <com.tencent.biz.qui.quibutton.QUIButton android:id="@id/61w" android:layout_width="fill_parent" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:text="@string/7f1" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" style="@style/a5z" />
+        </RelativeLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

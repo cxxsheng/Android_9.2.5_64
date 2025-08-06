@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory app:7x="true" app:7z="true" app:akq="false" app:ann="pref_category_plugin_debug" app:title="常用的调试功能">
+        <com.tencent.xweb.debug.XWebDebugListPreference app:7x="true" app:7z="true" app:a_g="check_plugin_update" app:a_s="all" app:fo="@array/cn" app:adj="@array/co" app:akq="false" app:ann="check_plugin_update" app:b0j="false" app:bca="check_plugin_update" app:title="检查插件更新" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="clear_all_plugin" app:akq="false" app:ann="clear_all_plugin" app:b0j="false" app:bca="clear_all_plugin" app:title="清理所有插件" />
+        <com.tencent.xweb.debug.XWebDebugPreference app:7x="true" app:7z="true" app:a_g="install_embed_plugin" app:akq="false" app:ann="install_embed_plugin" app:b0j="false" app:bca="install_embed_plugin" app:title="安装内置插件" />
+        <Preference app:7x="true" app:7z="true" app:akq="false" app:ann="switch_plugin_config_url" app:b0j="false" app:title="快速切换插件配置链接" />
+        <Preference app:7x="true" app:7z="true" app:akq="false" app:ann="show_file_reader_info" app:b0j="false" app:title="显示File Reader Type" />
+        <com.tencent.xweb.debug.XWebDebugSwitchPreference app:7x="true" app:7z="true" app:a_g="disable_file_reader_cache" app:a_s="false" app:akq="false" app:ann="disable_file_reader_cache" app:b0j="false" app:bca="disable_file_reader_cache" app:title="禁用缓存" />
+        <com.tencent.xweb.debug.XWebDebugSwitchPreference app:7x="true" app:7z="true" app:a_g="disable_file_reader_crash_detect" app:a_s="false" app:akq="false" app:ann="disable_file_reader_crash_detect" app:b0j="false" app:bca="disable_file_reader_crash_detect" app:title="禁用crash检测" />
+    </PreferenceCategory>
+    <PreferenceCategory app:7x="true" app:7z="true" app:akq="false" app:ann="pref_category_plugin" app:title="插件调试功能专区">
+        <ListPreference app:7x="true" app:7z="true" app:a_s="XFilesOfficeReader" app:fo="@array/cp" app:adj="@array/cp" app:akq="false" app:ann="plugin_name" app:b0j="false" app:bca="XFilesOfficeReader" app:title="选择插件" />
+        <Preference app:7x="true" app:7z="true" app:akq="false" app:ann="update_plugin" app:b0j="false" app:title="显式更新插件" />
+        <Preference app:7x="true" app:7z="true" app:akq="false" app:ann="clear_plugin" app:b0j="false" app:title="清理插件版本" />
+        <Preference app:7x="true" app:7z="true" app:akq="false" app:ann="install_plugin_32" app:b0j="false" app:title="安装本地32位插件" />
+        <Preference app:7x="true" app:7z="true" app:akq="false" app:ann="install_plugin_64" app:b0j="false" app:title="安装本地64位插件" />
+    </PreferenceCategory>
+    <PreferenceCategory app:7x="true" app:7z="true" app:akq="false" app:ann="pref_category_file_reader" app:title="OfficeReader格式设置">
+        <EditTextPreference app:7x="true" app:7z="true" app:akq="false" app:ann="office_reader_format" app:b0j="false" app:bca="all" app:title="填入OfficeReader的格式，不填则全部设置" />
+        <Preference app:7x="true" app:7z="true" app:akq="false" app:ann="use_office_reader_force_yes" app:b0j="false" app:title="强制启用OfficeReader" />
+        <Preference app:7x="true" app:7z="true" app:akq="false" app:ann="use_office_reader_force_no" app:b0j="false" app:title="强制禁用OfficeReader" />
+        <Preference app:7x="true" app:7z="true" app:akq="false" app:ann="use_office_reader_force_none" app:b0j="false" app:title="设置为自动模式" />
+    </PreferenceCategory>
+    <PreferenceCategory app:7x="true" app:7z="true" app:akq="false" app:alh="3" app:ann="pref_category_plugin_actions" app:title="调试类功能操作">
+        <com.tencent.xweb.debug.XWebDebugEditTextPreference app:7x="true" app:7z="true" app:a_g="set_plugin_config_url" app:akq="false" app:ann="set_plugin_config_url" app:b0j="false" app:bca="set_plugin_config_url" app:title="设置插件配置链接" />
+    </PreferenceCategory>
+</PreferenceScreen>

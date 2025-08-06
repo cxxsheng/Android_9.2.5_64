@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/1d6" android:background="@drawable/kel" android:layout_width="270.0dip" android:layout_height="168.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/1be" android:layout_width="@dimen/n4" android:layout_height="@dimen/n4" android:layout_marginTop="10.0dip" android:layout_marginStart="10.0dip" app:8u="false" app:9g="#0d000000" app:9h="0.5dip" app:9l="20" app:ap0="fic" app:ap_="fic" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/1bp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxEms="8" android:singleLine="true" android:includeFontPadding="false" android:layout_marginStart="5.0dip" android:layout_toEndOf="@id/1be" app:aoh="@id/1be" app:ap5="@id/1be" app:ap_="@id/1be" />
+    <ImageView android:id="@id/1bn" android:layout_width="38.0dip" android:layout_height="17.0dip" android:src="@drawable/mi4" android:layout_marginStart="5.0dip" app:aoh="@id/1be" app:ap5="@id/1bp" app:ap_="@id/1be" />
+    <ViewStub android:id="@id/1bl" android:layout="@layout/gbc" android:inflatedId="@id/vfl" android:layout_width="250.0dip" android:layout_height="92.0dip" android:layout_marginStart="@dimen/mp" android:layout_marginEnd="@dimen/mp" app:aon="fic" app:ap6="fic" app:ap9="@id/1be" />
+    <LinearLayout android:gravity="center" android:id="@id/10d" android:background="@drawable/kei" android:layout_width="250.0dip" android:layout_height="32.0dip" android:layout_marginBottom="10.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic">
+        <com.tencent.gdtad.views.shake.GdtShakeIconView android:layout_gravity="center_vertical" android:id="@id/1bo" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/jsy" android:scaleType="centerCrop" android:layout_marginEnd="7.0dip" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/al3" android:id="@id/10e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="立即抢购" android:fontFamily="PingFangSC-Regular" />
+    </LinearLayout>
+    <ImageView android:id="@id/1bm" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="10.0dip" android:src="@drawable/nqp" android:layout_marginEnd="10.0dip" app:ap4="fic" app:ap_="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

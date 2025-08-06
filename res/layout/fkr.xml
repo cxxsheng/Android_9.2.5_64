@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="52.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/zny" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/znx" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/n" />
+            <ImageView android:layout_gravity="bottom|center|right" android:id="@id/4lv" android:visibility="gone" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginRight="-4.0dip" android:layout_marginBottom="-2.0dip" android:src="@drawable/joq" android:layout_marginEnd="-4.0dip" android:clipToOutline="false" />
+        </FrameLayout>
+        <TextView android:textSize="10.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center|top" android:id="@id/znz" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/jx" android:maxLines="2" android:lineSpacingExtra="@dimen/jy" android:lineSpacingMultiplier="1.0" android:alpha="0.6" />
+    </LinearLayout>
+    <com.tencent.biz.qui.quicheckbox.QUICheckBox android:layout_gravity="end" android:id="@id/znw" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:checked="false" style="@style/a6y" />
+</FrameLayout>

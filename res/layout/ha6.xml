@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="50.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="10.0dip" android:paddingEnd="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Button android:id="@id/tnt" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="开始画质检测" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <Button android:id="@id/aiv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="暂停播放" app:ap0="fic" app:ap4="fic" app:ap9="@id/tnt" />
+    <TextView android:id="@id/5fz" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="锐化强度" app:ap0="fic" app:ap4="fic" app:ap9="@id/aiv" />
+    <com.tencent.mobileqq.wink.view.StartPointSeekBar android:id="@id/4fk" android:layout_width="0.0dip" android:layout_height="39.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_alignParentBottom="true" app:9z="@drawable/npn" app:a_n="@drawable/npo" app:ap0="fic" app:ap4="fic" app:ap9="@id/5fz" app:av2="100.0" app:avt="0.0" app:b6g="@drawable/m2y" app:b6i="@drawable/m2z" app:b_c="false" app:bfp="false" app:bfr="@drawable/ocl" app:bfu="@drawable/ocm" />
+    <CheckBox android:id="@id/u27" android:layout_width="0.0dip" android:layout_height="45.0dip" android:text="开启锐化" app:ap0="fic" app:ap4="fic" app:ap9="@id/4fk" />
+    <RadioGroup android:id="@id/3mt" android:layout_width="0.0dip" android:layout_height="wrap_content" app:ap0="fic" app:ap4="fic" app:ap9="@id/u27">
+        <RadioButton android:id="@id/3mv" android:layout_width="fill_parent" android:layout_height="40.0dip" android:checked="true" android:text="锐化类型1：普通" />
+        <RadioButton android:id="@id/3mw" android:layout_width="fill_parent" android:layout_height="40.0dip" android:text="锐化类型2：高反差" />
+    </RadioGroup>
+    <CheckBox android:id="@id/u26" android:layout_width="0.0dip" android:layout_height="45.0dip" android:text="强制Deblur" app:ap0="fic" app:ap4="fic" app:ap9="@id/3mt" />
+    <CheckBox android:id="@id/u28" android:layout_width="0.0dip" android:layout_height="45.0dip" android:text="开启超分" app:ap0="fic" app:ap4="fic" app:ap9="@id/u26" />
+    <Button android:id="@id/tjs" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="清理配置" app:ap0="fic" app:ap4="fic" app:ap9="@id/u28" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:background="@drawable/kdp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center_vertical" android:id="@id/y09" android:paddingLeft="@dimen/c8f" android:paddingTop="@dimen/ni" android:paddingRight="@dimen/c8f" android:paddingBottom="@dimen/ni" android:layout_width="fill_parent" android:layout_height="@dimen/c91" android:paddingHorizontal="@dimen/c8f" android:paddingVertical="@dimen/ni">
+        <androidx.constraintlayout.utils.widget.ImageFilterView android:id="@id/y08" android:layout_width="@dimen/c8u" android:layout_height="@dimen/c8u" app:aoh="fic" app:ap6="fic" app:ap_="fic" app:b5k="@dimen/na" />
+        <TextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/y0_" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/ms" app:aon="fic" app:ap5="@id/y08" app:ap_="@id/y08" />
+        <TextView android:textSize="@dimen/ayk" android:textColor="@color/qui_common_text_secondary" android:id="@id/y0a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" app:aoh="@id/y08" app:ap6="@id/y0_" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.tencent.mobileqq.troop.homework.common.widget.mediaedit.view.HWMediaUploadStateView android:id="@id/y2z" android:background="@drawable/kdy" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.widget.RoundRectImageView android:layout_gravity="end|center|top" android:id="@id/xzf" android:background="@drawable/kdx" android:padding="@dimen/n1" android:layout_width="@dimen/n0" android:layout_height="@dimen/n0" android:src="@drawable/qui_close_icon" />
+</FrameLayout>

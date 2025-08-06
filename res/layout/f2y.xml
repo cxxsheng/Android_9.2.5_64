@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/qui_common_bg_bottom_standard_bg" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/xrt" android:layout_width="wrap_content" android:layout_height="0.0dip" />
+    <RelativeLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:clickable="true" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height">
+        <ImageView android:id="@id/wrt" android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@drawable/guild_skin_top_back_left_icon" android:layout_centerVertical="true" android:layout_marginStart="14.0dip" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/x_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/19i" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/wrs" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/guild_direct_msg_disturb_icon" android:layout_centerVertical="true" android:layout_marginStart="5.0dip" android:layout_toEndOf="@id/x_8" />
+        <ImageView android:id="@id/wrq" android:layout_width="wrap_content" android:layout_height="25.0dip" android:src="@drawable/qui_chat_settings" android:layout_centerVertical="true" android:paddingStart="10.0dip" android:paddingEnd="5.0dip" android:layout_marginEnd="8.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="@dimen/mo" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.guild.widget.OverScrollRecyclerViewWithHeaderFooter android:id="@id/wqk" android:visibility="gone" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scrollingCache="false" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/wzw" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </RelativeLayout>
+</LinearLayout>

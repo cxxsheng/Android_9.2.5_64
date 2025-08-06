@@ -1,0 +1,117 @@
+.class Lcom/tencent/smtt/sdk/SystemWebChromeClient$6;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Lcom/tencent/smtt/export/external/interfaces/PermissionRequest;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/smtt/sdk/SystemWebChromeClient;->onPermissionRequest(Landroid/webkit/PermissionRequest;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Landroid/webkit/PermissionRequest;
+
+.field final synthetic b:Lcom/tencent/smtt/sdk/SystemWebChromeClient;
+
+
+# direct methods
+.method constructor <init>(Lcom/tencent/smtt/sdk/SystemWebChromeClient;Landroid/webkit/PermissionRequest;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/tencent/smtt/sdk/SystemWebChromeClient$6;->b:Lcom/tencent/smtt/sdk/SystemWebChromeClient;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/tencent/smtt/sdk/SystemWebChromeClient$6;->a:Landroid/webkit/PermissionRequest;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public deny()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/smtt/sdk/SystemWebChromeClient$6;->a:Landroid/webkit/PermissionRequest;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/webkit/PermissionRequest;->deny()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public getOrigin()Landroid/net/Uri;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/smtt/sdk/SystemWebChromeClient$6;->a:Landroid/webkit/PermissionRequest;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/webkit/PermissionRequest;->getOrigin()Landroid/net/Uri;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public getResources()[Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/smtt/sdk/SystemWebChromeClient$6;->a:Landroid/webkit/PermissionRequest;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/webkit/PermissionRequest;->getResources()[Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public grant([Ljava/lang/String;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/tencent/smtt/sdk/SystemWebChromeClient$6;->a:Landroid/webkit/PermissionRequest;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Landroid/webkit/PermissionRequest;->grant([Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="19.0dip" android:paddingRight="19.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap_="fic"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.image.URLImageView android:id="@id/dcf" android:layout_width="32.0dip" android:layout_height="32.0dip" app:aoo="@id/dcg" app:aox="4uw" app:ap6="fic" app:ap_="fic" />
+    <com.tencent.image.URLImageView android:id="@id/dcg" android:layout_width="32.0dip" android:layout_height="32.0dip" app:aoo="@id/dch" app:aox="4uw" app:ap5="@id/dcf" app:ap_="fic" />
+    <com.tencent.image.URLImageView android:id="@id/dch" android:layout_width="32.0dip" android:layout_height="32.0dip" app:aoo="@id/dci" app:aox="4uw" app:ap5="@id/dcg" app:ap_="fic" />
+    <com.tencent.image.URLImageView android:id="@id/dci" android:layout_width="32.0dip" android:layout_height="32.0dip" app:aoo="@id/dcj" app:aox="4uw" app:ap5="@id/dch" app:ap_="fic" />
+    <com.tencent.image.URLImageView android:id="@id/dcj" android:layout_width="32.0dip" android:layout_height="32.0dip" app:aoo="@id/dck" app:aox="4uw" app:ap5="@id/dci" app:ap_="fic" />
+    <com.tencent.image.URLImageView android:id="@id/dck" android:layout_width="32.0dip" android:layout_height="32.0dip" app:aoo="@id/xoq" app:aox="4uw" app:ap5="@id/dcj" app:ap_="fic" />
+    <com.tencent.image.URLImageView android:id="@id/xoq" android:background="@drawable/guild_aio_emoji_more" android:layout_width="32.0dip" android:layout_height="32.0dip" app:aon="fic" app:aox="4uw" app:ap5="@id/dck" app:ap_="fic" />
+    <View android:id="@id/e_1" android:background="@drawable/guild_emoji_split_line" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="31.0dip" app:aon="fic" app:ap6="fic" app:ap9="@id/dcf" />
+</androidx.constraintlayout.widget.ConstraintLayout>

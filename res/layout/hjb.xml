@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/jqh" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/ha0" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height" app:ap0="fic" app:ap_="fic" />
+    <include android:id="@id/ha1" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height" app:ap0="fic" app:ap_="fic" layout="@layout/cd7" />
+    <TextView android:textColor="@color/black" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/3fv" android:layout_width="wrap_content" android:layout_height="fill_parent" android:maxWidth="@dimen/b3w" android:singleLine="true" android:layout_centerInParent="true" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" style="@style/TitleText" />
+    <ImageView android:layout_gravity="center" android:id="@id/3fq" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="4.0dip" android:src="@drawable/qui_info_circle" android:layout_centerInParent="true" app:aoh="@id/3fv" app:ap1="@id/3fv" app:ap_="@id/3fv" />
+</androidx.constraintlayout.widget.ConstraintLayout>

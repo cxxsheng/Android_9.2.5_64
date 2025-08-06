@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/ubr" android:background="@drawable/qui_common_bg_bottom_light_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.home.views.ban.GuildHomeBanLayout android:id="@id/wp3" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.mobileqq.guild.homev2.views.GuildNavigateTitleContainer android:id="@id/wzk" android:layout_width="fill_parent" android:layout_height="@dimen/title_bar_height" app:ap6="fic" app:ap9="@id/55d" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

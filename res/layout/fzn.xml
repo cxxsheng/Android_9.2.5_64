@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="250.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.wink.view.selector.WinkPickerView android:id="@id/30p" android:focusable="false" android:layout_width="fill_parent" android:layout_height="250.0dip" android:layout_marginTop="1.0dip" android:layout_marginBottom="1.0dip" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:id="@id/30o" android:background="#ffebedf5" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="100.0dip" />
+        <View android:id="@id/30n" android:background="#ffebedf5" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="50.0dip" android:layout_below="@id/30o" />
+    </RelativeLayout>
+</FrameLayout>

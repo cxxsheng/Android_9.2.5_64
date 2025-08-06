@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:weightSum="6.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/5e6" android:text="@string/7yi" style="@style/ats" />
+    <TextView android:id="@id/5e7" android:text="@string/7yj" style="@style/ats" />
+    <TextView android:id="@id/5e8" android:text="@string/7yk" style="@style/ats" />
+    <TextView android:id="@id/5e9" android:text="@string/7yl" style="@style/ats" />
+    <TextView android:id="@id/5e_" android:text="@string/7ym" style="@style/ats" />
+    <TextView android:id="@id/5ea" android:text="@string/7yn" style="@style/ats" />
+</LinearLayout>

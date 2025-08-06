@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qui.quipagetabbar.QUIPageTabBar android:id="@id/z5z" android:layout_width="fill_parent" android:layout_height="56.0dip" />
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/z5w" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/z5v" android:layout_width="fill_parent" android:layout_height="wrap_content" app:acn="0.0dip" />
+        <com.tencent.mobileqq.wink.view.NoScrollViewPager android:id="@id/z5x" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao_="@string/z3n" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</LinearLayout>

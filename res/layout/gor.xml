@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/1re" android:paddingBottom="@dimen/d3c" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/1r5" android:layout_width="wrap_content" android:layout_height="20.0dip" android:adjustViewBounds="true" app:aoh="@id/2ff" app:ap0="fic" app:ap_="@id/2ff" app:apf="20.0dip" />
+    <TextView android:textSize="15.0dip" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/2ff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxEms="13" android:singleLine="true" android:includeFontPadding="false" android:paddingStart="2.0dip" android:layout_marginStart="4.0dip" app:aod="true" app:aoh="fic" app:aow="0.0" app:aox="06p" app:ap1="@id/1r5" app:ap3="@id/1r7" app:ap_="fic" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1r7" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="16.0dip" android:minWidth="16.0dip" android:paddingStart="3.0dip" android:paddingEnd="3.0dip" android:layout_marginStart="4.0dip" app:aoh="@id/2ff" app:ap1="@id/2ff" app:ap4="fic" app:ap_="@id/2ff">
+        <TextView android:textSize="10.0dip" android:textStyle="bold" android:textColor="@color/al3" android:gravity="center" android:id="@id/1r_" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

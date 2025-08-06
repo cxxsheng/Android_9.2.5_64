@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="top" android:id="@id/1ni" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/1n_" android:paddingTop="7.0dip" android:paddingBottom="7.0dip" android:layout_width="41.0dip" android:layout_height="34.0dip" android:layout_marginTop="18.0dip" android:src="@drawable/oq8" android:paddingStart="@dimen/d0t" android:paddingEnd="6.0dip" android:layout_alignParentStart="true" />
+    <com.tencent.biz.qqcircle.widgets.QCircleAsyncTextView android:textSize="15.0dip" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/1nh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginRight="106.0dip" android:layout_marginBottom="7.0dip" android:singleLine="true" android:layout_toRightOf="@id/1n_" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1n8" android:background="@drawable/kk2" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_below="@id/1nh" android:layout_marginStart="@dimen/d0t">
+        <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/1ng" android:layout_width="@dimen/d0m" android:layout_height="@dimen/d0m" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" app:8u="false" app:9l="90" />
+        <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/1n9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:maxWidth="180.0dip" android:singleLine="true" />
+        <com.tencent.biz.qqcircle.immersive.views.QFSPlusFollowView android:textSize="14.0dip" android:id="@id/1n7" android:visibility="gone" android:layout_marginRight="8.0dip" android:layout_marginEnd="8.0dip" style="@style/ayg" />
+    </LinearLayout>
+</RelativeLayout>

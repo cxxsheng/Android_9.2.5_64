@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/qui_common_text_primary" android:id="@id/wyy" android:text="@string/1m9" style="@style/avx" />
+    <TextView android:textColor="@color/qui_common_text_secondary" android:id="@id/wyz" android:layout_toStartOf="@id/wyx" style="@style/aw0" />
+    <ImageView android:id="@id/wyx" android:background="@drawable/qui_chevron_right_icon_secondary_01" style="@style/avw" />
+</merge>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/uir" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@raw/dt" android:layout_below="@id/0hc" android:rotation="180.0" app:aki="@color/ah2" />
+    <LinearLayout android:gravity="center" android:id="@id/0hc" android:background="@drawable/k7d" android:paddingLeft="@dimen/bge" android:paddingRight="@dimen/bge" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/z9b" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@id/uiq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-1.0px" android:src="@raw/dt" android:layout_below="@id/0hc" android:layout_alignParentBottom="true" app:aki="@color/ah2" />
+</LinearLayout>

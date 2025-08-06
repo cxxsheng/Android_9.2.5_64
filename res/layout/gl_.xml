@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.fragments.QCircleBlockContainer android:id="@id/ugk" android:paddingTop="52.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:layout_gravity="bottom|center|right" android:id="@id/27u" android:layout="@layout/gm_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="23.0dip" android:layout_marginBottom="60.0dip" />
+    <ImageView android:layout_gravity="bottom|center" android:id="@id/0ux" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="164.0dip" android:scaleType="centerCrop" />
+    <include android:layout_gravity="bottom|center" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginBottom="42.0dip" layout="@layout/gh1" />
+    <include android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="94.0dip" android:layout_marginBottom="@dimen/c8v" layout="@layout/gh2" />
+    <include android:layout_gravity="bottom|center" android:layout_width="188.0dip" android:layout_height="40.0dip" android:layout_marginBottom="42.0dip" layout="@layout/g5_" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_horizontal" android:id="@id/1kg" android:visibility="gone" android:layout_width="@dimen/d01" android:layout_height="@dimen/czv"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.biz.qqcircle.widgets.QFSPressEffectImageView android:layout_gravity="center_horizontal" android:id="@id/1kf" android:padding="@dimen/d05" android:layout_width="@dimen/d0_" android:layout_height="@dimen/d0_" android:src="@drawable/opv" />
+    <TextView android:text="@string/457" style="@style/aye" />
+</FrameLayout>

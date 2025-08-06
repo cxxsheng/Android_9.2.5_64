@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/372" android:layout_width="220.0dip" android:layout_height="39.0dip" android:layout_alignParentRight="true">
+        <RelativeLayout android:id="@id/371" android:layout_width="209.0dip" android:layout_height="27.399994dip" android:layout_alignParentBottom="true">
+            <ImageView android:id="@id/370" android:layout_width="23.0dip" android:layout_height="23.0dip" android:layout_marginLeft="2.2999878dip" android:layout_centerVertical="true" />
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.6999817dip" android:layout_toRightOf="@id/370">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/374" android:layout_width="wrap_content" android:layout_height="27.399994dip">
+                    <TextView android:textSize="13.699982sp" android:textColor="@color/al3" android:ellipsize="end" android:gravity="center" android:id="@id/376" android:layout_width="68.5dip" android:layout_height="wrap_content" android:text="" android:maxLines="1" />
+                    <TextView android:textSize="13.699982sp" android:textColor="@color/al3" android:ellipsize="end" android:gravity="center" android:id="@id/375" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.6999817dip" android:text="进入群聊" android:maxLines="1" />
+                </LinearLayout>
+                <TextView android:textSize="13.699982sp" android:textColor="@color/al3" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/373" android:layout_width="wrap_content" android:layout_height="27.399994dip" android:text="" android:maxLines="1" />
+            </LinearLayout>
+        </RelativeLayout>
+        <ImageView android:id="@id/36z" android:layout_width="55.0dip" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.wink.editor.view.video.WinkPlayerContainerView android:id="@id/kou" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/dhl" />
+    <View android:layout_gravity="bottom|center|left" android:id="@id/tfm" android:background="@color/bb4" android:layout_width="fill_parent" android:layout_height="@dimen/dhl" />
+    <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/bdl" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/4fp" android:background="@drawable/qvideo_skin_qqwink_editor_next_btn_bg" android:layout_width="150.0dip" android:layout_height="40.0dip" android:layout_marginBottom="9.0dip" android:text="选封面" />
+    <ImageView android:layout_gravity="center|left|top" android:id="@id/37j" android:background="@drawable/oq8" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="58.0dip" />
+    <ImageView android:layout_gravity="center" android:id="@id/37k" android:visibility="gone" android:layout_width="56.0dip" android:layout_height="56.0dip" android:src="@drawable/op5" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/vf_" android:paddingTop="20.0dip" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="24.0dip" android:layout_marginBottom="@dimen/dhl">
+        <SeekBar android:layout_gravity="bottom" android:id="@id/vh1" android:layout_width="fill_parent" android:layout_height="1.0dip" style="@style/aum" />
+        <FrameLayout android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="1.0dip">
+            <View android:id="@id/vh6" android:background="@color/al9" android:layout_width="0.0dip" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </FrameLayout>
+    <RelativeLayout android:layout_gravity="bottom|center" android:id="@id/7in" android:background="@drawable/m3p" android:layout_width="fill_parent" android:layout_height="150.0dip" android:layout_marginBottom="64.0dip">
+        <TextView android:textSize="36.0dip" android:textStyle="bold" android:textColor="@color/k_" android:gravity="center" android:id="@id/vfb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="44.0dip" android:text="/" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="36.0sp" android:textStyle="bold" android:textColor="@color/al3" android:id="@id/vfa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:layout_marginBottom="44.0dip" android:text="01:30" android:layout_toLeftOf="@id/vfb" android:layout_alignParentBottom="true" />
+        <TextView android:textSize="36.0sp" android:textStyle="bold" android:textColor="@color/k_" android:id="@id/vfc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginBottom="44.0dip" android:text="01:30" android:layout_toRightOf="@id/vfb" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <TextView android:textSize="15.0dip" android:textColor="@color/al3" android:layout_gravity="bottom|center|left" android:id="@id/58h" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="13.0dip" android:text="@string/7ro" />
+    <ImageView android:layout_gravity="right" android:id="@id/58g" android:padding="3.0dip" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginTop="58.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/koy" android:scaleType="centerInside" />
+</FrameLayout>

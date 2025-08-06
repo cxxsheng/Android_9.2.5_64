@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/v80" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.guild.feed.nativedetail.content.widget.DoubleTabLinearLayout android:orientation="vertical" android:focusable="true" android:clickable="true" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ViewStub android:id="@id/t29" android:layout="@layout/enn" android:inflatedId="@id/wdh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" />
+        <ViewStub android:id="@id/v7t" android:layout="@layout/eyx" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" />
+        <ViewStub android:id="@id/v9n" android:layout="@layout/eqf" android:layout_width="fill_parent" android:layout_height="@dimen/c8x" android:layout_marginLeft="16.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="16.0dip" />
+        <ViewStub android:id="@id/v7n" android:layout="@layout/eo0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" />
+        <ViewStub android:id="@id/v7r" android:layout="@layout/esu" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" />
+        <ViewStub android:id="@id/v7q" android:layout="@layout/esc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" />
+        <ViewStub android:id="@id/v7k" android:layout="@layout/enw" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" />
+        <ViewStub android:id="@id/v7l" android:layout="@layout/enu" android:layout_width="fill_parent" android:layout_height="62.0dip" android:layout_marginTop="12.0dip" />
+        <ViewStub android:id="@id/wg2" android:layout="@layout/eog" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:layout_marginStart="4.0dip" android:layout_marginEnd="4.0dip" />
+        <ViewStub android:id="@id/whs" android:layout="@layout/eqn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms" />
+        <View android:id="@id/v7m" android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="@dimen/c8b" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="@dimen/c8f" android:layout_marginRight="@dimen/c8f" android:layout_marginHorizontal="@dimen/c8f" />
+    </com.tencent.mobileqq.guild.feed.nativedetail.content.widget.DoubleTabLinearLayout>
+</FrameLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.guild.discoveryv2.content.view.DiscoveryV2RootView android:id="@id/wbf" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.guild.widget.RadiusFrameLayout android:id="@id/wbc" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap_="fic">
+            <ViewStub android:id="@id/wbl" android:layout="@layout/emv" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ViewStub android:id="@id/wbk" android:layout="@layout/en1" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ViewStub android:id="@id/wbi" android:layout="@layout/emy" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </com.tencent.mobileqq.guild.widget.RadiusFrameLayout>
+        <ViewStub android:id="@id/wb5" android:layout="@layout/emh" android:inflatedId="@id/wb4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="12.0dip" app:ap0="fic" app:ap_="fic" />
+        <include android:id="@id/wbg" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ap9="@id/wbc" layout="@layout/emo" />
+        <ViewStub android:id="@id/wb9" android:layout="@layout/emi" android:inflatedId="@id/wb8" android:layout_width="0.0dip" android:layout_height="wrap_content" app:ap0="fic" app:ap4="fic" app:ap9="@id/wbg" />
+        <ViewStub android:id="@id/wbb" android:layout="@layout/emj" android:inflatedId="@id/wba" android:layout_width="wrap_content" android:layout_height="32.0dip" android:layout_marginLeft="8.0dip" android:layout_marginBottom="2.0dip" app:aoh="@id/wbc" app:ap0="fic" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.tencent.mobileqq.guild.discoveryv2.content.view.DiscoveryV2RootView>

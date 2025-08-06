@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.qqcircle.widgets.QCircleAvatarView android:id="@id/0xc" android:layout_width="@dimen/d2r" android:layout_height="@dimen/d2r" android:layout_marginLeft="16.0dip" android:layout_marginTop="14.0dip" app:8u="false" />
+    <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/0xd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:layout_marginTop="14.0dip" android:layout_marginRight="104.0dip" android:text="这是一个测试" android:singleLine="true" android:includeFontPadding="false" android:layout_toRightOf="@id/0xc" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/0xb" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_below="@id/0xd" android:layout_alignLeft="@id/0xd">
+        <ImageView android:layout_gravity="bottom" android:id="@id/0x_" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/nah" />
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/qui_common_text_primary" android:layout_gravity="bottom" android:id="@id/0xa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:layout_marginBottom="1.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:id="@id/0xh" android:layout_width="wrap_content" android:layout_height="76.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true">
+        <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_rocket_off_text_primary" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="取消推" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:id="@id/0xj" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="76.0dip">
+        <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_rocket_text_primary" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="推作品给好友看看" />
+    </LinearLayout>
+    <TextView android:textSize="16.0dip" android:textColor="@color/qui_common_text_secondary" android:gravity="center_horizontal" android:id="@id/0xi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="257.0dip" android:text="暂时还没有人推过" />
+</RelativeLayout>

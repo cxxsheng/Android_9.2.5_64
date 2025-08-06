@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/u4h" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <LinearLayout android:orientation="vertical" android:id="@id/udn" android:background="@drawable/guild_me_modify_nickname_bg" android:layout_width="fill_parent" android:layout_height="560.0dip">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/ws0" android:background="@drawable/guild_drag_popup_top_gray_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+        <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="19.699982dip" android:layout_weight="1.0">
+            <androidx.viewpager.widget.ViewPager android:layout_gravity="center" android:id="@id/0k2" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/xsj" android:layout_width="fill_parent" android:layout_height="6.0dip" android:layout_marginTop="20.0dip" android:layout_above="@id/bbl" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginTop="20.0dip" android:layout_marginBottom="30.0dip">
+            <TextView android:textSize="@dimen/mz" android:textColor="@color/gg" android:gravity="center" android:id="@id/yp7" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/1sc" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

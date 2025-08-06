@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.emoticonview.searchemo.SearchEmoFooterView android:id="@id/4cx" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/yyj" android:layout_width="wrap_content" android:layout_height="@dimen/c91" android:layout_centerHorizontal="true">
+        <com.tencent.widget.LoadingView android:layout_gravity="center_vertical" android:id="@id/g1f" android:layout_width="20.0dip" android:layout_height="20.0dip" app:9b="true" app:ars="cwg" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/efo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="@string/cuy" />
+    </LinearLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/d98" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="@dimen/c91" android:text="@string/j_9" android:layout_centerHorizontal="true" />
+</com.tencent.mobileqq.emoticonview.searchemo.SearchEmoFooterView>

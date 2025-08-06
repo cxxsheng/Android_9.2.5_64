@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/5at" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/vr2" android:layout_width="fill_parent" android:layout_height="46.0dip" android:layout_marginTop="5.0dip">
+        <com.tencent.mobileqq.widget.SimpleSlidingIndicator android:textSize="14.0dip" android:id="@id/vr1" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginLeft="0.0dip" android:layout_centerVertical="true" app:ca="@color/hd" app:hg="25" app:hh="@color/hd" app:hk="0.0dip" app:hl="0.0dip" app:hm="16.0dip" app:hn="16.0dip" app:se="16.0dip" app:sf="0.0dip" app:sk="0.0dip" app:v0="@color/qui_common_text_secondary" />
+        <RelativeLayout android:layout_width="106.0dip" android:layout_height="46.0dip">
+            <View android:id="@id/vqz" android:background="@drawable/neo" android:visibility="gone" android:layout_width="106.0dip" android:layout_height="46.0dip" />
+            <com.tencent.mobileqq.widget.RedDotTextView android:textSize="14.0dip" android:gravity="center" android:id="@id/vqx" android:paddingLeft="14.0dip" android:paddingRight="14.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="32.0dip" android:layout_marginLeft="16.0dip" android:text="@string/4s5" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <View android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="5.0dip" />
+    <ViewStub android:id="@id/6zg" android:layout="@layout/ebe" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.tencent.mobileqq.activity.recent.cur.DragFrameLayout android:id="@id/evx" android:background="@drawable/qui_common_bg_chat_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout android:id="@id/3r5" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ba0="false" app:ba7="true">
+            <com.tencent.mobileqq.activity.recent.gamemsgbox.NTChatRecyclerViewWithHeaderFooter android:id="@id/u13" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ao6="androidx.recyclerview.widget.LinearLayoutManager" />
+        </com.qqnt.widget.smartrefreshlayout.layout.SmartRefreshLayout>
+        <ViewStub android:id="@id/4q4" android:layout="@layout/e2r" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.tencent.mobileqq.activity.recent.cur.DragFrameLayout>
+</LinearLayout>

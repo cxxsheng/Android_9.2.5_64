@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/1z6" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="34.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/1z7" android:paddingTop="10.0dip" android:layout_width="wrap_content" android:layout_height="38.0dip" android:paddingEnd="5.0dip" android:layout_marginStart="-13.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1z8" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginStart="13.0dip">
+            <ImageView android:id="@id/1z1" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/qui_comment" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="回复" android:includeFontPadding="false" />
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@id/1z2" android:paddingTop="10.0dip" android:layout_width="wrap_content" android:layout_height="38.0dip" android:paddingStart="5.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/1z3" android:paddingLeft="4.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="24.0dip" android:includeFontPadding="false">
+            <com.tencent.biz.qqcircle.widgets.QFSRichImageView android:id="@id/1z9" android:layout_width="28.0dip" android:layout_height="28.0dip" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/qui_common_text_primary" android:id="@id/1zc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="点赞" android:layout_marginStart="-6.0dip" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

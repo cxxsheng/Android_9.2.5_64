@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/k28" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/c4s" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="24.0dip" android:text="@string/2ji" android:maxLines="1" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dip">
+        <LinearLayout android:orientation="horizontal" android:id="@id/zn3" android:background="@drawable/k29" android:layout_width="fill_parent" android:layout_height="72.0dip" android:layout_weight="1.0" android:layout_marginStart="12.0dip" android:layout_marginEnd="6.0dip">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/u30" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginStart="20.0dip" />
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginStart="12.0dip">
+                <TextView android:textSize="14.0sp" android:textColor="@color/c4s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/2k2" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/c4r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/2k3" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/zk0" android:background="@drawable/k29" android:layout_width="fill_parent" android:layout_height="72.0dip" android:layout_weight="1.0" android:layout_marginStart="6.0dip" android:layout_marginEnd="12.0dip">
+            <TextView android:textSize="12.0sp" android:textColor="@color/c4r" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/2k1" android:layout_marginStart="40.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

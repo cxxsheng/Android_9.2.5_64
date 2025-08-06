@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:visibility="visible" android:layout_width="fill_parent" android:layout_height="0.0dip" android:animateLayoutChanges="true" app:aoi="@id/w40" app:ap_="fic">
+        <include android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip" layout="@layout/eeg" />
+        <include layout="@layout/eep" />
+        <include layout="@layout/ees" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/yh_" android:focusable="false" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="32.0dip" app:aoi="@id/w40" app:aon="fic" app:ap6="fic">
+        <FrameLayout android:layout_gravity="center" android:id="@id/wsb" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.airbnb.lottie.LottieAnimationView android:id="@id/wsc" android:layout_width="36.0dip" android:layout_height="36.0dip" />
+        </FrameLayout>
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/wsa" android:visibility="gone" android:layout_width="66.0dip" android:layout_height="66.0dip" />
+        <ImageView android:id="@id/yh2" android:layout_width="66.0dip" android:layout_height="66.0dip" />
+        <FrameLayout android:layout_gravity="center" android:id="@id/yh1" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <View android:background="@drawable/jhl" android:layout_width="36.0dip" android:layout_height="36.0dip" />
+            <ImageView android:layout_gravity="center" android:id="@id/z2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/guild_vector_icon_arrow_down" />
+        </FrameLayout>
+    </FrameLayout>
+    <com.tencent.mobileqq.guild.aisearch.input.GuildAISearchInputView android:id="@id/w40" android:layout_width="fill_parent" android:layout_height="wrap_content" app:aoh="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/voj" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/587" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/0rl" android:layout_marginStart="16.0dip" android:lineHeight="20.0dip" android:textFontWeight="400" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/4gb" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip">
+            <com.tencent.mobileqq.widget.RoundImageView android:id="@id/4gc" android:visibility="invisible" android:layout_width="29.0dip" android:layout_height="29.0dip" android:src="@drawable/guild_icon_default" android:layout_marginEnd="12.0dip" app:aoh="fic" app:aoo="@id/4gd" app:aow="1.0" app:aox="06p" app:ap6="fic" app:ap_="fic" app:oi="4.0dip" />
+            <TextView android:textSize="14.0sp" android:textColor="#ff909094" android:ellipsize="end" android:id="@id/4gd" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/0su" android:maxLines="1" android:layout_marginEnd="8.0dip" android:lineHeight="16.0dip" android:textFontWeight="400" app:aoh="fic" app:aoo="@id/jm8" app:ap5="@id/4gc" app:ap_="fic" app:apd="7ll" />
+            <ImageView android:id="@id/jm8" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/guild_tip_icon" android:layout_marginEnd="8.0dip" app:aoh="fic" app:aoo="@id/f06" app:ap5="@id/4gd" app:ap_="fic" />
+            <ImageView android:id="@id/f06" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/qui_chevron_right" app:aoh="fic" app:aon="fic" app:aow="1.0" app:ap5="@id/4gd" app:ap_="fic" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <View android:id="@id/upf" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginHorizontal="16.0dip" />
+</LinearLayout>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/title_container" android:background="@drawable/qui_common_bg_nav_secondary_bg" android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="@dimen/nb">
+        <com.tencent.biz.qui.profileskin.widget.QUIImageButton android:id="@id/xjb" android:background="@null" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_chevron_left_icon_nav_secondary" android:layout_centerVertical="true" android:contentDescription="@string/u3" />
+        <RelativeLayout android:gravity="center" android:orientation="horizontal" android:id="@id/5ot" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="60.0dip" android:layout_marginRight="60.0dip" android:layout_centerInParent="true">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/day" android:textColor="@color/qui_common_text_nav_secondary" android:ellipsize="end" android:id="@id/kbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我的电脑文件" android:maxLines="1" />
+                <com.tencent.biz.qui.profileskin.widget.QUIImageButton android:id="@id/xje" android:background="@drawable/qui_unlink_selector" android:padding="2.0dip" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="4.0dip" android:layout_toRightOf="@id/kbs" android:layout_centerVertical="true" android:contentDescription="断开连接" />
+            </LinearLayout>
+        </RelativeLayout>
+        <com.tencent.biz.qui.profileskin.widget.QUIImageButton android:id="@id/xjf" android:background="@null" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_list_select_selector" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="多选" />
+        <com.tencent.biz.qui.profileskin.widget.QUITextView android:textSize="@dimen/day" android:textColor="@color/qui_common_text_nav_secondary_selector" android:id="@id/699" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="取消" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="取消" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/ykj" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.tencent.mobileqq.widget.search.QUISearchBar android:id="@id/vb4" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="@dimen/c92" android:layout_marginTop="0.0dip" app:a7x="l2w" app:b6b="3cg" app:b6c="4q9" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/content" android:background="@drawable/qui_common_bg_bottom_light_bg" android:paddingTop="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.tencent.mobileqq.richmedialist.view.RichMediaListView android:id="@id/von" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <FrameLayout android:id="@id/acl" android:background="@drawable/qui_common_bg_bottom_light_bg" android:focusable="true" android:visibility="invisible" android:clickable="true" android:layout_width="fill_parent" android:layout_height="@dimen/c99" android:layout_alignParentBottom="true">
+            <View android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+            <RelativeLayout android:paddingLeft="@dimen/c8f" android:paddingRight="@dimen/c8f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mu">
+                <com.tencent.biz.qui.profileskin.widget.QUITextView android:textSize="@dimen/aym" android:textColor="@color/qui_common_text_secondary" android:id="@id/6kw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+                <com.tencent.biz.qui.quibutton.QUIButton android:textColor="@color/qui_common_text_white" android:id="@id/0sr" android:background="@drawable/qui_button_bg_primary_default_r4_selector" android:layout_width="@dimen/c97" android:layout_height="@dimen/n7" android:text="下载" android:layout_alignParentRight="true" style="@style/a6f" />
+            </RelativeLayout>
+        </FrameLayout>
+    </RelativeLayout>
+</LinearLayout>

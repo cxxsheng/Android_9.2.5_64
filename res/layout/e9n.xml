@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ykt" android:layout_width="fill_parent" android:layout_height="220.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/duw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <View android:layout_gravity="top" android:background="@drawable/jo8" android:layout_width="fill_parent" android:layout_height="80.0dip" />
+    <View android:layout_gravity="bottom" android:background="@drawable/jo7" android:layout_width="fill_parent" android:layout_height="124.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="44.0dip" android:layout_marginHorizontal="16.0dip">
+        <ImageView android:id="@id/yfd" android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/qui_hashtag" />
+        <TextView android:textSize="22.0sp" android:textColor="@color/qui_common_text_allwhite_primary" android:ellipsize="end" android:id="@id/me6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="2.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip" android:layout_marginHorizontal="16.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_allwhite_primary" android:id="@id/6c5" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <View android:id="@id/e_1" android:layout_width="1.0dip" android:layout_height="8.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginHorizontal="8.0dip" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_allwhite_primary" android:id="@id/6ha" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</FrameLayout>

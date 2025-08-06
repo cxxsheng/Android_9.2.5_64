@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.account.miniaccountpanel.account.MiniAccountItemView android:id="@id/40g" android:layout_width="fill_parent" android:layout_height="60.0dip" app:b2="evy"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ed3" android:paddingLeft="12.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_centerVertical="true">
+        <RelativeLayout android:layout_width="44.69998dip" android:layout_height="45.799988dip" android:layout_marginTop="5.6999817dip">
+            <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/du3" android:focusable="false" android:clickable="false" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+            <ImageView android:id="@id/j6a" android:background="@drawable/icon_cover_recent_subaccount" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="10.0dip" android:layout_alignLeft="@id/du3" android:layout_alignRight="@id/du3" android:layout_alignBottom="@id/du3" />
+            <com.tencent.mobileqq.quibadge.QUIBadge android:id="@id/i4v" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/f5h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.299988dip">
+            <com.tencent.mobileqq.account.view.MaxHeightLinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="horizontal" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="40.0dip" app:kb="128.0dip">
+                <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:id="@id/k9t" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:importantForAccessibility="no" />
+            </com.tencent.mobileqq.account.view.MaxHeightLinearLayout>
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_secondary" android:ellipsize="end" android:id="@id/67a" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:singleLine="true" android:includeFontPadding="false" android:importantForAccessibility="no" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/check" android:visibility="gone" android:duplicateParentState="true" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/qui_check_brand_standard" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</com.tencent.mobileqq.account.miniaccountpanel.account.MiniAccountItemView>

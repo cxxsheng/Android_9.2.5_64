@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/kj6" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <ImageView android:id="@id/yfa" android:padding="14.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginLeft="@dimen/cy5" android:src="@drawable/qui_chevron_left_text_primary" android:layout_centerVertical="true" />
+        <TextView android:textSize="18.0dip" android:textColor="@color/qui_common_text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/4ke" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <com.tencent.biz.qqcircle.widgets.person.QFSSettingSwitchView android:id="@id/0u1" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ajt="@string/3ks" app:title="@string/3kr" />
+    <com.tencent.biz.qqcircle.widgets.person.QFSSettingSwitchView android:id="@id/123" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ajt="@string/3h7" app:title="@string/3h8" />
+    <com.tencent.biz.qqcircle.widgets.person.QFSSettingSwitchView android:id="@id/0uy" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ajt="@string/3qr" app:title="@string/3qs" />
+    <com.tencent.biz.qqcircle.widgets.person.QFSSettingSwitchView android:id="@id/1_i" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ajt="@string/3ld" app:title="@string/3le" />
+    <com.tencent.biz.qqcircle.widgets.person.QFSSettingSwitchView android:id="@id/1_h" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title="@string/4ix" />
+</LinearLayout>

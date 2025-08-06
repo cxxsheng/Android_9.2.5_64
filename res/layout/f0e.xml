@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_media_raise_hand_dialog_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_horizontal" android:background="@drawable/guild_dialog_center_gray_bar" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" android:backgroundTint="#ff3b3b3f" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/eap" android:paddingBottom="60.0dip" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="100.0dip" android:overScrollMode="never" />
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/bww" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ffe8e9ea" android:id="@id/k4a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="10.0dip" android:layout_marginBottom="71.0dip" android:text="举手发言" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/v0u" android:layout_width="273.0dip" android:layout_height="186.0dip" android:src="@drawable/guild_top_empty_pic" android:alpha="0.6" />
+        <TextView android:textSize="17.0sp" android:textColor="#ff989898" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="23.0dip" android:text="暂无举手发言的成员" />
+    </LinearLayout>
+</LinearLayout>

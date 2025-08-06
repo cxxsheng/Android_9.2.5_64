@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="219.0dip" android:layout_height="63.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ton" android:layout_width="fill_parent" android:layout_height="0.0dip" android:src="@drawable/l_b" android:scaleType="fitXY" app:aoi="@id/toj" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <TextView android:id="@id/toq" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="7.0dip" android:text="点击轻松发日常，仅24小时可见\n到期后自动设为私密作品" app:aoi="@id/toj" app:ap0="fic" app:ap4="fic" app:ap_="fic" />
+    <ImageView android:id="@id/toj" android:layout_width="11.0dip" android:layout_height="6.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/l_o" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap9="@id/ton" />
+</androidx.constraintlayout.widget.ConstraintLayout>

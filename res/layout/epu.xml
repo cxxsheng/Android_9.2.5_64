@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/whd" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.biz.richframework.widget.RFWRoundImageView android:layout_gravity="center" android:id="@id/wha" android:clickable="true" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/coo" android:importantForAccessibility="no" />
+    <com.tencent.mobileqq.guild.widget.GuildUserAvatarViewWithPendant android:id="@id/whg" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/com" android:scaleType="centerCrop" android:importantForAccessibility="no" app:ha="30.0dip" app:hb="30.0dip" app:b0d="5.0dip" />
+</FrameLayout>

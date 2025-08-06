@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/a34" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:background="@drawable/nfe" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/du3" android:layout_width="87.0dip" android:layout_height="87.0dip" android:layout_centerInParent="true" />
+            <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/y6t" android:visibility="gone" android:layout_width="113.0dip" android:layout_height="113.0dip" android:layout_centerInParent="true" />
+            <com.tencent.mobileqq.proavatar.QQProAvatarView android:id="@id/y6u" android:visibility="gone" android:layout_width="113.0dip" android:layout_height="113.0dip" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:background="@drawable/kt5" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="86.0dip" android:layout_marginStart="95.0dip">
+        <ImageView android:id="@id/3t9" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/kt4" android:scaleType="fitCenter" />
+    </LinearLayout>
+</RelativeLayout>

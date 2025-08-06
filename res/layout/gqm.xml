@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/2l3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/ko4" android:layout_width="fill_parent" android:layout_height="128.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="36.0dip">
+            <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="#ff000000" android:gravity="start|center" android:paddingTop="12.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/450" android:layout_weight="1.0" android:paddingStart="12.0dip" />
+            <ImageView android:layout_gravity="center" android:id="@id/2l4" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="17.0dip" android:layout_marginBottom="12.0dip" android:src="@drawable/orp" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip" />
+        </LinearLayout>
+        <RelativeLayout android:orientation="horizontal" android:paddingTop="8.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="89.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip">
+            <LinearLayout android:orientation="horizontal" android:id="@id/2l7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+                <View android:background="#ffe6e6e6" android:layout_width="1.0dip" android:layout_height="66.0dip" android:layout_marginStart="3.0dip" android:layout_marginEnd="3.0dip" />
+                <include layout="@layout/gqo" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/2l9" android:layout_width="wrap_content" android:layout_height="69.0dip" android:layout_toLeftOf="@id/2l7" android:layout_alignParentLeft="true" android:overScrollMode="never" />
+        </RelativeLayout>
+    </LinearLayout>
+</FrameLayout>

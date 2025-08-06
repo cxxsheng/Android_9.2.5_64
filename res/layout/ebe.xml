@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.activity.recent.gamemsgbox.GameMsgBoxOpenSyncView android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/550" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <RelativeLayout android:gravity="center_horizontal" android:id="@id/552" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.mobileqq.activity.recent.gamemsgbox.RoundCornerImageView android:id="@id/t_5" android:layout_width="335.0dip" android:layout_height="308.0dip" android:src="@drawable/n63" android:scaleType="fitXY" />
+            <ImageView android:id="@id/7du" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22.0dip" android:src="@drawable/n68" android:layout_centerHorizontal="true" />
+            <ImageView android:id="@id/u0e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="68.0dip" android:layout_marginTop="98.0dip" android:src="@drawable/n65" android:layout_marginStart="68.0dip" />
+            <ImageView android:id="@id/vqo" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginLeft="30.0dip" android:layout_marginTop="104.0dip" android:src="@drawable/com" android:layout_marginStart="30.0dip" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/551" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:gravity="left" android:layout_gravity="center_horizontal" android:id="@id/xxp" android:layout_width="276.0dip" android:layout_height="41.0dip" android:layout_marginTop="17.0dip" android:text="@string/07m" />
+            <com.tencent.biz.qui.quibutton.QUIButton android:layout_gravity="center_horizontal" android:id="@id/vpq" android:layout_width="281.0dip" android:layout_height="44.0dip" android:layout_marginTop="20.0dip" android:layout_marginBottom="27.0dip" android:text="@string/07l" style="@style/a5z" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:id="@id/vpo" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginTop="-6.0dip" android:text="@string/07k" android:layout_below="@id/vpq" android:lineSpacingExtra="0.5dip" />
+</com.tencent.mobileqq.activity.recent.gamemsgbox.GameMsgBoxOpenSyncView>

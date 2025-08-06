@@ -1,0 +1,152 @@
+.class Lcom/tencent/mobileqq/applets/PublicAccountEventReport$4;
+.super Ljava/lang/Object;
+.source "P"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# static fields
+.field static $redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+
+# instance fields
+.field final synthetic d:Lcom/tencent/mobileqq/app/QQAppInterface;
+
+.field final synthetic e:Ljava/lang/String;
+
+.field final synthetic f:I
+
+.field final synthetic h:I
+
+
+# virtual methods
+.method public run()V
+    .locals 15
+
+    .line 1
+    sget-object v0, Lcom/tencent/mobileqq/applets/PublicAccountEventReport$4;->$redirector_:Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x2
+
+    .line 6
+    invoke-interface {v0, v1}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->hasPatch(S)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0, v1, p0}, Lcom/tencent/mobileqq/qfix/redirect/IPatchRedirector;->redirect(SLjava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :cond_0
+    iget-object v3, p0, Lcom/tencent/mobileqq/applets/PublicAccountEventReport$4;->d:Lcom/tencent/mobileqq/app/QQAppInterface;
+
+    .line 17
+    .line 18
+    const-string/jumbo v4, "dc00898"
+
+    .line 19
+    .line 20
+    .line 21
+    const-string/jumbo v5, ""
+
+    .line 22
+    .line 23
+    .line 24
+    iget-object v6, p0, Lcom/tencent/mobileqq/applets/PublicAccountEventReport$4;->e:Ljava/lang/String;
+
+    .line 25
+    .line 26
+    const-string/jumbo v7, "0X8009EB7"
+
+    .line 27
+    .line 28
+    .line 29
+    const-string/jumbo v8, "0X8009EB7"
+
+    .line 30
+    .line 31
+    .line 32
+    iget v9, p0, Lcom/tencent/mobileqq/applets/PublicAccountEventReport$4;->f:I
+
+    .line 33
+    .line 34
+    const/4 v10, 0x0
+
+    .line 35
+    const-string/jumbo v11, ""
+
+    .line 36
+    .line 37
+    .line 38
+    const-string/jumbo v12, ""
+
+    .line 39
+    .line 40
+    .line 41
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 42
+    .line 43
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 44
+    .line 45
+    .line 46
+    iget v1, p0, Lcom/tencent/mobileqq/applets/PublicAccountEventReport$4;->h:I
+
+    .line 47
+    .line 48
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 49
+    .line 50
+    .line 51
+    const-string/jumbo v1, ""
+
+    .line 52
+    .line 53
+    .line 54
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 55
+    .line 56
+    .line 57
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object v13
+
+    .line 61
+    const-string/jumbo v14, ""
+
+    .line 62
+    .line 63
+    .line 64
+    invoke-static/range {v3 .. v14}, Lcom/tencent/mobileqq/statistics/ReportController;->o(Lmqq/app/AppRuntime;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 65
+    .line 66
+    .line 67
+    return-void
+.end method

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/y9w" android:layout_width="50.0dip" android:layout_height="50.0dip" android:foreground="@drawable/av4" />
+    <TextView android:textSize="@dimen/mv" android:textColor="#ff333333" android:ellipsize="end" android:id="@id/k8b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="跑跑卡丁车" android:maxLines="1" />
+    <TextView android:textSize="@dimen/mp" android:textColor="#ff878b99" android:ellipsize="end" android:id="@id/6cs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="几个好友在玩" android:maxLines="1" />
+</LinearLayout>

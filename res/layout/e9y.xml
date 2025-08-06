@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/jod" android:layout_width="fill_parent" android:layout_height="@dimen/bzk"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/t9j" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_chevron_left_icon_primary_selector" android:scaleType="fitCenter" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_alignParentStart="true" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/qui_common_text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/jpe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:singleLine="true" android:layout_centerInParent="true" android:layout_marginStart="44.0dip" android:layout_marginEnd="44.0dip" />
+    <ImageView android:id="@id/z7d" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/qui_chat_settings" android:scaleType="fitCenter" android:layout_centerVertical="true" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+</RelativeLayout>

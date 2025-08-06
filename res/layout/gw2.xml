@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mobileqq.widget.VerifyCodeView android:id="@id/6zk" android:layout_width="fill_parent" android:layout_height="80.0dip" android:layout_marginLeft="38.0dip" android:layout_marginTop="45.0dip" android:layout_marginRight="38.0dip" mobileqq:a1o="true" mobileqq:a1p="60.0dip" mobileqq:a1q="true" mobileqq:a1r="45.0dip" mobileqq:blz="@color/qui_common_text_primary" mobileqq:bm0="@color/qui_common_feedback_error" mobileqq:bm2="0.0dip" mobileqq:bm3="29.0" mobileqq:bm4="6"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:mobileqq="http://schemas.android.com/apk/res-auto" />

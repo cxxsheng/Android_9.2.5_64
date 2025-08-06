@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/b8q" android:layout_width="80.0dip" android:layout_height="80.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.widget.RoundImageView android:gravity="center" android:id="@id/e16" android:layout_width="80.0dip" android:layout_height="80.0dip" app:aoh="fic" app:ap0="fic" app:ap4="fic" app:ap_="fic" app:oi="6.0dip" />
+    <RelativeLayout android:id="@id/kq_" android:background="@drawable/j8g" android:layout_width="80.0dip" android:layout_height="80.0dip">
+        <ImageView android:id="@id/kro" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginLeft="6.0dip" android:layout_marginBottom="6.0dip" android:src="@drawable/guild_aio_post_media_preview_icon_video" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+        <ImageView android:background="#33000000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/al3" android:ellipsize="end" android:id="@id/6b9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:layout_marginBottom="6.0dip" android:maxWidth="50.0dip" android:text="00:00" android:singleLine="true" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/y8a" android:background="@drawable/guild_aio_post_media_preview_btn_close" android:layout_width="16.0dip" android:layout_height="16.0dip" app:aoj="@id/e16" app:aok="45" app:aol="39.0dip" app:ap4="@id/e16" />
+</androidx.constraintlayout.widget.ConstraintLayout>

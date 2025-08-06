@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/x5_" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/f8u" />
+    <View android:id="@id/x58" android:background="@drawable/qui_common_border_standard_bg" android:layout_width="fill_parent" android:layout_height="0.33000004dip" />
+    <com.tencent.mobileqq.guild.schedule.detail.member.NoScrollViewPager android:id="@id/x5a" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

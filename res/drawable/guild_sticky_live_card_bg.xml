@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <stroke android:width="0.30000007dip" android:color="#ff484852" />
+            <solid android:color="#ff313138" />
+            <corners android:radius="10.0dip" />
+        </shape>
+    </item>
+    <item>
+        <bitmap android:src="@drawable/guild_top_card_image" />
+    </item>
+</layer-list>

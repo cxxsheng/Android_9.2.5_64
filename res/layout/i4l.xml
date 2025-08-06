@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/al3" android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/0g3" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <ImageView android:id="@id/bb4" android:layout_width="0.0dip" android:layout_height="0.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" />
+    <FrameLayout android:id="@id/a43" android:background="@drawable/kfs" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginTop="44.0dip" android:layout_marginStart="16.0dip" android:elevation="0.0dip" app:ap6="fic" app:ap_="fic">
+        <ImageView android:layout_gravity="center" android:background="@drawable/qui_chevron_left_icon_white" android:layout_width="24.0dip" android:layout_height="24.0dip" android:elevation="0.0dip" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/ty9" android:background="@drawable/kfs" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginTop="44.0dip" android:layout_marginEnd="8.0dip" android:elevation="0.0dip" app:aoo="@id/ty2" app:ap_="fic">
+        <ImageView android:layout_gravity="center" android:id="@id/ty_" android:layout_width="24.0dip" android:layout_height="24.0dip" android:elevation="0.0dip" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/ty2" android:background="@drawable/kfs" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginTop="44.0dip" android:layout_marginEnd="8.0dip" android:elevation="0.0dip" app:aoo="@id/txy" app:ap_="fic">
+        <ImageView android:layout_gravity="center" android:background="@drawable/lda" android:layout_width="24.0dip" android:layout_height="24.0dip" android:elevation="0.0dip" />
+    </FrameLayout>
+    <ImageView android:id="@id/txy" android:background="@drawable/nvl" android:layout_width="76.0dip" android:layout_height="36.0dip" android:layout_marginTop="44.0dip" android:layout_marginEnd="16.0dip" android:elevation="0.0dip" app:aon="fic" app:ap_="fic" />
+    <com.tencent.widget.media.QUIPlayIconView android:id="@id/3bm" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aoh="fic" app:aon="fic" app:ap6="fic" app:ap_="fic" app:b9e="z4m" />
+    <com.tencent.biz.qui.quibutton.QUIButton android:enabled="true" android:id="@id/4_e" android:clickable="false" android:layout_width="168.0dip" android:layout_height="45.0dip" android:layout_marginBottom="63.0dip" android:text="上传相册" app:aoh="fic" app:ap0="fic" app:ap4="fic" style="@style/a66" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/x63" android:background="@drawable/guild_setting_top_round_rect_8_normal_white" android:paddingLeft="0.0dip" android:paddingRight="0.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="0.0dip">
+        <ImageView android:id="@id/x65" android:background="@drawable/guild_drag_popup_top_gray_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ms" android:layout_centerHorizontal="true" />
+        <FrameLayout android:id="@id/x62" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/x65">
+            <LinearLayout android:orientation="vertical" android:id="@id/x66" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/aw8" android:textColor="@color/guild_skin_content_text" android:id="@id/x69" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="16.0dip" android:text="选择跳转子频道" android:layout_marginStart="@dimen/c8f" />
+                <TextView android:textSize="@dimen/aw4" android:textColor="@color/guild_skin_schedule_item_content" android:id="@id/x6_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/c8f" android:layout_marginTop="12.0dip" android:text="设置后，日程提醒时可直接进入活动的子频道" android:layout_marginStart="@dimen/c8f" />
+                <TextView android:textSize="17.0dip" android:textColor="@color/guild_skin_content_text" android:id="@id/x67" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="37.0dip" android:text="不跳转" />
+                <View android:id="@id/x64" android:background="@drawable/guild_schedule_dedfe0_bg" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="16.0dip" android:layout_marginTop="@dimen/n2" android:layout_marginRight="0.0dip" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/x68" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="10.0dip" android:listSelector="@android:color/transparent" android:layout_alignParentTop="true" />
+            </LinearLayout>
+        </FrameLayout>
+    </RelativeLayout>
+</RelativeLayout>

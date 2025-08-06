@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="start|center|top" android:orientation="vertical" android:paddingBottom="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:orientation="horizontal" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="36.0dip">
+        <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="4.0dip" android:scaleType="centerInside" />
+        <TextView android:textSize="23.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center|left" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="欢迎使用频道\n问问" android:lineSpacingExtra="36.0dip" android:lineSpacingMultiplier="0.0" android:textFontWeight="500" />
+    </FrameLayout>
+    <TextView android:textSize="14.0dip" android:textColor="@color/qui_common_text_secondary_light" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="基于AI深度解析海量频道内容，帮你快速找答案" android:includeFontPadding="false" android:lineSpacingExtra="20.0dip" android:lineSpacingMultiplier="0.0" />
+</LinearLayout>

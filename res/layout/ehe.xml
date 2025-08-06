@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clipChildren="false" android:layout_width="104.0dip" android:layout_height="104.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mobileqq.guild.media.widget.GuildMediaChannelRippleView android:id="@id/3yc" android:layout_width="fill_parent" android:layout_height="fill_parent" app:acy="true" app:ad1="false" app:bdh="@id/t8j" />
+    <com.tencent.mobileqq.guild.media.widget.RoundCornerLayout android:id="@id/t94" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_centerInParent="true" app:aqa="32" app:aqd="32" app:b55="32" app:b57="32">
+        <ImageView android:id="@id/t8j" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_centerInParent="true" />
+    </com.tencent.mobileqq.guild.media.widget.RoundCornerLayout>
+    <View android:background="@drawable/guild_audio_float_window_mask" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_centerInParent="true" />
+    <RelativeLayout android:id="@id/close" android:background="@drawable/guild_audio_float_window_bg" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginTop="-6.0dip" android:layout_marginRight="-6.0dip" android:layout_alignTop="@id/t94" android:layout_alignRight="@id/t94">
+        <ImageView android:id="@id/aze" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/guild_audio_float_window_close" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:layout_gravity="center" android:id="@id/zal" android:layout_width="41.0dip" android:layout_height="41.0dip" />
+        <TextView android:textSize="9.0sp" android:textColor="@color/al3" android:id="@id/zu8" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/7__" android:background="@drawable/guild_wangzhe_float_window_status_bg" android:visibility="gone" android:layout_width="64.0dip" android:layout_height="wrap_content" android:layout_marginTop="-10.0dip" android:layout_below="@id/t94" android:layout_centerHorizontal="true">
+        <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/7_9" android:paddingTop="2.0dip" android:paddingBottom="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="组队中2/5" android:layout_centerHorizontal="true" android:paddingVertical="2.0dip" />
+    </RelativeLayout>
+</RelativeLayout>

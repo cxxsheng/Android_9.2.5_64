@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/xiy" android:visibility="gone" android:layout_width="46.0dip" android:layout_height="24.0dip">
+            <TextView android:textSize="@dimen/ayk" android:textStyle="bold" android:textColor="@color/al3" android:id="@id/xiz" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <ImageView android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/qui_chevron_down_icon_white" android:layout_marginStart="6.0dip" />
+        </LinearLayout>
+        <EditText android:textSize="18.0sp" android:textColor="@color/qui_common_text_primary" android:textColorHint="@color/qui_common_text_secondary" android:gravity="center_vertical" android:id="@id/g4z" android:background="@drawable/qui_common_bg_bottom_light_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="49.0dip" android:hint="@string/eo3" android:maxLines="1" android:singleLine="true" android:imeOptions="actionNone" android:textCursorDrawable="@drawable/qui_input_cursor" android:layout_marginStart="12.0dip" />
+    </LinearLayout>
+    <View android:background="@drawable/qui_divider_border_standard" android:layout_width="fill_parent" android:layout_height="2.0px" />
+</LinearLayout>

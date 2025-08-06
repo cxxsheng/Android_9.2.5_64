@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/tsl" android:layout_width="fill_parent" android:layout_height="fill_parent" app:by="@color/bbe" app:bz="3.0dip" app:c0="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/yf3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <ImageView android:id="@id/ye7" android:background="@drawable/kx5" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="center" />
+    <ImageView android:layout_gravity="bottom|center|right" android:id="@id/y8q" android:background="@drawable/kx4" android:padding="2.0dip" android:visibility="invisible" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="6.0dip" android:layout_marginBottom="6.0dip" android:src="@drawable/nd9" />
+    <ImageView android:layout_gravity="bottom|center|right" android:id="@id/yao" android:background="@drawable/kx4" android:padding="2.0dip" android:visibility="invisible" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="6.0dip" android:layout_marginBottom="6.0dip" android:src="@drawable/od7" />
+    <com.tencent.mobileqq.qqvideoedit.editor.view.VideoDownLoadingView android:layout_gravity="bottom|center|right" android:id="@id/g2d" android:visibility="invisible" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="6.0dip" android:layout_marginBottom="6.0dip" />
+</androidx.cardview.widget.CardView>

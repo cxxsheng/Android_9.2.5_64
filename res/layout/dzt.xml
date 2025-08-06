@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/t00" android:background="@color/ags" android:paddingBottom="@dimen/c2v" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Space android:id="@id/t01" android:layout_width="0.0dip" android:layout_height="@dimen/c1j" />
+    <ImageView android:id="@id/t03" android:layout_width="@dimen/bj2" android:layout_height="@dimen/bj2" android:layout_marginTop="@dimen/c2x" android:src="@drawable/m94" android:scaleType="fitCenter" android:layout_below="@id/t01" android:layout_centerHorizontal="true" android:contentDescription="@string/z3m" />
+    <TextView android:textColor="@color/black" android:id="@id/t02" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bih" android:text="@string/z4u" android:layout_below="@id/t03" android:layout_centerHorizontal="true" style="@style/a12" />
+    <Button android:textColor="@color/ar7" android:id="@id/szz" android:background="@drawable/jf2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/bhk" android:text="@string/z4v" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="@style/99" />
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:id="@id/i5p" android:paddingTop="24.0dip" android:paddingBottom="24.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="24.0dip" app:aoh="fic" app:aon="fic" app:ap6="fic" />
+    <ImageView android:id="@id/3r9" android:layout_width="wrap_content" android:layout_height="25.0dip" android:src="@drawable/nvg" app:aoh="@id/i5p" app:aoo="@id/i5p" app:aow="0.75" app:ap6="fic" app:ap_="@id/i5p" />
+    <ImageView android:id="@id/3ro" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="0.0dip" android:src="@drawable/common_loading2" app:aoh="@id/i5p" app:aon="@id/3r9" app:ap6="@id/3r9" app:ap_="@id/i5p" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/al3" android:id="@id/3rp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="..." app:aoh="@id/i5p" app:ap5="@id/i5p" app:ap_="@id/i5p" />
+</merge>

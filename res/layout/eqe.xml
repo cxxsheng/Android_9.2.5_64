@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/n0" android:textColor="@color/qui_common_text_primary" android:id="@id/4b6" android:paddingBottom="@dimen/mp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="创建了日程" app:ap_="fic" />
+    <com.tencent.mobileqq.guild.home.schedule.view.GuildScheduleCardView android:id="@id/4ah" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

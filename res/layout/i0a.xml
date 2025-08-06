@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/6t5" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:padding="10.0dip" android:layout_centerInParent="true" style="@style/azx">
+        <ProgressBar android:id="@id/6t8" android:layout_width="24.0dip" android:layout_height="24.0dip" android:indeterminateDrawable="@drawable/mhm" />
+        <TextView android:textColor="#ffffffff" android:gravity="center" android:id="@id/6t4" android:layout_marginLeft="5.0dip" android:text="请稍候…" style="@style/azw" />
+    </LinearLayout>
+</RelativeLayout>

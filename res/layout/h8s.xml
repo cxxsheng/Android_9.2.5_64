@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <include android:id="@id/vvp" android:visibility="gone" android:layout_width="86.0dip" android:layout_height="120.0dip" layout="@layout/h8r" />
+        <include android:id="@id/vvq" android:visibility="gone" android:layout_width="86.0dip" android:layout_height="120.0dip" android:layout_marginLeft="6.0dip" layout="@layout/h8r" />
+        <include android:id="@id/vvr" android:visibility="gone" android:layout_width="86.0dip" android:layout_height="120.0dip" android:layout_marginLeft="6.0dip" layout="@layout/h8r" />
+        <include android:id="@id/vvs" android:visibility="gone" android:layout_width="86.0dip" android:layout_height="120.0dip" android:layout_marginLeft="6.0dip" layout="@layout/h8r" />
+    </LinearLayout>
+</FrameLayout>

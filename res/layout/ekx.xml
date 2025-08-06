@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/guild_confirm_modify_role_permission_dialog_bg" android:layout_width="296.0dip" android:layout_height="258.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="30.0dip" android:paddingRight="30.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="24.0dip" android:layout_marginVertical="24.0dip" android:paddingHorizontal="30.0dip">
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/guild_confirm_modify_permission_text_color" android:id="@id/jq_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/znk" android:includeFontPadding="false" android:lineHeight="20.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/guild_confirm_modify_permission_text_color" android:id="@id/b_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/zni" android:includeFontPadding="false" android:lineHeight="21.0dip" />
+        <LinearLayout android:gravity="center_vertical" android:background="@drawable/guild_confirm_modify_role_permission_sample_bg" android:paddingLeft="15.0dip" android:paddingTop="15.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:paddingVertical="15.0dip">
+            <com.tencent.mobileqq.guild.widget.GuildUserAvatarView android:id="@id/x4h" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/guild_role_sample_avatar" android:scaleType="centerCrop" />
+            <TextView android:textSize="14.0sp" android:textColor="#ffb27eff" android:id="@id/x4i" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="草莓姐姐" android:layout_marginStart="8.0dip" android:textFontWeight="500" />
+            <com.tencent.mobileqq.guild.component.GuildRoleGroupTagView android:textSize="@dimen/nj" android:textColor="#ffffffff" android:id="@id/x4g" android:paddingLeft="4.0dip" android:paddingTop="2.0dip" android:paddingRight="4.0dip" android:paddingBottom="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="@string/0ae" android:includeFontPadding="false" android:paddingHorizontal="4.0dip" android:paddingVertical="2.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="#ffe6e6e6" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/guild_confirm_modify_permission_text_color" android:gravity="center" android:id="@id/afr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:includeFontPadding="false" android:layout_weight="1.0" />
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/guild_confirm_modify_permission_text_color" android:gravity="center" android:id="@id/agd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/h3s" android:includeFontPadding="false" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

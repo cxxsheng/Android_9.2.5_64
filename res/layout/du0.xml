@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/j53" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/xii" android:background="@color/ajr" android:paddingTop="1.0dip" android:layout_width="fill_parent" android:layout_height="50.0dip">
+        <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="@color/qui_common_brand_standard" android:gravity="center" android:id="@id/7dn" android:paddingLeft="16.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="本周最热" android:layout_centerVertical="true" android:textAlignment="center" />
+        <TextView android:textSize="17.0dip" android:textColor="@color/qui_common_text_primary" android:gravity="center" android:id="@id/vmq" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:text="好友在玩" android:layout_toRightOf="@id/7dn" android:layout_centerVertical="true" android:textAlignment="center" />
+        <ImageView android:id="@id/f06" android:padding="18.0dip" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginLeft="12.0dip" android:src="@drawable/qui_chevron_right" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <com.tencent.robot.adelie.homepage.category.view.AdelieNestedScrollableContainer android:paddingLeft="16.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/xii">
+        <com.tencent.robot.adelie.homepage.ViewPager2Container android:id="@id/75o" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.viewpager2.widget.ViewPager2 android:id="@id/xiq" android:background="@color/ajr" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </com.tencent.robot.adelie.homepage.ViewPager2Container>
+    </com.tencent.robot.adelie.homepage.category.view.AdelieNestedScrollableContainer>
+</RelativeLayout>

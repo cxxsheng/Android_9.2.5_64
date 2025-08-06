@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/m9f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <ImageView android:id="@id/llo" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/ma4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/vt9" android:layout_below="@id/llo" android:layout_centerHorizontal="true" android:contentDescription="@string/vt9" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/let" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <ImageView android:id="@id/llf" android:background="@drawable/gxq" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/m_t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/vsy" android:layout_below="@id/llf" android:layout_centerHorizontal="true" android:contentDescription="@string/vsy" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/lib" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <ImageView android:id="@id/llg" android:background="@drawable/gxr" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/jgz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/vsz" android:layout_below="@id/llg" android:layout_centerHorizontal="true" android:contentDescription="@string/vsz" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/5u4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <ImageView android:id="@id/xrk" android:background="@drawable/qui_translate_selector" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_text_primary" android:id="@id/5g2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/72x" android:layout_below="@id/xrk" android:layout_centerHorizontal="true" android:contentDescription="@string/72x" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/lif" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <ImageView android:id="@id/llh" android:background="@drawable/hh4" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/qui_common_brand_standard" android:id="@id/5ez" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/vt0" android:layout_below="@id/llh" android:layout_centerHorizontal="true" android:contentDescription="@string/vt0" />
+    </RelativeLayout>
+</merge>

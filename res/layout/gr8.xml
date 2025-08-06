@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.biz.qqcircle.richframework.widget.EllipsizeLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/2pf" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mobileqq.vas.flash.VipFlashNickNameView android:ellipsize="end" android:id="@id/21q" android:clipToPadding="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:layout_weight="1.0" />
+    <ImageView android:id="@id/2pe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitXY" />
+</com.tencent.biz.qqcircle.richframework.widget.EllipsizeLayout>

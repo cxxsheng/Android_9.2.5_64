@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textStyle="bold" android:gravity="center" android:id="@id/3sr" android:background="@drawable/qui_cardlist_item_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/jl" android:text="@string/6dd" style="@style/l6" />
+    <TextView android:textStyle="bold" android:textColor="@color/qui_common_feedback_error" android:gravity="center" android:id="@id/bfm" android:background="@drawable/qui_cardlist_item_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/ak8" style="@style/l6" />
+    <TextView android:textSize="@dimen/rj" android:textColor="@color/qui_common_text_link_selector" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/ao0" android:layout_width="@dimen/c8g" android:layout_height="36.0dip" android:layout_marginTop="8.0dip" android:layout_marginBottom="65.0dip" android:text="@string/bz" />
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.qqnt.aio.audiopanel.ListenPanel android:id="@id/ebv" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:change_voice_volume="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/eby">
+        <LinearLayout android:gravity="center_vertical" android:id="@id/djl" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_above="@id/ebx" android:layout_centerHorizontal="true">
+            <com.tencent.mobileqq.activity.aio.audiopanel.VolumeChangeView android:layout_gravity="center_vertical" android:id="@id/djn" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" change_voice_volume:jq="@color/a8" change_voice_volume:js="1" change_voice_volume:jt="10" change_voice_volume:ju="12.0dip" change_voice_volume:jv="2.5dip" change_voice_volume:at8="1.25dip" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/qui_common_text_secondary" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/izm" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="0:40" />
+            <com.tencent.mobileqq.activity.aio.audiopanel.VolumeChangeView android:layout_gravity="center_vertical" android:id="@id/djo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" change_voice_volume:jq="@color/a8" change_voice_volume:js="0" change_voice_volume:jt="10" change_voice_volume:ju="12.0dip" change_voice_volume:jv="2.5dip" change_voice_volume:at8="1.25dip" />
+        </LinearLayout>
+        <com.tencent.mobileqq.activity.aio.audiopanel.CircleProgressView android:id="@id/ebx" android:layout_width="115.0dip" android:layout_height="115.0dip" android:layout_marginTop="8.0dip" android:src="@drawable/qui_aio_audio_panel_new_listen_play_btn" android:scaleType="center" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:id="@id/eby" android:layout_width="fill_parent" android:layout_height="75.0dip" android:layout_alignParentBottom="true">
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0sp" android:gravity="center" android:id="@id/ebw" android:layout_width="0.0dip" android:layout_height="45.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="3.0dip" android:text="@string/j6l" android:layout_weight="1.0" change_voice_volume:a3u="4f5" style="@style/e2" />
+        <com.tencent.biz.qui.quibutton.QUIButton android:textSize="17.0sp" android:gravity="center" android:id="@id/listen_panel_send_tv" android:layout_width="0.0dip" android:layout_height="45.0dip" android:layout_marginLeft="3.0dip" android:layout_marginRight="16.0dip" android:text="@string/qll" android:layout_weight="1.0" android:layout_alignTop="@id/eby" android:layout_alignEnd="@id/eby" />
+    </LinearLayout>
+</com.tencent.qqnt.aio.audiopanel.ListenPanel>

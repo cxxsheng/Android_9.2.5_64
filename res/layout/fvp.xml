@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/bja" android:background="@drawable/b6n" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/fl" android:ellipsize="end" android:id="@id/dialogTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:singleLine="true" android:includeFontPadding="false" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/fl" android:layout_gravity="center_horizontal" android:id="@id/dialogText" android:scrollbars="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="35.0dip" android:maxHeight="176.0dip" android:layout_below="@id/dialogTitle" android:lineSpacingMultiplier="2.5" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/aew" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="51.0dip" android:layout_below="@id/dialogText">
+        <TextView android:textSize="17.0sp" android:textColor="@color/fl" android:gravity="center" android:id="@id/dialogLeftBtn" android:background="@drawable/kcb" android:layout_width="fill_parent" android:layout_height="@dimen/ly" android:singleLine="true" android:layout_weight="1.0" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/al3" android:gravity="center" android:id="@id/dialogRightBtn" android:background="@drawable/kc9" android:layout_width="fill_parent" android:layout_height="@dimen/ly" android:layout_marginLeft="7.0dip" android:singleLine="true" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

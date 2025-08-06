@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/bd0" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/09h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="支付方式" android:singleLine="true" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/ggt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/ggs" android:background="@drawable/dvy" android:visibility="visible" android:layout_width="19.0dip" android:layout_height="19.0dip" android:layout_marginRight="7.5dip" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/bcf" android:paddingLeft="5.0dip" android:visibility="gone" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/dzm" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/bd0" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/at5" android:visibility="visible" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="180.0dip" android:text="@string/q26" android:singleLine="true" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/bd0" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/at4" android:visibility="visible" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:cursorVisible="true" android:singleLine="true" android:drawableRight="@drawable/gl2" />
+        </LinearLayout>
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/0t6" android:background="@drawable/kcu" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="16.0dip">
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="22.0dip" android:layout_height="18.0dip" android:src="@drawable/n9n" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/bd0" android:layout_gravity="center_vertical" android:id="@id/7dm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="@string/3cf" android:includeFontPadding="false" />
+    </LinearLayout>
+</LinearLayout>

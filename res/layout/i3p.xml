@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/5j9" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <LinearLayout android:gravity="end" android:orientation="horizontal" android:id="@id/70x" android:background="@drawable/l59" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:layout_marginEnd="6.0dip" android:paddingHorizontal="4.0dip" app:aoh="fic" app:aon="fic">
+        <View android:layout_gravity="center_vertical" android:background="@drawable/kow" android:layout_width="12.0dip" android:layout_height="12.0dip" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/qui_common_text_allwhite_primary" android:gravity="center_vertical" android:id="@id/70w" android:layout_width="wrap_content" android:layout_height="17.0dip" android:layout_marginStart="2.0dip" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/4fr" android:paddingTop="6.0dip" android:focusable="false" android:layout_width="60.0dip" android:layout_height="60.0dip" android:paddingEnd="6.0dip" app:ap4="fic" app:ap_="fic">
+        <com.tencent.biz.qui.quicheckbox.QUICheckBox android:textSize="14.0sp" android:layout_gravity="end" android:id="@id/4fs" android:clickable="false" android:includeFontPadding="false" style="@style/a6u" />
+    </FrameLayout>
+    <TextView android:textSize="10.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/vvb" android:background="@drawable/l59" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="16.0dip" android:layout_marginBottom="8.0dip" android:text="@string/7rn" android:layout_centerVertical="true" android:layout_marginEnd="6.0dip" app:aoh="fic" app:aon="fic" />
+</androidx.constraintlayout.widget.ConstraintLayout>
